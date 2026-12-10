@@ -1,0 +1,1305 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "patience",
+ "title": "La patience",
+ "phase": 9,
+ "order": 9,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Tous les parents connaissent la voix qui vient de la banquette arrière lors d’un long trajet. « On est bientôt arrivés ? » Le voyage n’est pas fini, et on dirait qu’il ne finira jamais. Personne ne veut rester dans la voiture pour toujours. Mais la seule façon d’arriver est de continuer à rouler."
+    },
+    {
+     "t": "p",
+     "text": "La vie a de longs trajets. Nous voulons la bénédiction tout de suite, et la route continue. Voyons ce que la patience signifie vraiment pour ceux qui sont sur la route."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La patience, ce n’est pas rester assis dans la voiture arrêtée. C’est rouler, un kilomètre à la fois, en faisant confiance à l’endroit où nous allons. Le Seigneur est avec nous sur la route, et la route nous change."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rouler n’est pas rester assis.** Un conducteur en long voyage n’est pas inactif. Les mains sont sur le volant et les yeux sur la route. Attendre avec foi est aussi actif. Nous prions, nous servons et nous gardons les commandements pendant que nous attendons."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:7–8",
+       "show": "Jacques 5:7–8",
+       "text": "Soyez donc patients, frères jusqu'à l'avènement du Seigneur. Voici, le laboureur attend le précieux fruit de la terre, prenant patience à son égard, jusqu'à ce qu'il ait reçu les pluies de la première et de l'arrière-saison. Vous aussi, soyez patients, affermissez vos cœurs, car l'avènement du Seigneur est proche."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la patience signifie attendre et persévérer activement."
+      },
+      {
+       "t": "p",
+       "text": "Nous gardons les mains sur le volant."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Profitez de la route, ne vous contentez pas de la survivre.** Une famille peut rester assise en silence et compter les kilomètres. Ou elle peut chanter, parler et regarder par la fenêtre. La façon dont nous voyageons compte. Nous pouvons attendre avec gratitude et bonté, même quand le voyage est long."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:41",
+       "show": "Alma 34:41",
+       "text": "mais à avoir de la patience et à supporter ces afflictions dans la ferme espérance que vous vous reposerez un jour de toutes vos afflictions."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience ne consiste pas simplement à endurer ; elle consiste à bien endurer !"
+      },
+      {
+       "t": "p",
+       "text": "La façon dont nous attendons fait partie du voyage."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque kilomètre forme le conducteur.** Les longs trajets rendent les gens plus stables et plus calmes. De la même manière, la patience nous façonne. Les choses que nous attendons ne sont pas la seule chose qui compte. Ce que nous devenons compte aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 5:3–4",
+       "show": "Romains 5:3–4",
+       "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est un processus de perfectionnement."
+      },
+      {
+       "t": "p",
+       "text": "L’attente travaille en nous."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’Esprit voyage avec nous.** Nous n’avons pas à trouver la patience par nous-mêmes. Quand nous sommes épuisés et tentés de rabrouer la personne à côté de nous, l’Esprit peut nous aider. La patience est quelque chose qu’Il fait grandir en nous quand nous la demandons."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est vraiment un fruit de l’Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons la demander."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La confiance grandit sur les longues routes.** Après de nombreux kilomètres, un conducteur apprend à faire confiance à la carte. Chaque fois que nous attendons le Seigneur et que nous Le voyons intervenir, notre confiance s’approfondit. La patience fortifie notre foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:43",
+       "show": "Alma 32:43",
+       "text": "Alors, mes frères, vous récolterez les récompenses de votre foi, et de votre diligence, et de votre patience, et de votre longanimité, attendant que l’arbre vous donne du fruit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsque nous exerçons la patience, notre foi augmente."
+      },
+      {
+       "t": "p",
+       "text": "Chaque kilomètre ajoute à notre confiance."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’arrivée apporte la joie.** La famille sort de la voiture, s’étire et rit. Le long voyage en valait la peine. Ceux qui endurent patiemment trouvent la promesse de l’autre côté. La joie vient avec elle."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 6:15",
+       "show": "Hébreux 6:15",
+       "text": "Et c'est ainsi qu'Abraham, ayant persévéré, obtint l'effet de la promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre foi augmente, notre joie aussi."
+      },
+      {
+       "t": "p",
+       "text": "Le voyage finit dans la joie."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a dû être patient pour quelque chose qu’il voulait. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jacob sert sept ans pour Rachel",
+    "ref": "Genesis 29:20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jacob aimait Rachel et il était prêt à travailler pour elle. Les années étaient longues. Mais l’amour rendait l’attente plus légère."
+     },
+     {
+      "t": "quote",
+      "text": "Ainsi Jacob servit sept années pour Rachel: et elles furent à ses yeux comme quelques jours, parce qu'il l'aimait."
+     },
+     {
+      "t": "p",
+      "text": "L’attente était réelle, mais l’amour a changé ce qu’elle faisait ressentir."
+     }
+    ],
+    "show": "Genèse 29:20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une chose pour laquelle vous êtes impatient en ce moment. Notez une petite action que vous pouvez faire aujourd’hui à ce sujet."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, choisissez une façon de bien voyager pendant que vous attendez. Ce peut être la gratitude, une parole aimable ou une courte prière."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, demandez à l’Esprit de vous aider à être patient cette semaine. Si la route paraît trop longue, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la patience est un don de Dieu. Je sais qu’Il marche avec nous sur les longues routes. J’ai vu comment l’attente peut nous rendre plus forts et plus bons. Je sais que Jésus-Christ tient ses promesses envers ceux qui persévèrent. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un long voyage en voiture",
+   "invitations": [
+    "Je vous invite à nommer une chose pour laquelle vous êtes impatient en ce moment.",
+    "Je vous invite à faire un petit pas à ce sujet aujourd’hui.",
+    "Je vous invite à demander à l’Esprit de vous aider à être patient cette semaine."
+   ],
+   "blessings": [
+    "Vous vous sentirez plus calme.",
+    "Vous verrez des progrès.",
+    "Vous grandirez dans la patience."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:9",
+    "text": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+    "show": "Galates 6:9"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un puzzle de mille pièces paraît d’abord impossible. La boîte montre une belle image. La table montre un fouillis. Mais une personne patiente commence par les bords, trouve quelques couleurs qui s’accordent et, peu à peu, l’image grandit. Personne ne termine un puzzle en le souhaitant."
+    },
+    {
+     "t": "p",
+     "text": "La patience fonctionne ainsi. Voyons ce que les Écritures et nos dirigeants enseignent sur la construction de quelque chose une pièce à la fois."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’image que Dieu a en tête pour notre vie se met en place lentement. La patience est le travail régulier qui consiste à placer une pièce à la fois et à croire que l’ensemble se mettra en place."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Placer des pièces est un travail actif.** Un puzzle ne se termine pas tout seul pendant que nous sommes assis à côté. Nous prenons une pièce, nous la tournons et nous l’essayons. La patience n’est pas passive. Nous continuons de faire la prochaine bonne chose pendant que nous attendons la vue d’ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:7–8",
+       "show": "Jacques 5:7–8",
+       "text": "Soyez donc patients, frères jusqu'à l'avènement du Seigneur. Voici, le laboureur attend le précieux fruit de la terre, prenant patience à son égard, jusqu'à ce qu'il ait reçu les pluies de la première et de l'arrière-saison. Vous aussi, soyez patients, affermissez vos cœurs, car l'avènement du Seigneur est proche."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la patience signifie attendre et persévérer activement."
+      },
+      {
+       "t": "p",
+       "text": "Nous continuons de placer des pièces."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bien finir, pas vite.** Se presser dans un puzzle, c’est forcer des pièces qui ne vont pas. Il vaut mieux être régulier. Le Seigneur veut que nous persévérions dans un bon esprit, pas que nous serrions les dents en nous plaignant."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:41",
+       "show": "Alma 34:41",
+       "text": "mais à avoir de la patience et à supporter ces afflictions dans la ferme espérance que vous vous reposerez un jour de toutes vos afflictions."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience ne consiste pas simplement à endurer ; elle consiste à bien endurer !"
+      },
+      {
+       "t": "p",
+       "text": "Un esprit calme et plein d’espérance fait partie du travail."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’image se construit pièce par pièce.** Au début, les pièces semblent sans rapport. Plus tard, elles commencent à se relier. Notre vie fonctionne ainsi. La patience laisse les pièces se rassembler en quelque chose d’entier, et elle nous change en chemin."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 5:3–4",
+       "show": "Romains 5:3–4",
+       "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est un processus de perfectionnement."
+      },
+      {
+       "t": "p",
+       "text": "Le travail lent nous façonne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une main sûre vient de l’Esprit.** Quand nous sommes fatigués du puzzle, un calme tranquille peut nous aider à nous rasseoir. Ce calme est un don. Nous pouvons le demander à l’Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est vraiment un fruit de l’Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Il peut nous donner une main sûre."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi grandit à chaque pièce.** Chaque fois qu’une pièce s’ajuste, nous faisons un peu plus confiance à l’image. Chaque fois que nous attendons le Seigneur et que nous Le voyons aider, nous Lui faisons davantage confiance. La patience nourrit notre foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:43",
+       "show": "Alma 32:43",
+       "text": "Alors, mes frères, vous récolterez les récompenses de votre foi, et de votre diligence, et de votre patience, et de votre longanimité, attendant que l’arbre vous donne du fruit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsque nous exerçons la patience, notre foi augmente."
+      },
+      {
+       "t": "p",
+       "text": "Chaque pièce bâtit la confiance."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La joie quand la dernière pièce s’ajuste.** Il y a une joie tranquille quand le puzzle est fini. De la même manière, ceux qui endurent patiemment trouvent enfin la promesse. Et la joie est plus profonde à cause de l’attente."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 6:15",
+       "show": "Hébreux 6:15",
+       "text": "Et c'est ainsi qu'Abraham, ayant persévéré, obtint l'effet de la promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre foi augmente, notre joie aussi."
+      },
+      {
+       "t": "p",
+       "text": "La dernière pièce apporte la joie."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la patience l’a fait traverser une épreuve. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Job reste fidèle et est béni",
+    "ref": "Job 1:21–22; 42:10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Job a perdu presque tout. Même alors, il ne s’est pas tourné contre Dieu. Après la période difficile, le Seigneur l’a de nouveau béni."
+     },
+     {
+      "t": "quote",
+      "text": "et dit: Je suis sorti nu du sein de ma mère, et nu je retournerai dans le sein de la terre. L'Éternel a donné, et l'Éternel a ôté; que le nom de l'Éternel soit béni! En tout cela, Job ne pécha point et n'attribua rien d'injuste à Dieu. L'Éternel rétablit Job dans son premier état, quand Job eut prié pour ses amis; et l'Éternel lui accorda le double de tout ce qu'il avait possédé."
+     },
+     {
+      "t": "p",
+      "text": "Job a gardé sa confiance pendant une longue et douloureuse période. Le Seigneur lui a été fidèle à la fin."
+     }
+    ],
+    "show": "Job 1:21–22; 42:10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un « puzzle » de votre vie qui prend plus de temps que vous ne l’espériez. Faites un petit pas à ce sujet aujourd’hui."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, abandonnez le besoin de le finir vite. Choisissez d’y travailler avec un cœur calme."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, demandez chaque matin à l’Esprit une main sûre. Si le travail vous paraît accablant, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu bâtit quelque chose de bon dans ma vie, une pièce à la fois. Je sais que la patience fait partie de la façon dont Il nous façonne. J’ai senti ma foi grandir pendant que je L’attendais. Je sais que Jésus-Christ est fidèle jusqu’à la fin. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un puzzle",
+   "invitations": [
+    "Je vous invite à abandonner le besoin de finir votre « puzzle » vite.",
+    "Je vous invite à y travailler avec un cœur calme.",
+    "Je vous invite à demander chaque matin à l’Esprit une main sûre."
+   ],
+   "blessings": [
+    "Vous aurez la paix dans le travail.",
+    "Vous serez affermi.",
+    "Vous verrez l’image se mettre en place."
+   ],
+   "closingVerse": {
+    "ref": "Romans 5:3-5",
+    "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance. Or, l'espérance ne trompe point, parce que l'amour de Dieu est répandu dans nos cœurs par le Saint-Esprit qui nous a été donné.",
+    "show": "Romains 5:3–5"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un mur de briques ne se construit pas en un jour. Un maçon pose une brique, étale un peu de mortier et en pose une autre. À la fin de la première journée, le mur arrive à peine aux genoux. Mais le maçon revient le lendemain matin et recommence. Des mois plus tard, il y a une maison."
+    },
+    {
+     "t": "p",
+     "text": "La patience est l’habitude du maçon. Voyons ce que signifie construire lentement et bien."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les bonnes choses se construisent une brique à la fois. La patience nous fait revenir chaque jour. Le Seigneur est le bâtisseur, et Il se réjouit d’un travail régulier."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une brique aujourd’hui.** Un maçon ne reste pas à regarder un terrain vide. Il pose une brique. Nous n’avons pas à voir toute la maison. Nous avons seulement à faire le travail d’aujourd’hui, et à continuer."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:7–8",
+       "show": "Jacques 5:7–8",
+       "text": "Soyez donc patients, frères jusqu'à l'avènement du Seigneur. Voici, le laboureur attend le précieux fruit de la terre, prenant patience à son égard, jusqu'à ce qu'il ait reçu les pluies de la première et de l'arrière-saison. Vous aussi, soyez patients, affermissez vos cœurs, car l'avènement du Seigneur est proche."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la patience signifie attendre et persévérer activement."
+      },
+      {
+       "t": "p",
+       "text": "Nous posons la brique d’aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Construisez bien.** Un mur monté en hâte peut pencher. Un bon maçon prend soin de chaque rang. Il en va de même pour nous. Le Seigneur veut que nous tenions ferme et gardions un bon esprit pendant que nous bâtissons."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:41",
+       "show": "Alma 34:41",
+       "text": "mais à avoir de la patience et à supporter ces afflictions dans la ferme espérance que vous vous reposerez un jour de toutes vos afflictions."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience ne consiste pas simplement à endurer ; elle consiste à bien endurer !"
+      },
+      {
+       "t": "p",
+       "text": "La qualité compte plus que la vitesse."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le bâtisseur est bâti.** Les mains d’un maçon deviennent fortes et sûres au fil des ans. Le travail façonne l’ouvrier. La patience nous façonne aussi. Il ne s’agit pas seulement de terminer la maison. Il s’agit de ce que nous devenons en chemin."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 5:3–4",
+       "show": "Romains 5:3–4",
+       "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est un processus de perfectionnement."
+      },
+      {
+       "t": "p",
+       "text": "Le travail bâtit l’ouvrier."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une force que nous ne produisons pas nous-mêmes.** Quand le travail est dur et que le soleil est chaud, un maçon a besoin de plus que de la volonté. Nous avons besoin d’une aide qui dépasse la nôtre. L’Esprit peut nous donner le calme et la force de continuer."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est vraiment un fruit de l’Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Il peut nous donner ce qui nous manque."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi est le mortier.** Le mortier tient les briques ensemble. La foi tient notre patience ensemble. Et quand nous sommes patients, notre foi devient plus ferme. Elles se fortifient l’une l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:43",
+       "show": "Alma 32:43",
+       "text": "Alors, mes frères, vous récolterez les récompenses de votre foi, et de votre diligence, et de votre patience, et de votre longanimité, attendant que l’arbre vous donne du fruit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsque nous exerçons la patience, notre foi augmente."
+      },
+      {
+       "t": "p",
+       "text": "La patience et la foi se soutiennent mutuellement."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La joie sur le seuil.** Un jour, le maçon recule et la maison est terminée. Quelqu’un y entre et se réjouit. Le travail patient finit dans la joie. Et la promesse vient à ceux qui ont persévéré."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 6:15",
+       "show": "Hébreux 6:15",
+       "text": "Et c'est ainsi qu'Abraham, ayant persévéré, obtint l'effet de la promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre foi augmente, notre joie aussi."
+      },
+      {
+       "t": "p",
+       "text": "Le travail achevé apporte la joie."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un travail patient et régulier a porté du fruit. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Noé fait ce que Dieu a commandé",
+    "ref": "Genesis 6:22; 7:1",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Noé a fait ce que Dieu avait commandé. Il a continué de bâtir quand le travail était long et que les autres ne comprenaient pas. Quand l’arche a été prête, le Seigneur lui a dit d’y entrer."
+     },
+     {
+      "t": "quote",
+      "text": "C'est ce que fit Noé: il exécuta tout ce que Dieu lui avait ordonné. L'Éternel dit à Noé: Entre dans l'arche, toi et toute ta maison; car je t'ai vu juste devant moi parmi cette génération."
+     },
+     {
+      "t": "p",
+      "text": "Noé a persévéré dans le travail, et le Seigneur lui a été fidèle."
+     }
+    ],
+    "show": "Genèse 6:22; 7:1"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une tâche que vous remettez parce qu’elle vous paraît trop grande. Faites-en la première petite partie aujourd’hui."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, prenez une habitude quotidienne simple que vous pouvez garder le mois prochain. Qu’elle soit assez petite pour être faite même un jour difficile."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, demandez au Seigneur de bénir votre effort. Si vous vous sentez découragé, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur bénit l’effort régulier. Je sais que la patience fait partie de la façon dont Il nous bâtit. J’ai vu de petits actes quotidiens devenir quelque chose de durable. Je sais que Jésus-Christ est le maître bâtisseur de notre vie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un mur de briques",
+   "invitations": [
+    "Je vous invite à choisir une tâche que vous avez remise parce qu’elle vous paraît trop grande.",
+    "Je vous invite à en faire la première petite partie aujourd’hui.",
+    "Je vous invite à prendre une habitude quotidienne simple pour le mois prochain."
+   ],
+   "blessings": [
+    "Vous prendrez de l’élan.",
+    "Vous serez béni pour votre effort.",
+    "Vous verrez le mur s’élever."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:31",
+    "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+    "show": "Ésaïe 40:31"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quelqu’un tricote une écharpe. Au début, ce ne sont que quelques rangs de laine sur deux aiguilles. Cela ne ressemble pas à grand-chose. Après de nombreuses soirées, une écharpe prend forme. Elle est chaude, et elle a été faite une maille à la fois. Un tricoteur qui essaie de se dépêcher laissera tomber des mailles. Le tricoteur calme et régulier termine."
+    },
+    {
+     "t": "p",
+     "text": "La patience a ce rythme tranquille. Voyons ce que le Seigneur enseigne à ce sujet."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La patience est une force tranquille et régulière. Elle ne se presse pas, et elle n’abandonne pas. Le Seigneur aide ceux qui continuent une maille à la fois."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une maille après l’autre.** Un tricoteur n’attend pas que l’écharpe apparaisse. Il travaille chaque rang. La patience est active. Nous continuons de faire notre part pendant que le Seigneur fait la sienne."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:7–8",
+       "show": "Jacques 5:7–8",
+       "text": "Soyez donc patients, frères jusqu'à l'avènement du Seigneur. Voici, le laboureur attend le précieux fruit de la terre, prenant patience à son égard, jusqu'à ce qu'il ait reçu les pluies de la première et de l'arrière-saison. Vous aussi, soyez patients, affermissez vos cœurs, car l'avènement du Seigneur est proche."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la patience signifie attendre et persévérer activement."
+      },
+      {
+       "t": "p",
+       "text": "Nous continuons de tricoter."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des mains calmes font du bon travail.** Un tricoteur tendu et pressé fait des erreurs. Un tricoteur calme fait une écharpe lisse. La façon dont nous persévérons compte. Un cœur patient peut tenir ferme même quand les choses avancent lentement."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:41",
+       "show": "Alma 34:41",
+       "text": "mais à avoir de la patience et à supporter ces afflictions dans la ferme espérance que vous vous reposerez un jour de toutes vos afflictions."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience ne consiste pas simplement à endurer ; elle consiste à bien endurer !"
+      },
+      {
+       "t": "p",
+       "text": "Un cœur calme garde les mailles régulières."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous sommes aussi façonnés.** Un tricoteur apprend davantage à chaque rang. Les mains deviennent plus rapides et les mailles plus lisses. La patience est un processus. Elle fait quelque chose de bon en nous pendant qu’elle travaille sur le projet."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 5:3–4",
+       "show": "Romains 5:3–4",
+       "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est un processus de perfectionnement."
+      },
+      {
+       "t": "p",
+       "text": "Le travail lent nous fait grandir."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don que nous pouvons demander.** Certains jours, un tricoteur se sent épuisé et veut poser les aiguilles. Une douce force peut venir de l’extérieur de nous. L’Esprit peut faire grandir la patience en nous quand nous la demandons."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est vraiment un fruit de l’Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons demander ce fruit."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi est la laine.** La laine traverse chaque maille. La foi traverse tout ce que nous faisons pendant que nous attendons. Et chaque rang patient rend la laine plus solide. La patience augmente notre foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:43",
+       "show": "Alma 32:43",
+       "text": "Alors, mes frères, vous récolterez les récompenses de votre foi, et de votre diligence, et de votre patience, et de votre longanimité, attendant que l’arbre vous donne du fruit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsque nous exerçons la patience, notre foi augmente."
+      },
+      {
+       "t": "p",
+       "text": "Le fil devient plus solide."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une chaude joie à la fin.** Quand l’écharpe est finie, quelqu’un la porte, et elle le garde au chaud. Le travail patient mène à un don. Ceux qui endurent patiemment reçoivent la promesse, et la joie suit."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 6:15",
+       "show": "Hébreux 6:15",
+       "text": "Et c'est ainsi qu'Abraham, ayant persévéré, obtint l'effet de la promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre foi augmente, notre joie aussi."
+      },
+      {
+       "t": "p",
+       "text": "Le travail achevé est un don."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la patience l’a aidé à continuer. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les fils de Mosiah supportent leurs afflictions avec patience",
+    "ref": "Alma 26:27–28",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ammon et ses frères ont servi parmi les Lamanites pendant des années. Parfois, ils se sentaient découragés et voulaient faire demi-tour. Le Seigneur les a consolés et leur a dit d’être patients."
+     },
+     {
+      "t": "quote",
+      "text": "Or, lorsque notre cœur était déprimé et que nous étions sur le point de faire demi-tour, voici, le Seigneur nous a consolés et a dit: Allez parmi vos frères, les Lamanites, et supportez avec patience vos afflictions, et je vous donnerai du succès. Et maintenant, voici, nous sommes venus, et sommes allés parmi eux; et nous avons été patients dans nos souffrances, et nous avons souffert toutes les privations; oui, nous avons voyagé de maison en maison, nous confiant en la miséricorde du monde — non pas en la miséricorde du monde seulement, mais en la miséricorde de Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont continué, une maison à la fois. Le Seigneur a tenu sa promesse de succès."
+     }
+    ],
+    "show": "Alma 26:27–28"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une chose de votre vie qui a besoin de soins lents et réguliers. Consacrez-y dix minutes de calme aujourd’hui."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, quand vous avez envie de la lâcher, dites d’abord une courte prière pour avoir de la patience."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, remarquez un petit signe de progrès cette semaine et remerciez Dieu pour cela. Si vous avez besoin d’aide pour porter un lourd fardeau, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la patience est une force tranquille qui vient de Dieu. Je sais qu’Il nous aide à continuer quand nous sommes fatigués. J’ai vu qu’un effort lent et régulier apporte un bien durable. Je sais que Jésus-Christ est patient envers nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Tricoter une écharpe",
+   "invitations": [
+    "Je vous invite à choisir une chose qui a besoin de soins lents et réguliers.",
+    "Je vous invite à y consacrer dix minutes de calme aujourd’hui.",
+    "Je vous invite à dire une courte prière pour avoir de la patience quand vous voulez abandonner."
+   ],
+   "blessings": [
+    "Vous sentirez l’aide du Seigneur.",
+    "Vous remarquerez de petits signes de progrès.",
+    "Vous recevrez en son temps ce vers quoi vous travaillez."
+   ],
+   "closingVerse": {
+    "ref": "Romans 8:28",
+    "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
+    "show": "Romains 8:28"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Le Grand Canyon n’a pas été creusé en une saison. Une rivière l’a sculpté, goutte après goutte et année après année. L’eau est douce. La roche est dure. Mais la rivière continue de couler, et au bout d’un très long temps, la roche cède."
+    },
+    {
+     "t": "p",
+     "text": "La patience a ce genre de puissance tranquille. Voyons comment elle agit dans notre vie."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un effort régulier et doux peut accomplir ce que la force ne peut pas. La patience ne se presse pas et n’abandonne pas. Elle continue de couler, et le Seigneur façonne quelque chose de bon en chemin."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La rivière continue de couler.** Une rivière ne s’arrête pas pour attendre que le canyon apparaisse. Elle avance chaque jour. La patience est active de la même façon. Nous continuons d’avancer, de faire ce qui nous revient, pendant que l’œuvre prend son temps."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:7–8",
+       "show": "Jacques 5:7–8",
+       "text": "Soyez donc patients, frères jusqu'à l'avènement du Seigneur. Voici, le laboureur attend le précieux fruit de la terre, prenant patience à son égard, jusqu'à ce qu'il ait reçu les pluies de la première et de l'arrière-saison. Vous aussi, soyez patients, affermissez vos cœurs, car l'avènement du Seigneur est proche."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la patience signifie attendre et persévérer activement."
+      },
+      {
+       "t": "p",
+       "text": "Nous continuons de couler."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Doux, pas forcé.** Une rivière ne rugit pas contre la roche. Elle coule avec un calme régulier. Bien endurer, c’est cela. Nous pouvons tenir bon sans amertume, et garder un cœur tendre pendant que le travail est lent."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:41",
+       "show": "Alma 34:41",
+       "text": "mais à avoir de la patience et à supporter ces afflictions dans la ferme espérance que vous vous reposerez un jour de toutes vos afflictions."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience ne consiste pas simplement à endurer ; elle consiste à bien endurer !"
+      },
+      {
+       "t": "p",
+       "text": "La douceur fait partie de la force."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La forme vient avec le temps.** Un canyon prend sa forme lentement. Notre caractère aussi. La patience fait partie de la façon dont Dieu nous façonne. Chaque jour difficile ajoute un peu à ce que nous devenons."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 5:3–4",
+       "show": "Romains 5:3–4",
+       "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est un processus de perfectionnement."
+      },
+      {
+       "t": "p",
+       "text": "Le temps fait son travail tranquille."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une rivière est alimentée d’en haut.** Une rivière ne fabrique pas sa propre eau. La pluie et la neige la font descendre des hauteurs. La patience est aussi quelque chose que nous recevons. L’Esprit peut la verser en nous quand nous la demandons."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Continue in Patience » (titre original anglais) à la conférence générale d’avril 2010 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "La patience est vraiment un fruit de l’Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elle coule vers nous d’en haut."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi approfondit le lit.** À mesure que la rivière coule, son lit devient plus profond. À mesure que nous attendons avec patience, notre foi devient aussi plus profonde. Nous apprenons que l’on peut faire confiance à Dieu, et cela rend l’attente suivante plus facile."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:43",
+       "show": "Alma 32:43",
+       "text": "Alors, mes frères, vous récolterez les récompenses de votre foi, et de votre diligence, et de votre patience, et de votre longanimité, attendant que l’arbre vous donne du fruit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsque nous exerçons la patience, notre foi augmente."
+      },
+      {
+       "t": "p",
+       "text": "Chaque attente approfondit notre confiance."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La vue en vaut la peine.** Des visiteurs se tiennent au bord d’un canyon et restent bouche bée. Quelque chose de beau est sorti d’un long processus patient. Ceux qui endurent patiemment obtiennent la promesse, et la joie vient avec elle."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 6:15",
+       "show": "Hébreux 6:15",
+       "text": "Et c'est ainsi qu'Abraham, ayant persévéré, obtint l'effet de la promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeremy R. Jaggi, des soixante-dix, a donné cet enseignement dans son discours « Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais) à la conférence générale d’octobre 2020 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre foi augmente, notre joie aussi."
+      },
+      {
+       "t": "p",
+       "text": "Le long travail finit dans l’émerveillement."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la patience a conduit à quelque chose de durable. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi construit le bateau pas à pas",
+    "ref": "1 Nephi 18:1–2",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "On avait dit à Néphi de construire un bateau. Il n’en avait jamais construit. Il ne s’est pas pressé et ne l’a pas construit à sa manière. Il a travaillé les bois comme le Seigneur le lui montrait, pas à pas."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva qu’ils adorèrent le Seigneur et allèrent avec moi; et nous travaillâmes les bois de charpente en une exécution habile. Et le Seigneur me montrait de temps en temps de quelle manière je devais travailler les bois de charpente du bateau. Or, moi, Néphi, je ne travaillai pas les bois de charpente de la manière apprise par les hommes, et je ne construisis pas non plus le bateau à la manière des hommes, mais je le construisis de la manière que le Seigneur m’avait montrée; c’est pourquoi, il ne fut pas fait à la manière des hommes."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur montrait à Néphi « de temps en temps ». Néphi a été assez patient pour suivre une étape à la fois."
+     }
+    ],
+    "show": "1 Néphi 18:1–2"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez un changement lent que vous espérez voir dans votre vie. Dites au Seigneur que vous continuerez d’y travailler."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, choisissez une habitude douce à pratiquer chaque jour. Qu’elle soit petite et régulière."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, demandez chaque matin à l’Esprit d’avoir de la patience. Si vous avez besoin de conseils, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous façonne lentement et avec amour. Je sais que la patience est un don de l’Esprit. J’ai senti ma foi s’approfondir pendant que j’attendais le Seigneur. Je sais que Jésus-Christ est patient envers nous, et qu’Il tient ses promesses. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une rivière qui sculpte un canyon",
+   "invitations": [
+    "Je vous invite à nommer un changement lent que vous espérez voir dans votre vie.",
+    "Je vous invite à choisir une habitude douce à pratiquer chaque jour.",
+    "Je vous invite à demander chaque matin à l’Esprit d’avoir de la patience."
+   ],
+   "blessings": [
+    "Vous serez changé petit à petit.",
+    "Vous sentirez l’aide de l’Esprit.",
+    "Vous verrez une croissance avec le temps."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Continue in Patience » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010, session de la prêtrise"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Continue in Patience » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010, session de la prêtrise"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Continue in Patience » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010, session de la prêtrise"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Continue in Patience » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010, session de la prêtrise"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Jeremy R. Jaggi, des soixante-dix",
+    "Talk": "« Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2020, session du dimanche après-midi"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Jeremy R. Jaggi, des soixante-dix",
+    "Talk": "« Let Patience Have Her Perfect Work, and Count It All Joy! » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2020, session du dimanche après-midi"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un long voyage en voiture",
+    "Story": "Jacob sert sept ans pour Rachel",
+    "Reference": "Genèse 29:20"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un puzzle",
+    "Story": "Job reste fidèle et est béni",
+    "Reference": "Job 1:21–22; 42:10"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un mur de briques",
+    "Story": "Noé fait ce que Dieu a commandé",
+    "Reference": "Genèse 6:22; 7:1"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Tricoter une écharpe",
+    "Story": "Les fils de Mosiah supportent leurs afflictions avec patience",
+    "Reference": "Alma 26:27–28"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une rivière qui sculpte un canyon",
+    "Story": "Néphi construit le bateau pas à pas",
+    "Reference": "1 Néphi 18:1–2"
+   }
+  ],
+  "verses": "Jacques 5:7–8; Alma 34:41; Romains 5:3–4; Galates 5:22; Alma 32:43; Hébreux 6:15. Versets des récits : Genèse 29:20; Job 1:21–22; 42:10; Genèse 6:22; 7:1; Alma 26:27–28; 1 Néphi 18:1–2."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

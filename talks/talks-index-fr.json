@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 25,
- "count": 61,
+ "indexVersion": 26,
+ "count": 63,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -491,6 +491,22 @@
    "order": 7,
    "file": "fr/strength-in-weakness.json",
    "bytes": 61172
+  },
+  {
+   "id": "waiting-on-the-lord",
+   "title": "Attendre le Seigneur",
+   "phase": 9,
+   "order": 8,
+   "file": "fr/waiting-on-the-lord.json",
+   "bytes": 56487
+  },
+  {
+   "id": "patience",
+   "title": "La patience",
+   "phase": 9,
+   "order": 9,
+   "file": "fr/patience.json",
+   "bytes": 56551
   }
  ]
 }
