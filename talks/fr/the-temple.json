@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-temple",
+ "title": "Le temple",
+ "phase": 6,
+ "order": 3,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à rentrer chez vous après une longue journée. La lumière est allumée. Quelqu’un est là. La porte s’ouvre, et vos épaules se détendent. Le temple est une maison de ce genre. C’est la maison du Seigneur. Quand nous y allons, nous sommes les bienvenus."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le temple est la maison du Seigneur, et nous sommes invités à y entrer. C’est un lieu de paix, de pouvoir et d’appartenance."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sa maison, pas la nôtre** Le prophète Ésaïe a vu un jour où les gens monteraient à la maison du Seigneur pour apprendre ses voies."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:2–3",
+       "show": "Ésaïe 2:2–3",
+       "text": "Il arrivera, dans la suite des temps, Que la montagne de la maison de l'Éternel Sera fondée sur le sommet des montagnes, Qu'elle s'élèvera par-dessus les collines, Et que toutes les nations y afflueront. Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les temples sont des maisons du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Il nous invite dans sa maison."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sa paix y est** Le Seigneur a dit que sa gloire et sa présence seraient dans la maison bâtie pour Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que dans sa maison, nous pouvons sentir la présence sacrée du Seigneur et sa paix transcendante."
+      },
+      {
+       "t": "p",
+       "text": "La paix demeure dans la maison du Seigneur."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un abri contre la tempête** Quand la vie devient bruyante, une bonne maison est un refuge. Ésaïe a appelé le Seigneur un refuge contre la tempête."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 25:4",
+       "show": "Ésaïe 25:4",
+       "text": "Tu as été un refuge pour le faible, Un refuge pour le malheureux dans la détresse, Un abri contre la tempête, Un ombrage contre la chaleur; Car le souffle des tyrans Est comme l'ouragan qui frappe une muraille."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis qu’avec le temps, le temple deviendra un lieu de sécurité, de réconfort et de révélation."
+      },
+      {
+       "t": "p",
+       "text": "Donnez-lui du temps, et il devient un foyer."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Du pouvoir pour la route** Quand le temple de Kirtland a été consacré, les saints ont demandé que le peuple reparte armé du pouvoir de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:22",
+       "show": "Doctrine et Alliances 109:22",
+       "text": "Et nous te demandons, Père saint, que tes serviteurs sortent de cette maison, armés de ton pouvoir, que ton nom soit sur eux, que ta gloire les entoure et que tes anges les gardent;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Participer fréquemment aux ordonnances du temple peut créer un modèle de dévotion envers le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Allez-y souvent, et le modèle devient dévotion."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une famille unie** Dans le temple, le cœur des familles se tourne les uns vers les autres, à travers les générations."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Atonement of Jesus Christ Provides the Ultimate Rescue » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la fréquentation du temple nous permet d’apporter un secours spirituel à nos proches décédés et à nos ancêtres plus éloignés."
+      },
+      {
+       "t": "p",
+       "text": "L’amour peut traverser les années."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Préparer la maison** Le Seigneur a demandé à son peuple de se préparer et d’établir une maison pour Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Si vous n’aimez pas encore aller au temple, allez-y plus souvent, et non moins souvent."
+      },
+      {
+       "t": "p",
+       "text": "L’amour du temple grandit en y allant."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a ressenti la paix dans le temple. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La gloire remplit la maison",
+    "ref": "1 Kings 8:10–11",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le roi Salomon avait construit un temple. Quand il a été terminé, il s’est passé quelque chose que personne ne pouvait manquer."
+     },
+     {
+      "t": "quote",
+      "text": "Au moment où les sacrificateurs sortirent du lieu saint, la nuée remplit la maison de l'Éternel. Les sacrificateurs ne purent pas y rester pour faire le service, à cause de la nuée; car la gloire de l'Éternel remplissait la maison de l'Éternel."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur a montré qu’Il acceptait la maison. Sa gloire y était. Il bénit encore ses maisons aujourd’hui."
+     }
+    ],
+    "show": "1 Rois 8:10–11"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un moment où vous avez ressenti la paix dans un lieu saint. Deuxièmement, prévoyez une visite dans un temple, ou aux abords du temple si vous ne pouvez pas y entrer. Troisièmement, apportez une question et écoutez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le temple est la maison du Seigneur. Je sais qu’Il nous y accueille. Je sais que l’on trouve la paix dans sa maison. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Rentrer dans une maison éclairée",
+   "invitations": [
+    "Je vous invite à penser à un moment où vous avez ressenti la paix dans un lieu saint.",
+    "Je vous invite à prévoir une visite dans un temple, ou aux abords du temple si vous ne pouvez pas y entrer.",
+    "Je vous invite à apporter une question et à écouter."
+   ],
+   "blessings": [
+    "Vous ressentirez la paix dans la maison du Seigneur.",
+    "Vous serez instruit par l’Esprit.",
+    "Vous recevrez une direction pour votre question."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 109:13",
+    "text": "et que tous ceux qui passeront le seuil de la maison du Seigneur sentent ta puissance et se sentent contraints de reconnaître que tu l’as sanctifiée et qu’elle est ta maison, lieu de ta sainteté.",
+    "show": "Doctrine et Alliances 109:13"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Après une forte tempête, un bateau trouve un port. L’eau y est calme. Les cordages sont attachés. Quelqu’un a laissé une lumière allumée. Le bateau est en sécurité. Pour beaucoup de personnes, le temple est un port. Elles entrent, sortant de la tempête, et y trouvent du repos."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le temple est un port pour notre âme. C’est un lieu pour se reposer, être fortifié et repartir."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le port a été bâti par le Seigneur** La maison est à Lui. Il invite tous les hommes à y venir."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:2–3",
+       "show": "Ésaïe 2:2–3",
+       "text": "Il arrivera, dans la suite des temps, Que la montagne de la maison de l'Éternel Sera fondée sur le sommet des montagnes, Qu'elle s'élèvera par-dessus les collines, Et que toutes les nations y afflueront. Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les temples sont des maisons du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le port est ouvert."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une eau calme** Dehors, la mer est agitée. Dans le port, l’eau est calme. Le Seigneur a promis sa présence dans sa maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que dans sa maison, nous pouvons sentir la présence sacrée du Seigneur et sa paix transcendante."
+      },
+      {
+       "t": "p",
+       "text": "Une eau tranquille est un don."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**À l’abri du vent** Un port brise la force de la tempête. Le Seigneur est appelé un refuge contre la tempête."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 25:4",
+       "show": "Ésaïe 25:4",
+       "text": "Tu as été un refuge pour le faible, Un refuge pour le malheureux dans la détresse, Un abri contre la tempête, Un ombrage contre la chaleur; Car le souffle des tyrans Est comme l'ouragan qui frappe une muraille."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis qu’avec le temps, le temple deviendra un lieu de sécurité, de réconfort et de révélation."
+      },
+      {
+       "t": "p",
+       "text": "Vous êtes en sécurité ici."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ravitaillé pour reprendre la mer** Les bateaux ne restent pas au port. Ils se reposent, puis repartent. Nous quittons le temple avec de la force."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:22",
+       "show": "Doctrine et Alliances 109:22",
+       "text": "Et nous te demandons, Père saint, que tes serviteurs sortent de cette maison, armés de ton pouvoir, que ton nom soit sur eux, que ta gloire les entoure et que tes anges les gardent;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Participer fréquemment aux ordonnances du temple peut créer un modèle de dévotion envers le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Reposez-vous, puis reprenez la mer."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les navires rentrent ensemble** Un port accueille de nombreux bateaux. Dans le temple, les familles sont unies, et ceux qui sont partis ne sont pas oubliés."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Atonement of Jesus Christ Provides the Ultimate Rescue » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la fréquentation du temple nous permet d’apporter un secours spirituel à nos proches décédés et à nos ancêtres plus éloignés."
+      },
+      {
+       "t": "p",
+       "text": "Nous amenons notre famille dans le port."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardez le port prêt** Un bon port est entretenu. Le Seigneur a demandé à son peuple de préparer et d’établir une maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Si vous n’aimez pas encore aller au temple, allez-y plus souvent, et non moins souvent."
+      },
+      {
+       "t": "p",
+       "text": "Revenez souvent au port."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une visite au temple l’a aidé pendant une saison difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus au temple à douze ans",
+    "ref": "Luke 2:46–47",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quand Jésus était enfant, sa famille est allée à Jérusalem. Au bout de trois jours, ils L’ont trouvé dans le temple."
+     },
+     {
+      "t": "quote",
+      "text": "Au bout de trois jours, ils le trouvèrent dans le temple, assis au milieu des docteurs, les écoutant et les interrogeant. Tous ceux qui l'entendaient étaient frappés de son intelligence et de ses réponses."
+     },
+     {
+      "t": "p",
+      "text": "Même enfant, Il se sentait chez Lui dans la maison de son Père. Nous pouvons apprendre à nous y sentir chez nous aussi."
+     }
+    ],
+    "show": "Luc 2:46–47"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une tempête que vous traversez. Deuxièmement, réservez un moment pour aller au temple ou pour prier à ce sujet. Troisièmement, écrivez ce que vous ressentez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le temple est un lieu de repos. Je sais que le Seigneur donne de la force à ceux qui viennent. Je sais que Jésus-Christ ouvre la porte. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un port après la tempête",
+   "invitations": [
+    "Je vous invite à nommer une tempête que vous traversez.",
+    "Je vous invite à réserver un moment pour aller au temple ou pour prier à ce sujet.",
+    "Je vous invite à écrire ce que vous ressentez."
+   ],
+   "blessings": [
+    "Vous trouverez un abri dans la maison du Seigneur.",
+    "Vous sentirez sa paix.",
+    "Vous vous souviendrez de ce que l’Esprit enseigne."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 46:1-2",
+    "text": "Au chef des chantres. Des fils de Koré. Sur alamoth. Cantique. Dieu est pour nous un refuge et un appui, Un secours qui ne manque jamais dans la détresse. C'est pourquoi nous sommes sans crainte quand la terre est bouleversée, Et que les montagnes chancellent au cœur des mers,",
+    "show": "Psaumes 46:1–2"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand vous montez dans un endroit élevé, la vue change. Les choses qui paraissaient grandes en bas paraissent petites. Vos soucis rapetissent. Vous voyez la route que vous avez prise. Le temple est un lieu élevé de ce genre. Nous y montons, et nous voyons notre vie plus clairement."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le temple élève notre regard. Dans la maison du Seigneur, nous voyons notre vie comme Lui la voit."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La montagne du Seigneur** Ésaïe a appelé le temple la montagne de la maison du Seigneur. C’est un lieu élevé où l’on monte."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:2–3",
+       "show": "Ésaïe 2:2–3",
+       "text": "Il arrivera, dans la suite des temps, Que la montagne de la maison de l'Éternel Sera fondée sur le sommet des montagnes, Qu'elle s'élèvera par-dessus les collines, Et que toutes les nations y afflueront. Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les temples sont des maisons du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "La montée en vaut la peine."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un air léger, une paix claire** En haut, l’air est clair et calme. Dans le temple, la présence du Seigneur apporte ce genre de calme."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que dans sa maison, nous pouvons sentir la présence sacrée du Seigneur et sa paix transcendante."
+      },
+      {
+       "t": "p",
+       "text": "L’air est paisible ici."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Au-dessus de la tempête** Parfois les nuages restent sous le sommet. La tempête est toujours là. Mais ici, nous sommes au-dessus d’elle."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 25:4",
+       "show": "Ésaïe 25:4",
+       "text": "Tu as été un refuge pour le faible, Un refuge pour le malheureux dans la détresse, Un abri contre la tempête, Un ombrage contre la chaleur; Car le souffle des tyrans Est comme l'ouragan qui frappe une muraille."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis qu’avec le temps, le temple deviendra un lieu de sécurité, de réconfort et de révélation."
+      },
+      {
+       "t": "p",
+       "text": "D’ici, la tempête paraît plus petite."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Redescendre avec de la force** Nous ne vivons pas au sommet. Nous redescendons. Mais nous emportons ce que nous avons reçu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:22",
+       "show": "Doctrine et Alliances 109:22",
+       "text": "Et nous te demandons, Père saint, que tes serviteurs sortent de cette maison, armés de ton pouvoir, que ton nom soit sur eux, que ta gloire les entoure et que tes anges les gardent;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Participer fréquemment aux ordonnances du temple peut créer un modèle de dévotion envers le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Montez souvent, et la force demeure."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une vue de toutes les générations** D’un lieu élevé, on voit loin. Dans le temple, nous voyons en arrière vers nos ancêtres et en avant vers nos enfants."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Atonement of Jesus Christ Provides the Ultimate Rescue » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la fréquentation du temple nous permet d’apporter un secours spirituel à nos proches décédés et à nos ancêtres plus éloignés."
+      },
+      {
+       "t": "p",
+       "text": "D’ici, nous voyons toute notre famille."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Se préparer à la montée** Une montée demande de la préparation. Le Seigneur a demandé à son peuple de tout préparer et d’établir une maison pour Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Si vous n’aimez pas encore aller au temple, allez-y plus souvent, et non moins souvent."
+      },
+      {
+       "t": "p",
+       "text": "Commencez à monter, et l’amour grandit."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où le temple lui a donné une nouvelle vue sur un problème. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le Seigneur accepte le temple de Kirtland",
+    "ref": "Doctrine and Covenants 110:7–8",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Après que les saints ont construit le temple de Kirtland au prix de grands sacrifices, le Seigneur a parlé."
+     },
+     {
+      "t": "quote",
+      "text": "Car voici, j’ai accepté cette maison, et mon nom sera ici; et je me manifesterai avec miséricorde à mon peuple dans cette maison. Oui, j’apparaîtrai à mes serviteurs et je leur parlerai de ma propre voix, si mon peuple garde mes commandements et ne souille pas cette sainte maison."
+     },
+     {
+      "t": "p",
+      "text": "Les saints ont beaucoup donné pour le construire. Le Seigneur y a promis sa miséricorde. Il fait de même dans ses maisons aujourd’hui."
+     }
+    ],
+    "show": "Doctrine et Alliances 110:7–8"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un problème qui vous paraît grand. Deuxièmement, apportez-le au Seigneur dans un endroit calme. Troisièmement, écrivez toute pensée nouvelle qui vient."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le temple est un lieu élevé. Je sais que le Seigneur nous y montre le tableau d’ensemble. Je sais que Jésus-Christ est la raison pour laquelle nous y allons. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un lieu élevé avec une vue",
+   "invitations": [
+    "Je vous invite à penser à un problème qui vous paraît grand.",
+    "Je vous invite à l’apporter au Seigneur dans un endroit calme.",
+    "Je vous invite à écrire toute pensée nouvelle qui vient."
+   ],
+   "blessings": [
+    "Vous verrez votre problème d’un point de vue plus élevé.",
+    "Votre fardeau vous paraîtra plus léger.",
+    "Vous recevrez une compréhension nouvelle."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:31",
+    "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+    "show": "Ésaïe 40:31"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "La batterie de votre téléphone est faible. Vous le branchez, et une heure plus tard, il est prêt. Rien n’a changé dans le téléphone. Il a simplement reçu de l’énergie. Le temple est un lieu où nous nous branchons sur le pouvoir de Dieu. Nous arrivons fatigués, et nous repartons avec de la force."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le temple est l’endroit où Dieu recharge son peuple de force. Nous arrivons à plat et nous repartons remplis."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La borne de recharge est à Lui** Le pouvoir vient du Seigneur, et Il a bâti la maison pour cela."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:2–3",
+       "show": "Ésaïe 2:2–3",
+       "text": "Il arrivera, dans la suite des temps, Que la montagne de la maison de l'Éternel Sera fondée sur le sommet des montagnes, Qu'elle s'élèvera par-dessus les collines, Et que toutes les nations y afflueront. Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les temples sont des maisons du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Allez à la source."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Silencieux pendant la recharge** Un téléphone doit rester immobile pour se recharger. Nous restons immobiles dans le temple. La paix du Seigneur nous remplit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que dans sa maison, nous pouvons sentir la présence sacrée du Seigneur et sa paix transcendante."
+      },
+      {
+       "t": "p",
+       "text": "Le calme laisse entrer le pouvoir."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un endroit sûr pour se brancher** On se branche là où c’est sûr. Le temple devient un refuge où nous pouvons nous reposer et recevoir."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 25:4",
+       "show": "Ésaïe 25:4",
+       "text": "Tu as été un refuge pour le faible, Un refuge pour le malheureux dans la détresse, Un abri contre la tempête, Un ombrage contre la chaleur; Car le souffle des tyrans Est comme l'ouragan qui frappe une muraille."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis qu’avec le temps, le temple deviendra un lieu de sécurité, de réconfort et de révélation."
+      },
+      {
+       "t": "p",
+       "text": "C’est un endroit sûr pour être rempli."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pleinement chargé** Les saints de Kirtland ont prié pour que le peuple reparte armé du pouvoir de Dieu. C’est cela, le but."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:22",
+       "show": "Doctrine et Alliances 109:22",
+       "text": "Et nous te demandons, Père saint, que tes serviteurs sortent de cette maison, armés de ton pouvoir, que ton nom soit sur eux, que ta gloire les entoure et que tes anges les gardent;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Participer fréquemment aux ordonnances du temple peut créer un modèle de dévotion envers le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Une habitude maintient la charge."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Du pouvoir pour aider les autres** Le pouvoir n’est pas seulement pour nous. Dans le temple, nous pouvons servir ceux qui sont décédés."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Atonement of Jesus Christ Provides the Ultimate Rescue » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la fréquentation du temple nous permet d’apporter un secours spirituel à nos proches décédés et à nos ancêtres plus éloignés."
+      },
+      {
+       "t": "p",
+       "text": "La force partagée est une force doublée."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**N’attendez pas d’être à plat** Nous n’attendons pas que la batterie soit à zéro pour la recharger. Le président Nelson dit d’y aller plus souvent, même si ce n’est pas encore naturel."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Si vous n’aimez pas encore aller au temple, allez-y plus souvent, et non moins souvent."
+      },
+      {
+       "t": "p",
+       "text": "Rechargez avant d’en avoir besoin."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il est sorti du temple plus fort qu’en y entrant. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ésaïe est purifié et envoyé",
+    "ref": "Isaiah 6:6–8",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ésaïe a eu une vision de la maison du Seigneur. Un ange a touché ses lèvres et a ôté son péché."
+     },
+     {
+      "t": "quote",
+      "text": "Mais l'un des séraphins vola vers moi, tenant à la main une pierre ardente, qu'il avait prise sur l'autel avec des pincettes. Il en toucha ma bouche, et dit: Ceci a touché tes lèvres; ton iniquité est enlevée, et ton péché est expié. J'entendis la voix du Seigneur, disant: Qui enverrai-je, et qui marchera pour nous? Je répondis: Me voici, envoie-moi."
+     },
+     {
+      "t": "p",
+      "text": "Ésaïe est entré en se sentant indigne. Il est reparti en disant : « Envoie-moi. » C’est ce qu’un temple peut faire."
+     }
+    ],
+    "show": "Ésaïe 6:6–8"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, remarquez où vous manquez de force spirituelle. Deuxièmement, faites un plan pour aller au temple, ou pour vous y préparer. Troisièmement, demandez au Seigneur ce qu’Il veut que vous fassiez ensuite."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu donne du pouvoir dans sa maison. Je sais qu’Il fortifie ceux qui viennent. Je sais que Jésus-Christ est la source de ce pouvoir. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un téléphone en charge",
+   "invitations": [
+    "Je vous invite à remarquer où vous manquez de force spirituelle.",
+    "Je vous invite à faire un plan pour aller au temple, ou pour vous y préparer.",
+    "Je vous invite à demander au Seigneur ce qu’Il veut que vous fassiez ensuite."
+   ],
+   "blessings": [
+    "Vous serez fortifié.",
+    "Votre esprit sera renouvelé.",
+    "Vous connaîtrez votre prochaine étape."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:29",
+    "text": "Il donne de la force à celui qui est fatigué, Et il augmente la vigueur de celui qui tombe en défaillance.",
+    "show": "Ésaïe 40:29"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "En pays sec, les gens se souviennent où se trouvent les puits. Ils organisent leurs voyages autour d’eux. Un puits signifie de l’eau, et l’eau signifie la vie. Pour notre esprit, le temple est un puits. C’est un lieu où l’on trouve de l’eau vive. Nous pouvons y revenir encore et encore."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le temple est un puits pour l’âme. Quiconque a soif peut venir y boire."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un puits en haute terre** Les prophètes ont dit que des gens de toutes les nations viendraient à la maison du Seigneur, comme des voyageurs qui viennent à l’eau."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:2–3",
+       "show": "Ésaïe 2:2–3",
+       "text": "Il arrivera, dans la suite des temps, Que la montagne de la maison de l'Éternel Sera fondée sur le sommet des montagnes, Qu'elle s'élèvera par-dessus les collines, Et que toutes les nations y afflueront. Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les temples sont des maisons du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le puits est là pour nous tous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Frais et calme** L’eau d’un puits est fraîche. Le Seigneur dit que sa gloire et sa présence reposent dans sa maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que dans sa maison, nous pouvons sentir la présence sacrée du Seigneur et sa paix transcendante."
+      },
+      {
+       "t": "p",
+       "text": "On trouve le rafraîchissement dans sa maison."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une ombre dans la chaleur** Un puits a souvent de l’ombre à côté. Ésaïe dit que le Seigneur est une ombre contre la chaleur."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 25:4",
+       "show": "Ésaïe 25:4",
+       "text": "Tu as été un refuge pour le faible, Un refuge pour le malheureux dans la détresse, Un abri contre la tempête, Un ombrage contre la chaleur; Car le souffle des tyrans Est comme l'ouragan qui frappe une muraille."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis qu’avec le temps, le temple deviendra un lieu de sécurité, de réconfort et de révélation."
+      },
+      {
+       "t": "p",
+       "text": "Il offre de l’ombre aux voyageurs fatigués."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Remplir la jarre** Un voyageur remplit une jarre et la porte plus loin. Nous quittons le temple en emportant de la force pour la route."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:22",
+       "show": "Doctrine et Alliances 109:22",
+       "text": "Et nous te demandons, Père saint, que tes serviteurs sortent de cette maison, armés de ton pouvoir, que ton nom soit sur eux, que ta gloire les entoure et que tes anges les gardent;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « All Will Be Well Because of Temple Covenants » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Participer fréquemment aux ordonnances du temple peut créer un modèle de dévotion envers le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Une habitude régulière garde la jarre pleine."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’eau pour ceux qui ne peuvent pas venir** Certains ne peuvent pas venir eux-mêmes au puits. Nous pouvons porter de l’eau pour eux en servant dans le temple pour nos ancêtres."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Atonement of Jesus Christ Provides the Ultimate Rescue » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la fréquentation du temple nous permet d’apporter un secours spirituel à nos proches décédés et à nos ancêtres plus éloignés."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons porter de l’eau pour notre famille."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardez le chemin du puits dégagé** Un chemin reste ouvert quand les gens l’empruntent. Le Seigneur a demandé à son peuple de préparer et d’établir sa maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Temple and Your Spiritual Foundation » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Si vous n’aimez pas encore aller au temple, allez-y plus souvent, et non moins souvent."
+      },
+      {
+       "t": "p",
+       "text": "Le chemin reste ouvert quand nous l’empruntons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où lui ou sa famille a fait de grands efforts pour être près d’un temple. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi construit un temple",
+    "ref": "2 Nephi 5:16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi et son peuple étaient loin de Jérusalem. Ils avaient peu. Mais ils ont construit un temple."
+     },
+     {
+      "t": "quote",
+      "text": "Et moi, Néphi, je construisis un temple; et je le construisis à la manière du temple de Salomon, sauf qu’il n’était pas construit d’autant de choses précieuses; car on ne les trouvait pas dans le pays, c’est pourquoi il ne pouvait pas être construit comme le temple de Salomon. Mais le genre de construction était semblable au temple de Salomon; et l’exécution en était extrêmement fine."
+     },
+     {
+      "t": "p",
+      "text": "Ils n’avaient pas beaucoup de choses précieuses. Ils ont quand même bâti une maison pour le Seigneur. Leur puits a été creusé avec ce qu’ils avaient."
+     }
+    ],
+    "show": "2 Néphi 5:16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous ce que vous avez besoin de boire en ce moment. Deuxièmement, fixez un moment pour aller au temple, ou pour vous y préparer. Troisièmement, partagez ce que vous apprenez avec une personne que vous aimez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le temple est un puits d’eau vive. Je sais que le Seigneur invite chaque personne à venir. Je sais que Jésus-Christ est l’eau vive. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un puits en pays sec",
+   "invitations": [
+    "Je vous invite à vous demander ce que vous avez besoin de boire en ce moment.",
+    "Je vous invite à fixer un moment pour aller au temple, ou pour vous y préparer.",
+    "Je vous invite à partager ce que vous apprenez avec une personne que vous aimez."
+   ],
+   "blessings": [
+    "Vous serez rempli spirituellement.",
+    "Vous sentirez l’amour du Sauveur.",
+    "Une personne que vous aimez sera fortifiée."
+   ],
+   "closingVerse": {
+    "ref": "John 6:35",
+    "text": "Jésus leur dit: Je suis le pain de vie. Celui qui vient à moi n'aura jamais faim, et celui qui croit en moi n'aura jamais soif.",
+    "show": "Jean 6:35"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence",
+    "Talk": "« All Will Be Well Because of Temple Covenants » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Ronald A. Rasband, du Collège des douze apôtres",
+    "Talk": "« Right Before Our Eyes » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2025"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Russell M. Nelson, président de l’Église",
+    "Talk": "« The Temple and Your Spiritual Foundation » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2021"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Henry B. Eyring",
+    "Talk": "« All Will Be Well Because of Temple Covenants » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Quentin L. Cook, du Collège des douze apôtres",
+    "Talk": "« The Atonement of Jesus Christ Provides the Ultimate Rescue » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2025"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Russell M. Nelson",
+    "Talk": "« The Temple and Your Spiritual Foundation » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2021"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Rentrer dans une maison éclairée",
+    "Story": "La gloire remplit la maison",
+    "Reference": "1 Rois 8:10–11"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un port après la tempête",
+    "Story": "Jésus au temple à douze ans",
+    "Reference": "Luc 2:46–47"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un lieu élevé avec une vue",
+    "Story": "Le Seigneur accepte le temple de Kirtland",
+    "Reference": "Doctrine et Alliances 110:7–8"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un téléphone en charge",
+    "Story": "Ésaïe est purifié et envoyé",
+    "Reference": "Ésaïe 6:6–8"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un puits en pays sec",
+    "Story": "Néphi construit un temple",
+    "Reference": "2 Néphi 5:16"
+   }
+  ],
+  "verses": "Ésaïe 2:2–3; Doctrine et Alliances 97:15–16; Ésaïe 25:4; Doctrine et Alliances 109:22; Malachie 4:5–6; Doctrine et Alliances 88:119; 1 Rois 8:10–11; Luc 2:46–47; Doctrine et Alliances 110:7–8; Ésaïe 6:6–8; 2 Néphi 5:16."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

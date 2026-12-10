@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "making-and-keeping-covenants",
+ "title": "Faire et tenir des alliances",
+ "phase": 6,
+ "order": 2,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une poignée de main peut signifier beaucoup. Deux personnes se mettent d’accord, se serrent la main, et toutes deux savent ce qu’elles ont promis. À certains endroits, une poignée de main vaut plus qu’un papier signé. Une alliance est ainsi. C’est une promesse entre nous et Dieu. Il tient sa part. Nous choisissons de tenir la nôtre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Une alliance est une promesse sacrée entre Dieu et nous. Quand nous la tenons, nous ne sommes jamais seuls."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une promesse à laquelle on se prépare** Dieu ne nous demande pas de nous précipiter dans les alliances. Il nous invite à les comprendre, puis à les faire les yeux ouverts."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:10",
+       "show": "Mosiah 18:10",
+       "text": "Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une alliance est un engagement auquel nous devons nous préparer, que nous devons bien comprendre et que nous devons honorer absolument."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes promesses se font avec soin."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’autre main est ferme** Dans une alliance, il y a deux mains. L’une ne lâche jamais. C’est la sienne."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 7:9",
+       "show": "Deutéronome 7:9",
+       "text": "Sache donc que c'est l'Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu'à la millième génération envers ceux qui l'aiment et qui observent ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Belonging » (titre original anglais) à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre Dieu est un Dieu d’alliance."
+      },
+      {
+       "t": "p",
+       "text": "Il tient parole."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Marcher côte à côte** Une alliance nous place à côté du Sauveur. Le Seigneur nous invite à prendre son joug et à apprendre de Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « With the Power of God in Great Glory » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous prenons sur nous le joug du Sauveur quand nous apprenons à connaître les alliances et les ordonnances sacrées, les recevons dignement et les honorons."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne portons pas la charge seuls."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qu’Il promet** Le Seigneur dit qu’Il est lié quand nous faisons ce qu’Il dit. C’est quelque chose de remarquable à entendre de la part de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ceux qui vivent les lois supérieures de Jésus-Christ ont accès à son pouvoir supérieur."
+      },
+      {
+       "t": "p",
+       "text": "Ses promesses répondent à notre effort."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quand nous trébuchons** Nous échouons tous parfois. Le souvenir de ce que nous avons promis peut nous rappeler."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 54:10",
+       "show": "Ésaïe 54:10",
+       "text": "Quand les montagnes s'éloigneraient, Quand les collines chancelleraient, Mon amour ne s'éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l'Éternel, qui a compassion de toi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous vacillons, le souvenir de nos alliances avec Dieu nous aide à retrouver le chemin."
+      },
+      {
+       "t": "p",
+       "text": "Sa bonté demeure, même quand nous trébuchons."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Mettez-le en premier** Le peuple du roi Benjamin voulait faire alliance de faire la volonté de Dieu. Il l’a choisi de tout son cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:5",
+       "show": "Mosiah 5:5",
+       "text": "Et nous sommes disposés à conclure avec notre Dieu l’alliance de faire sa volonté et d’être obéissants à ses commandements dans tout ce qu’il nous commandera, tout le reste de nos jours, afin de ne pas attirer sur nous un tourment sans fin, comme l’ange l’a dit, afin de ne pas boire à la coupe de la colère de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Chérissez et honorez vos alliances plus que tous vos autres engagements."
+      },
+      {
+       "t": "p",
+       "text": "Tenez d’abord votre première promesse."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a tenu une promesse faite à Dieu, même si c’était difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "L’arc-en-ciel",
+    "ref": "Genesis 9:13–15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Après le déluge, Dieu a fait une promesse à Noé et à la terre. Il a donné un signe pour que l’on s’en souvienne."
+     },
+     {
+      "t": "quote",
+      "text": "j'ai placé mon arc dans la nue, et il servira de signe d'alliance entre moi et la terre. Quand j'aurai rassemblé des nuages au-dessus de la terre, l'arc paraîtra dans la nue; et je me souviendrai de mon alliance entre moi et vous, et tous les êtres vivants, de toute chair, et les eaux ne deviendront plus un déluge pour détruire toute chair."
+     },
+     {
+      "t": "p",
+      "text": "Dieu a donné un signe pour nous aider à nous souvenir. Il tient encore cette promesse."
+     }
+    ],
+    "show": "Genèse 9:13–15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une alliance que vous avez faite. Deuxièmement, demandez-vous comment vous la tenez. Troisièmement, choisissez une petite façon de mieux l’honorer cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu tient ses promesses. Je sais que les alliances me rapprochent de Lui. Je sais que Jésus-Christ marche à mes côtés quand je les tiens. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une poignée de main",
+   "invitations": [
+    "Je vous invite à penser à une alliance que vous avez faite.",
+    "Je vous invite à vous demander comment vous la tenez.",
+    "Je vous invite à choisir une petite façon de mieux l’honorer cette semaine."
+   ],
+   "blessings": [
+    "Vous vous sentirez plus proche de Dieu.",
+    "Vous recevrez son aide.",
+    "Votre fidélité vous apportera de la joie."
+   ],
+   "closingVerse": {
+    "ref": "John 14:15",
+    "text": "Si vous m'aimez, gardez mes commandements.",
+    "show": "Jean 14:15"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un navire dans la tempête jette l’ancre. Le vent pousse. Les vagues roulent. Mais l’ancre tient, et le navire reste en place. Une alliance fonctionne de la même façon. Quand la vie devient rude, nos promesses à Dieu nous retiennent solidement."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Une alliance est une ancre. Elle nous relie à Dieu et nous garde stables quand tout le reste tremble."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Forger l’ancre** Une ancre est fabriquée avec soin. Une alliance doit être faite avec préparation et compréhension."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:10",
+       "show": "Mosiah 18:10",
+       "text": "Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une alliance est un engagement auquel nous devons nous préparer, que nous devons bien comprendre et que nous devons honorer absolument."
+      },
+      {
+       "t": "p",
+       "text": "Prenez le temps de bien la faire."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La chaîne est à Dieu** La chaîne est forte parce qu’Il tient l’autre bout. Il est fidèle à ceux qui L’aiment."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 7:9",
+       "show": "Deutéronome 7:9",
+       "text": "Sache donc que c'est l'Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu'à la millième génération envers ceux qui l'aiment et qui observent ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Belonging » (titre original anglais) à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre Dieu est un Dieu d’alliance."
+      },
+      {
+       "t": "p",
+       "text": "L’autre bout est sûr."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Unis au Sauveur** L’ancre est fixée en Lui. Nous sommes unis à Jésus-Christ, et Il porte notre poids."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « With the Power of God in Great Glory » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous prenons sur nous le joug du Sauveur quand nous apprenons à connaître les alliances et les ordonnances sacrées, les recevons dignement et les honorons."
+      },
+      {
+       "t": "p",
+       "text": "Il nous tient dans la tempête."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tenir dans le vent** Le Seigneur dit qu’Il est lié quand nous faisons ce qu’Il dit. Nous tenons, et Il tient."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ceux qui vivent les lois supérieures de Jésus-Christ ont accès à son pouvoir supérieur."
+      },
+      {
+       "t": "p",
+       "text": "Nous nous tenons à Lui, et Il se tient à nous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Remettre l’ancre en place** Parfois une ancre dérape. Nous trébuchons. L’alliance nous permet de la remettre en place."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 54:10",
+       "show": "Ésaïe 54:10",
+       "text": "Quand les montagnes s'éloigneraient, Quand les collines chancelleraient, Mon amour ne s'éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l'Éternel, qui a compassion de toi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous vacillons, le souvenir de nos alliances avec Dieu nous aide à retrouver le chemin."
+      },
+      {
+       "t": "p",
+       "text": "Un faux pas n’est pas la fin."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Fixé pour la vie** Le peuple du roi Benjamin a fait alliance de faire la volonté de Dieu pour le reste de ses jours. C’est une vie stable."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:5",
+       "show": "Mosiah 5:5",
+       "text": "Et nous sommes disposés à conclure avec notre Dieu l’alliance de faire sa volonté et d’être obéissants à ses commandements dans tout ce qu’il nous commandera, tout le reste de nos jours, afin de ne pas attirer sur nous un tourment sans fin, comme l’ange l’a dit, afin de ne pas boire à la coupe de la colère de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Chérissez et honorez vos alliances plus que tous vos autres engagements."
+      },
+      {
+       "t": "p",
+       "text": "Que votre promesse à Dieu soit votre ancre."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une promesse faite à Dieu l’a gardé stable. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les jeunes soldats qui ont tenu parole",
+    "ref": "Alma 53:20–21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un groupe de jeunes hommes avait appris à garder les commandements. Ils étaient fidèles en tout temps."
+     },
+     {
+      "t": "quote",
+      "text": "Et c’étaient tous de jeunes hommes, et ils étaient extrêmement vaillants dans leur courage, et aussi dans leur force et leur activité; mais voici, ce n’était pas tout: c’étaient des hommes qui étaient fidèles en tout temps dans tout ce qui leur était confié. Oui, c’étaient des hommes pleins de vérité et de sérieux, car on leur avait enseigné à garder les commandements de Dieu et à marcher en droiture devant lui."
+     },
+     {
+      "t": "p",
+      "text": "Leur stabilité venait de ce qu’ils avaient appris et de ce qu’ils avaient choisi. Une alliance nous donne le même genre de stabilité."
+     }
+    ],
+    "show": "Alma 53:20–21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un moment où vous vous êtes senti instable. Deuxièmement, demandez quelle promesse à Dieu pourrait vous stabiliser. Troisièmement, renouvelez cette promesse dans la prière."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que mes alliances me retiennent solidement. Je sais que Dieu ne lâche jamais. Je sais que Jésus-Christ est mon ancre. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "L’ancre d’un navire",
+   "invitations": [
+    "Je vous invite à penser à un moment où vous vous êtes senti instable.",
+    "Je vous invite à demander quelle promesse à Dieu pourrait vous stabiliser.",
+    "Je vous invite à renouveler cette promesse dans la prière."
+   ],
+   "blessings": [
+    "Vous trouverez une ancre pour votre âme.",
+    "Vous sentirez la fermeté du Seigneur.",
+    "Vous ressentirez la paix en renouvelant votre promesse."
+   ],
+   "closingVerse": {
+    "ref": "Hebrews 6:19",
+    "text": "Cette espérance, nous la possédons comme une ancre de l'âme, sûre et solide; elle pénètre au delà du voile,",
+    "show": "Hébreux 6:19"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une lampe peut rester sur une table toute la journée. Elle a une ampoule, un abat-jour et un interrupteur. Mais tant qu’elle n’est pas branchée, elle ne donne pas de lumière. Le courant était toujours là, dans le mur. La lampe n’était simplement pas reliée. Les alliances sont comme la prise. Elles nous relient au pouvoir de Dieu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les alliances nous relient au pouvoir de Dieu. Quand nous les tenons, sa force coule dans notre vie."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sachez à quoi vous vous branchez** Une personne sage vérifie avant de brancher. Nous nous préparons aux alliances et apprenons ce qu’elles signifient."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:10",
+       "show": "Mosiah 18:10",
+       "text": "Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une alliance est un engagement auquel nous devons nous préparer, que nous devons bien comprendre et que nous devons honorer absolument."
+      },
+      {
+       "t": "p",
+       "text": "Comprenez-la, puis engagez-vous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La source ne tarit jamais** Le courant dans le mur ne s’use pas. Dieu est fidèle, et Il garde l’alliance jusqu’à la millième génération."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 7:9",
+       "show": "Deutéronome 7:9",
+       "text": "Sache donc que c'est l'Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu'à la millième génération envers ceux qui l'aiment et qui observent ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Belonging » (titre original anglais) à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre Dieu est un Dieu d’alliance."
+      },
+      {
+       "t": "p",
+       "text": "La source est toujours ouverte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La connexion** Le cordon doit atteindre le mur. Nous sommes reliés au Sauveur quand nous prenons son joug et tenons nos promesses."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « With the Power of God in Great Glory » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous prenons sur nous le joug du Sauveur quand nous apprenons à connaître les alliances et les ordonnances sacrées, les recevons dignement et les honorons."
+      },
+      {
+       "t": "p",
+       "text": "Restez relié à Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le courant passe dans les deux sens** Quand nous faisons notre part, le Seigneur fait la sienne. Il dit qu’Il est lié quand nous faisons ce qu’Il dit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ceux qui vivent les lois supérieures de Jésus-Christ ont accès à son pouvoir supérieur."
+      },
+      {
+       "t": "p",
+       "text": "Gardez votre bout du cordon en place."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rebranchez-vous** Parfois le cordon se détache. Nous pouvons nous rebrancher. Sa bonté et son alliance ne nous quittent pas."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 54:10",
+       "show": "Ésaïe 54:10",
+       "text": "Quand les montagnes s'éloigneraient, Quand les collines chancelleraient, Mon amour ne s'éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l'Éternel, qui a compassion de toi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous vacillons, le souvenir de nos alliances avec Dieu nous aide à retrouver le chemin."
+      },
+      {
+       "t": "p",
+       "text": "Reconnectez-vous et la lumière revient."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ne débranchez pas pour une petite chose** Nous ne débrancherions pas la lampe pour brancher un jouet. Le peuple du roi Benjamin a choisi de garder l’alliance pour le reste de sa vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:5",
+       "show": "Mosiah 5:5",
+       "text": "Et nous sommes disposés à conclure avec notre Dieu l’alliance de faire sa volonté et d’être obéissants à ses commandements dans tout ce qu’il nous commandera, tout le reste de nos jours, afin de ne pas attirer sur nous un tourment sans fin, comme l’ange l’a dit, afin de ne pas boire à la coupe de la colère de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Chérissez et honorez vos alliances plus que tous vos autres engagements."
+      },
+      {
+       "t": "p",
+       "text": "Protégez la connexion."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où tenir une alliance lui a donné une force inattendue. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Shadrac, Méschac et Abed-Négo",
+    "ref": "Daniel 3:17–18",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "On a dit à trois jeunes hommes de se prosterner devant une statue d’or, sinon ils seraient jetés dans une fournaise. Ils ont refusé."
+     },
+     {
+      "t": "quote",
+      "text": "Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi. Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n'adorerons pas la statue d'or que tu as élevée."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont dit : « Sinon… » Ils resteraient fidèles qu’ils soient sauvés ou non. C’est à cela que ressemble l’honneur rendu à une alliance."
+     }
+    ],
+    "show": "Daniel 3:17–18"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une promesse d’alliance que vous pourriez mieux vivre. Deuxièmement, réglez un simple rappel sur votre téléphone. Troisièmement, faites le point avec vous-même chaque soir cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les alliances me relient au pouvoir de Dieu. Je sais qu’Il donne de la force à ceux qui les tiennent. Je sais que Jésus-Christ est la source de cette force. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lampe branchée",
+   "invitations": [
+    "Je vous invite à choisir une promesse d’alliance que vous pourriez mieux vivre.",
+    "Je vous invite à régler un simple rappel sur votre téléphone.",
+    "Je vous invite à faire le point avec vous-même chaque soir cette semaine."
+   ],
+   "blessings": [
+    "Vos alliances seront devant vos yeux.",
+    "Vous deviendrez plus fidèle.",
+    "Vous sentirez son amour en les tenant."
+   ],
+   "closingVerse": {
+    "ref": "John 15:10-11",
+    "text": "Si vous gardez mes commandements, vous demeurerez dans mon amour, de même que j'ai gardé les commandements de mon Père, et que je demeure dans son amour. Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite.",
+    "show": "Jean 15:10–11"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Deux alpinistes sur une montagne sont attachés par une corde. Si l’un glisse, l’autre le retient. Aucun ne prévoit de tomber, mais tous deux font confiance à la corde. Une alliance est comme cette corde. Elle nous attache au Sauveur. Quand nous glissons, c’est Lui qui nous retient."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les alliances nous attachent au Sauveur. Quand nous tenons notre bout, Il nous tient."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**S’encorder avec soin** Les alpinistes vérifient leurs nœuds avant de grimper. Nous nous préparons avant de faire une alliance."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:10",
+       "show": "Mosiah 18:10",
+       "text": "Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une alliance est un engagement auquel nous devons nous préparer, que nous devons bien comprendre et que nous devons honorer absolument."
+      },
+      {
+       "t": "p",
+       "text": "Vérifiez le nœud, puis grimpez."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le partenaire qui ne lâche jamais** Un alpiniste peut faire confiance à l’autre. Nous pouvons faire confiance à Dieu. Il tient l’alliance et fait miséricorde."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 7:9",
+       "show": "Deutéronome 7:9",
+       "text": "Sache donc que c'est l'Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu'à la millième génération envers ceux qui l'aiment et qui observent ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Belonging » (titre original anglais) à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre Dieu est un Dieu d’alliance."
+      },
+      {
+       "t": "p",
+       "text": "C’est un partenaire fiable."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Encordés au Sauveur** Nous sommes encordés à Jésus-Christ. Quand nous prenons son joug, nous partageons la montée avec Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « With the Power of God in Great Glory » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous prenons sur nous le joug du Sauveur quand nous apprenons à connaître les alliances et les ordonnances sacrées, les recevons dignement et les honorons."
+      },
+      {
+       "t": "p",
+       "text": "Vous grimpez avec Lui, pas seul."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les deux mains sur la corde** La corde fonctionne quand les deux alpinistes font leur part. Le Seigneur dit qu’Il est lié quand nous faisons ce qu’Il dit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ceux qui vivent les lois supérieures de Jésus-Christ ont accès à son pouvoir supérieur."
+      },
+      {
+       "t": "p",
+       "text": "Faites votre part, et Il fait la sienne."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quand le pied glisse** Tout alpiniste glisse un jour. La corde nous empêche de tomber tout à fait. Le souvenir de l’alliance nous ramène."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 54:10",
+       "show": "Ésaïe 54:10",
+       "text": "Quand les montagnes s'éloigneraient, Quand les collines chancelleraient, Mon amour ne s'éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l'Éternel, qui a compassion de toi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous vacillons, le souvenir de nos alliances avec Dieu nous aide à retrouver le chemin."
+      },
+      {
+       "t": "p",
+       "text": "La corde nous rattrape."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Grimper jusqu’en haut** Un alpiniste ne se détache pas à mi-hauteur. Le peuple du roi Benjamin a promis de garder la volonté de Dieu tous les jours de sa vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:5",
+       "show": "Mosiah 5:5",
+       "text": "Et nous sommes disposés à conclure avec notre Dieu l’alliance de faire sa volonté et d’être obéissants à ses commandements dans tout ce qu’il nous commandera, tout le reste de nos jours, afin de ne pas attirer sur nous un tourment sans fin, comme l’ange l’a dit, afin de ne pas boire à la coupe de la colère de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Chérissez et honorez vos alliances plus que tous vos autres engagements."
+      },
+      {
+       "t": "p",
+       "text": "Restez encordé jusqu’au sommet."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un ami lui est resté fidèle, ou bien où il est resté fidèle à un ami. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jonathan et David",
+    "ref": "1 Samuel 18:3–4",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jonathan et David ont fait une alliance d’amitié. Cela a coûté quelque chose à Jonathan."
+     },
+     {
+      "t": "quote",
+      "text": "Jonathan fit alliance avec David, parce qu'il l'aimait comme son âme. Il ôta le manteau qu'il portait, pour le donner à David; et il lui donna ses vêtements, même son épée, son arc et sa ceinture."
+     },
+     {
+      "t": "p",
+      "text": "Une alliance est une promesse d’amour et de loyauté. Jonathan a abandonné ce qu’il avait pour le montrer. Les alliances avec Dieu demandent le même amour loyal."
+     }
+    ],
+    "show": "1 Samuel 18:3–4"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui compte sur vous pour tenir parole. Deuxièmement, demandez-vous comment vous pouvez être plus fiable. Troisièmement, faites aujourd’hui une chose qui le montre."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur est Celui qui tient la corde. Je sais qu’Il ne lâchera jamais. Je sais que les alliances nous attachent à Lui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une corde d’alpiniste",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui compte sur vous pour tenir parole.",
+    "Je vous invite à vous demander comment vous pouvez être plus fiable.",
+    "Je vous invite à faire aujourd’hui une chose qui le montre."
+   ],
+   "blessings": [
+    "Les autres vous feront davantage confiance.",
+    "Vous honorerez Dieu en honorant votre parole.",
+    "Votre famille sera bénie."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 20:7",
+    "text": "Le juste marche dans son intégrité; Heureux ses enfants après lui!",
+    "show": "Proverbes 20:7"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Vous bouclez votre ceinture de sécurité avant de conduire. Vous ne prévoyez pas d’avoir un accident. Vous la bouclez parce que vous aimez les personnes qui sont dans la voiture, et parce que vous savez que la route peut être imprévisible. Les alliances sont ainsi. Nous les faisons en espérant ne jamais avoir besoin d’être secourus. Mais elles nous protègent sur la route que nous ne voyons pas."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les alliances sont une protection aimante. Nous les tenons parce que nous aimons Dieu et Lui faisons confiance pour la route à venir."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bouclez-la volontairement** On ne boucle pas sa ceinture par accident. Nous faisons des alliances volontairement, avec compréhension."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:10",
+       "show": "Mosiah 18:10",
+       "text": "Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une alliance est un engagement auquel nous devons nous préparer, que nous devons bien comprendre et que nous devons honorer absolument."
+      },
+      {
+       "t": "p",
+       "text": "Faites-la volontairement."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La sécurité a été conçue par quelqu’un qui se soucie de nous** Une ceinture de sécurité existe parce que quelqu’un s’est soucié des autres. Les alliances existent parce que Dieu se soucie de nous. Il est fidèle à ceux qui L’aiment."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 7:9",
+       "show": "Deutéronome 7:9",
+       "text": "Sache donc que c'est l'Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu'à la millième génération envers ceux qui l'aiment et qui observent ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Belonging » (titre original anglais) à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre Dieu est un Dieu d’alliance."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a conçue avec amour."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tenu près** Une ceinture nous tient près du siège. Une alliance nous tient près du Sauveur, qui nous invite à nous reposer en Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « With the Power of God in Great Glory » (titre original anglais) à la conférence générale d’octobre 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous prenons sur nous le joug du Sauveur quand nous apprenons à connaître les alliances et les ordonnances sacrées, les recevons dignement et les honorons."
+      },
+      {
+       "t": "p",
+       "text": "Restez près de Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Elle ne fonctionne que si elle est bouclée** Une ceinture ne sert que si elle est attachée. La promesse du Seigneur répond à notre effort."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ceux qui vivent les lois supérieures de Jésus-Christ ont accès à son pouvoir supérieur."
+      },
+      {
+       "t": "p",
+       "text": "Bouclez-la chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Après un cahot** Un cahot sur la route nous secoue. Le souvenir de notre promesse à Dieu nous stabilise de nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 54:10",
+       "show": "Ésaïe 54:10",
+       "text": "Quand les montagnes s'éloigneraient, Quand les collines chancelleraient, Mon amour ne s'éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l'Éternel, qui a compassion de toi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Accessing God’s Power through Covenants » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous vacillons, le souvenir de nos alliances avec Dieu nous aide à retrouver le chemin."
+      },
+      {
+       "t": "p",
+       "text": "L’alliance nous ramène sur la route."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pour tout le trajet** On porte la ceinture du début à la fin. Le peuple du roi Benjamin a promis de tenir son alliance pour le reste de ses jours."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:5",
+       "show": "Mosiah 5:5",
+       "text": "Et nous sommes disposés à conclure avec notre Dieu l’alliance de faire sa volonté et d’être obéissants à ses commandements dans tout ce qu’il nous commandera, tout le reste de nos jours, afin de ne pas attirer sur nous un tourment sans fin, comme l’ange l’a dit, afin de ne pas boire à la coupe de la colère de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Overcome the World and Find Rest » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Chérissez et honorez vos alliances plus que tous vos autres engagements."
+      },
+      {
+       "t": "p",
+       "text": "Gardez-la bouclée du début à la fin."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait une promesse à Dieu face à l’inconnu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La promesse de Jacob à Béthel",
+    "ref": "Genesis 28:20–21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jacob quittait sa maison sans rien. Il a fait une promesse à Dieu."
+     },
+     {
+      "t": "quote",
+      "text": "Jacob fit un vœu, en disant: Si Dieu est avec moi et me garde pendant ce voyage que je fais, s'il me donne du pain à manger et des habits pour me vêtir, et si je retourne en paix à la maison de mon père, alors l'Éternel sera mon Dieu;"
+     },
+     {
+      "t": "p",
+      "text": "Jacob a fait sa promesse au début d’une route incertaine. Dieu était avec lui tout le long. C’est ce que les alliances nous offrent aussi."
+     }
+    ],
+    "show": "Genèse 28:20–21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à la route sur laquelle vous êtes en ce moment. Deuxièmement, demandez quelle promesse à Dieu vous aiderait sur cette route. Troisièmement, faites une courte prière pour renouveler cette promesse."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour les alliances. Je sais qu’elles sont un don d’un Dieu aimant. Je sais que Jésus-Christ protège ceux qui les tiennent. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une ceinture de sécurité",
+   "invitations": [
+    "Je vous invite à penser à la route sur laquelle vous êtes en ce moment.",
+    "Je vous invite à demander quelle promesse à Dieu vous aiderait sur cette route.",
+    "Je vous invite à faire une courte prière pour renouveler cette promesse."
+   ],
+   "blessings": [
+    "Vous vous sentirez protégé et guidé.",
+    "Votre promesse vous fortifiera.",
+    "Vous sentirez son aide chaque jour."
+   ],
+   "closingVerse": {
+    "ref": "Psalms 138:8",
+    "text": "L'Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N'abandonne pas les œuvres de tes mains!",
+    "show": "Psaumes 138:8"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Dale G. Renlund, du Collège des douze apôtres",
+    "Talk": "« Accessing God’s Power through Covenants » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Gerrit W. Gong, du Collège des douze apôtres",
+    "Talk": "« Covenant Belonging » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2019"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder David A. Bednar, du Collège des douze apôtres",
+    "Talk": "« With the Power of God in Great Glory » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2021"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Russell M. Nelson, président de l’Église",
+    "Talk": "« Overcome the World and Find Rest » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Dale G. Renlund",
+    "Talk": "« Accessing God’s Power through Covenants » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Russell M. Nelson",
+    "Talk": "« Overcome the World and Find Rest » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une poignée de main",
+    "Story": "L’arc-en-ciel",
+    "Reference": "Genèse 9:13–15"
+   },
+   {
+    "Version": "2",
+    "Analogy": "L’ancre d’un navire",
+    "Story": "Les jeunes soldats qui ont tenu parole",
+    "Reference": "Alma 53:20–21"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une lampe branchée",
+    "Story": "Shadrac, Méschac et Abed-Négo",
+    "Reference": "Daniel 3:17–18"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une corde d’alpiniste",
+    "Story": "Jonathan et David",
+    "Reference": "1 Samuel 18:3–4"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une ceinture de sécurité",
+    "Story": "La promesse de Jacob à Béthel",
+    "Reference": "Genèse 28:20–21"
+   }
+  ],
+  "verses": "Mosiah 18:10; Deutéronome 7:9; Matthieu 11:28–30; Doctrine et Alliances 82:10; Ésaïe 54:10; Mosiah 5:5; Genèse 9:13–15; Alma 53:20–21; Daniel 3:17–18; 1 Samuel 18:3–4; Genèse 28:20–21."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

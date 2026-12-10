@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 9,
- "count": 28,
+ "indexVersion": 10,
+ "count": 30,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -227,6 +227,22 @@
    "order": 1,
    "file": "fr/conversion.json",
    "bytes": 54840
+  },
+  {
+   "id": "making-and-keeping-covenants",
+   "title": "Faire et tenir des alliances",
+   "phase": 6,
+   "order": 2,
+   "file": "fr/making-and-keeping-covenants.json",
+   "bytes": 51405
+  },
+  {
+   "id": "the-temple",
+   "title": "Le temple",
+   "phase": 6,
+   "order": 3,
+   "file": "fr/the-temple.json",
+   "bytes": 53622
   }
  ]
 }
