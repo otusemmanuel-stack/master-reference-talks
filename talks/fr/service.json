@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "service",
+ "title": "Le service",
+ "phase": 8,
+ "order": 1,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand un incendie éclate dans une petite ville, les voisins forment une chaîne. Ils se passent des seaux de main en main, du puits jusqu’aux flammes. Personne ne porte un seau tout le chemin. Chacun fait une petite partie. Le feu s’éteint parce que tout le monde a fait sa petite part. Le service fonctionne ainsi."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le service, c’est une main qui passe l’aide à la suivante. De petits gestes, faits ensemble, bénissent beaucoup de vies."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une bénédiction de servir** Il est facile de voir le service comme un devoir. C’est aussi un don."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’occasion de servir est l’une des grandes bénédictions d’être membre de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "C’est une bénédiction."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Servir sans projecteur** La personne au milieu de la chaîne ne cherche pas de reconnaissance. Elle regarde la main suivante."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 10:45",
+       "show": "Marc 10:45",
+       "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai service chrétien est désintéressé et centré sur les autres."
+      },
+      {
+       "t": "p",
+       "text": "Regardez la main suivante."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Voir qui a besoin d’un seau** Une chaîne de seaux commence par quelqu’un qui remarque le feu. Le service commence par remarquer."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 6:2",
+       "show": "Galates 6:2",
+       "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Linda K. Burton, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « First Observe, Then Serve » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que observer puis servir n’est pas toujours commode et ne s’accorde pas toujours à notre emploi du temps."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez, puis aidez."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qui nous revient** Le seau qui passe de main en main réchauffe aussi la main qui le tient. Servir nous rapproche de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "En servant, nous nous rapprochons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Nous nous rapprochons de Dieu."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque place dans la chaîne compte** Une chaîne avec un trou ne fera pas passer l’eau. Tout le monde est nécessaire."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:21",
+       "show": "1 Corinthiens 12:21",
+       "text": "L'œil ne peut pas dire à la main: Je n'ai pas besoin de toi; ni la tête dire aux pieds: Je n'ai pas besoin de vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque membre est nécessaire, et chaque membre a besoin d’une occasion de servir."
+      },
+      {
+       "t": "p",
+       "text": "Chacun a sa place."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous sommes les mains** L’œuvre du Seigneur a besoin de vraies mains. Il nous demande d’être ces mains."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 81:5",
+       "show": "Doctrine et Alliances 81:5",
+       "text": "Sois donc fidèle, remplis l’office que je t’ai désigné, va au secours des faibles, fortifie les mains languissantes et affermis les genoux qui chancellent."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Pour l’instant, Il nous demande d’être ses mains."
+      },
+      {
+       "t": "p",
+       "text": "Soyez ses mains."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a servi quelqu’un, ou où quelqu’un l’a servi. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Dorcas et les tuniques",
+    "ref": "Acts 9:36, 39",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une femme nommée Dorcas vivait à Joppé. Elle passait ses journées à aider les autres. Quand elle est morte, les veuves qu’elle avait aidées se sont rassemblées autour d’elle."
+     },
+     {
+      "t": "quote",
+      "text": "Il y avait à Joppé, parmi les disciples, une femme nommée Tabitha, ce qui signifie Dorcas: elle faisait beaucoup de bonnes œuvres et d'aumônes. Pierre se leva, et partit avec ces hommes. Lorsqu'il fut arrivé, on le conduisit dans la chambre haute. Toutes les veuves l'entourèrent en pleurant, et lui montrèrent les tuniques et les vêtements que faisait Dorcas pendant qu'elle était avec elles."
+     },
+     {
+      "t": "p",
+      "text": "Dorcas n’a pas dirigé un mouvement. Elle faisait des tuniques et les donnait. Ces petits gestes sont ce dont les gens se souvenaient."
+     }
+    ],
+    "show": "Actes 9:36, 39"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne qui pourrait avoir besoin d’aide cette semaine. Deuxièmement, choisissez un petit geste, comme un repas, un trajet ou un appel. Troisièmement, faites-le avant la fin de la semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le service nous rapproche de Dieu. Je sais que les petits gestes comptent pour Lui. Je sais que Jésus-Christ a servi tous ceux qu’Il a rencontrés. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une chaîne de seaux",
+   "invitations": [
+    "Je vous invite à penser à une personne qui pourrait avoir besoin d’aide cette semaine.",
+    "Je vous invite à choisir un petit geste, comme un repas, un trajet ou un appel.",
+    "Je vous invite à le faire avant la fin de la semaine."
+   ],
+   "blessings": [
+    "Quelqu’un sera relevé.",
+    "Vous ressentirez de la joie.",
+    "Vous serez un instrument entre les mains du Seigneur."
+   ],
+   "closingVerse": {
+    "ref": "Mosiah 4:16",
+    "text": "Et vous-mêmes, vous porterez aussi secours à ceux qui ont besoin de votre secours; vous donnerez de vos biens à celui qui est dans le besoin; et vous ne souffrirez pas que le mendiant vous adresse sa supplication en vain, et ne le renverrez pas pour qu’il périsse.",
+    "show": "Mosiah 4:16"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une bougie peut en allumer mille autres. Elle ne perd rien. La première flamme reste tout aussi vive. Le service est ainsi. Quand nous donnons à quelqu’un notre temps ou notre aide, nous ne nous épuisons pas. Souvent, nous découvrons que notre propre lumière grandit."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le service, c’est une lumière passée d’une bougie à l’autre. Donner ne nous rend pas plus petits."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le don d’une flamme** Une bougie est faite pour être partagée. Nos jours et nos talents nous sont donnés de la même façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’occasion de servir est l’une des grandes bénédictions d’être membre de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "L’occasion de partager est un don."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lumière qui ne se regarde pas** Une bougie n’en allume pas une autre pour être admirée. Elle passe simplement la flamme."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 10:45",
+       "show": "Marc 10:45",
+       "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai service chrétien est désintéressé et centré sur les autres."
+      },
+      {
+       "t": "p",
+       "text": "Passez-la sans façons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Trouver les coins sombres** Une bougie va là où il fait noir. Nous devons remarquer qui est assis dans l’obscurité."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 6:2",
+       "show": "Galates 6:2",
+       "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Linda K. Burton, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « First Observe, Then Serve » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que observer puis servir n’est pas toujours commode et ne s’accorde pas toujours à notre emploi du temps."
+      },
+      {
+       "t": "p",
+       "text": "Allez là où il fait sombre."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une pièce plus lumineuse** Quand deux bougies sont ensemble, la pièce est plus lumineuse pour les deux. Servir élève aussi celui qui sert."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "En servant, nous nous rapprochons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "La pièce devient plus lumineuse."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque bougie compte** Une petite flamme compte dans une pièce sombre. Personne n’est trop petit pour servir."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:21",
+       "show": "1 Corinthiens 12:21",
+       "text": "L'œil ne peut pas dire à la main: Je n'ai pas besoin de toi; ni la tête dire aux pieds: Je n'ai pas besoin de vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque membre est nécessaire, et chaque membre a besoin d’une occasion de servir."
+      },
+      {
+       "t": "p",
+       "text": "Chaque flamme compte."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Portée par les mains du Seigneur** La flamme passe par des mains. L’œuvre du Seigneur est faite par des mains disposées."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 81:5",
+       "show": "Doctrine et Alliances 81:5",
+       "text": "Sois donc fidèle, remplis l’office que je t’ai désigné, va au secours des faibles, fortifie les mains languissantes et affermis les genoux qui chancellent."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Pour l’instant, Il nous demande d’être ses mains."
+      },
+      {
+       "t": "p",
+       "text": "Tendez les mains."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un petit service a allumé quelque chose de plus grand. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le Sauveur lave les pieds",
+    "ref": "John 13:14–15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Lors de sa dernière soirée avec ses disciples, Jésus-Christ s’est agenouillé et leur a lavé les pieds. C’était un travail de serviteur."
+     },
+     {
+      "t": "quote",
+      "text": "Si donc je vous ai lavé les pieds, moi, le Seigneur et le Maître, vous devez aussi vous laver les pieds les uns aux autres; car je vous ai donné un exemple, afin que vous fassiez comme je vous ai fait."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur de tous s’est agenouillé. Il a montré qu’aucun service n’est indigne de nous. Puis Il nous a demandé de faire de même."
+     }
+    ],
+    "show": "Jean 13:14–15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un endroit de votre vie où quelqu’un semble être dans l’obscurité. Deuxièmement, trouvez une façon de lui apporter de la lumière. Troisièmement, n’attendez pas qu’on vous le demande."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le service éclaire la vie des autres et la mienne. Je sais que le Sauveur nous a donné l’exemple. Je sais que Jésus-Christ est la Lumière du monde. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une bougie qui allume des bougies",
+   "invitations": [
+    "Je vous invite à penser à un endroit de votre vie où quelqu’un semble être dans l’obscurité.",
+    "Je vous invite à trouver une façon de lui apporter de la lumière.",
+    "Je vous invite à ne pas attendre qu’on vous le demande."
+   ],
+   "blessings": [
+    "Quelqu’un sentira la lumière du Christ.",
+    "Votre lumière brillera.",
+    "Vous deviendrez plus semblable au Sauveur."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 5:16",
+    "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
+    "show": "Matthieu 5:16"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans un village aride, le puits est le cœur du lieu. Les gens viennent avec des jarres. Le puits ne demande pas qui ils sont. Il donne de l’eau. Et un bon puits est alimenté par des sources profondes qui ne s’arrêtent jamais. Le service ressemble à puiser dans ce puits. Nous partageons ce que nous avons reçu, et Dieu garde la source qui coule."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le service, c’est partager l’eau que nous avons reçue. Dieu garde le puits plein."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le puits est fait pour partager** Un puits où personne ne puise est gaspillé. Notre temps et nos talents sont faits pour être utilisés pour les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’occasion de servir est l’une des grandes bénédictions d’être membre de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Partager est une bénédiction."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le puits ne demande pas de remerciements** L’eau coule sans discours. Le vrai service aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 10:45",
+       "show": "Marc 10:45",
+       "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai service chrétien est désintéressé et centré sur les autres."
+      },
+      {
+       "t": "p",
+       "text": "Donnez librement."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Voir les assoiffés** Un puits ne peut aider que les gens qui viennent. Nous pouvons aller vers ceux qui ne le peuvent pas. Cela commence par les voir."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 6:2",
+       "show": "Galates 6:2",
+       "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Linda K. Burton, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « First Observe, Then Serve » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que observer puis servir n’est pas toujours commode et ne s’accorde pas toujours à notre emploi du temps."
+      },
+      {
+       "t": "p",
+       "text": "Allez vers les assoiffés."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Attirés plus près de la source** Plus nous puisons, plus nous nous rapprochons de la source. Servir nous rapproche de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "En servant, nous nous rapprochons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Plus près de la source."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Beaucoup de jarres, un seul puits** Le village a besoin de nombreuses personnes pour porter l’eau. Chacun a sa part."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:21",
+       "show": "1 Corinthiens 12:21",
+       "text": "L'œil ne peut pas dire à la main: Je n'ai pas besoin de toi; ni la tête dire aux pieds: Je n'ai pas besoin de vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque membre est nécessaire, et chaque membre a besoin d’une occasion de servir."
+      },
+      {
+       "t": "p",
+       "text": "Chacun porte une jarre."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ses mains, nos mains** Le Seigneur donne l’eau. Nous la portons. Il nous demande d’être ses mains."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 81:5",
+       "show": "Doctrine et Alliances 81:5",
+       "text": "Sois donc fidèle, remplis l’office que je t’ai désigné, va au secours des faibles, fortifie les mains languissantes et affermis les genoux qui chancellent."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Pour l’instant, Il nous demande d’être ses mains."
+      },
+      {
+       "t": "p",
+       "text": "Portez l’eau."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un s’est arrêté pour l’aider, ou où il s’est arrêté pour quelqu’un d’autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le bon Samaritain",
+    "ref": "Luke 10:33–34",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un homme a été battu et laissé sur la route. D’autres sont passés. Un seul s’est arrêté."
+     },
+     {
+      "t": "quote",
+      "text": "Mais un Samaritain, qui voyageait, étant venu là, fut ému de compassion lorsqu'il le vit. Il s'approcha, et banda ses plaies, en y versant de l'huile et du vin; puis il le mit sur sa propre monture, le conduisit à une hôtellerie, et prit soin de lui."
+     },
+     {
+      "t": "p",
+      "text": "Le Samaritain a vu, a ressenti et a agi. Il a donné son temps, son huile et sa propre monture. C’est du service du début à la fin."
+     }
+    ],
+    "show": "Luc 10:33–34"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous qui, dans votre vie, pourrait avoir soif de bonté. Deuxièmement, allez vers lui, plutôt que l’inverse. Troisièmement, donnez sans attendre qu’on vous le demande."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu remplit le puits quand nous partageons. Je sais que chaque personne que nous aidons Lui est chère. Je sais que Jésus-Christ est l’Eau vive. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un puits de village",
+   "invitations": [
+    "Je vous invite à vous demander qui, dans votre vie, pourrait avoir soif de bonté.",
+    "Je vous invite à aller vers lui, plutôt que l’inverse.",
+    "Je vous invite à donner sans attendre qu’on vous le demande."
+   ],
+   "blessings": [
+    "Quelqu’un se sentira aimé.",
+    "Votre cœur grandira.",
+    "Vous ressentirez la joie du Sauveur."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 58:7",
+    "text": "Partage ton pain avec celui qui a faim, Et fais entrer dans ta maison les malheureux sans asile; Si tu vois un homme nu, couvre-le, Et ne te détourne pas de ton semblable.",
+    "show": "Ésaïe 58:7"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans un bateau d’aviron, huit personnes tirent sur huit avirons. Personne ne reçoit de médaille pour avoir ramé seul. Le bateau n’avance que quand tout le monde tire ensemble. Celui qui rame le plus fort et le plus discrètement compte souvent le plus. Le service ressemble à l’aviron. Il faut beaucoup de gens, qui tirent dans la même direction."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le service, c’est ramer ensemble. Chaque aviron compte, et le bateau avance quand nous tirons comme un seul."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un privilège de ramer** C’est un honneur d’être dans le bateau. Servir est une occasion, pas une corvée."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’occasion de servir est l’une des grandes bénédictions d’être membre de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "C’est un honneur."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ramer, pas se montrer** Un bon rameur ne regarde pas la foule. Il garde les yeux sur les autres dans le bateau."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 10:45",
+       "show": "Marc 10:45",
+       "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai service chrétien est désintéressé et centré sur les autres."
+      },
+      {
+       "t": "p",
+       "text": "Gardez les yeux sur le bateau."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Voir qui prend du retard** Le bon rameur remarque quand un partenaire se fatigue. Servir, c’est voir qui a besoin d’aide, même quand ce n’est pas notre tour."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 6:2",
+       "show": "Galates 6:2",
+       "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Linda K. Burton, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « First Observe, Then Serve » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que observer puis servir n’est pas toujours commode et ne s’accorde pas toujours à notre emploi du temps."
+      },
+      {
+       "t": "p",
+       "text": "Voyez qui se fatigue."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La même rive** Le bateau nous amène tous à la même rive. Quand nous servons, nous nous rapprochons de Dieu et les uns des autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "En servant, nous nous rapprochons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "La rive est plus proche."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque place est occupée** Une place vide ralentit le bateau. Chacun est nécessaire."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:21",
+       "show": "1 Corinthiens 12:21",
+       "text": "L'œil ne peut pas dire à la main: Je n'ai pas besoin de toi; ni la tête dire aux pieds: Je n'ai pas besoin de vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque membre est nécessaire, et chaque membre a besoin d’une occasion de servir."
+      },
+      {
+       "t": "p",
+       "text": "Prenez votre place."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Seigneur à la barre** Quelqu’un dirige le bateau. Le Seigneur guide, et nous fournissons la force de nos bras."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 81:5",
+       "show": "Doctrine et Alliances 81:5",
+       "text": "Sois donc fidèle, remplis l’office que je t’ai désigné, va au secours des faibles, fortifie les mains languissantes et affermis les genoux qui chancellent."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Pour l’instant, Il nous demande d’être ses mains."
+      },
+      {
+       "t": "p",
+       "text": "Tirez sur l’aviron."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a servi aux côtés d’autres personnes pour une tâche commune. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ammon le serviteur",
+    "ref": "Alma 17:25",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ammon était fils de prince, mais il est allé chez les Lamanites comme missionnaire. Quand on lui a offert une place élevée, il en a choisi une humble."
+     },
+     {
+      "t": "quote",
+      "text": "Mais Ammon lui dit: Non, mais je serai ton serviteur. C’est pourquoi Ammon devint serviteur du roi Lamoni. Et il arriva qu’il fut placé parmi d’autres serviteurs pour surveiller les troupeaux de Lamoni, selon la coutume des Lamanites."
+     },
+     {
+      "t": "p",
+      "text": "Ammon a pris la place la plus basse dans le bateau. Son service fidèle a ouvert le cœur du roi. Un travail humble peut ouvrir de grandes portes."
+     }
+    ],
+    "show": "Alma 17:25"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez un effort de groupe dans votre paroisse ou branche, votre famille ou votre quartier. Deuxièmement, présentez-vous et prenez une petite tâche. Troisièmement, ramez d’un cœur joyeux."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le service est plus fort quand nous le faisons ensemble. Je sais que Dieu honore le travail humble. Je sais que Jésus-Christ a servi à la place la plus basse pour nous tous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un bateau d’aviron",
+   "invitations": [
+    "Je vous invite à trouver un effort de groupe dans votre paroisse ou branche, votre famille ou votre quartier.",
+    "Je vous invite à vous présenter et à prendre une petite tâche.",
+    "Je vous invite à travailler d’un cœur joyeux."
+   ],
+   "blessings": [
+    "Vous ferez partie de quelque chose de bien.",
+    "Vous grandirez dans l’unité.",
+    "Vous trouverez de la joie à travailler ensemble."
+   ],
+   "closingVerse": {
+    "ref": "Romans 12:4-5",
+    "text": "Car, comme nous avons plusieurs membres dans un seul corps, et que tous les membres n'ont pas la même fonction, ainsi, nous qui sommes plusieurs, nous formons un seul corps en Christ, et nous sommes tous membres les uns des autres.",
+    "show": "Romains 12:4–5"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une courtepointe est faite de nombreux morceaux. Certains sont vifs. D’autres sont simples. Seul, chaque morceau n’est qu’une chute de tissu. Cousus ensemble, ils forment quelque chose de chaud qui couvre toute une famille. Le service est notre façon de coudre. Chaque petit geste relie une vie à une autre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le service coud les vies ensemble. De nombreux petits gestes forment quelque chose qui réchauffe tout le monde."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don à coudre** C’est une joie d’ajouter un morceau à la courtepointe. Servir est un don que nous avons le privilège de faire."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’occasion de servir est l’une des grandes bénédictions d’être membre de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "C’est une joie de donner."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Coudre pour la couverture, pas pour la reconnaissance** Personne ne signe chaque point. La courtepointe est le but, pas la couturière."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 10:45",
+       "show": "Marc 10:45",
+       "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai service chrétien est désintéressé et centré sur les autres."
+      },
+      {
+       "t": "p",
+       "text": "La courtepointe est le but."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Trouver l’endroit froid** Une courtepointe est faite pour quelqu’un qui a froid. Nous devons remarquer qui a froid."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 6:2",
+       "show": "Galates 6:2",
+       "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Linda K. Burton, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « First Observe, Then Serve » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que observer puis servir n’est pas toujours commode et ne s’accorde pas toujours à notre emploi du temps."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez qui a froid."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Réchauffé nous-mêmes** Celui qui coud est réchauffé par le travail. En servant, nous nous rapprochons de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "En servant, nous nous rapprochons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Celui qui coud est aussi réchauffé."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque morceau a sa place** Aucun morceau n’est laissé de côté. Même une petite chute toute simple maintient le motif."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:21",
+       "show": "1 Corinthiens 12:21",
+       "text": "L'œil ne peut pas dire à la main: Je n'ai pas besoin de toi; ni la tête dire aux pieds: Je n'ai pas besoin de vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder Carl B. Cook, des soixante-dix, a donné cet enseignement dans son discours « Serve » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque membre est nécessaire, et chaque membre a besoin d’une occasion de servir."
+      },
+      {
+       "t": "p",
+       "text": "Chaque morceau a sa place."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des mains qui tiennent l’aiguille** L’œuvre du Seigneur a encore besoin de mains. Il nous demande d’être ses mains."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 81:5",
+       "show": "Doctrine et Alliances 81:5",
+       "text": "Sois donc fidèle, remplis l’office que je t’ai désigné, va au secours des faibles, fortifie les mains languissantes et affermis les genoux qui chancellent."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Cheryl A. Esplin, première conseillère dans la présidence générale de la Primaire, a donné cet enseignement dans son discours « He Asks Us to Be His Hands » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Pour l’instant, Il nous demande d’être ses mains."
+      },
+      {
+       "t": "p",
+       "text": "Prenez l’aiguille."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un l’a servi après un moment difficile, ou où il a fait de même pour un autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La belle-mère de Pierre sert",
+    "ref": "Mark 1:31",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "La belle-mère de Pierre était couchée, malade de la fièvre. Jésus-Christ est venu à elle."
+     },
+     {
+      "t": "quote",
+      "text": "S'étant approché, il la fit lever en lui prenant la main, et à l'instant la fièvre la quitta. Puis elle les servit."
+     },
+     {
+      "t": "p",
+      "text": "Le Sauveur l’a relevée. La première chose qu’elle a faite quand elle a été guérie, c’est de servir. Le service est souvent notre façon de dire merci d’avoir été relevés."
+     }
+    ],
+    "show": "Marc 1:31"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un moment où quelqu’un vous a relevé. Deuxièmement, transmettez cela cette semaine à une personne. Troisièmement, tenez une liste des petits gestes que vous avez faits, et ajoutez-en un nouveau chaque semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que servir les autres est notre façon de remercier Dieu. Je sais qu’Il voit chaque petit point. Je sais que Jésus-Christ nous relève afin que nous puissions relever les autres. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une courtepointe",
+   "invitations": [
+    "Je vous invite à penser à un moment où quelqu’un vous a relevé.",
+    "Je vous invite à transmettre cela cette semaine à une personne.",
+    "Je vous invite à tenir une liste des petits gestes que vous avez faits, et à en ajouter un nouveau chaque semaine."
+   ],
+   "blessings": [
+    "Quelqu’un sera relevé comme vous l’avez été.",
+    "Vous ressentirez de la gratitude.",
+    "Votre service deviendra une habitude."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 19:17",
+    "text": "Celui qui a pitié du pauvre prête à l'Éternel, Qui lui rendra selon son œuvre.",
+    "show": "Proverbes 19:17"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Carl B. Cook",
+    "Talk": "« Serve » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Sœur Cheryl A. Esplin",
+    "Talk": "« He Asks Us to Be His Hands » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Sœur Linda K. Burton",
+    "Talk": "« First Observe, Then Serve » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2012"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Carl B. Cook",
+    "Talk": "« Serve » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Carl B. Cook",
+    "Talk": "« Serve » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Sœur Cheryl A. Esplin",
+    "Talk": "« He Asks Us to Be His Hands » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une chaîne de seaux",
+    "Story": "Dorcas et les tuniques",
+    "Reference": "Actes 9:36, 39"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une bougie qui allume des bougies",
+    "Story": "Le Sauveur lave les pieds",
+    "Reference": "Jean 13:14–15"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un puits de village",
+    "Story": "Le bon Samaritain",
+    "Reference": "Luc 10:33–34"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un bateau d’aviron",
+    "Story": "Ammon le serviteur",
+    "Reference": "Alma 17:25"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une courtepointe",
+    "Story": "La belle-mère de Pierre sert",
+    "Reference": "Marc 1:31"
+   }
+  ],
+  "verses": "Mosiah 2:17; Marc 10:45; Galates 6:2; Matthieu 25:40; 1 Corinthiens 12:21; Doctrine et Alliances 81:5; Actes 9:36, 39; Jean 13:14–15; Luc 10:33–34; Alma 17:25; Marc 1:31."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

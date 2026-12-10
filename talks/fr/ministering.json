@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "ministering",
+ "title": "Le ministère",
+ "phase": 8,
+ "order": 2,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une lumière de porche est une petite chose. Elle ne parle pas. Elle ne demande rien. Elle dit simplement : « Quelqu’un est là. Vous êtes le bienvenu. » Le ministère peut être ainsi. Nous n’avons pas besoin de grands mots. Nous avons simplement besoin d’être une lumière sur laquelle quelqu’un peut compter."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le ministère, c’est être une lumière constante pour une personne à la fois, avec l’amour comme raison."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un par un** Le Sauveur s’est occupé des gens un par un. Il nous demande de faire de même."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34",
+       "show": "Jean 13:34",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai ministère s’accomplit un par un, avec l’amour comme motivation."
+      },
+      {
+       "t": "p",
+       "text": "L’amour est la raison."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Comme Il le ferait** Nous demandons ce que le Sauveur ferait. Puis nous le faisons. Des vies attendent."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:35",
+       "show": "Jean 13:35",
+       "text": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en tant que disciples de Jésus-Christ, nous cherchons à ministrer aux autres comme Il le ferait, parce que des vies attendent de changer."
+      },
+      {
+       "t": "p",
+       "text": "Ministrez comme Il le ferait."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faire partie d’une vie** Une lumière de porche n’est pas allumée pour une seule nuit. Le ministère n’est pas une visite. C’est faire partie de la vie de quelqu’un."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Cela revient à faire partie de la vie de quelqu’un et à se soucier de lui ou d’elle."
+      },
+      {
+       "t": "p",
+       "text": "Faites partie d’une vie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun est un berger** Personne n’est laissé de côté. Chaque membre peut veiller sur quelqu’un."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:14",
+       "show": "Jean 10:14",
+       "text": "Je suis le bon berger. Je connais mes brebis, et elles me connaissent,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chaque homme, chaque femme et chaque enfant dans le royaume de Dieu est un berger."
+      },
+      {
+       "t": "p",
+       "text": "Chacun peut veiller sur quelqu’un."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la lumière pour toute la rue** Une lumière de porche aide toute une rue. Un ministère inspiré bénit les foyers et les paroisses."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 34:16",
+       "show": "Ézéchiel 34:16",
+       "text": "Je chercherai celle qui était perdue, je ramènerai celle qui était égarée, je panserai celle qui est blessée, et je fortifierai celle qui est malade. Mais je détruirai celles qui sont grasses et vigoureuses. Je veux les paître avec justice."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un ministère inspiré bénit les familles et les personnes ; il fortifie aussi les paroisses et les branches."
+      },
+      {
+       "t": "p",
+       "text": "Toute la rue est éclairée."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Parce qu’Il l’a demandé** Nous n’allumons pas la lumière pour être félicités. Nous le faisons parce que le Sauveur nous l’a demandé."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:35",
+       "show": "Matthieu 25:35",
+       "text": "Car j'ai eu faim, et vous m'avez donné à manger; j'ai eu soif, et vous m'avez donné à boire; j'étais étranger, et vous m'avez recueilli;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Nous tendons la main aux autres avec amour parce que c’est ce que notre Sauveur nous a commandé de faire."
+      },
+      {
+       "t": "p",
+       "text": "Il nous l’a demandé."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un a exercé un ministère auprès de lui, ou où il en a exercé un auprès de quelqu’un d’autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Quatre amis et le toit",
+    "ref": "Mark 2:3–5",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quatre hommes ont porté un ami malade jusqu’à Jésus-Christ. La foule était trop dense pour passer. Alors ils ont ouvert le toit et l’ont descendu."
+     },
+     {
+      "t": "quote",
+      "text": "Des gens vinrent à lui, amenant un paralytique porté par quatre hommes. Comme ils ne pouvaient l'aborder, à cause de la foule, ils découvrirent le toit de la maison où il était, et ils descendirent par cette ouverture le lit sur lequel le paralytique était couché. Jésus, voyant leur foi, dit au paralytique: Mon enfant, tes péchés sont pardonnés."
+     },
+     {
+      "t": "p",
+      "text": "L’homme ne pouvait pas aller seul vers le Sauveur. Ses amis l’ont porté. Le ministère, c’est parfois simplement cela : aider quelqu’un à aller là où il doit aller."
+     }
+    ],
+    "show": "Marc 2:3–5"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne dont on vous a demandé de vous occuper ou que vous sentez inspiré à soutenir. Deuxièmement, demandez-vous : « De quoi a-t-elle besoin ? » Troisièmement, faites une petite chose pour elle cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste nous connaît chacun par notre nom. Je sais qu’un petit geste d’amour peut atteindre un cœur lourd. Je sais que Jésus-Christ est le Bon Berger. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lumière de porche",
+   "invitations": [
+    "Je vous invite à penser à une personne dont on vous a demandé de vous occuper ou que vous sentez inspiré à soutenir.",
+    "Je vous invite à vous demander : « De quoi a-t-elle besoin ? »",
+    "Je vous invite à faire une petite chose pour elle cette semaine."
+   ],
+   "blessings": [
+    "Vous sentirez l’Esprit vous guider.",
+    "Elle se sentira entourée.",
+    "Vous grandirez dans l’amour."
+   ],
+   "closingVerse": {
+    "ref": "Mark 10:45",
+    "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs.",
+    "show": "Marc 10:45"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un pull est fait d’un seul long fil. Il est bouclé et tiré à travers, encore et encore. Seul, le fil est faible. Joint à lui-même, il tient. Les gens sont ainsi. Nous tenons ensemble quand quelqu’un tend la main et passe un fil dans notre vie. Le ministère est la façon dont ce fil est transmis."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le ministère tisse un fil entre les vies. Il transforme des personnes séparées en un tissu solide."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un fil à la fois** Un pull se fait maille après maille. Nous atteignons une personne, puis une autre."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34",
+       "show": "Jean 13:34",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai ministère s’accomplit un par un, avec l’amour comme motivation."
+      },
+      {
+       "t": "p",
+       "text": "Une maille à la fois."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le motif que nous suivons** Le tricoteur suit un modèle. Nous suivons celui du Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:35",
+       "show": "Jean 13:35",
+       "text": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en tant que disciples de Jésus-Christ, nous cherchons à ministrer aux autres comme Il le ferait, parce que des vies attendent de changer."
+      },
+      {
+       "t": "p",
+       "text": "Suivez son modèle."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tissé dedans** Un fil n’est pas ajouté à la fin. Il est tissé dans l’ouvrage. Le ministère, c’est rejoindre la vie de quelqu’un."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Cela revient à faire partie de la vie de quelqu’un et à se soucier de lui ou d’elle."
+      },
+      {
+       "t": "p",
+       "text": "Soyez tissé dedans."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun tient une aiguille** Chaque membre peut prendre le fil. Personne n’a besoin d’être appelé deux fois."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:14",
+       "show": "Jean 10:14",
+       "text": "Je suis le bon berger. Je connais mes brebis, et elles me connaissent,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chaque homme, chaque femme et chaque enfant dans le royaume de Dieu est un berger."
+      },
+      {
+       "t": "p",
+       "text": "Prenez le fil."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un tissu plus solide** À mesure que les fils se joignent, l’étoffe devient plus solide. Le ministère fortifie les familles, les paroisses et les branches."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 34:16",
+       "show": "Ézéchiel 34:16",
+       "text": "Je chercherai celle qui était perdue, je ramènerai celle qui était égarée, je panserai celle qui est blessée, et je fortifierai celle qui est malade. Mais je détruirai celles qui sont grasses et vigoureuses. Je veux les paître avec justice."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un ministère inspiré bénit les familles et les personnes ; il fortifie aussi les paroisses et les branches."
+      },
+      {
+       "t": "p",
+       "text": "L’étoffe devient solide."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tissé avec amour** La raison compte. Nous tissons parce que le Sauveur nous l’a demandé, et parce que nous nous soucions des autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:35",
+       "show": "Matthieu 25:35",
+       "text": "Car j'ai eu faim, et vous m'avez donné à manger; j'ai eu soif, et vous m'avez donné à boire; j'étais étranger, et vous m'avez recueilli;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Nous tendons la main aux autres avec amour parce que c’est ce que notre Sauveur nous a commandé de faire."
+      },
+      {
+       "t": "p",
+       "text": "Tissez avec amour."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où l’amitié constante de quelqu’un a fait une différence. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Pierre et l’homme à la porte",
+    "ref": "Acts 3:6–7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un homme qui ne pouvait pas marcher mendiait à la porte du temple. Pierre n’avait pas d’argent à donner."
+     },
+     {
+      "t": "quote",
+      "text": "Alors Pierre lui dit: Je n'ai ni argent, ni or; mais ce que j'ai, je te le donne: au nom de Jésus-Christ de Nazareth, lève-toi et marche. Et le prenant par la main droite, il le fit lever. Au même instant, ses pieds et ses chevilles devinrent fermes;"
+     },
+     {
+      "t": "p",
+      "text": "Pierre a donné ce qu’il avait. Il n’avait pas d’or. Il avait la foi, et il a pris l’homme par la main. Nous n’avons pas besoin d’avoir tout. Nous avons besoin de donner ce que nous avons."
+     }
+    ],
+    "show": "Actes 3:6–7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, dressez la liste des personnes près de vous qui pourraient avoir besoin d’un fil. Deuxièmement, choisissez-en une. Troisièmement, partagez un court message, une visite ou un geste de bonté cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu se sert de nous pour prendre soin les uns des autres. Je sais que nous pouvons donner ce que nous avons et que cela suffit. Je sais que Jésus-Christ nous prend chacun par la main. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un fil de pull",
+   "invitations": [
+    "Je vous invite à dresser la liste des personnes près de vous qui pourraient avoir besoin d’un fil.",
+    "Je vous invite à en choisir une.",
+    "Je vous invite à partager un court message, une visite ou un geste de bonté cette semaine."
+   ],
+   "blessings": [
+    "Vous serez attentif aux autres.",
+    "Quelqu’un se sentira pensé.",
+    "Vous aiderez à tisser ensemble la paroisse ou la branche."
+   ],
+   "closingVerse": {
+    "ref": "Colossians 3:12",
+    "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience.",
+    "show": "Colossiens 3:12"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans une course de relais, personne ne court tout le parcours. Chaque coureur porte le témoin sur une courte distance et le passe. La course est gagnée parce que les gens se font confiance. Le ministère est un peu ainsi. Nous portons l’amour un moment jusqu’à la personne qui nous est confiée. Et nous gardons la main ferme."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le ministère, c’est porter l’amour jusqu’à une personne, avec constance, comme un coureur porte un témoin."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un coureur, une main** Un témoin va dans une seule main à la fois. L’amour atteint aussi une personne à la fois."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34",
+       "show": "Jean 13:34",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai ministère s’accomplit un par un, avec l’amour comme motivation."
+      },
+      {
+       "t": "p",
+       "text": "Une main à la fois."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Courir sur son parcours** Le coureur reste dans son couloir. Nous restons sur le chemin du Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:35",
+       "show": "Jean 13:35",
+       "text": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en tant que disciples de Jésus-Christ, nous cherchons à ministrer aux autres comme Il le ferait, parce que des vies attendent de changer."
+      },
+      {
+       "t": "p",
+       "text": "Restez dans son couloir."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rester proche** Une bonne passation demande deux personnes qui courent côte à côte. Le ministère veut dire rester assez proche pour se soucier de l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Cela revient à faire partie de la vie de quelqu’un et à se soucier de lui ou d’elle."
+      },
+      {
+       "t": "p",
+       "text": "Courez à côté d’elle."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque coureur de l’équipe** Personne ne reste sur la touche. Chaque membre a un relais à courir."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:14",
+       "show": "Jean 10:14",
+       "text": "Je suis le bon berger. Je connais mes brebis, et elles me connaissent,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chaque homme, chaque femme et chaque enfant dans le royaume de Dieu est un berger."
+      },
+      {
+       "t": "p",
+       "text": "Chacun a un relais à courir."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Toute l’équipe gagne** Quand chaque coureur fait sa part, toute l’équipe franchit la ligne. Le ministère bénit les foyers et les paroisses."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 34:16",
+       "show": "Ézéchiel 34:16",
+       "text": "Je chercherai celle qui était perdue, je ramènerai celle qui était égarée, je panserai celle qui est blessée, et je fortifierai celle qui est malade. Mais je détruirai celles qui sont grasses et vigoureuses. Je veux les paître avec justice."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un ministère inspiré bénit les familles et les personnes ; il fortifie aussi les paroisses et les branches."
+      },
+      {
+       "t": "p",
+       "text": "L’équipe gagne ensemble."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pourquoi nous courons** Nous ne courons pas pour une médaille. Nous courons parce que le Sauveur nous l’a demandé."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:35",
+       "show": "Matthieu 25:35",
+       "text": "Car j'ai eu faim, et vous m'avez donné à manger; j'ai eu soif, et vous m'avez donné à boire; j'étais étranger, et vous m'avez recueilli;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Nous tendons la main aux autres avec amour parce que c’est ce que notre Sauveur nous a commandé de faire."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a demandé de courir."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un s’est montré présent pour lui dans un moment difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les amis de Job viennent",
+    "ref": "Job 2:11",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Job avait presque tout perdu. Quand ses amis l’ont appris, ils n’ont pas attendu qu’on le leur demande."
+     },
+     {
+      "t": "quote",
+      "text": "Trois amis de Job, Éliphaz de Théman, Bildad de Schuach, et Tsophar de Naama, apprirent tous les malheurs qui lui étaient arrivés. Ils se concertèrent et partirent de chez eux pour aller le plaindre et le consoler!"
+     },
+     {
+      "t": "p",
+      "text": "Ils ont fait un plan pour y aller. Ils ont voyagé pour être avec lui. Être présent est souvent la première et la meilleure part du ministère."
+     }
+    ],
+    "show": "Job 2:11"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui traverse une période difficile. Deuxièmement, décidez comment vous serez présent : une visite, un appel ou un repas. Troisièmement, fixez un jour et tenez-le."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ ne cesse jamais de nous porter. Je sais que lorsque nous sommes présents les uns pour les autres, les cœurs sont relevés. Je sais que notre Père céleste nous entend quand nous demandons comment aider. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un témoin de relais",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui traverse une période difficile.",
+    "Je vous invite à décider comment vous serez présent : une visite, un appel ou un repas.",
+    "Je vous invite à fixer un jour et à le tenir."
+   ],
+   "blessings": [
+    "Elle se sentira soutenue.",
+    "Vous sentirez l’amour du Seigneur.",
+    "Vous tiendrez votre promesse envers elle."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 25:4",
+    "text": "Tu as été un refuge pour le faible, Un refuge pour le malheureux dans la détresse, Un abri contre la tempête, Un ombrage contre la chaleur; Car le souffle des tyrans Est comme l'ouragan qui frappe une muraille.",
+    "show": "Ésaïe 25:4"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un pont ne demande pas ce qu’il y a dans la rivière. Il relie simplement une rive à l’autre. Des gens sur des rives opposées peuvent enfin se rencontrer. Le ministère est un pont. Il joint une vie à une autre et dit : « Tu n’as pas à traverser seul. »"
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le ministère bâtit un pont d’un cœur à l’autre, une planche à la fois."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une planche à la fois** Un pont se construit lentement. Nous commençons par une personne et un petit geste."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34",
+       "show": "Jean 13:34",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai ministère s’accomplit un par un, avec l’amour comme motivation."
+      },
+      {
+       "t": "p",
+       "text": "Commencez par une planche."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le plan du Bâtisseur** Tout bon pont suit un plan. Le nôtre est celui du Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:35",
+       "show": "Jean 13:35",
+       "text": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en tant que disciples de Jésus-Christ, nous cherchons à ministrer aux autres comme Il le ferait, parce que des vies attendent de changer."
+      },
+      {
+       "t": "p",
+       "text": "Bâtissez selon son plan."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un pont qui reste** Un pont n’est pas démonté après une seule traversée. Nous restons. Nous faisons partie de la vie de la personne."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Cela revient à faire partie de la vie de quelqu’un et à se soucier de lui ou d’elle."
+      },
+      {
+       "t": "p",
+       "text": "Le pont reste."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun peut bâtir** Vous n’avez pas besoin d’un titre ni d’outils spéciaux. Chaque membre peut poser une planche."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:14",
+       "show": "Jean 10:14",
+       "text": "Je suis le bon berger. Je connais mes brebis, et elles me connaissent,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chaque homme, chaque femme et chaque enfant dans le royaume de Dieu est un berger."
+      },
+      {
+       "t": "p",
+       "text": "Chacun peut poser une planche."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Beaucoup traversent** Un pont sert plus d’un voyageur. Le ministère fortifie les familles, les paroisses et les branches."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 34:16",
+       "show": "Ézéchiel 34:16",
+       "text": "Je chercherai celle qui était perdue, je ramènerai celle qui était égarée, je panserai celle qui est blessée, et je fortifierai celle qui est malade. Mais je détruirai celles qui sont grasses et vigoureuses. Je veux les paître avec justice."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un ministère inspiré bénit les familles et les personnes ; il fortifie aussi les paroisses et les branches."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup traversent."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bâti sur l’amour** Un pont a besoin d’une base solide. La nôtre est l’amour et le commandement du Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:35",
+       "show": "Matthieu 25:35",
+       "text": "Car j'ai eu faim, et vous m'avez donné à manger; j'ai eu soif, et vous m'avez donné à boire; j'étais étranger, et vous m'avez recueilli;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Nous tendons la main aux autres avec amour parce que c’est ce que notre Sauveur nous a commandé de faire."
+      },
+      {
+       "t": "p",
+       "text": "L’amour est le fondement."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une amitié a été un pont pour lui. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jonathan et David",
+    "ref": "1 Samuel 18:3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jonathan était fils de roi. David était berger. Ils venaient d’endroits très différents."
+     },
+     {
+      "t": "quote",
+      "text": "Jonathan fit alliance avec David, parce qu'il l'aimait comme son âme."
+     },
+     {
+      "t": "p",
+      "text": "Jonathan aimait David comme lui-même. Il a promis de rester à ses côtés. Une vraie amitié franchit le fossé entre deux vies."
+     }
+    ],
+    "show": "1 Samuel 18:3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui semble loin. Deuxièmement, demandez-vous quelle petite planche vous pourriez poser : un message, un mot, une visite. Troisièmement, faites-le cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste place des personnes sur notre chemin à dessein. Je sais que l’amour peut franchir n’importe quelle distance. Je sais que Jésus-Christ est le pont vers nous tous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un pont",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui semble loin.",
+    "Je vous invite à vous demander quelle petite planche vous pourriez poser : un message, un mot ou une visite.",
+    "Je vous invite à le faire cette semaine."
+   ],
+   "blessings": [
+    "Un lien sera créé.",
+    "Elle se sentira incluse.",
+    "Vous sentirez l’Esprit."
+   ],
+   "closingVerse": {
+    "ref": "Ephesians 2:19",
+    "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu.",
+    "show": "Éphésiens 2:19"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un bon berger sort la nuit pour retrouver une brebis. Les quatre-vingt-dix-neuf autres sont en sécurité. Mais il en manque une, et celle-là compte. Le ministère suit le même modèle. Nous remarquons qui manque, et nous y allons."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le ministère, c’est aller chercher celle qui manque, comme le fait un berger, avec l’amour comme raison."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Celle qui compte** Le berger compte. Il sait quand l’une est partie. Nous remarquons aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34",
+       "show": "Jean 13:34",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que le vrai ministère s’accomplit un par un, avec l’amour comme motivation."
+      },
+      {
+       "t": "p",
+       "text": "Celle-là compte."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Suivre le Bon Berger** Nous allons là où Il irait. Nous faisons ce qu’Il ferait."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:35",
+       "show": "Jean 13:35",
+       "text": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en tant que disciples de Jésus-Christ, nous cherchons à ministrer aux autres comme Il le ferait, parce que des vies attendent de changer."
+      },
+      {
+       "t": "p",
+       "text": "Allez comme Il irait."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Marcher avec le troupeau** Un berger ne reste pas à distance. Il marche avec les brebis. Nous faisons partie des vies dont nous prenons soin."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Jean B. Bingham, présidente générale de la Société de Secours, a donné cet enseignement dans son discours « Ministering as the Savior Does » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Cela revient à faire partie de la vie de quelqu’un et à se soucier de lui ou d’elle."
+      },
+      {
+       "t": "p",
+       "text": "Marchez avec elles."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous sommes tous bergers** Le Sauveur a confié l’œuvre à chacun de nous. Personne n’est trop jeune ou trop nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:14",
+       "show": "Jean 10:14",
+       "text": "Je suis le bon berger. Je connais mes brebis, et elles me connaissent,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chaque homme, chaque femme et chaque enfant dans le royaume de Dieu est un berger."
+      },
+      {
+       "t": "p",
+       "text": "Nous sommes tous bergers."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un troupeau plus fort** Quand les perdus sont retrouvés, tout le troupeau est plus en sécurité. Le ministère fortifie les familles, les paroisses et les branches."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 34:16",
+       "show": "Ézéchiel 34:16",
+       "text": "Je chercherai celle qui était perdue, je ramènerai celle qui était égarée, je panserai celle qui est blessée, et je fortifierai celle qui est malade. Mais je détruirai celles qui sont grasses et vigoureuses. Je veux les paître avec justice."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ministering » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un ministère inspiré bénit les familles et les personnes ; il fortifie aussi les paroisses et les branches."
+      },
+      {
+       "t": "p",
+       "text": "Le troupeau devient fort."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Parce qu’Il l’a commandé** Le berger ne cherche pas les louanges. Il cherche parce qu’il aime les brebis. Nous y allons parce que le Sauveur nous l’a demandé."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:35",
+       "show": "Matthieu 25:35",
+       "text": "Car j'ai eu faim, et vous m'avez donné à manger; j'ai eu soif, et vous m'avez donné à boire; j'étais étranger, et vous m'avez recueilli;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Gary E. Stevenson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Shepherding Souls » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Nous tendons la main aux autres avec amour parce que c’est ce que notre Sauveur nous a commandé de faire."
+      },
+      {
+       "t": "p",
+       "text": "Nous y allons parce qu’Il l’a demandé."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un est venu le chercher, ou où il est allé chercher quelqu’un. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La brebis perdue",
+    "ref": "Luke 15:4–5",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus-Christ a parlé d’un homme qui avait cent brebis. L’une d’elles s’était perdue."
+     },
+     {
+      "t": "quote",
+      "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,"
+     },
+     {
+      "t": "p",
+      "text": "Il n’a pas grondé la brebis. Il l’a ramenée à la maison, et il était content. C’est ainsi que le Sauveur traite chacun de nous. Et c’est ainsi que nous pouvons nous traiter les uns les autres."
+     }
+    ],
+    "show": "Luc 15:4–5"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui manque à votre cercle ou à l’Église. Deuxièmement, tendez la main avec une parole bienveillante et sans pression. Troisièmement, retournez-y, doucement, jusqu’à ce qu’il sache qu’il nous manque."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est le Bon Berger. Je sais qu’Il va chercher chacun de nous. Je sais que notre Père céleste nous donne l’occasion d’aider. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un bon berger",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui manque à votre cercle ou à l’Église.",
+    "Je vous invite à tendre la main avec une parole bienveillante et sans pression.",
+    "Je vous invite à y retourner, doucement, jusqu’à ce qu’il sache qu’il nous manque."
+   ],
+   "blessings": [
+    "Il se sentira pensé.",
+    "Vous suivrez le Bon Berger.",
+    "Quelqu’un reviendra à la bergerie."
+   ],
+   "closingVerse": {
+    "ref": "Luke 15:4-5",
+    "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,",
+    "show": "Luc 15:4–5"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Sœur Jean B. Bingham, présidente générale de la Société de Secours",
+    "Talk": "« Ministering as the Savior Does » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Gerrit W. Gong, du Collège des douze apôtres",
+    "Talk": "« Ministering » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Sœur Jean B. Bingham, présidente générale de la Société de Secours",
+    "Talk": "« Ministering as the Savior Does » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Gary E. Stevenson, du Collège des douze apôtres",
+    "Talk": "« Shepherding Souls » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2018"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Gerrit W. Gong, du Collège des douze apôtres",
+    "Talk": "« Ministering » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Gary E. Stevenson, du Collège des douze apôtres",
+    "Talk": "« Shepherding Souls » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2018"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une lumière de porche",
+    "Story": "Quatre amis et le toit",
+    "Reference": "Marc 2:3–5"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un fil de pull",
+    "Story": "Pierre et l’homme à la porte",
+    "Reference": "Actes 3:6–7"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un témoin de relais",
+    "Story": "Les amis de Job viennent",
+    "Reference": "Job 2:11"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un pont",
+    "Story": "Jonathan et David",
+    "Reference": "1 Samuel 18:3"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un bon berger",
+    "Story": "La brebis perdue",
+    "Reference": "Luc 15:4–5"
+   }
+  ],
+  "verses": "Jean 13:34, Jean 13:35, Mosiah 18:8–9, Jean 10:14, Ézéchiel 34:16, Matthieu 25:35, and the story verses listed above."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 17,
- "count": 45,
+ "indexVersion": 18,
+ "count": 47,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -363,6 +363,22 @@
    "order": 9,
    "file": "fr/standing-for-truth.json",
    "bytes": 50067
+  },
+  {
+   "id": "service",
+   "title": "Le service",
+   "phase": 8,
+   "order": 1,
+   "file": "fr/service.json",
+   "bytes": 46543
+  },
+  {
+   "id": "ministering",
+   "title": "Le ministère",
+   "phase": 8,
+   "order": 2,
+   "file": "fr/ministering.json",
+   "bytes": 49825
   }
  ]
 }
