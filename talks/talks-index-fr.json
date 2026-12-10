@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 27,
- "count": 65,
+ "indexVersion": 28,
+ "count": 67,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -523,6 +523,22 @@
    "order": 2,
    "file": "fr/the-home-as-a-place-of-faith.json",
    "bytes": 58568
+  },
+  {
+   "id": "teaching-children",
+   "title": "Enseigner les enfants",
+   "phase": 10,
+   "order": 3,
+   "file": "fr/teaching-children.json",
+   "bytes": 60851
+  },
+  {
+   "id": "marriage",
+   "title": "Le mariage",
+   "phase": 10,
+   "order": 4,
+   "file": "fr/marriage.json",
+   "bytes": 54335
   }
  ]
 }

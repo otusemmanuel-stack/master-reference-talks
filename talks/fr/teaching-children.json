@@ -1,0 +1,1305 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "teaching-children",
+ "title": "Enseigner les enfants",
+ "phase": 10,
+ "order": 3,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez au jour où un enfant apprend à nouer un lacet. Le parent montre la boucle. L’enfant essaie et tout se défait. Le parent la montre encore. Et encore. Il faut beaucoup d’essais et beaucoup de patience. Puis un matin, l’enfant noue seul ses chaussures et lève les yeux avec un grand sourire."
+    },
+    {
+     "t": "p",
+     "text": "Enseigner l’Évangile aux enfants fonctionne de la même façon. C’est une petite leçon, répétée avec amour, pendant de nombreux jours. Voyons comment cela se fait."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les parents sont les premiers et les plus importants enseignants de l’Évangile. Nous enseignons de façon petite et régulière, dans nos foyers, et nous dirigeons nos enfants vers Jésus-Christ. Dieu nous aide quand nous essayons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le foyer est l’endroit où vivent les leçons.** Un enfant apprend à nouer ses lacets à la maison, pas dans une salle de classe. Le foyer est aussi le meilleur endroit pour apprendre à connaître Dieu. C’est là que les enfants voient la foi dans la vie de tous les jours."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:40",
+       "show": "Doctrine et Alliances 93:40",
+       "text": "Mais je vous ai commandé d’élever vos enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, tout bien considéré, le foyer est le cadre idéal pour enseigner l’Évangile de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le foyer est l’endroit où cela se passe."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Enseignez au fil des moments.** Un parent ne programme pas de leçons de lacets. Elles arrivent quand l’enfant est prêt. Les moments de l’Évangile viennent de la même façon, à table, en voiture ou au coucher. Nous pouvons être prêts."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 6:7",
+       "show": "Deutéronome 6:7",
+       "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons toujours être prêts à enseigner nos enfants, car nous ne savons jamais quand l’occasion se présentera."
+      },
+      {
+       "t": "p",
+       "text": "Nous guettons le moment."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Montrez les boucles dans les Écritures.** Un enfant a besoin de voir la boucle encore et encore. L’étude des Écritures à la maison lui montre ce que veut dire suivre le Christ. Elle peut être courte. Elle peut être simple. Mais elle peut être régulière."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’étude des Écritures en famille est un cadre idéal pour enseigner la doctrine à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Quelques versets par jour finissent par compter."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Commencez chaque jour par le même geste.** Nouer un lacet est le même mouvement chaque fois. Une habitude familiale peut être aussi simple. La prière du matin est l’une des meilleures. Elle apprend aux enfants à commencer leur journée avec Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous pouvons aider nos enfants à acquérir l’habitude et la puissance de la prière du matin."
+      },
+      {
+       "t": "p",
+       "text": "Une habitude simple devient une force."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Présentez-leur Celui qui les aime.** La chose la plus importante qu’un parent enseigne est qui est Dieu. Les enfants qui connaissent leur Père céleste et Jésus-Christ ont un endroit solide où se tenir. Ce sont les parents qui font cette première présentation."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous présentons nos enfants à notre Père céleste et à son Fils, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous les aidons à rencontrer le Sauveur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nouez vos propres lacets là où ils peuvent le voir.** Les enfants apprennent en regardant. Ils voient comment nous nous traitons et comment nous prions. Un foyer où les parents s’aiment et vivent l’Évangile est en lui-même une leçon."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Quand les parents se chérissent et donnent de justes exemples, les enfants sont bénis éternellement."
+      },
+      {
+       "t": "p",
+       "text": "Notre exemple enseigne plus que nos paroles."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a enseigné un enfant, ou où quelqu’un l’a enseigné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus bénit les petits enfants",
+    "ref": "3 Nephi 17:21, 23",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus a pris les enfants néphites un par un et les a bénis. Puis Il a invité leurs parents à les voir. Il a montré combien Il se souciait de chaque enfant."
+     },
+     {
+      "t": "quote",
+      "text": "Et lorsqu’il eut dit ces paroles, il pleura, et la multitude en témoigna, et il prit leurs petits enfants, un par un, et les bénit, et pria le Père pour eux. et il parla à la multitude et lui dit: Voyez vos petits enfants."
+     },
+     {
+      "t": "p",
+      "text": "Le Sauveur voit chaque enfant. Nous pouvons apprendre à faire de même."
+     }
+    ],
+    "show": "3 Néphi 17:21, 23"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une petite habitude de l’Évangile à enseigner à un enfant cette semaine, comme la prière du matin ou un verset au dîner."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, guettez un moment imprévu pour enseigner. Quand il vient, dites une courte parole aimable sur Dieu."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, laissez un enfant vous voir prier ou lire les Écritures. Si vous avez besoin d’aide en tant que parent, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu se soucie de chaque enfant. Je sais qu’Il aide les parents et les enseignants qui essaient. J’ai vu comment un enseignement petit et régulier peut façonner une vie. Je sais que Jésus-Christ aime les enfants et les bénit. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Apprendre à nouer ses lacets",
+   "invitations": [
+    "Je vous invite à choisir une petite habitude de l’Évangile à enseigner à un enfant cette semaine, comme la prière du matin ou un verset au dîner.",
+    "Je vous invite à guetter un moment imprévu pour enseigner.",
+    "Je vous invite à laisser un enfant vous voir prier ou lire les Écritures."
+   ],
+   "blessings": [
+    "Un enfant apprendra en vous voyant.",
+    "Vous serez guidé sur le moment.",
+    "La foi prendra racine à la maison."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 22:6",
+    "text": "Instruis l'enfant selon la voie qu'il doit suivre; Et quand il sera vieux, il ne s'en détournera pas.",
+    "show": "Proverbes 22:6"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une jeune vigne a beaucoup d’énergie, mais elle ne sait pas où aller. Laissée seule, elle s’étale sur le sol. Donnez-lui un treillis, et elle grimpe vers le soleil. Le treillis ne force pas la vigne à pousser. Il lui donne quelque chose où s’accrocher."
+    },
+    {
+     "t": "p",
+     "text": "Les parents peuvent être un treillis pour leurs enfants. Nous ne les faisons pas grandir. Nous leur donnons quelque chose de solide où s’accrocher. Voyons comment."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les enfants grandissent mieux avec un soutien régulier et une direction claire. Les parents donnent les deux. Nous enseignons l’Évangile à la maison, nous montrons le Christ et nous vivons ce que nous enseignons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le jardin, c’est le foyer.** Un treillis se dresse dans un jardin, pas dans un magasin. Le foyer est l’endroit où les enfants sont élevés dans la lumière et la vérité. C’est la meilleure salle de classe de l’Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:40",
+       "show": "Doctrine et Alliances 93:40",
+       "text": "Mais je vous ai commandé d’élever vos enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, tout bien considéré, le foyer est le cadre idéal pour enseigner l’Évangile de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le jardin est à la maison."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soyez prêts quand la vigne tend la main.** Une vigne tend soudain ses vrilles. Un enfant pose une grande question à un moment étrange. Un bon jardinier est prêt avec quelque chose à quoi s’accrocher. Un bon parent est prêt avec une réponse simple et aimable."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 6:7",
+       "show": "Deutéronome 6:7",
+       "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons toujours être prêts à enseigner nos enfants, car nous ne savons jamais quand l’occasion se présentera."
+      },
+      {
+       "t": "p",
+       "text": "Nous gardons le treillis prêt."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Construisez le treillis avec les Écritures.** Un treillis a besoin de bois solide. Les Écritures sont du bois solide. Quand une famille les étudie ensemble, les enfants ont quelque chose de ferme sur quoi grimper."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’étude des Écritures en famille est un cadre idéal pour enseigner la doctrine à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Un bois solide soutient la vigne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le soleil du matin.** Une vigne se tourne vers la lumière chaque matin. Un enfant peut apprendre à se tourner vers Dieu au début de chaque journée. La prière du matin est une façon simple de le faire."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous pouvons aider nos enfants à acquérir l’habitude et la puissance de la prière du matin."
+      },
+      {
+       "t": "p",
+       "text": "La journée commence tournée vers la lumière."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tendez vers la Lumière.** La vigne grimpe pour atteindre le soleil. Nos enfants grimpent pour connaître le Sauveur. Les parents sont ceux qui montrent le haut et disent : « Le voilà. »"
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous présentons nos enfants à notre Père céleste et à son Fils, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous les dirigeons vers la Lumière."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De solides poteaux soutiennent le treillis.** Un treillis repose sur des poteaux fermes. Pour nos enfants, les parents sont les poteaux. Quand nous nous chérissons et vivons l’Évangile, ils se tiennent sur quelque chose de solide."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Quand les parents se chérissent et donnent de justes exemples, les enfants sont bénis éternellement."
+      },
+      {
+       "t": "p",
+       "text": "Notre exemple est le poteau."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un enfant a appris quelque chose de son exemple. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le jeune Samuel apprend à écouter",
+    "ref": "1 Samuel 3:9–10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Samuel était un jeune garçon qui servait au temple. Quand le Seigneur l’a appelé, il ne savait pas qui parlait. Éli lui a appris comment répondre."
+     },
+     {
+      "t": "quote",
+      "text": "et il dit à Samuel: Va, couche-toi; et si l'on t'appelle, tu diras: Parle, Éternel, car ton serviteur écoute. Et Samuel alla se coucher à sa place. L'Éternel vint et se présenta, et il appela comme les autres fois: Samuel, Samuel! Et Samuel répondit: Parle, car ton serviteur écoute."
+     },
+     {
+      "t": "p",
+      "text": "Éli a donné à Samuel une chose simple à laquelle s’accrocher. Un enfant a appris à écouter le Seigneur."
+     }
+    ],
+    "show": "1 Samuel 3:9–10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un enfant que vous pouvez aider. Notez une façon simple de lui donner quelque chose de solide où s’accrocher."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, partagez avec lui un passage d’Écriture ou un récit cette semaine. Restez bref."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, laissez-le vous voir vous tourner vers Dieu dans la prière. Si vous vous sentez incertain en tant que parent ou enseignant, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les enfants sont précieux pour Dieu. Je sais qu’Il nous aide à les soutenir. J’ai ressenti de la joie en voyant un enfant tendre la main vers le Sauveur. Je sais que Jésus-Christ bénit ceux qui enseignent avec amour. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un treillis pour une jeune vigne",
+   "invitations": [
+    "Je vous invite à noter une façon simple de donner à un enfant quelque chose de solide où s’accrocher.",
+    "Je vous invite à partager avec lui un passage d’Écriture ou un récit cette semaine.",
+    "Je vous invite à le laisser vous voir vous tourner vers Dieu dans la prière."
+   ],
+   "blessings": [
+    "Un enfant aura quelque chose où s’accrocher.",
+    "Vous sentirez l’Esprit.",
+    "Sa foi grandira."
+   ],
+   "closingVerse": {
+    "ref": "Mosiah 4:14-15",
+    "text": "Et vous ne souffrirez pas que vos enfants soient affamés ou nus; et vous ne souffrirez pas non plus qu’ils transgressent les lois de Dieu, et se battent et se querellent, et servent le diable, qui est le maître du péché, ou qui est l’esprit malin dont ont parlé nos pères, l’ennemi de toute justice. Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres.",
+    "show": "Mosiah 4:14–15"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "C’est l’heure du coucher. La maison est silencieuse et une petite lampe est allumée. Un enfant est bordé, les yeux qui s’alourdissent. Un parent s’assoit au bord du lit et raconte une histoire. Ces minutes sont petites, mais les enfants s’en souviennent toute leur vie."
+    },
+    {
+     "t": "p",
+     "text": "Certains des meilleurs enseignements se font dans des moments comme ceux-là. Voyons comment les parents peuvent les utiliser."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les enfants apprennent le mieux l’Évangile quand ils se sentent en sécurité et aimés. Les parents n’ont pas besoin d’une leçon parfaite. Ils ont besoin d’une lampe chaleureuse, de quelques mots simples et de l’habitude de revenir chaque jour."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Là où la lampe est chaude.** Un enfant s’endort le mieux là où la lumière est douce et la voix aimable. Le foyer est l’endroit où cela se passe. C’est le meilleur endroit pour enseigner l’Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:40",
+       "show": "Doctrine et Alliances 93:40",
+       "text": "Mais je vous ai commandé d’élever vos enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, tout bien considéré, le foyer est le cadre idéal pour enseigner l’Évangile de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "La lampe la plus chaude est à la maison."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La question que vous n’aviez pas prévue.** Un enfant, presque endormi, pose une question profonde. « Où étais-je avant de naître ? » Ces moments arrivent sans prévenir. Un parent prêt peut donner une réponse douce et honnête."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 6:7",
+       "show": "Deutéronome 6:7",
+       "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons toujours être prêts à enseigner nos enfants, car nous ne savons jamais quand l’occasion se présentera."
+      },
+      {
+       "t": "p",
+       "text": "Nous restons prêts pour la question tranquille."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une page par soir.** Une histoire du soir n’a pas besoin d’être longue. Une page suffit. Quelques versets d’Écriture chaque soir, partagés ensemble, peuvent enseigner à un enfant ce qui compte le plus."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’étude des Écritures en famille est un cadre idéal pour enseigner la doctrine à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Une page par soir finit par compter."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Réveillez-vous avec une prière.** La lampe s’éteint le soir, et le soleil se lève le matin. Une courte prière du matin peut être le début d’une bonne journée. Les enfants apprennent à se tourner d’abord vers Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous pouvons aider nos enfants à acquérir l’habitude et la puissance de la prière du matin."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne habitude porte toute une journée."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une histoire sur un Ami.** Les meilleures histoires du soir parlent de quelqu’un que nous aimons. Les parents peuvent parler à leurs enfants du Sauveur comme d’une personne réelle et d’un véritable ami. Avec le temps, l’enfant en vient à Le connaître."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous présentons nos enfants à notre Père céleste et à son Fils, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous les aidons à connaître le Sauveur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’histoire qu’ils vous voient vivre.** Les enfants regardent aussi ce qui se passe quand la lampe est éteinte. Ils voient comment leurs parents se parlent et comment ils gèrent une journée difficile. Cette histoire enseigne encore plus que les paroles."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Quand les parents se chérissent et donnent de justes exemples, les enfants sont bénis éternellement."
+      },
+      {
+       "t": "p",
+       "text": "La vie que nous vivons raconte l’histoire."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un moment tranquille avec un enfant a enseigné quelque chose d’important. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus accueille les enfants",
+    "ref": "Mark 10:14, 16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Des parents ont amené leurs enfants à Jésus. Ses disciples ont essayé de les renvoyer. Le Sauveur les a plutôt accueillis."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus, voyant cela, fut indigné, et leur dit: Laissez venir à moi les petits enfants, et ne les en empêchez pas; car le royaume de Dieu est pour ceux qui leur ressemblent. Puis il les prit dans ses bras, et les bénit, en leur imposant les mains."
+     },
+     {
+      "t": "p",
+      "text": "Le Sauveur ouvre les bras à chaque enfant. Les parents peuvent les aider à y venir."
+     }
+    ],
+    "show": "Marc 10:14, 16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un moment calme cette semaine pour vous asseoir avec un enfant. Dites-lui une chose que vous croyez au sujet de Dieu."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, lisez ensemble un court récit d’Écriture au coucher."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, remerciez l’enfant pour quelque chose qu’il a bien fait ce jour-là. Si vous avez besoin d’aide en tant que parent, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les moments tranquilles peuvent porter une grande signification. Je sais que le Sauveur aime les enfants et les veut près de Lui. Je L’ai senti proche quand j’enseignais un enfant. Je sais qu’Il aide chaque parent qui essaie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lampe de chevet et une histoire",
+   "invitations": [
+    "Je vous invite à choisir un moment calme cette semaine pour vous asseoir avec un enfant.",
+    "Je vous invite à lire ensemble un court récit d’Écriture au coucher.",
+    "Je vous invite à remercier l’enfant pour quelque chose de bien qu’il a fait ce jour-là."
+   ],
+   "blessings": [
+    "Un enfant se sentira aimé.",
+    "Vous bâtirez la confiance.",
+    "L’Esprit sera ressenti dans votre foyer."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 18:3-4",
+    "text": "et dit: Je vous le dis en vérité, si vous ne vous convertissez et si vous ne devenez comme les petits enfants, vous n'entrerez pas dans le royaume des cieux. C'est pourquoi, quiconque se rendra humble comme ce petit enfant sera le plus grand dans le royaume des cieux.",
+    "show": "Matthieu 18:3–4"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant un concert, chaque musicien de l’orchestre s’accorde. Une note du hautbois, et toute la salle s’accorde sur elle. Un petit geste, fait en premier, façonne tout ce qui suit."
+    },
+    {
+     "t": "p",
+     "text": "Les parents peuvent aider leurs enfants à s’accorder chaque jour. Cela ne prend pas longtemps. Mais cela peut donner le ton à tout. Voyons comment."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Enseigner les enfants, c’est comme les aider à apprendre un instrument. Cela demande de la pratique quotidienne, un guide patient et un bon exemple. Et la musique est le son d’une famille qui suit le Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pratiquez dans la salle de la maison.** Les musiciens répètent chez eux avant de se produire. Le foyer est le meilleur endroit pour que les enfants apprennent l’Évangile. C’est là qu’ils peuvent s’exercer avec des gens qui les aiment."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:40",
+       "show": "Doctrine et Alliances 93:40",
+       "text": "Mais je vous ai commandé d’élever vos enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, tout bien considéré, le foyer est le cadre idéal pour enseigner l’Évangile de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "La salle de répétition est à la maison."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soyez prêt à prendre l’instrument.** Un bon professeur guette le moment où un élève est prêt. Les parents font de même. Un enfant peut s’ouvrir en voiture ou en faisant la vaisselle. Nous restons prêts."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 6:7",
+       "show": "Deutéronome 6:7",
+       "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons toujours être prêts à enseigner nos enfants, car nous ne savons jamais quand l’occasion se présentera."
+      },
+      {
+       "t": "p",
+       "text": "Nous guettons le moment."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprenez les gammes.** Un musicien commence par de simples gammes avant de jouer des morceaux difficiles. L’étude des Écritures en famille est ainsi. Quelques versets chaque jour bâtissent une base solide que les enfants peuvent utiliser toute leur vie."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’étude des Écritures en famille est un cadre idéal pour enseigner la doctrine à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Des gammes simples bâtissent de vraies compétences."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Accordez-vous dès le matin.** Un instrument accordé joue juste toute la journée. Un enfant qui commence la matinée par la prière est aussi accordé. C’est une petite habitude avec un grand effet."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous pouvons aider nos enfants à acquérir l’habitude et la puissance de la prière du matin."
+      },
+      {
+       "t": "p",
+       "text": "Un bon départ accorde la journée."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Présentez-leur le Chef d’orchestre.** Un bon orchestre a besoin d’un chef. Nos enfants ont besoin de connaître notre Père céleste et Jésus-Christ. Les parents font cette première présentation."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous présentons nos enfants à notre Père céleste et à son Fils, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous leur présentons Celui qui dirige."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Jouez la mélodie que vous enseignez.** Un enfant entend la musique que joue un parent. Quand nous nous chérissons et vivons l’Évangile, nous jouons la mélodie que nous voulons qu’ils apprennent."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Quand les parents se chérissent et donnent de justes exemples, les enfants sont bénis éternellement."
+      },
+      {
+       "t": "p",
+       "text": "Ils apprennent l’air de notre vie."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un parent ou un enseignant lui a donné une leçon durable. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Alma encourage son fils Shiblon",
+    "ref": "Alma 38:2",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a écrit à son fils Shiblon avec amour. Il ne l’a pas grondé. Il a loué sa fermeté et l’a encouragé à continuer."
+     },
+     {
+      "t": "quote",
+      "text": "Et maintenant, mon fils, j’ai l’assurance que tu seras pour moi une grande joie, à cause de ta stabilité et de ta fidélité à Dieu; car de même que tu as commencé dans ta jeunesse à regarder vers le Seigneur, ton Dieu, de même j’espère que tu continueras à garder ses commandements; car béni est celui qui persévère jusqu’à la fin."
+     },
+     {
+      "t": "p",
+      "text": "L’encouragement d’un parent peut porter un enfant pendant des années."
+     }
+    ],
+    "show": "Alma 38:2"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une habitude quotidienne d’« accord » pour votre famille, comme une courte prière du matin."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, dites à un enfant une chose que vous admirez chez lui, comme Alma l’a fait pour Shiblon."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, jouez la mélodie que vous voulez qu’il apprenne. Laissez-le vous voir prier ou lire. Si vous avez besoin d’aide, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu aide les parents à enseigner leurs enfants. Je sais que de petites habitudes quotidiennes peuvent façonner une vie. J’ai vu des enfants se tourner vers le Sauveur quand quelqu’un les a enseignés avec amour. Je sais que Jésus-Christ est le Chef d’orchestre de chaque foyer fidèle. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un orchestre qui s’accorde",
+   "invitations": [
+    "Je vous invite à choisir une habitude quotidienne pour votre famille, comme une courte prière du matin.",
+    "Je vous invite à dire à un enfant une chose que vous admirez chez lui.",
+    "Je vous invite à le laisser vous voir prier ou lire."
+   ],
+   "blessings": [
+    "Votre famille sera accordée.",
+    "Un enfant se sentira valorisé.",
+    "Votre exemple enseignera plus que des paroles."
+   ],
+   "closingVerse": {
+    "ref": "Ephesians 6:4",
+    "text": "Et vous, pères, n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur.",
+    "show": "Éphésiens 6:4"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "À une réception, un bon hôte fait quelque chose de simple. Il prend quelqu’un par le bras et dit : « Viens rencontrer mon ami. » Quelques mots de présentation, et deux personnes qui ne se seraient jamais rencontrées sont en train de parler. Une présentation peut commencer une amitié qui dure toute la vie."
+    },
+    {
+     "t": "p",
+     "text": "Les parents font la présentation la plus importante qui soit. Ils présentent leurs enfants à Dieu. Voyons comment cela se fait."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le cœur de l’enseignement des enfants est de les aider à connaître leur Père céleste et Jésus-Christ. Nous le faisons avec des mots simples, des habitudes régulières et notre propre exemple. Le Seigneur nous aide à le faire."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La réception est à la maison.** Les premières présentations se font près de chez soi, à table, près de la porte ou sur le canapé. Le foyer est l’endroit où les enfants rencontrent Dieu pour la première fois. C’est le meilleur endroit pour cela."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:40",
+       "show": "Doctrine et Alliances 93:40",
+       "text": "Mais je vous ai commandé d’élever vos enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, tout bien considéré, le foyer est le cadre idéal pour enseigner l’Évangile de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "La présentation commence à la maison."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Présentez quand le moment vient.** Un bon hôte guette le bon moment. Un bon parent aussi. Un enfant peut poser une question sur Dieu à un moment surprenant. Nous pouvons être prêts à dire quelques mots chaleureux."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 6:7",
+       "show": "Deutéronome 6:7",
+       "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons toujours être prêts à enseigner nos enfants, car nous ne savons jamais quand l’occasion se présentera."
+      },
+      {
+       "t": "p",
+       "text": "Nous guettons le bon moment."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Laissez les Écritures parler.** Parfois, la meilleure présentation est dans les propres mots d’un ami. Les Écritures sont les paroles du Christ. Quand une famille les lit ensemble, les enfants L’entendent parler."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’étude des Écritures en famille est un cadre idéal pour enseigner la doctrine à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur parle dans ses propres paroles."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dites bonjour chaque matin.** Les amitiés grandissent quand on se salue chaque jour. Une courte prière du matin est une façon simple pour un enfant de saluer Dieu. Avec le temps, elle devient une amitié."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Frère Tad R. Callister, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Parents: The Prime Gospel Teachers of Their Children » (titre original anglais) à la conférence générale d’octobre 2014 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous pouvons aider nos enfants à acquérir l’habitude et la puissance de la prière du matin."
+      },
+      {
+       "t": "p",
+       "text": "Un bonjour quotidien bâtit un lien."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites la présentation.** C’est le cœur de tout. Les parents disent : « Voici ton Père céleste. Voici Jésus-Christ. Ils te connaissent et ils t’aiment. » Tout le reste que nous enseignons en découle."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que parents, nous présentons nos enfants à notre Père céleste et à son Fils, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "La présentation est le cœur de l’enseignement."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Montrez que vous Le connaissez.** Une présentation compte davantage quand l’hôte aime visiblement l’ami. Les enfants voient si nous aimons le Seigneur. Quand ils voient notre amour les uns pour les autres et pour Lui, ils veulent aussi Le connaître."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche, a donné cet enseignement dans son discours « Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais) à la conférence générale d’avril 2018 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Quand les parents se chérissent et donnent de justes exemples, les enfants sont bénis éternellement."
+      },
+      {
+       "t": "p",
+       "text": "Notre amour pour Lui est la meilleure présentation."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un l’a aidé à connaître Dieu, ou où il a aidé un enfant à Le connaître. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Hélaman donne à ses fils des noms à se rappeler",
+    "ref": "Helaman 5:6–7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Hélaman a appelé ses fils Néphi et Léhi. Il voulait qu’ils se souviennent des gens bons qui les avaient précédés. Il leur a enseigné à être dignes de ce nom."
+     },
+     {
+      "t": "quote",
+      "text": "Voici, mes fils, je désire que vous vous souveniez de garder les commandements de Dieu; et je voudrais que vous annonciez ces paroles au peuple. Voici, je vous ai donné le nom de nos premiers parents qui sortirent du pays de Jérusalem; et cela, je l’ai fait afin que, lorsque vous vous souvenez de vos noms, vous vous souveniez d’eux; et que lorsque vous vous souvenez d’eux, vous vous souveniez de leurs œuvres; et lorsque vous vous souvenez de leurs œuvres, vous sachiez qu’il est dit, et aussi écrit, qu’elles étaient bonnes. C’est pourquoi, mes fils, je voudrais que vous fassiez ce qui est bien, afin que l’on puisse dire de vous, et aussi écrire, ce qui a été dit et écrit à leur sujet."
+     },
+     {
+      "t": "p",
+      "text": "Hélaman a aidé ses fils à connaître de bons exemples. Cela fait partie d’une bonne présentation."
+     }
+    ],
+    "show": "Hélaman 5:6–7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un enfant que vous aimez. Notez une chose que vous voulez qu’il sache sur Dieu."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, dites-la-lui cette semaine, de façon simple."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, partagez un exemple d’une bonne personne qui vous a aidé à connaître Dieu. Si vous avez besoin d’aide en tant que parent ou enseignant, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu est réel et qu’Il connaît chaque enfant. Je sais que les parents ont une place sacrée pour aider les enfants à Le connaître. J’ai ressenti de la joie quand un enfant a commencé à connaître le Sauveur. Je sais que Jésus-Christ est l’Ami de chaque enfant. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Présenter un ami",
+   "invitations": [
+    "Je vous invite à noter une chose que vous voulez qu’un enfant sache sur Dieu.",
+    "Je vous invite à la lui dire de façon simple cette semaine.",
+    "Je vous invite à partager comment une bonne personne vous a aidé à connaître Dieu."
+   ],
+   "blessings": [
+    "Un enfant commencera à connaître Dieu.",
+    "Vous sentirez l’Esprit.",
+    "Un bon exemple sera retenu."
+   ],
+   "closingVerse": {
+    "ref": "Luke 2:52",
+    "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes.",
+    "show": "Luc 2:52"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Frère Tad R. Callister, président général de l’École du Dimanche",
+    "Talk": "« Parents: The Prime Gospel Teachers of Their Children » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2014, session du samedi après-midi"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche",
+    "Talk": "« Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018, session du samedi après-midi"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche",
+    "Talk": "« Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018, session du samedi après-midi"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Frère Tad R. Callister, président général de l’École du Dimanche",
+    "Talk": "« Parents: The Prime Gospel Teachers of Their Children » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2014, session du samedi après-midi"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche",
+    "Talk": "« Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018, session du samedi après-midi"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Frère Devin G. Durrant, premier conseiller dans la présidence générale de l’École du Dimanche",
+    "Talk": "« Teaching in the Home: A Joyful and Sacred Responsibility » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018, session du samedi après-midi"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Apprendre à nouer ses lacets",
+    "Story": "Jésus bénit les petits enfants",
+    "Reference": "3 Néphi 17:21, 23"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un treillis pour une jeune vigne",
+    "Story": "Le jeune Samuel apprend à écouter",
+    "Reference": "1 Samuel 3:9–10"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une lampe de chevet et une histoire",
+    "Story": "Jésus accueille les enfants",
+    "Reference": "Marc 10:14, 16"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un orchestre qui s’accorde",
+    "Story": "Alma encourage son fils Shiblon",
+    "Reference": "Alma 38:2"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Présenter un ami",
+    "Story": "Hélaman donne à ses fils des noms à se rappeler",
+    "Reference": "Hélaman 5:6–7"
+   }
+  ],
+  "verses": "Doctrine et Alliances 93:40; Deutéronome 6:7; 2 Néphi 32:3; Alma 37:37; 2 Néphi 25:26; Doctrine et Alliances 68:28. Versets des récits : 3 Néphi 17:21, 23; 1 Samuel 3:9–10; Marc 10:14, 16; Alma 38:2; Hélaman 5:6–7."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

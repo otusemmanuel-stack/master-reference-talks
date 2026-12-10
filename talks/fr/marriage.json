@@ -1,0 +1,1305 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "marriage",
+ "title": "Le mariage",
+ "phase": 10,
+ "order": 4,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez deux personnes qui partent pour une longue randonnée. Le sentier est raide par endroits. Il y a des passages boueux et quelques mauvais virages. Certains jours, le temps est parfait. D’autres jours, il pleut. Mais les deux continuent de marcher, côte à côte, et portent le fardeau l’un de l’autre quand l’un est fatigué."
+    },
+    {
+     "t": "p",
+     "text": "C’est une bonne image du mariage. Ce n’est pas une courte promenade. C’est un long sentier, et on le parcourt ensemble."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le mariage est un voyage qui dure. Il grandit à mesure que grandissent notre amour pour le Sauveur, notre patience et l’aide du Saint-Esprit. Nous n’avons pas besoin d’être parfaits. Nous avons besoin de continuer à marcher ensemble."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Deux personnes, côte à côte.** Sur un sentier, un randonneur ne marche pas loin devant l’autre. Ils restent proches. Dans le mariage, le mari et la femme marchent ensemble en égaux. Aucun n’est au-dessus ou au-dessous de l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « In Partnership with the Lord » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’ils marchent côte à côte, en égaux, descendance divine de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Nous marchons côte à côte."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sentier est long.** Personne ne termine un sentier de montagne dans la première heure. Le mariage est pareil. Il ne finit pas au mariage. Le mariage est l’endroit où la marche commence."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le voyage est long, et ce n’est pas grave."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une meilleure carte.** Les randonneurs qui aiment la montagne ont tendance à aimer les gens avec qui ils font de la randonnée. De la même façon, plus nous aimons le Sauveur, plus nous nous aimons les uns les autres. Il nous montre comment aimer."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:47",
+       "show": "Moroni 7:47",
+       "text": "Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que nous augmentons notre amour pour le Sauveur, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "L’amour pour Lui fait grandir l’amour l’un pour l’autre."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les passages lents.** Certaines parties du sentier sont lentes et difficiles. Un bon randonneur n’abandonne pas. Il ralentit et continue. La patience est l’un des dons de l’Esprit, et le mariage en a besoin."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il y a des moments dans notre mariage qui demandent une dose exceptionnelle de patience."
+      },
+      {
+       "t": "p",
+       "text": "La patience nous fait traverser les passages lents."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un guide sur le sentier.** Un bon guide connaît le chemin. Le Saint-Esprit sait ce dont un mari et une femme ont besoin. Quand nous L’invitons dans notre mariage, Il nous montre le pas suivant."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:5",
+       "show": "2 Néphi 32:5",
+       "text": "Car voici, je vous le dis encore: si vous voulez entrer par le chemin et recevoir le Saint-Esprit, il vous montrera tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons profondément besoin du don du Saint-Esprit dans notre vie personnelle et dans notre mariage."
+      },
+      {
+       "t": "p",
+       "text": "Il est le guide dont nous avons besoin."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sommet en vaut la peine.** Les randonneurs continuent parce qu’ils savent ce qui les attend là-haut. L’espérance fait avancer un couple. C’est l’espérance l’un dans l’autre et dans le Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 15:13",
+       "show": "Romains 15:13",
+       "text": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Mettez votre espérance l’un dans l’autre et en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "L’espérance nous fait continuer à marcher."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un mariage, le sien ou celui d’un autre, a tenu bon pendant un passage difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Isaac et Rébecca",
+    "ref": "Genesis 24:67",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Isaac pleurait sa mère quand Rébecca est entrée dans sa vie. Le texte des Écritures est court, mais il en dit long."
+     },
+     {
+      "t": "quote",
+      "text": "Isaac conduisit Rebecca dans la tente de Sara, sa mère; il prit Rebecca, qui devint sa femme, et il l'aima. Ainsi fut consolé Isaac, après avoir perdu sa mère."
+     },
+     {
+      "t": "p",
+      "text": "L’amour de Rébecca a consolé Isaac. Un bon mariage apporte du réconfort les jours difficiles."
+     }
+    ],
+    "show": "Genèse 24:67"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, faites cette semaine une chose aimable pour votre conjoint sans qu’on vous le demande. Si vous n’êtes pas marié, faites une chose aimable pour quelqu’un de proche."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, priez ensemble, ou priez l’un pour l’autre par son nom, chaque jour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si un passage du sentier paraît trop dur, ne le parcourez pas seul. Parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le mariage est un don de Dieu. Je sais qu’Il aide les maris et les femmes qui se tournent vers Lui. J’ai vu que l’amour pour le Sauveur rend l’amour à la maison plus fort. Je sais que Jésus-Christ marche avec nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une longue randonnée",
+   "invitations": [
+    "Je vous invite à faire cette semaine une chose aimable pour votre conjoint sans qu’on vous le demande.",
+    "Je vous invite à prier ensemble, ou l’un pour l’autre par son nom, chaque jour cette semaine.",
+    "Je vous invite à parler à votre évêque ou président de branche si un passage paraît trop dur à parcourir seul."
+   ],
+   "blessings": [
+    "Vous vous sentirez plus proches l’un de l’autre.",
+    "Vous inviterez l’Esprit dans votre foyer.",
+    "Vous trouverez de l’aide pour les passages difficiles."
+   ],
+   "closingVerse": {
+    "ref": "Ephesians 4:32",
+    "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ.",
+    "show": "Éphésiens 4:32"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un canoë à deux ne fonctionne que si les deux personnes pagaient. Si l’une s’arrête, le canoë dérive. S’ils pagaient de chaque côté sans se parler, il fait des zigzags. Mais quand les deux s’y mettent et gardent le même rythme, le canoë glisse."
+    },
+    {
+     "t": "p",
+     "text": "Le mariage ressemble beaucoup à cela. Deux personnes, un bateau et une longue rivière."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un mariage solide se construit avec deux personnes qui pagaient ensemble. L’amour pour le Sauveur donne le rythme. La patience et le Saint-Esprit nous aident à traverser les rapides. L’espérance nous porte jusqu’au bout."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les deux pagaient.** Dans un canoë, personne ne se laisse porter en laissant l’autre faire tout le travail. Dans le mariage, le mari et la femme sont égaux. Ils partagent la charge et la direction."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « In Partnership with the Lord » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’ils marchent côte à côte, en égaux, descendance divine de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Deux pagaies, un bateau."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La rivière ne s’arrête pas.** Une rivière continue après chaque méandre. Le mariage continue aussi. Il a de nouveaux méandres, de nouveaux passages et de nouvelles vues. C’est un voyage de toute une vie, et au-delà."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Il y a toujours un autre méandre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardez le rythme.** Un canoë a besoin d’un rythme régulier. Pour un couple, ce rythme est l’amour pour le Sauveur. Quand il est fort, les deux restent en cadence."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:47",
+       "show": "Moroni 7:47",
+       "text": "Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que nous augmentons notre amour pour le Sauveur, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "Son amour donne le rythme."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’eau calme demande de la patience.** Toutes les parties de la rivière ne sont pas passionnantes. Certaines sont lentes. Un couple a besoin de patience pour les longs passages plats, et pour les rapides aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il y a des moments dans notre mariage qui demandent une dose exceptionnelle de patience."
+      },
+      {
+       "t": "p",
+       "text": "La patience garde le canoë stable."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Lisez l’eau.** Les rapides paraissent différents vus d’en haut. Un guide sur la rive voit ce que les pagayeurs ne voient pas. Le Saint-Esprit voit ce que nous manquons. Il peut nous avertir et nous guider."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:5",
+       "show": "2 Néphi 32:5",
+       "text": "Car voici, je vous le dis encore: si vous voulez entrer par le chemin et recevoir le Saint-Esprit, il vous montrera tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons profondément besoin du don du Saint-Esprit dans notre vie personnelle et dans notre mariage."
+      },
+      {
+       "t": "p",
+       "text": "Il nous aide à lire l’eau."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardez les yeux devant.** Un pagayeur qui ne regarde que les rochers heurte les rochers. Un couple qui garde les yeux sur l’espérance, l’un dans l’autre et dans le Christ, reste sur sa route."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 15:13",
+       "show": "Romains 15:13",
+       "text": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Mettez votre espérance l’un dans l’autre et en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "L’espérance nous garde sur la bonne route."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un mari et une femme ont appris à travailler en équipe. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Aquilas et Priscille",
+    "ref": "Acts 18:26",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Aquilas et Priscille étaient un couple marié qui servait le Seigneur ensemble. Ils ont entendu un orateur doué nommé Apollos et ont voulu l’aider à en savoir davantage."
+     },
+     {
+      "t": "quote",
+      "text": "Il se mit à parler librement dans la synagogue. Aquilas et Priscille, l'ayant entendu, le prirent avec eux, et lui exposèrent plus exactement la voie de Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Ils l’ont fait en couple. Servir ensemble peut renforcer un mariage."
+     }
+    ],
+    "show": "Actes 18:26"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, asseyez-vous avec votre conjoint cette semaine et parlez d’un objectif vers lequel vous pouvez pagayer ensemble. Si vous n’êtes pas marié, pensez à un objectif que vous pouvez partager avec un ami ou un membre de votre famille."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, remerciez votre conjoint pour une chose qu’il fait et que vous négligez souvent."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous sentez que le bateau dérive, parlez à votre évêque ou président de branche. Ils veulent aider."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu a conçu le mariage pour bénir ses enfants. Je sais qu’Il donne de la force aux couples qui demandent. J’ai senti le Saint-Esprit guider un foyer. Je sais que Jésus-Christ est le centre d’un amour durable. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un canoë à deux",
+   "invitations": [
+    "Je vous invite à vous asseoir avec votre conjoint et à parler d’un objectif vers lequel vous pouvez travailler ensemble.",
+    "Je vous invite à remercier votre conjoint pour une chose que vous négligez souvent.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous sentez que vous dérivez."
+   ],
+   "blessings": [
+    "Vous avancerez dans la même direction.",
+    "La gratitude grandira entre vous.",
+    "Vous trouverez de l’aide et de l’espérance."
+   ],
+   "closingVerse": {
+    "ref": "Colossians 3:12-14",
+    "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection.",
+    "show": "Colossiens 3:12–14"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand des bâtisseurs construisent un pont sur un large fleuve, ils commencent souvent par les deux rives. Deux équipes travaillent l’une vers l’autre. Elles doivent aligner les éléments avec beaucoup de soin. Si elles y parviennent, les deux moitiés se rejoignent au milieu et le pont tient."
+    },
+    {
+     "t": "p",
+     "text": "Le mariage se construit de la même façon. Deux personnes viennent d’endroits différents. Peu à peu, avec soin, elles se rejoignent au milieu et bâtissent quelque chose de solide."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un mariage durable se construit, pièce par pièce, par deux personnes qui aiment le Sauveur. Cela demande de la patience, l’aide du Saint-Esprit et de l’espérance. Et il continue de se construire toute une vie."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Deux équipes, un pont.** Aucune équipe ne construit le pont seule. Le mari et la femme apportent chacun leur part. Ils se tiennent en égaux, bâtissant vers le même but."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « In Partnership with the Lord » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’ils marchent côte à côte, en égaux, descendance divine de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Deux moitiés font un pont."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un pont demande de l’entretien.** Les bons ponts sont contrôlés et réparés pendant des années. Un mariage a aussi besoin de soins réguliers. Il n’est jamais terminé, et ce n’est pas une mauvaise nouvelle. Cela veut dire qu’il y a toujours de la place pour grandir."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Les soins ne s’arrêtent jamais."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’acier le plus solide.** Ce qui tient un pont ensemble, c’est l’acier qu’il contient. Dans le mariage, cet acier est l’amour du Christ. Plus nous L’aimons, plus notre lien devient solide."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:47",
+       "show": "Moroni 7:47",
+       "text": "Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que nous augmentons notre amour pour le Sauveur, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "Son amour est l’acier à l’intérieur."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Attendez que le béton prenne.** Le béton met du temps à prendre. Le presser ne fait que l’affaiblir. Le mariage est ainsi. Certaines choses doivent durcir lentement, et la patience le permet."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il y a des moments dans notre mariage qui demandent une dose exceptionnelle de patience."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes choses prennent lentement."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le plan.** Les bâtisseurs suivent un plan. Nous en avons un aussi. Le Saint-Esprit aide un mari et une femme à voir ce qu’il faut faire ensuite. Quand nous demandons son aide, nous bâtissons selon le plan."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:5",
+       "show": "2 Néphi 32:5",
+       "text": "Car voici, je vous le dis encore: si vous voulez entrer par le chemin et recevoir le Saint-Esprit, il vous montrera tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons profondément besoin du don du Saint-Esprit dans notre vie personnelle et dans notre mariage."
+      },
+      {
+       "t": "p",
+       "text": "Il nous aide à suivre le plan."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’autre rive.** Les bâtisseurs continuent parce qu’ils voient l’autre côté. L’espérance est la façon dont un couple le voit. C’est l’espérance l’un dans l’autre et en Jésus-Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 15:13",
+       "show": "Romains 15:13",
+       "text": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Mettez votre espérance l’un dans l’autre et en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "L’espérance nous aide à voir l’autre rive."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où lui et son conjoint, ou un couple qu’il connaît, ont surmonté un problème et se sont rapprochés. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Adam et Ève",
+    "ref": "Moses 5:12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Adam et Ève ont quitté Éden et affronté un monde difficile. Ils ne l’ont pas affronté séparément. Ils ont travaillé et adoré ensemble."
+     },
+     {
+      "t": "quote",
+      "text": "Et Adam et Ève bénirent le nom de Dieu et révélèrent tout à leurs fils et à leurs filles."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont bâti un foyer à deux, avec Dieu au centre."
+     }
+    ],
+    "show": "Moïse 5:12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une petite chose que vous pourriez « bâtir » dans votre mariage cette semaine, comme un point hebdomadaire ou une prière commune. Si vous n’êtes pas marié, pensez à une façon de bâtir un lien avec quelqu’un de proche."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, commencez-la, et continuez pendant sept jours."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, s’il y a des fissures qui paraissent trop grandes pour être réparées seul, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais qu’un mariage bâti sur Jésus-Christ peut tenir. Je sais qu’Il répare ce qui est brisé. J’ai vu des couples se rapprocher dans les temps difficiles. Je sais que Dieu entend les prières des maris et des femmes. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un pont bâti depuis les deux rives",
+   "invitations": [
+    "Je vous invite à choisir une petite chose à bâtir dans votre mariage cette semaine, comme un point hebdomadaire ou une prière commune.",
+    "Je vous invite à la maintenir pendant sept jours.",
+    "Je vous invite à chercher de l’aide auprès de votre évêque ou président de branche s’il y a des fissures trop grandes pour être réparées seul."
+   ],
+   "blessings": [
+    "Votre lien se renforcera.",
+    "La confiance s’approfondira.",
+    "Vous ne porterez pas seuls les choses difficiles."
+   ],
+   "closingVerse": {
+    "ref": "Ecclesiastes 4:9-12",
+    "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement.",
+    "show": "Ecclésiaste 4:9–12"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un bon pain au levain ne peut pas être pressé. Le levain a besoin de jours pour se développer. La pâte a besoin d’heures pour lever. Si on se dépêche, le pain sort plat. Mais si on attend, et qu’on continue de le nourrir, il devient quelque chose de chaud et de bon."
+    },
+    {
+     "t": "p",
+     "text": "Le mariage ressemble beaucoup à cela. Les meilleures parties prennent souvent du temps."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un mariage grandit lentement, avec des soins quotidiens. L’amour pour le Sauveur le nourrit. La patience le laisse lever. Le Saint-Esprit nous montre ce dont il a besoin. L’espérance nous fait continuer quand les résultats ne sont pas encore visibles."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Deux mains dans la pâte.** Un bon pain est façonné par des mains qui travaillent ensemble. Le mari et la femme façonnent leur mariage côte à côte. Personne ne se tient au-dessus de l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « In Partnership with the Lord » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’ils marchent côte à côte, en égaux, descendance divine de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Deux paires de mains, un pain."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un levain qui reste vivant.** Un levain est nourri encore et encore. Il n’est jamais terminé. De la même façon, le mariage est quelque chose que nous continuons de nourrir, pas quelque chose que nous finissons."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Nous continuons de le nourrir."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce dont nous le nourrissons.** Un levain grandit avec de la farine et de l’eau. Un mariage grandit avec l’amour pour le Sauveur. Quand cet amour s’élève, notre amour l’un pour l’autre aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:47",
+       "show": "Moroni 7:47",
+       "text": "Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que nous augmentons notre amour pour le Sauveur, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "L’amour du Christ est ce dont nous nous nourrissons."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Laissez lever.** Personne ne peut accélérer la levée. Le boulanger attend. Un mari ou une femme aussi, pendant une saison lente. La patience est un don qui laisse les bonnes choses grandir."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il y a des moments dans notre mariage qui demandent une dose exceptionnelle de patience."
+      },
+      {
+       "t": "p",
+       "text": "Nous attendons, et cela lève."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Vérifiez le four.** Un boulanger expérimenté sait quand le pain est prêt. Le Saint-Esprit sait ce dont notre mariage a besoin. Nous pouvons Le demander, et Il nous le montrera."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:5",
+       "show": "2 Néphi 32:5",
+       "text": "Car voici, je vous le dis encore: si vous voulez entrer par le chemin et recevoir le Saint-Esprit, il vous montrera tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons profondément besoin du don du Saint-Esprit dans notre vie personnelle et dans notre mariage."
+      },
+      {
+       "t": "p",
+       "text": "Il sait ce qui est nécessaire."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’odeur du pain frais.** Les boulangers sourient en pensant au pain terminé. L’espérance est ainsi. Elle permet à un couple de regarder au-delà d’une semaine difficile et de croire que de bonnes choses viennent."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 15:13",
+       "show": "Romains 15:13",
+       "text": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Mettez votre espérance l’un dans l’autre et en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "L’espérance nous permet de croire à ce qui vient."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la patience dans un mariage a porté du fruit. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Léhi et Sariah",
+    "ref": "1 Nephi 5:1",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Sariah s’est profondément inquiétée quand ses fils étaient partis pour une mission dangereuse. Quand ils sont revenus, elle et Léhi ont été remplis de joie."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva qu’après que nous fûmes descendus dans le désert vers notre père, voici, il fut rempli de joie, et ma mère, Sariah, se réjouit extrêmement aussi, car elle s’était vraiment lamentée à cause de nous."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont affronté ensemble la peur et l’attente, et ils ont partagé la joie quand elle s’est terminée."
+     }
+    ],
+    "show": "1 Néphi 5:1"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous où vous vous êtes pressé. Choisissez une chose dans votre mariage, ou une autre relation proche, avec laquelle être patient cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, dites chaque jour une courte prière pour votre conjoint ou un proche."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si une longue attente vous paraît trop lourde, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les bons mariages grandissent avec le temps et avec l’aide de Dieu. Je sais que la patience est un don de l’Esprit. J’ai senti l’espérance revenir après une saison difficile. Je sais que Jésus-Christ bénit ceux qui Lui font confiance. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un pain au levain",
+   "invitations": [
+    "Je vous invite à être patient avec une chose dans votre mariage ou dans une relation proche cette semaine.",
+    "Je vous invite à dire une courte prière chaque jour pour votre conjoint ou un proche.",
+    "Je vous invite à parler à votre évêque ou président de branche si une longue attente vous paraît trop lourde."
+   ],
+   "blessings": [
+    "Vous ressentirez plus de paix.",
+    "L’amour aura le temps de grandir.",
+    "Vous serez soutenu."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 19:5-6",
+    "text": "et qu'il dit: C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et les deux deviendront une seule chair? Ainsi ils ne sont plus deux, mais ils sont une seule chair. Que l'homme donc ne sépare pas ce que Dieu a joint.",
+    "show": "Matthieu 19:5–6"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Deux voyageurs partagent une carte et une boussole. Ils ne sont pas toujours d’accord sur l’itinéraire. Mais s’ils consultent la boussole ensemble, ils trouvent le chemin. La carte ne ment pas, et la boussole indique toujours le nord."
+    },
+    {
+     "t": "p",
+     "text": "Un bon mariage fonctionne ainsi. Deux personnes, une direction et un guide en qui elles ont toutes deux confiance."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un mariage va dans la bonne direction quand les deux suivent le Sauveur. Son amour est la boussole. La patience nous aide à attendre la fin des mauvais virages. Le Saint-Esprit montre le chemin. L’espérance nous fait avancer."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Deux voyageurs, une route.** Un mari et une femme voyagent en égaux. L’un ne mène pas pendant que l’autre traîne. Ils partagent la carte et décident ensemble de la route."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « In Partnership with the Lord » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’ils marchent côte à côte, en égaux, descendance divine de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Nous voyageons en égaux."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La route continue.** Une longue route a beaucoup de villes. Le mariage a beaucoup de saisons. Le premier amour, les années occupées, les années tranquilles. Toutes font partie d’un même voyage."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Chaque saison fait partie du voyage."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La boussole.** Une boussole indique toujours la même direction. Pour un couple, l’amour pour le Sauveur est ce point fixe. Quand nous nous tournons vers Lui, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:47",
+       "show": "Moroni 7:47",
+       "text": "Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que nous augmentons notre amour pour le Sauveur, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "Il est le point fixe."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les mauvais virages.** Chaque voyageur prend de temps en temps un mauvais virage. La patience nous permet de revenir en arrière et de réessayer sans blâme. Cela fait partie du voyage, ce n’en est pas la fin."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il y a des moments dans notre mariage qui demandent une dose exceptionnelle de patience."
+      },
+      {
+       "t": "p",
+       "text": "La patience nous permet de faire demi-tour et de réessayer."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Demandez votre chemin.** Les voyageurs sages demandent de l’aide. Un couple peut le demander au Saint-Esprit. Il donne des conseils aux maris et aux femmes qui L’invitent dans leur foyer."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:5",
+       "show": "2 Néphi 32:5",
+       "text": "Car voici, je vous le dis encore: si vous voulez entrer par le chemin et recevoir le Saint-Esprit, il vous montrera tout ce que vous devez faire."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons profondément besoin du don du Saint-Esprit dans notre vie personnelle et dans notre mariage."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons demander, et Il répond."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La destination.** Les voyageurs continuent parce que la destination en vaut la peine. Pour un couple, l’espérance est la conviction qu’ils peuvent être ensemble et être heureux. C’est l’espérance l’un dans l’autre et dans le Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 15:13",
+       "show": "Romains 15:13",
+       "text": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Mettez votre espérance l’un dans l’autre et en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "L’espérance nous fait continuer à voyager."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où lui et son conjoint ont trouvé leur chemin ensemble après un choix difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Zacharie et Élisabeth",
+    "ref": "Luke 1:5–6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Zacharie et Élisabeth étaient un couple âgé. Ils sont restés fidèles à Dieu pendant de nombreuses années, même sans la bénédiction qu’ils désiraient le plus."
+     },
+     {
+      "t": "quote",
+      "text": "Du temps d'Hérode, roi de Judée, il y avait un sacrificateur, nommé Zacharie, de la classe d'Abia; sa femme était d'entre les filles d'Aaron, et s'appelait Élisabeth. Tous deux étaient justes devant Dieu, observant d'une manière irréprochable tous les commandements et toutes les ordonnances du Seigneur."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont marché sur la même route toute leur vie, et Dieu ne les a pas oubliés."
+     }
+    ],
+    "show": "Luc 1:5–6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez à votre conjoint, ou à un ami proche ou un membre de votre famille : « Où sens-tu que nous allons ? » Écoutez bien."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, nommez une façon de vous tourner ensemble vers le Sauveur cette semaine, comme la lecture des Écritures ou une prière."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous vous sentez perdu dans votre mariage, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est le chemin. Je sais qu’Il peut guider un mari et une femme à travers n’importe quelle saison. J’ai vu l’espérance renouvelée dans un foyer qui s’est tourné vers Lui. Je sais que Dieu aime chaque mariage qui Le cherche. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une carte et une boussole",
+   "invitations": [
+    "Je vous invite à demander à votre conjoint : « Où sens-tu que nous allons ? » et à bien écouter.",
+    "Je vous invite à nommer une façon de vous tourner ensemble vers le Sauveur, comme la lecture des Écritures ou la prière.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous vous sentez perdu."
+   ],
+   "blessings": [
+    "Vous vous comprendrez mieux.",
+    "Vous serez guidés ensemble.",
+    "Vous trouverez votre chemin."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Ulisses Soares, du Collège des douze apôtres",
+    "Talk": "« In Partnership with the Lord » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022, session du samedi après-midi"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026, session du dimanche après-midi"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026, session du dimanche après-midi"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026, session du dimanche après-midi"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026, session du dimanche après-midi"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026, session du dimanche après-midi"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une longue randonnée",
+    "Story": "Isaac et Rébecca",
+    "Reference": "Genèse 24:67"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un canoë à deux",
+    "Story": "Aquilas et Priscille",
+    "Reference": "Actes 18:26"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un pont bâti depuis les deux rives",
+    "Story": "Adam et Ève",
+    "Reference": "Moïse 5:12"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un pain au levain",
+    "Story": "Léhi et Sariah",
+    "Reference": "1 Néphi 5:1"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une carte et une boussole",
+    "Story": "Zacharie et Élisabeth",
+    "Reference": "Luc 1:5–6"
+   }
+  ],
+  "verses": "Genèse 2:18; Genèse 2:24; Moroni 7:47; Galates 5:22; 2 Néphi 32:5; Romains 15:13. Versets des récits : Genèse 24:67; Actes 18:26; Moïse 5:12; 1 Néphi 5:1; Luc 1:5–6."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
