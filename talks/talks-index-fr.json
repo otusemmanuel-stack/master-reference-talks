@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 15,
- "count": 41,
+ "indexVersion": 16,
+ "count": 43,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -331,6 +331,22 @@
    "order": 5,
    "file": "fr/the-law-of-chastity.json",
    "bytes": 48010
+  },
+  {
+   "id": "honesty",
+   "title": "L’honnêteté",
+   "phase": 7,
+   "order": 6,
+   "file": "fr/honesty.json",
+   "bytes": 48507
+  },
+  {
+   "id": "keeping-the-commandments",
+   "title": "Observer les commandements",
+   "phase": 7,
+   "order": 7,
+   "file": "fr/keeping-the-commandments.json",
+   "bytes": 51736
   }
  ]
 }

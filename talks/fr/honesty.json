@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "honesty",
+ "title": "L’honnêteté",
+ "phase": 7,
+ "order": 6,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un bâtisseur utilise un fil à plomb pour vérifier qu’un mur est droit. C’est une ficelle avec un poids. La gravité la tire à la verticale. Si le mur penche, le fil à plomb le montre. L’honnêteté est ainsi. C’est la ligne à laquelle nous nous mesurons. Quand nos paroles et nos actes sont d’aplomb, nous pouvons bâtir dessus."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’honnêteté est une ligne droite dans un monde qui penche. Elle bâtit la confiance, la paix et la force."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus que ne pas mentir** L’honnêteté est plus grande que le fait d’éviter les mensonges. Le Seigneur a demandé à son peuple de traiter équitablement les uns avec les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 51:9",
+       "show": "Doctrine et Alliances 51:9",
+       "text": "Et que chacun agisse avec honnêteté, bénéficie de l’égalité parmi ce peuple et reçoive une part égale, afin que vous soyez un, tout comme je vous l’ai commandé."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’honnêteté, c’est plus que ne pas mentir."
+      },
+      {
+       "t": "p",
+       "text": "C’est plus que ne pas mentir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La vérité sous toutes ses formes** L’honnêteté se montre dans ce que nous disons, dans la façon dont nous vivons et dans ce que nous aimons."
+      },
+      {
+       "t": "verse",
+       "ref": "Articles of Faith 1:13",
+       "show": "Articles de foi 1:13",
+       "text": "Nous croyons que nous devons être honnêtes, fidèles, chastes, bienveillants et vertueux, et que nous devons faire du bien à tous les hommes; en fait, nous pouvons dire que nous suivons l’exhortation de Paul: nous croyons tout, nous espérons tout, nous avons supporté beaucoup et nous espérons être capables de supporter tout. Nous recherchons tout ce qui est vertueux ou aimable, tout ce qui mérite l’approbation ou est digne de louange. Joseph Smith."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "C’est dire la vérité, parler vrai, vivre vrai et aimer la vérité."
+      },
+      {
+       "t": "p",
+       "text": "La vérité est un mode de vie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Elle nous guide** Une ligne droite nous montre où nous sommes. L’intégrité fait de même. Elle nous indique le bon chemin."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 11:3",
+       "show": "Proverbes 11:3",
+       "text": "L'intégrité des hommes droits les dirige, Mais les détours des perfides causent leur ruine."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "L’honnêteté est une boussole morale qui nous guide dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "Elle nous guide."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que coûte la malhonnêteté** Un mur de travers empire à chaque rangée de briques. Les petits mensonges s’additionnent. Au bout du compte, c’est celui qui a menti qui paie le plus."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 32:23",
+       "show": "Nombres 32:23",
+       "text": "Mais si vous ne faites pas ainsi, vous péchez contre l'Éternel; sachez que votre péché vous atteindra."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "En étant malhonnêtes, les gens ne trompent qu’eux-mêmes."
+      },
+      {
+       "t": "p",
+       "text": "Le coût est pour nous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Fidèle à Dieu et aux autres** L’intégrité signifie être la même personne partout, en public et en privé. Job s’y est tenu, même sous la pression."
+      },
+      {
+       "t": "verse",
+       "ref": "Job 27:5",
+       "show": "Job 27:5",
+       "text": "Loin de moi la pensée de vous donner raison! Jusqu'à mon dernier soupir je défendrai mon innocence;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que vivre une vie d’intégrité exige d’être fidèle à Dieu, aux autres et à notre identité divine."
+      },
+      {
+       "t": "p",
+       "text": "Soyez la même personne partout."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les paroles et les actes s’alignent** Un mur est droit quand chaque partie est alignée. Nos paroles et nos actes devraient aussi s’aligner."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Dire que nous avons de l’intégrité ne suffit pas si nos actes ne sont pas cohérents avec nos paroles."
+      },
+      {
+       "t": "p",
+       "text": "Que les actes correspondent aux paroles."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a choisi d’être honnête, même si cela lui a coûté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Nathanaël, un homme sans ruse",
+    "ref": "John 1:47",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quand Jésus-Christ a vu Nathanaël pour la première fois, Il a dit quelque chose sur son caractère."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus, voyant venir à lui Nathanaël, dit de lui: Voici vraiment un Israélite, dans lequel il n'y a point de fraude."
+     },
+     {
+      "t": "p",
+      "text": "Le Sauveur a vu le cœur de Nathanaël et a aimé ce qu’Il voyait. Nathanaël était le même à l’extérieur qu’à l’intérieur. C’est cela, la ligne droite."
+     }
+    ],
+    "show": "Jean 1:47"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un domaine où vos paroles et vos actes ne s’alignent pas. Deuxièmement, corrigez cette seule chose cette semaine. Troisièmement, demandez à Dieu de vous aider à rester fidèle."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu est un Dieu de vérité. Je sais que l’honnêteté apporte la paix de l’esprit. Je sais que Jésus-Christ est le chemin, la vérité et la vie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un fil à plomb",
+   "invitations": [
+    "Je vous invite à penser à un domaine où vos paroles et vos actes ne s’alignent pas.",
+    "Je vous invite à corriger cette seule chose cette semaine.",
+    "Je vous invite à demander à Dieu de vous aider à rester fidèle."
+   ],
+   "blessings": [
+    "Vous aurez la paix de la conscience.",
+    "Les autres auront confiance en vous.",
+    "Dieu vous aidera."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 20:7",
+    "text": "Le juste marche dans son intégrité; Heureux ses enfants après lui!",
+    "show": "Proverbes 20:7"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une vitre propre laisse entrer la lumière. On voit à travers. Une vitre sale fait le contraire. Elle cache ce qu’il y a de l’autre côté. L’honnêteté fait de nous des vitres claires. Les gens peuvent nous voir tels que nous sommes. Et c’est pourquoi ils nous font confiance."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’honnêteté fait de nous des vitres claires. Nous sommes ouverts, dignes de confiance et en paix."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Voir à travers** Être honnête veut dire pas de recoins cachés. Dieu a demandé à son peuple de traiter ouvertement les uns avec les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 51:9",
+       "show": "Doctrine et Alliances 51:9",
+       "text": "Et que chacun agisse avec honnêteté, bénéficie de l’égalité parmi ce peuple et reçoive une part égale, afin que vous soyez un, tout comme je vous l’ai commandé."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’honnêteté, c’est plus que ne pas mentir."
+      },
+      {
+       "t": "p",
+       "text": "Il y a davantage à voir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Clair d’un bout à l’autre** La vitre est claire partout. L’honnêteté atteint nos paroles, nos choix et notre amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Articles of Faith 1:13",
+       "show": "Articles de foi 1:13",
+       "text": "Nous croyons que nous devons être honnêtes, fidèles, chastes, bienveillants et vertueux, et que nous devons faire du bien à tous les hommes; en fait, nous pouvons dire que nous suivons l’exhortation de Paul: nous croyons tout, nous espérons tout, nous avons supporté beaucoup et nous espérons être capables de supporter tout. Nous recherchons tout ce qui est vertueux ou aimable, tout ce qui mérite l’approbation ou est digne de louange. Joseph Smith."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "C’est dire la vérité, parler vrai, vivre vrai et aimer la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Claire d’un bout à l’autre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la lumière pour la route** Une vitre claire laisse entrer la lumière. L’intégrité éclaire notre chemin."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 11:3",
+       "show": "Proverbes 11:3",
+       "text": "L'intégrité des hommes droits les dirige, Mais les détours des perfides causent leur ruine."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "L’honnêteté est une boussole morale qui nous guide dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "La lumière montre le chemin."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La poussière s’accumule** Une vitre se salit peu à peu. Une vie aussi. De petites contrevérités embuent la vitre jusqu’à ce que nous ne voyions plus dehors."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 32:23",
+       "show": "Nombres 32:23",
+       "text": "Mais si vous ne faites pas ainsi, vous péchez contre l'Éternel; sachez que votre péché vous atteindra."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "En étant malhonnêtes, les gens ne trompent qu’eux-mêmes."
+      },
+      {
+       "t": "p",
+       "text": "Cela trouble notre propre vue."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pareil à l’intérieur et à l’extérieur** Une vitre montre ce qui est réellement là. Nous pouvons être les mêmes en public et en privé."
+      },
+      {
+       "t": "verse",
+       "ref": "Job 27:5",
+       "show": "Job 27:5",
+       "text": "Loin de moi la pensée de vous donner raison! Jusqu'à mon dernier soupir je défendrai mon innocence;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que vivre une vie d’intégrité exige d’être fidèle à Dieu, aux autres et à notre identité divine."
+      },
+      {
+       "t": "p",
+       "text": "À l’intérieur comme à l’extérieur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Montrer ce que nous disons** Les gens ne font pas qu’entendre. Ils regardent. Ce qu’ils voient devrait correspondre à ce qu’ils entendent."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Dire que nous avons de l’intégrité ne suffit pas si nos actes ne sont pas cohérents avec nos paroles."
+      },
+      {
+       "t": "p",
+       "text": "Les paroles et les actes s’accordent."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a réparé un tort. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Zachée répare",
+    "ref": "Luke 19:8",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Zachée était un collecteur d’impôts. Il avait pris plus qu’il ne devait. Après avoir rencontré Jésus-Christ, il a fait une promesse."
+     },
+     {
+      "t": "quote",
+      "text": "Mais Zachée, se tenant devant le Seigneur, lui dit: Voici, Seigneur, je donne aux pauvres la moitié de mes biens, et, si j'ai fait tort de quelque chose à quelqu'un, je lui rends le quadruple."
+     },
+     {
+      "t": "p",
+      "text": "Il n’a pas cherché d’excuses. Il a nommé le tort et l’a réparé, et il a donné plus que ce qu’on demandait. L’honnêteté peut recommencer à tout moment."
+     }
+    ],
+    "show": "Luc 19:8"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une chose que vous pouvez réparer. Deuxièmement, faites-le cette semaine, même si c’est petit. Troisièmement, remarquez ce que vous ressentez ensuite."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’honnêteté apporte une conscience tranquille. Je sais que Dieu fait confiance à ceux qui sont vrais. Je sais que Jésus-Christ est la lumière du monde. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une vitre claire",
+   "invitations": [
+    "Je vous invite à penser à une chose que vous pouvez réparer.",
+    "Je vous invite à le faire cette semaine, même si c’est petit.",
+    "Je vous invite à remarquer ce que vous ressentez ensuite."
+   ],
+   "blessings": [
+    "Vous vous sentirez plus léger.",
+    "La confiance sera rétablie.",
+    "Vous marcherez dans la lumière."
+   ],
+   "closingVerse": {
+    "ref": "1 John 1:7",
+    "text": "Mais si nous marchons dans la lumière, comme il est lui-même dans la lumière, nous sommes mutuellement en communion, et le sang de Jésus son Fils nous purifie de tout péché.",
+    "show": "1 Jean 1:7"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une boussole a une seule tâche. Elle indique le nord. Elle ne change pas d’avis parce que la tempête est bruyante ou que la foule va ailleurs. Un randonneur qui lui fait confiance rentre chez lui. L’honnêteté fonctionne ainsi. Elle indique la même direction à chaque fois, afin que nous trouvions notre chemin quand tout le reste est confus."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’honnêteté est une boussole pour la vie. Elle nous garde sur la bonne route quand le chemin est difficile à voir."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus que ne pas mentir** L’aiguille fait plus qu’éviter le sud. Elle indique une seule direction. L’honnêteté est plus grande que le fait d’éviter les mensonges."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 51:9",
+       "show": "Doctrine et Alliances 51:9",
+       "text": "Et que chacun agisse avec honnêteté, bénéficie de l’égalité parmi ce peuple et reçoive une part égale, afin que vous soyez un, tout comme je vous l’ai commandé."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’honnêteté, c’est plus que ne pas mentir."
+      },
+      {
+       "t": "p",
+       "text": "Elle indique une seule direction."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quatre directions de la vérité** Une boussole a quatre directions. L’honnêteté en a quatre aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Articles of Faith 1:13",
+       "show": "Articles de foi 1:13",
+       "text": "Nous croyons que nous devons être honnêtes, fidèles, chastes, bienveillants et vertueux, et que nous devons faire du bien à tous les hommes; en fait, nous pouvons dire que nous suivons l’exhortation de Paul: nous croyons tout, nous espérons tout, nous avons supporté beaucoup et nous espérons être capables de supporter tout. Nous recherchons tout ce qui est vertueux ou aimable, tout ce qui mérite l’approbation ou est digne de louange. Joseph Smith."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "C’est dire la vérité, parler vrai, vivre vrai et aimer la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Quatre directions, une seule vérité."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites confiance à l’aiguille** Quand le sentier disparaît, nous faisons confiance à la boussole. L’intégrité nous guidera quand d’autres choses échoueront."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 11:3",
+       "show": "Proverbes 11:3",
+       "text": "L'intégrité des hommes droits les dirige, Mais les détours des perfides causent leur ruine."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "L’honnêteté est une boussole morale qui nous guide dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "Faites confiance à l’aiguille."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dévier l’aiguille** Approchez un aimant d’une boussole, et elle indique la mauvaise direction. Un petit mensonge fait cela. Nous pensons être sur la bonne route, mais nous dérivons."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 32:23",
+       "show": "Nombres 32:23",
+       "text": "Mais si vous ne faites pas ainsi, vous péchez contre l'Éternel; sachez que votre péché vous atteindra."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "En étant malhonnêtes, les gens ne trompent qu’eux-mêmes."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne trompons que nous-mêmes."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une seule direction en tout lieu** Une boussole ne change pas en ville ou en forêt. Notre intégrité ne devrait pas non plus."
+      },
+      {
+       "t": "verse",
+       "ref": "Job 27:5",
+       "show": "Job 27:5",
+       "text": "Loin de moi la pensée de vous donner raison! Jusqu'à mon dernier soupir je défendrai mon innocence;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que vivre une vie d’intégrité exige d’être fidèle à Dieu, aux autres et à notre identité divine."
+      },
+      {
+       "t": "p",
+       "text": "La même direction, partout."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Marcher dans la direction** Connaître le nord ne suffit pas. Il faut le suivre. Il en va de même pour l’honnêteté."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Dire que nous avons de l’intégrité ne suffit pas si nos actes ne sont pas cohérents avec nos paroles."
+      },
+      {
+       "t": "p",
+       "text": "Marchez-y."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il était ouvert à être vérifié, et où rien n’était caché. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les adieux de Samuel",
+    "ref": "1 Samuel 12:3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Samuel était vieux et laissait la direction d’Israël. Il a demandé au peuple de parler s’il leur avait jamais fait du tort."
+     },
+     {
+      "t": "quote",
+      "text": "Me voici! Rendez témoignage contre moi, en présence de l'Éternel et en présence de son oint. De qui ai-je pris le bœuf et de qui ai-je pris l'âne? Qui ai-je opprimé, et qui ai-je traité durement? De qui ai-je reçu un présent, pour fermer les yeux sur lui? Je vous le rendrai."
+     },
+     {
+      "t": "p",
+      "text": "Samuel n’avait rien à cacher. Toute sa vie avait indiqué la même direction. Voilà ce que l’honnêteté nous donne : la liberté d’être vus."
+     }
+    ],
+    "show": "1 Samuel 12:3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous où vous vous sentez détourné de la route. Deuxièmement, choisissez une habitude honnête, comme dire toute la vérité même quand c’est petit. Troisièmement, pratiquez-la pendant une semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’honnêteté est un guide que Dieu nous a donné. Je sais qu’elle nous garde en sécurité. Je sais que Jésus-Christ n’a jamais changé de cap et n’en changera jamais. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une boussole",
+   "invitations": [
+    "Je vous invite à vous demander où vous vous sentez détourné de la route.",
+    "Je vous invite à choisir une habitude honnête, comme dire toute la vérité même quand c’est petit.",
+    "Je vous invite à la pratiquer pendant une semaine."
+   ],
+   "blessings": [
+    "Vous trouverez votre direction.",
+    "L’honnêteté fera partie de vous.",
+    "Vous sentirez la direction du Seigneur."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "La confiance ressemble à un compte en banque. Chaque acte honnête est un dépôt. Chaque acte malhonnête est un retrait. Quand le compte est plein, les gens vous confient de grandes choses. Quand il est vide, même des paroles vraies sont mises en doute. Et il faut longtemps pour le reconstituer."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’honnêteté construit un compte de confiance. Chaque choix honnête s’y ajoute."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des dépôts, pas seulement éviter la dette** Un compte ne sert pas seulement à éviter le découvert. Il sert à construire quelque chose. L’honnêteté est plus que le fait d’éviter les mensonges."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 51:9",
+       "show": "Doctrine et Alliances 51:9",
+       "text": "Et que chacun agisse avec honnêteté, bénéficie de l’égalité parmi ce peuple et reçoive une part égale, afin que vous soyez un, tout comme je vous l’ai commandé."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’honnêteté, c’est plus que ne pas mentir."
+      },
+      {
+       "t": "p",
+       "text": "Construisez, ne vous contentez pas d’éviter."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Toutes sortes de dépôts** Nous pouvons déposer de bien des façons : par ce que nous disons, par la façon dont nous vivons et par ce que nous aimons."
+      },
+      {
+       "t": "verse",
+       "ref": "Articles of Faith 1:13",
+       "show": "Articles de foi 1:13",
+       "text": "Nous croyons que nous devons être honnêtes, fidèles, chastes, bienveillants et vertueux, et que nous devons faire du bien à tous les hommes; en fait, nous pouvons dire que nous suivons l’exhortation de Paul: nous croyons tout, nous espérons tout, nous avons supporté beaucoup et nous espérons être capables de supporter tout. Nous recherchons tout ce qui est vertueux ou aimable, tout ce qui mérite l’approbation ou est digne de louange. Joseph Smith."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "C’est dire la vérité, parler vrai, vivre vrai et aimer la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Déposez de toutes les façons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que le compte guide** Un compte bien fourni nous permet de faire de bons choix. L’intégrité nous guide vers des décisions que nous pouvons assumer."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 11:3",
+       "show": "Proverbes 11:3",
+       "text": "L'intégrité des hommes droits les dirige, Mais les détours des perfides causent leur ruine."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "L’honnêteté est une boussole morale qui nous guide dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "Il guide nos choix."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le retrait** Un acte malhonnête retire plus qu’il n’y paraît. Le mensonge peut nous épargner un instant. Mais le coût retombe sur nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 32:23",
+       "show": "Nombres 32:23",
+       "text": "Mais si vous ne faites pas ainsi, vous péchez contre l'Éternel; sachez que votre péché vous atteindra."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "En étant malhonnêtes, les gens ne trompent qu’eux-mêmes."
+      },
+      {
+       "t": "p",
+       "text": "Le coût retombe sur nous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dignes de confiance auprès de Dieu et des gens** Le meilleur compte est celui que nous détenons auprès de Dieu et des personnes autour de nous. L’intégrité construit les deux."
+      },
+      {
+       "t": "verse",
+       "ref": "Job 27:5",
+       "show": "Job 27:5",
+       "text": "Loin de moi la pensée de vous donner raison! Jusqu'à mon dernier soupir je défendrai mon innocence;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que vivre une vie d’intégrité exige d’être fidèle à Dieu, aux autres et à notre identité divine."
+      },
+      {
+       "t": "p",
+       "text": "Dignes de confiance auprès de Dieu et des autres."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Payer ce que nous promettons** Les promesses sont des chèques. Elles doivent être honorées. Des paroles qui ne sont pas tenues nous laissent à découvert."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Dire que nous avons de l’intégrité ne suffit pas si nos actes ne sont pas cohérents avec nos paroles."
+      },
+      {
+       "t": "p",
+       "text": "Tenez parole."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un lui a fait confiance parce qu’il était honnête. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Hyrum Smith",
+    "ref": "Doctrine and Covenants 124:15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le Seigneur a parlé de Hyrum Smith, qui était le frère de Joseph Smith."
+     },
+     {
+      "t": "quote",
+      "text": "Et de plus, en vérité, je te le dis, mon serviteur Hyrum Smith est béni; car moi, le Seigneur, je l’aime à cause de l’intégrité de son cœur, et parce qu’il aime ce qui est juste devant moi, dit le Seigneur."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur n’a pas nommé les talents de Hyrum. Il a nommé l’intégrité de son cœur. C’est un compte de confiance bien rempli, bâti un acte honnête à la fois."
+     }
+    ],
+    "show": "Doctrine et Alliances 124:15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une promesse que vous avez faite récemment. Deuxièmement, tenez-la cette semaine. Troisièmement, faites un nouveau dépôt honnête chaque jour."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’honnêteté bâtit la confiance avec Dieu et avec les gens. Je sais que le Seigneur aime ceux dont le cœur est droit. Je sais que Jésus-Christ est fidèle à chaque promesse. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un compte en banque de confiance",
+   "invitations": [
+    "Je vous invite à penser à une promesse que vous avez faite récemment.",
+    "Je vous invite à la tenir cette semaine.",
+    "Je vous invite à faire un nouveau dépôt honnête chaque jour."
+   ],
+   "blessings": [
+    "La confiance grandira.",
+    "Votre parole aura du poids.",
+    "Vous serez fidèle dans les petites choses."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 25:21",
+    "text": "Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître.",
+    "show": "Matthieu 25:21"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un pont ne fonctionne que si chaque poutre est saine. Une fissure cachée, et tout est en danger. Les gens traversent les ponts sans vérifier chaque poutre. Ils font confiance au constructeur. L’honnêteté fait de nous un pont que les gens peuvent traverser. Les autres peuvent s’appuyer sur notre parole sans crainte."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’honnêteté fait de nous un pont digne de confiance. Il porte le poids quand d’autres s’y appuient."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus qu’une surface propre** Un pont n’est pas solide simplement parce qu’il a bon aspect. L’honnêteté va plus loin que ne pas mentir."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 51:9",
+       "show": "Doctrine et Alliances 51:9",
+       "text": "Et que chacun agisse avec honnêteté, bénéficie de l’égalité parmi ce peuple et reçoive une part égale, afin que vous soyez un, tout comme je vous l’ai commandé."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’honnêteté, c’est plus que ne pas mentir."
+      },
+      {
+       "t": "p",
+       "text": "Elle va plus loin."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Solide dans chaque poutre** Chaque partie du pont compte. L’honnêteté atteint notre parole, notre vie et notre amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Articles of Faith 1:13",
+       "show": "Articles de foi 1:13",
+       "text": "Nous croyons que nous devons être honnêtes, fidèles, chastes, bienveillants et vertueux, et que nous devons faire du bien à tous les hommes; en fait, nous pouvons dire que nous suivons l’exhortation de Paul: nous croyons tout, nous espérons tout, nous avons supporté beaucoup et nous espérons être capables de supporter tout. Nous recherchons tout ce qui est vertueux ou aimable, tout ce qui mérite l’approbation ou est digne de louange. Joseph Smith."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "C’est dire la vérité, parler vrai, vivre vrai et aimer la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Chaque poutre compte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il nous fait traverser** Un pont nous mène là où nous voulons aller. L’intégrité nous porte à travers les passages difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 11:3",
+       "show": "Proverbes 11:3",
+       "text": "L'intégrité des hommes droits les dirige, Mais les détours des perfides causent leur ruine."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "L’honnêteté est une boussole morale qui nous guide dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "Il nous fait traverser."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La fissure cachée** Une fissure cachée s’agrandit. Un choix malhonnête fait de même. Il nous affaiblit avant que nous le remarquions."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 32:23",
+       "show": "Nombres 32:23",
+       "text": "Mais si vous ne faites pas ainsi, vous péchez contre l'Éternel; sachez que votre péché vous atteindra."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Honesty, a Moral Compass » (titre original anglais) à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "En étant malhonnêtes, les gens ne trompent qu’eux-mêmes."
+      },
+      {
+       "t": "p",
+       "text": "La fissure est la nôtre."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ancré en Dieu** Un pont est ancré sur les deux rives. Notre intégrité est ancrée en Dieu et dans les personnes que nous servons."
+      },
+      {
+       "t": "verse",
+       "ref": "Job 27:5",
+       "show": "Job 27:5",
+       "text": "Loin de moi la pensée de vous donner raison! Jusqu'à mon dernier soupir je défendrai mon innocence;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que vivre une vie d’intégrité exige d’être fidèle à Dieu, aux autres et à notre identité divine."
+      },
+      {
+       "t": "p",
+       "text": "Ancré des deux côtés."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Construit, pas seulement dessiné** Un plan sur le papier ne traverse rien. Il faut construire le pont. Nos paroles doivent être mises en œuvre."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jack N. Gerard, des soixante-dix, a donné cet enseignement dans son discours « Integrity: A Christlike Attribute » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Dire que nous avons de l’intégrité ne suffit pas si nos actes ne sont pas cohérents avec nos paroles."
+      },
+      {
+       "t": "p",
+       "text": "Construisez ce que vous dites."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a été tenté de cacher quelque chose et a choisi de dire la vérité. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ananias et la demi-vérité",
+    "ref": "Acts 5:3–4",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ananias a vendu une terre et a donné une partie de l’argent à l’Église. Il a dit que c’était tout."
+     },
+     {
+      "t": "quote",
+      "text": "Pierre lui dit: Ananias, pourquoi Satan a-t-il rempli ton cœur, au point que tu mentes au Saint-Esprit, et que tu aies retenu une partie du prix du champ? S'il n'eût pas été vendu, ne te restait-il pas? Et, après qu'il a été vendu, le prix n'était-il pas à ta disposition? Comment as-tu pu mettre en ton cœur un pareil dessein? Ce n'est pas à des hommes que tu as menti, mais à Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Il n’avait rien à donner du tout. Le tort était dans la feinte. Nous ne pouvons pas tromper Dieu, et nous n’en avons pas besoin. Être simple et vrai suffit."
+     }
+    ],
+    "show": "Actes 5:3–4"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, cherchez dans un domaine de votre vie une fissure cachée, comme une demi-vérité ou une exagération. Deuxièmement, réparez-la. Troisièmement, priez pour avoir de l’aide afin d’être un pont que les autres peuvent traverser."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu voit notre cœur et nous aime. Je sais que l’honnêteté donne une paix que rien d’autre ne peut donner. Je sais que Jésus-Christ est le pont entre nous et notre Père. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un pont",
+   "invitations": [
+    "Je vous invite à chercher dans un domaine de votre vie une fissure cachée, comme une demi-vérité ou une exagération.",
+    "Je vous invite à la réparer.",
+    "Je vous invite à prier pour avoir de l’aide afin d’être un pont que les autres peuvent traverser."
+   ],
+   "blessings": [
+    "Vous serez quelqu’un en qui les autres peuvent avoir confiance.",
+    "Votre intégrité sera ferme.",
+    "Votre exemple bénira les autres."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 5:16",
+    "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
+    "show": "Matthieu 5:16"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président James E. Faust",
+    "Talk": "« Honesty, a Moral Compass » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1996"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président James E. Faust",
+    "Talk": "« Honesty, a Moral Compass » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1996"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président James E. Faust",
+    "Talk": "« Honesty, a Moral Compass » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1996"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président James E. Faust",
+    "Talk": "« Honesty, a Moral Compass » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1996"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Jack N. Gerard",
+    "Talk": "« Integrity: A Christlike Attribute » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Jack N. Gerard",
+    "Talk": "« Integrity: A Christlike Attribute » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un fil à plomb",
+    "Story": "Nathanaël, un homme sans ruse",
+    "Reference": "Jean 1:47"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une vitre claire",
+    "Story": "Zachée répare",
+    "Reference": "Luc 19:8"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une boussole",
+    "Story": "Les adieux de Samuel",
+    "Reference": "1 Samuel 12:3"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un compte en banque de confiance",
+    "Story": "Hyrum Smith",
+    "Reference": "Doctrine et Alliances 124:15"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un pont",
+    "Story": "Ananias et la demi-vérité",
+    "Reference": "Actes 5:3–4"
+   }
+  ],
+  "verses": "Doctrine et Alliances 51:9; Articles de foi 1:13; Proverbes 11:3; Nombres 32:23; Job 27:5; Jacques 1:22; Jean 1:47; Luc 19:8; 1 Samuel 12:3; Doctrine et Alliances 124:15; Actes 5:3–4."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
