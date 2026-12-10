@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "loneliness-and-belonging",
+ "title": "La solitude et l’appartenance",
+ "phase": 9,
+ "order": 6,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "C’est l’heure du déjeuner dans une nouvelle école. Vous êtes debout avec votre plateau et vous regardez autour de vous. Chaque table semble pleine. Chaque groupe semble se connaître. Pendant une longue minute, vous vous demandez s’il y a une place pour vous. Puis quelqu’un vous fait signe et se pousse. « Assieds-toi ici. » Peu de mots comptent davantage."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Chacun a besoin d’une place à la table. Dieu en garde une pour chacun de nous, et nous pouvons en garder une pour les autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Beaucoup se sentent seuls** La solitude est réelle, et elle est courante. Si vous la ressentez, vous n’êtes pas bizarre. Beaucoup la ressentent."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’aujourd’hui beaucoup se sentent seuls et isolés."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup se sentent seuls."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous avons besoin d’appartenir** L’appartenance n’est pas un luxe. C’est quelque chose dont nous avons besoin pour aller bien."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:25",
+       "show": "1 Corinthiens 12:25",
+       "text": "afin qu'il n'y ait pas de division dans le corps, mais que les membres aient également soin les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le sentiment d’appartenance est important pour notre bien-être physique, mental et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "L’appartenance compte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Sauveur nous compte** Quelle que soit notre impression, le Sauveur connaît notre nom et notre place. Il compte chacun de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 15:4–5",
+       "show": "Luc 15:4–5",
+       "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,"
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le message est clair : le Sauveur nous compte chacun et veille sur nous."
+      },
+      {
+       "t": "p",
+       "text": "Il vous compte."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**N’attendez pas d’être invité** Parfois, nous restons assis à attendre qu’on nous demande. L’appartenance commence souvent quand nous tendons la main."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:24",
+       "show": "Doctrine et Alliances 38:24",
+       "text": "Et que chacun estime son frère comme lui-même et pratique la vertu et la sainteté devant moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’appartenance ne vient pas quand nous l’attendons, mais quand nous tendons la main pour nous aider les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Tendez la main."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soyez celui qui fait signe** Nous pouvons être la personne qui se pousse et dit : « Assieds-toi ici. » Ce petit geste change une journée."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Dans son Église rétablie, nous sommes tous meilleurs quand personne n’est assis seul."
+      },
+      {
+       "t": "p",
+       "text": "Gardez une place."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous avons besoin les uns des autres, et nous avons besoin de Lui** Une table fonctionne mieux quand nous y sommes tous. Nous nous rassemblons pour adorer, et Il est là."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:20",
+       "show": "Matthieu 18:20",
+       "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux."
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous adorons le dimanche pour nous rappeler que nous avons besoin les uns des autres et que, ensemble, nous avons besoin de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Venez à la table."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un lui a fait de la place, ou où il a fait de la place à quelqu’un. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Élie se sent seul",
+    "ref": "1 Kings 19:10, 12, 18",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Élie s’est enfui dans le désert. Il pensait être le seul fidèle qui restait."
+     },
+     {
+      "t": "quote",
+      "text": "Il répondit: J'ai déployé mon zèle pour l'Éternel, le Dieu des armées; car les enfants d'Israël ont abandonné ton alliance, ils ont renversé tes autels, et ils ont tué par l'épée tes prophètes; je suis resté, moi seul, et ils cherchent à m'ôter la vie. Et après le tremblement de terre, un feu: l'Éternel n'était pas dans le feu. Et après le feu, un murmure doux et léger. Mais je laisserai en Israël sept mille hommes, tous ceux qui n'ont point fléchi les genoux devant Baal, et dont la bouche ne l'a point baisé."
+     },
+     {
+      "t": "p",
+      "text": "Élie croyait être seul. Il ne l’était pas. Le Seigneur lui a parlé avec douceur et lui a dit qu’il y avait des milliers d’autres fidèles."
+     }
+    ],
+    "show": "1 Rois 19:10, 12, 18"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne qui se sent peut-être mise à l’écart dans votre paroisse ou branche. Deuxièmement, priez pour avoir le courage de dire bonjour. Troisièmement, asseyez-vous avec elle dimanche prochain."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur nous compte chacun. Je sais qu’il y a une place pour tous à sa table. Je sais que de petits gestes d’accueil changent des vies. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une place à la table du déjeuner",
+   "invitations": [
+    "Je vous invite à penser à une personne qui se sent peut-être mise à l’écart dans votre paroisse ou branche.",
+    "Je vous invite à prier pour avoir le courage de dire bonjour.",
+    "Je vous invite à vous asseoir avec elle dimanche prochain."
+   ],
+   "blessings": [
+    "Elle sentira qu’elle appartient.",
+    "Vous trouverez du courage.",
+    "Vous vous ferez un ami."
+   ],
+   "closingVerse": {
+    "ref": "John 13:35",
+    "text": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres.",
+    "show": "Jean 13:35"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une famille emménage dans une nouvelle ville. Il y a des cartons partout. Les rues sont inconnues. Personne ne connaît leur nom. La première semaine paraît très longue. Puis un voisin frappe à la porte avec une assiette de nourriture et dit : « Bienvenue. Nous sommes contents que vous soyez là. » La ville paraît un peu plus petite et un peu plus chaleureuse. C’est ce que fait l’appartenance."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’appartenance commence souvent par un voisin qui frappe à la porte."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La douleur d’une nouvelle ville** Déménager, changer d’emploi, perdre un ami ou vieillir peut nous laisser un sentiment de solitude. Beaucoup portent cette douleur."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’aujourd’hui beaucoup se sentent seuls et isolés."
+      },
+      {
+       "t": "p",
+       "text": "La douleur est courante."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un foyer est plus qu’une maison** Une maison devient un foyer quand nous sentons que nous y appartenons. Nous en avons besoin pour tout notre bien-être."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:25",
+       "show": "1 Corinthiens 12:25",
+       "text": "afin qu'il n'y ait pas de division dans le corps, mais que les membres aient également soin les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le sentiment d’appartenance est important pour notre bien-être physique, mental et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "Le foyer, c’est l’appartenance."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Sauveur connaît l’adresse** Le Sauveur sait où nous vivons et ce que nous portons. Il veille sur chacun de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 15:4–5",
+       "show": "Luc 15:4–5",
+       "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,"
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le message est clair : le Sauveur nous compte chacun et veille sur nous."
+      },
+      {
+       "t": "p",
+       "text": "Il sait où vous êtes."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Frappez les premiers** La nouvelle famille attend. Les voisins frappent. L’appartenance grandit quand nous tendons la main."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:24",
+       "show": "Doctrine et Alliances 38:24",
+       "text": "Et que chacun estime son frère comme lui-même et pratique la vertu et la sainteté devant moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’appartenance ne vient pas quand nous l’attendons, mais quand nous tendons la main pour nous aider les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Frappez les premiers."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas d’étranger à la table** Dans l’Église, personne ne devrait être assis seul. Nous ne sommes pas des étrangers. Nous sommes une même maisonnée."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Dans son Église rétablie, nous sommes tous meilleurs quand personne n’est assis seul."
+      },
+      {
+       "t": "p",
+       "text": "Il n’y a pas d’étrangers ici."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un quartier a besoin de voisins** Nous ne pouvons pas former un quartier tout seuls. Nous nous rassemblons pour adorer, et nous Le trouvons, ainsi que les uns les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:20",
+       "show": "Matthieu 18:20",
+       "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux."
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous adorons le dimanche pour nous rappeler que nous avons besoin les uns des autres et que, ensemble, nous avons besoin de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons besoin les uns des autres."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il était nouveau quelque part et a été accueilli. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ruth, l’étrangère",
+    "ref": "Ruth 2:10, 12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ruth était une étrangère dans un pays étranger. Elle est allée aux champs chercher de la nourriture. Boaz l’a remarquée."
+     },
+     {
+      "t": "quote",
+      "text": "Alors elle tomba sur sa face et se prosterna contre terre, et elle lui dit: Comment ai-je trouvé grâce à tes yeux, pour que tu t'intéresses à moi, à moi qui suis une étrangère? Que l'Éternel te rende ce que tu as fait, et que ta récompense soit entière de la part de l'Éternel, le Dieu d'Israël, sous les ailes duquel tu es venue te réfugier!"
+     },
+     {
+      "t": "p",
+      "text": "Ruth se sentait étrangère. Boaz lui a fait sentir qu’elle appartenait. Un acte de bonté a commencé sa nouvelle vie."
+     }
+    ],
+    "show": "Ruth 2:10, 12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un de nouveau dans votre paroisse, branche ou quartier. Deuxièmement, demandez à notre Père céleste comment l’accueillir. Troisièmement, frappez à sa porte, appelez ou envoyez un mot cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur nous connaît quand nous sommes nouveaux et seuls. Je sais qu’un accueil peut changer toute une saison. Je sais que personne n’a à rester un étranger. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une famille nouvelle en ville",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un de nouveau dans votre paroisse, branche ou quartier.",
+    "Je vous invite à demander à notre Père céleste comment l’accueillir.",
+    "Je vous invite à frapper à sa porte, à appeler ou à envoyer un mot cette semaine."
+   ],
+   "blessings": [
+    "Elle se sentira accueillie.",
+    "Vous serez guidé.",
+    "Une amitié commencera."
+   ],
+   "closingVerse": {
+    "ref": "Romans 12:4-5",
+    "text": "Car, comme nous avons plusieurs membres dans un seul corps, et que tous les membres n'ont pas la même fonction, ainsi, nous qui sommes plusieurs, nous formons un seul corps en Christ, et nous sommes tous membres les uns des autres.",
+    "show": "Romains 12:4–5"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "À un grand rassemblement, on vous donne un badge avec votre nom. Au début, cela paraît peu de chose. Mais quelque chose change quand quelqu’un le regarde et dit votre nom. « Bonjour, Sarah. » Tout à coup, vous n’êtes plus un visage parmi la foule. Vous êtes connue. La solitude commence souvent à s’adoucir quand on nous appelle par notre nom."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La solitude s’adoucit quand nous sommes connus par notre nom. Dieu connaît le nôtre."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foule et la douleur** Nous pouvons être dans une pièce bondée et nous sentir complètement seuls. Beaucoup le vivent."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’aujourd’hui beaucoup se sentent seuls et isolés."
+      },
+      {
+       "t": "p",
+       "text": "La douleur est réelle."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Être connu compte** Être connu fait partie du bien-être. Nous en avons besoin pour notre cœur et notre foi."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:25",
+       "show": "1 Corinthiens 12:25",
+       "text": "afin qu'il n'y ait pas de division dans le corps, mais que les membres aient également soin les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le sentiment d’appartenance est important pour notre bien-être physique, mental et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "Être connu compte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il connaît votre nom** Le Sauveur ne voit pas une foule. Il voit chaque personne. Il compte chacun."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 15:4–5",
+       "show": "Luc 15:4–5",
+       "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,"
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le message est clair : le Sauveur nous compte chacun et veille sur nous."
+      },
+      {
+       "t": "p",
+       "text": "Il connaît votre nom."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dites le premier bonjour** Attendre que quelqu’un dise notre nom peut prendre longtemps. Souvent, nous commençons par dire le sien."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:24",
+       "show": "Doctrine et Alliances 38:24",
+       "text": "Et que chacun estime son frère comme lui-même et pratique la vertu et la sainteté devant moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’appartenance ne vient pas quand nous l’attendons, mais quand nous tendons la main pour nous aider les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Dites son nom."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Personne sans badge** Dans son Église, personne ne devrait être assis seul et sans être remarqué. Nous sommes une même maisonnée."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Dans son Église rétablie, nous sommes tous meilleurs quand personne n’est assis seul."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez chacun."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rassemblés** Un badge compte davantage dans une salle pleine de gens. Nous nous rassemblons pour adorer, et nous découvrons que nous avons besoin les uns des autres, et de Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:20",
+       "show": "Matthieu 18:20",
+       "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux."
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous adorons le dimanche pour nous rappeler que nous avons besoin les uns des autres et que, ensemble, nous avons besoin de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Rassemblez-vous."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un s’est souvenu de son nom et où cela a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Agar dans le désert",
+    "ref": "Genesis 21:17, 19",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Agar était seule dans le désert avec son fils. Elle pensait que personne ne les voyait."
+     },
+     {
+      "t": "quote",
+      "text": "Dieu entendit la voix de l'enfant; et l'ange de Dieu appela du ciel Agar, et lui dit: Qu'as-tu, Agar? Ne crains point, car Dieu a entendu la voix de l'enfant dans le lieu où il est. Et Dieu lui ouvrit les yeux, et elle vit un puits d'eau; elle alla remplir d'eau l'outre, et donna à boire à l'enfant."
+     },
+     {
+      "t": "p",
+      "text": "Dieu l’a appelée par son nom. Il avait entendu. Même dans le désert, elle était connue."
+     }
+    ],
+    "show": "Genèse 21:17, 19"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, apprenez le nom d’une personne que vous ne connaissez pas encore à l’église. Deuxièmement, dites-le-lui avec un sourire. Troisièmement, souvenez-vous-en la semaine prochaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu connaît mon nom. Je sais qu’Il nous entend dans le désert. Je sais que nous pouvons aider les autres à se sentir connus. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un badge avec un nom",
+   "invitations": [
+    "Je vous invite à apprendre le nom d’une personne que vous ne connaissez pas encore à l’église.",
+    "Je vous invite à le lui dire avec un sourire.",
+    "Je vous invite à vous en souvenir la semaine prochaine."
+   ],
+   "blessings": [
+    "Elle se sentira connue.",
+    "Vous vous sentirez relié.",
+    "Votre paroisse ou branche aura davantage l’air d’une famille."
+   ],
+   "closingVerse": {
+    "ref": "1 Corinthians 12:12",
+    "text": "Car, comme le corps est un et a plusieurs membres, et comme tous les membres du corps, malgré leur nombre, ne forment qu'un seul corps, ainsi en est-il de Christ.",
+    "show": "1 Corinthiens 12:12"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Le photographe dit : « Serrez-vous, tout le monde. » Et les gens se déplacent. Quelqu’un au bord s’avance. Un petit enfant est porté devant. Une personne reste toujours au fond, à moitié hors du cadre. Puis quelqu’un dit : « Viens ici, on a de la place. » Ce moment où l’on fait de la place, c’est à cela que ressemble l’appartenance."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’appartenance, c’est faire de la place dans le cadre, pour que personne ne reste en dehors."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quelqu’un est toujours au bord** Dans la plupart des groupes, quelqu’un se tient au bord. Beaucoup se sentent mis à l’écart et seuls."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’aujourd’hui beaucoup se sentent seuls et isolés."
+      },
+      {
+       "t": "p",
+       "text": "Quelqu’un est au bord."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un groupe a besoin de tous** Une photo avec un trou paraît incomplète. L’appartenance est importante pour chacun de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:25",
+       "show": "1 Corinthiens 12:25",
+       "text": "afin qu'il n'y ait pas de division dans le corps, mais que les membres aient également soin les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le sentiment d’appartenance est important pour notre bien-être physique, mental et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "Le groupe a besoin de vous."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il garde une place pour vous** Le Sauveur voit la personne au bord. Il compte chaque personne et veille sur chacune."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 15:4–5",
+       "show": "Luc 15:4–5",
+       "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,"
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le message est clair : le Sauveur nous compte chacun et veille sur nous."
+      },
+      {
+       "t": "p",
+       "text": "Il garde une place."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Avancez vers le cadre** Si nous sommes au bord, nous pouvons entrer. Si nous sommes dans le cadre, nous pouvons tendre la main."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:24",
+       "show": "Doctrine et Alliances 38:24",
+       "text": "Et que chacun estime son frère comme lui-même et pratique la vertu et la sainteté devant moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’appartenance ne vient pas quand nous l’attendons, mais quand nous tendons la main pour nous aider les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Entrez. Tendez la main."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tout le monde sur la photo** Dans l’Église, nous voulons que tout le monde soit sur la photo. Personne ne devrait être assis seul."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Dans son Église rétablie, nous sommes tous meilleurs quand personne n’est assis seul."
+      },
+      {
+       "t": "p",
+       "text": "Faites de la place."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La photo est meilleure ensemble** Une photo d’une seule personne n’est qu’un portrait. Une photo de groupe raconte une histoire. Nous avons besoin les uns des autres, et nous avons besoin de Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:20",
+       "show": "Matthieu 18:20",
+       "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux."
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous adorons le dimanche pour nous rappeler que nous avons besoin les uns des autres et que, ensemble, nous avons besoin de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Meilleurs ensemble."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un lui a fait de la place dans un groupe. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Zachée dans l’arbre",
+    "ref": "Luke 19:3, 5–6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Zachée était le chef des publicains. Beaucoup en ville le regardaient de haut. Il voulait voir Jésus, mais il était petit et la foule était dense."
+     },
+     {
+      "t": "quote",
+      "text": "cherchait à voir qui était Jésus; mais il ne pouvait y parvenir, à cause de la foule, car il était de petite taille. Lorsque Jésus fut arrivé à cet endroit, il leva les yeux et lui dit: Zachée, hâte-toi de descendre; car il faut que je demeure aujourd'hui dans ta maison. Zachée se hâta de descendre, et le reçut avec joie."
+     },
+     {
+      "t": "p",
+      "text": "Jésus s’est arrêté dans la foule. Il a levé les yeux. Il a appelé Zachée par son nom et a fait de la place à sa table. Zachée L’a reçu avec joie."
+     }
+    ],
+    "show": "Luc 19:3, 5–6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, remarquez qui se tient au bord d’un groupe dont vous faites partie. Deuxièmement, priez pour avoir le courage de l’y faire entrer. Troisièmement, dites : « Venez avec nous », cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur lève les yeux et nous voit. Je sais qu’Il fait de la place. Je sais que nous pouvons faire de même pour les autres. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Faire de la place sur une photo de groupe",
+   "invitations": [
+    "Je vous invite à remarquer qui se tient au bord d’un groupe dont vous faites partie.",
+    "Je vous invite à prier pour avoir le courage de l’y faire entrer.",
+    "Je vous invite à dire : « Venez avec nous », cette semaine."
+   ],
+   "blessings": [
+    "Il se sentira inclus.",
+    "Vous trouverez du courage.",
+    "Votre groupe sera plus fort."
+   ],
+   "closingVerse": {
+    "ref": "1 Corinthians 12:21",
+    "text": "L'œil ne peut pas dire à la main: Je n'ai pas besoin de toi; ni la tête dire aux pieds: Je n'ai pas besoin de vous.",
+    "show": "1 Corinthiens 12:21"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un phare se dresse seul sur une pointe rocheuse. Nuit après nuit, il envoie son faisceau sur l’eau sombre. Il peut paraître solitaire. Mais tous les navires le long de la côte se guident sur lui. Le gardien n’est jamais aussi seul qu’il en a l’air. Beaucoup le regardent et comptent sur lui. Se sentir seul et être seul ne sont pas toujours la même chose."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Se sentir seul n’est pas la même chose qu’être seul. Le Seigneur et les autres sont plus proches que nous le pensons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière solitaire** Un phare peut paraître solitaire. Nous aussi. Beaucoup se sentent ainsi."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’aujourd’hui beaucoup se sentent seuls et isolés."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup se sentent seuls."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Même un phare a besoin d’un port** Nous ne sommes pas faits pour rester seuls. L’appartenance nous aide à briller, et elle nous garde en bonne santé."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:25",
+       "show": "1 Corinthiens 12:25",
+       "text": "afin qu'il n'y ait pas de division dans le corps, mais que les membres aient également soin les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le sentiment d’appartenance est important pour notre bien-être physique, mental et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons besoin d’un port."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Gardien du gardien** Quelqu’un veille sur le gardien du phare. Le Sauveur veille sur chacun de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 15:4–5",
+       "show": "Luc 15:4–5",
+       "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,"
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le message est clair : le Sauveur nous compte chacun et veille sur nous."
+      },
+      {
+       "t": "p",
+       "text": "Il veille sur vous."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Envoyez un signal** Le phare envoie un faisceau. Nous pouvons aussi envoyer un signal. Un appel, une visite ou une parole aimable."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:24",
+       "show": "Doctrine et Alliances 38:24",
+       "text": "Et que chacun estime son frère comme lui-même et pratique la vertu et la sainteté devant moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Doctrine of Belonging » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "L’appartenance ne vient pas quand nous l’attendons, mais quand nous tendons la main pour nous aider les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Envoyez un signal."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Toute une côte de lumières** Beaucoup de phares bordent la côte. Chacun aide les autres à trouver leur chemin. Dans son Église, personne ne devrait être assis seul."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « No One Sits Alone » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Dans son Église rétablie, nous sommes tous meilleurs quand personne n’est assis seul."
+      },
+      {
+       "t": "p",
+       "text": "Une côte de lumières."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les navires ont besoin de lumières, et les lumières ont besoin de navires** Le phare a une raison d’être parce que les navires ont besoin de lui. Nous trouvons notre raison d’être avec les autres, et avec Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:20",
+       "show": "Matthieu 18:20",
+       "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux."
+      },
+      {
+       "t": "p",
+       "text": "Elder David L. Buckner, des soixante-dix, a donné cet enseignement dans son discours « Ye Are My Friends » (titre original anglais) à la conférence générale d’octobre 2024 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Nous adorons le dimanche pour nous rappeler que nous avons besoin les uns des autres et que, ensemble, nous avons besoin de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons besoin les uns des autres."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est senti seul mais a appris plus tard qu’il ne l’était pas. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Paul se tient seul",
+    "ref": "2 Timothy 4:16–17",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Paul était en prison et allait bientôt comparaître en justice. Ses amis étaient partis."
+     },
+     {
+      "t": "quote",
+      "text": "Dans ma première défense, personne ne m'a assisté, mais tous m'ont abandonné. Que cela ne leur soit point imputé! C'est le Seigneur qui m'a assisté et qui m'a fortifié, afin que la prédication fût accomplie par moi et que tous les païens l'entendissent. Et j'ai été délivré de la gueule du lion."
+     },
+     {
+      "t": "p",
+      "text": "Personne ne se tenait avec Paul. Mais le Seigneur, si. Quand nous nous sentons seuls, sa proximité peut quand même être réelle."
+     }
+    ],
+    "show": "2 Timothée 4:16–17"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un moment où vous vous êtes senti seul et avez remarqué plus tard que Dieu était proche. Deuxièmement, remerciez notre Père céleste pour cela. Troisièmement, soyez une lumière pour quelqu’un qui se sent seul cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur se tient avec nous quand les autres ne le font pas. Je sais qu’Il nous compte chacun. Je sais que nous pouvons être des lumières les uns pour les autres. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un phare",
+   "invitations": [
+    "Je vous invite à penser à un moment où vous vous êtes senti seul et avez remarqué plus tard que Dieu était proche.",
+    "Je vous invite à remercier notre Père céleste pour cela.",
+    "Je vous invite à être une lumière pour quelqu’un qui se sent seul cette semaine."
+   ],
+   "blessings": [
+    "Vous verrez sa main dans votre passé.",
+    "Votre reconnaissance grandira.",
+    "Quelqu’un se sentira moins seul."
+   ],
+   "closingVerse": {
+    "ref": "John 14:18",
+    "text": "Je ne vous laisserai pas orphelins, je viendrai à vous.",
+    "show": "Jean 14:18"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Gerrit W. Gong, du Collège des douze apôtres",
+    "Talk": "« No One Sits Alone » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025 (session du samedi après-midi)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« The Doctrine of Belonging » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022 (session du samedi après-midi)"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder David L. Buckner, des soixante-dix",
+    "Talk": "« Ye Are My Friends » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2024 (session du samedi après-midi)"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« The Doctrine of Belonging » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022 (session du samedi après-midi)"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Gerrit W. Gong, du Collège des douze apôtres",
+    "Talk": "« No One Sits Alone » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025 (session du samedi après-midi)"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder David L. Buckner, des soixante-dix",
+    "Talk": "« Ye Are My Friends » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2024 (session du samedi après-midi)"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une place à la table du déjeuner",
+    "Story": "Élie se sent seul",
+    "Reference": "1 Rois 19:10, 12, 18"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une famille nouvelle en ville",
+    "Story": "Ruth, l’étrangère",
+    "Reference": "Ruth 2:10, 12"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un badge avec un nom",
+    "Story": "Agar dans le désert",
+    "Reference": "Genèse 21:17, 19"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Faire de la place sur une photo de groupe",
+    "Story": "Zachée dans l’arbre",
+    "Reference": "Luc 19:3, 5–6"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un phare",
+    "Story": "Paul se tient seul",
+    "Reference": "2 Timothée 4:16–17"
+   }
+  ],
+  "verses": "Genèse 2:18; 1 Corinthiens 12:25; Luc 15:4–5; Doctrine et Alliances 38:24; Éphésiens 2:19; Matthieu 18:20; 1 Rois 19:10, 12, 18; Ruth 2:10, 12; Genèse 21:17, 19; Luc 19:3, 5–6; 2 Timothée 4:16–17."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

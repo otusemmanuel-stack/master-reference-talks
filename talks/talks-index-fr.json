@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 24,
- "count": 59,
+ "indexVersion": 25,
+ "count": 61,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -475,6 +475,22 @@
    "order": 5,
    "file": "fr/starting-again-after-mistakes.json",
    "bytes": 50728
+  },
+  {
+   "id": "loneliness-and-belonging",
+   "title": "La solitude et l’appartenance",
+   "phase": 9,
+   "order": 6,
+   "file": "fr/loneliness-and-belonging.json",
+   "bytes": 48851
+  },
+  {
+   "id": "strength-in-weakness",
+   "title": "La force dans la faiblesse",
+   "phase": 9,
+   "order": 7,
+   "file": "fr/strength-in-weakness.json",
+   "bytes": 61172
   }
  ]
 }
