@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "facing-fear",
+ "title": "Affronter la peur",
+ "phase": 9,
+ "order": 3,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un petit enfant se réveille la nuit dans une chambre sombre. Tout semble plus grand. Un manteau sur une chaise ressemble à un monstre. Puis un parent allume la veilleuse. La chambre est la même. Mais elle ne fait plus le même effet. La peur diminue quand la lumière s’allume. Jésus-Christ est cette lumière."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La peur diminue quand la lumière s’allume. Le Sauveur est la lumière."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La peur est ancienne** La peur n’est pas un problème moderne. Elle est avec nous depuis le commencement."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 3:10",
+       "show": "Genèse 3:10",
+       "text": "Il répondit: J'ai entendu ta voix dans le jardin, et j'ai eu peur, parce que je suis nu, et je me suis caché."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la peur n’est pas nouvelle."
+      },
+      {
+       "t": "p",
+       "text": "La peur est ancienne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nommez ce qui vous effraie** Cela aide de savoir ce qu’il y a sous le lit. Nommez la peur."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Nous craignons l’échec, le rejet, la déception et l’inconnu."
+      },
+      {
+       "t": "p",
+       "text": "Nommez la peur."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soyez prêts, et n’ayez pas peur** Une veilleuse n’enlève pas le noir. Elle nous aide à être prêts. Être préparé nous aide à rester calmes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:30",
+       "show": "Doctrine et Alliances 38:30",
+       "text": "Je vous dis ces choses à cause de vos prières; amassez donc de la sagesse dans votre sein, de peur que la méchanceté des hommes ne vous révèle ces choses par leur méchanceté, d’une manière qui parlera à vos oreilles d’une voix plus forte que celle qui ébranlera la terre; mais si vous êtes préparés, vous ne craindrez pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Oui, nous vivons des temps périlleux, mais tant que nous restons sur le chemin de l’alliance, nous n’avons pas à craindre."
+      },
+      {
+       "t": "p",
+       "text": "Soyez préparé."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Choisissez une confiance audacieuse** Nous pouvons choisir de vivre dans la lumière, et non dans le coin de la pièce."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons mettre de côté nos peurs et vivre plutôt avec joie, humilité, espérance et une confiance audacieuse que le Seigneur est avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Mettez la peur de côté."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’amour allume la lumière** Quand un enfant sait qu’un parent est près de lui, la peur s’estompe. L’amour du Christ fait la même chose pour nous."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:18",
+       "show": "1 Jean 4:18",
+       "text": "La crainte n'est pas dans l'amour, mais l'amour parfait bannit la crainte; car la crainte suppose un châtiment, et celui qui craint n'est pas parfait dans l'amour."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’amour du Christ remplacera la peur par la foi !"
+      },
+      {
+       "t": "p",
+       "text": "L’amour remplace la peur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous n’avons pas à nous figer** Un enfant effrayé peut rester figé dans son lit. Mais nous pouvons nous lever. En tant que peuple de l’alliance, nous n’avons pas à rester bloqués."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:6",
+       "show": "Doctrine et Alliances 68:6",
+       "text": "C’est pourquoi, prenez courage et ne craignez pas, car moi, le Seigneur, je suis avec vous et je me tiendrai à vos côtés; et vous rendrez témoignage de moi, Jésus-Christ; vous rendrez témoignage que je suis le Fils du Dieu vivant, que j’étais, que je suis et que je vais venir."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que peuple de l’alliance, nous n’avons pas à être paralysés par la peur que de mauvaises choses arrivent."
+      },
+      {
+       "t": "p",
+       "text": "Ne vous figez pas."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la peur est venue et où il a trouvé le calme. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La tempête sur la mer",
+    "ref": "Mark 4:38–40",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une tempête a frappé la barque. Les disciples avaient peur. Jésus dormait."
+     },
+     {
+      "t": "quote",
+      "text": "Et lui, il dormait à la poupe sur le coussin. Ils le réveillèrent, et lui dirent: Maître, ne t'inquiètes-tu pas de ce que nous périssons? S'étant réveillé, il menaça le vent, et dit à la mer: Silence! tais-toi! Et le vent cessa, et il y eut un grand calme. Puis il leur dit: Pourquoi avez-vous ainsi peur? Comment n'avez-vous point de foi?"
+     },
+     {
+      "t": "p",
+      "text": "Le Sauveur était dans la barque tout le temps. Il est aussi dans la nôtre."
+     }
+    ],
+    "show": "Marc 4:38–40"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez la peur qui vous dérange le plus. Deuxièmement, priez et parlez-en à notre Père céleste. Troisièmement, faites un petit pas vers ce que vous craignez, avec Lui à vos côtés."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur est dans la barque avec nous. Je sais que son amour est plus fort que la peur. Je sais que la foi peut remplacer la peur. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une veilleuse",
+   "invitations": [
+    "Je vous invite à nommer la peur qui vous dérange le plus.",
+    "Je vous invite à prier et à en parler à notre Père céleste.",
+    "Je vous invite à faire un petit pas vers ce que vous craignez, avec Lui à vos côtés."
+   ],
+   "blessings": [
+    "Vous sentirez sa présence.",
+    "Votre peur deviendra plus petite.",
+    "Vous trouverez du courage."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 46:1-2",
+    "text": "Au chef des chantres. Des fils de Koré. Sur alamoth. Cantique. Dieu est pour nous un refuge et un appui, Un secours qui ne manque jamais dans la détresse. C'est pourquoi nous sommes sans crainte quand la terre est bouleversée, Et que les montagnes chancellent au cœur des mers,",
+    "show": "Psaumes 46:1–2"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez au premier jour dans une nouvelle école. Les couloirs sont immenses. Les visages sont inconnus. Vous avez l’estomac noué. Puis un professeur sourit et dit : « Je suis content que tu sois là. » Tout à coup, c’est un peu plus facile. La peur se relâche souvent quand nous savons que quelqu’un est avec nous."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La peur se relâche quand nous savons que quelqu’un est avec nous. Le Seigneur est avec nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun a un premier jour** Chaque personne a eu peur. La peur est une vieille compagne de l’humanité."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 3:10",
+       "show": "Genèse 3:10",
+       "text": "Il répondit: J'ai entendu ta voix dans le jardin, et j'ai eu peur, parce que je suis nu, et je me suis caché."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la peur n’est pas nouvelle."
+      },
+      {
+       "t": "p",
+       "text": "Chacun l’a ressentie."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que craint le nouvel élève** Vais-je m’intégrer ? Vais-je échouer ? Que va-t-il se passer ? Ce sont des peurs courantes."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Nous craignons l’échec, le rejet, la déception et l’inconnu."
+      },
+      {
+       "t": "p",
+       "text": "Ce sont des peurs courantes."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Étudiez à l’avance** Un élève avisé se prépare la veille. Être préparé apporte le calme, même dans les moments difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:30",
+       "show": "Doctrine et Alliances 38:30",
+       "text": "Je vous dis ces choses à cause de vos prières; amassez donc de la sagesse dans votre sein, de peur que la méchanceté des hommes ne vous révèle ces choses par leur méchanceté, d’une manière qui parlera à vos oreilles d’une voix plus forte que celle qui ébranlera la terre; mais si vous êtes préparés, vous ne craindrez pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Oui, nous vivons des temps périlleux, mais tant que nous restons sur le chemin de l’alliance, nous n’avons pas à craindre."
+      },
+      {
+       "t": "p",
+       "text": "Préparez-vous à l’avance."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Entrez avec confiance** Nous n’avons pas à entrer les épaules tombantes. Nous pouvons entrer avec espérance."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons mettre de côté nos peurs et vivre plutôt avec joie, humilité, espérance et une confiance audacieuse que le Seigneur est avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Entrez avec espérance."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un professeur qui se soucie de nous** Un professeur bienveillant rend la salle sûre. L’amour du Christ rend notre monde sûr de la même façon."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:18",
+       "show": "1 Jean 4:18",
+       "text": "La crainte n'est pas dans l'amour, mais l'amour parfait bannit la crainte; car la crainte suppose un châtiment, et celui qui craint n'est pas parfait dans l'amour."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’amour du Christ remplacera la peur par la foi !"
+      },
+      {
+       "t": "p",
+       "text": "L’amour rend sûr."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ne restez pas figé à la porte** Certains élèves restent à la porte et n’entrent jamais. Ne soyez pas paralysé. Entrez."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:6",
+       "show": "Doctrine et Alliances 68:6",
+       "text": "C’est pourquoi, prenez courage et ne craignez pas, car moi, le Seigneur, je suis avec vous et je me tiendrai à vos côtés; et vous rendrez témoignage de moi, Jésus-Christ; vous rendrez témoignage que je suis le Fils du Dieu vivant, que j’étais, que je suis et que je vais venir."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que peuple de l’alliance, nous n’avons pas à être paralysés par la peur que de mauvaises choses arrivent."
+      },
+      {
+       "t": "p",
+       "text": "Entrez."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait quelque chose de nouveau malgré la peur. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le serviteur d’Élisée voit l’armée",
+    "ref": "2 Kings 6:15–17",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une armée entourait la ville. Le jeune serviteur d’Élisée a paniqué."
+     },
+     {
+      "t": "quote",
+      "text": "Le serviteur de l'homme de Dieu se leva de bon matin et sortit; et voici, une troupe entourait la ville, avec des chevaux et des chars. Et le serviteur dit à l'homme de Dieu: Ah! mon seigneur, comment ferons-nous? Il répondit: Ne crains point, car ceux qui sont avec nous sont en plus grand nombre que ceux qui sont avec eux. Élisée pria, et dit: Éternel, ouvre ses yeux, pour qu'il voie. Et l'Éternel ouvrit les yeux du serviteur, qui vit la montagne pleine de chevaux et de chars de feu autour d'Élisée."
+     },
+     {
+      "t": "p",
+      "text": "Le serviteur ne voyait que le danger. Puis ses yeux ont été ouverts. L’aide du ciel était déjà là."
+     }
+    ],
+    "show": "2 Rois 6:15–17"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un endroit où vous avez peur d’aller ou de parler. Deuxièmement, demandez à notre Père céleste d’ouvrir vos yeux sur l’aide qui vous entoure. Troisièmement, entrez quand même."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que ceux qui sont avec nous sont plus nombreux que ceux qui sont contre nous. Je sais que le Seigneur va devant nous. Je sais que le courage suit quand nous faisons le premier pas. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Le premier jour dans une nouvelle école",
+   "invitations": [
+    "Je vous invite à penser à un endroit où vous avez peur d’aller ou de parler.",
+    "Je vous invite à demander à notre Père céleste d’ouvrir vos yeux sur l’aide qui vous entoure.",
+    "Je vous invite à entrer quand même."
+   ],
+   "blessings": [
+    "Vous verrez l’aide qui vous entoure.",
+    "Vous sentirez sa force.",
+    "Vous découvrirez que vous n’êtes pas seul."
+   ],
+   "closingVerse": {
+    "ref": "Joshua 1:9",
+    "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
+    "show": "Josué 1:9"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un détecteur de fumée est une bonne chose. Quand il y a un incendie, il vous réveille. Mais s’il se déclenche chaque fois que vous faites griller du pain, vous en avez assez. Une partie de la peur est une alarme utile. Une partie de la peur n’est que du bruit. L’astuce est de savoir laquelle est laquelle, et de ne pas laisser le bruit diriger votre vie."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Une partie de la peur est une alarme utile. Une grande partie n’est que du bruit. La foi nous aide à faire la différence."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les alarmes sont anciennes** La peur se déclenche depuis le commencement. Ce n’est pas un signe que quelque chose ne va pas chez nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 3:10",
+       "show": "Genèse 3:10",
+       "text": "Il répondit: J'ai entendu ta voix dans le jardin, et j'ai eu peur, parce que je suis nu, et je me suis caché."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la peur n’est pas nouvelle."
+      },
+      {
+       "t": "p",
+       "text": "L’alarme est ancienne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qui la déclenche** La plupart des alarmes sont déclenchées par les mêmes quelques choses. L’échec. Le rejet. La déception. L’inconnu."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Nous craignons l’échec, le rejet, la déception et l’inconnu."
+      },
+      {
+       "t": "p",
+       "text": "Sachez ce qui la déclenche."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une alarme qui fonctionne est une alarme préparée** Une maison avec des alarmes qui fonctionnent et un plan est plus sûre. Les gens préparés restent plus calmes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:30",
+       "show": "Doctrine et Alliances 38:30",
+       "text": "Je vous dis ces choses à cause de vos prières; amassez donc de la sagesse dans votre sein, de peur que la méchanceté des hommes ne vous révèle ces choses par leur méchanceté, d’une manière qui parlera à vos oreilles d’une voix plus forte que celle qui ébranlera la terre; mais si vous êtes préparés, vous ne craindrez pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Oui, nous vivons des temps périlleux, mais tant que nous restons sur le chemin de l’alliance, nous n’avons pas à craindre."
+      },
+      {
+       "t": "p",
+       "text": "Soyez préparé."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Baissez le bruit** Quand l’alarme est fausse, nous pouvons la baisser. Nous pouvons choisir la joie et la confiance à la place."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons mettre de côté nos peurs et vivre plutôt avec joie, humilité, espérance et une confiance audacieuse que le Seigneur est avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Baissez le bruit."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un meilleur signal** Il y a un signal plus fort que la peur. C’est l’amour du Christ, et il apporte la foi."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:18",
+       "show": "1 Jean 4:18",
+       "text": "La crainte n'est pas dans l'amour, mais l'amour parfait bannit la crainte; car la crainte suppose un châtiment, et celui qui craint n'est pas parfait dans l'amour."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’amour du Christ remplacera la peur par la foi !"
+      },
+      {
+       "t": "p",
+       "text": "L’amour est le meilleur signal."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Agissez, ne vous figez pas** Une alarme est faite pour nous mettre en mouvement, pas pour nous figer. Nous avançons avec le Seigneur à nos côtés."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:6",
+       "show": "Doctrine et Alliances 68:6",
+       "text": "C’est pourquoi, prenez courage et ne craignez pas, car moi, le Seigneur, je suis avec vous et je me tiendrai à vos côtés; et vous rendrez témoignage de moi, Jésus-Christ; vous rendrez témoignage que je suis le Fils du Dieu vivant, que j’étais, que je suis et que je vais venir."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que peuple de l’alliance, nous n’avons pas à être paralysés par la peur que de mauvaises choses arrivent."
+      },
+      {
+       "t": "p",
+       "text": "Avancez, ne vous figez pas."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la peur était un avertissement, ou seulement du bruit. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Moïse à la mer Rouge",
+    "ref": "Exodus 14:13–14, 21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "L’armée d’Égypte était derrière Israël. La mer était devant."
+     },
+     {
+      "t": "quote",
+      "text": "Moïse répondit au peuple: Ne craignez rien, restez en place, et regardez la délivrance que l'Éternel va vous accorder en ce jour; car les Égyptiens que vous voyez aujourd'hui, vous ne les verrez plus jamais. L'Éternel combattra pour vous; et vous, gardez le silence. Moïse étendit sa main sur la mer. Et l'Éternel refoula la mer par un vent d'orient, qui souffla avec impétuosité toute la nuit; il mit la mer à sec, et les eaux se fendirent."
+     },
+     {
+      "t": "p",
+      "text": "Le peuple était piégé. Il avait toutes les raisons de s’alarmer. Mais le Seigneur a ouvert un chemin qu’ils n’auraient pas pu voir."
+     }
+    ],
+    "show": "Exode 14:13–14, 21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, dressez la liste de vos deux principales peurs. Deuxièmement, demandez-vous : « Est-ce un vrai avertissement, ou seulement du bruit ? » Troisièmement, agissez pour les vraies, et confiez les autres au Seigneur dans la prière."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur combat pour nous. Je sais qu’Il ouvre des chemins que nous ne pouvons pas voir. Je sais que son amour est plus fort que n’importe quelle alarme. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un détecteur de fumée",
+   "invitations": [
+    "Je vous invite à dresser la liste de vos deux principales peurs.",
+    "Je vous invite à vous demander : « Est-ce un vrai avertissement, ou seulement du bruit ? »",
+    "Je vous invite à agir pour les vraies, et à confier les autres au Seigneur dans la prière."
+   ],
+   "blessings": [
+    "Vous verrez vos peurs clairement.",
+    "Vous agirez avec sagesse.",
+    "Vous ressentirez la paix."
+   ],
+   "closingVerse": {
+    "ref": "D&C 98:1",
+    "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses.",
+    "show": "Doctrine et Alliances 98:1"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Tenez-vous au bord d’un lac froid. Vos orteils touchent l’eau et vous reculez. Trop froid. Vous restez là à y penser. Plus vous attendez, plus l’eau paraît froide. Puis quelqu’un plonge et dit : « Une fois dedans, c’est bon. » La peur est souvent la plus forte au bord. Dans l’eau, elle devient plus silencieuse."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La peur est la plus forte au bord. Une fois que nous entrons, elle se tait."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun s’est trouvé là** Chacun s’est tenu au bord de l’eau. La peur n’a rien de nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 3:10",
+       "show": "Genèse 3:10",
+       "text": "Il répondit: J'ai entendu ta voix dans le jardin, et j'ai eu peur, parce que je suis nu, et je me suis caché."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la peur n’est pas nouvelle."
+      },
+      {
+       "t": "p",
+       "text": "Chacun s’est trouvé là."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qui nous retient sur la rive** La peur d’échouer. La peur de ce que les gens penseront. La peur de ce que nous ne voyons pas."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Nous craignons l’échec, le rejet, la déception et l’inconnu."
+      },
+      {
+       "t": "p",
+       "text": "Nommez ce qui vous retient là."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Connaissez le lac** Un nageur avisé s’informe d’abord sur le lac. Être préparé nous évite la panique."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:30",
+       "show": "Doctrine et Alliances 38:30",
+       "text": "Je vous dis ces choses à cause de vos prières; amassez donc de la sagesse dans votre sein, de peur que la méchanceté des hommes ne vous révèle ces choses par leur méchanceté, d’une manière qui parlera à vos oreilles d’une voix plus forte que celle qui ébranlera la terre; mais si vous êtes préparés, vous ne craindrez pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Oui, nous vivons des temps périlleux, mais tant que nous restons sur le chemin de l’alliance, nous n’avons pas à craindre."
+      },
+      {
+       "t": "p",
+       "text": "Connaissez le lac."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Entrez avec confiance** Nous n’avons pas à entrer centimètre par centimètre avec crainte. Nous pouvons entrer avec espérance."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons mettre de côté nos peurs et vivre plutôt avec joie, humilité, espérance et une confiance audacieuse que le Seigneur est avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Entrez."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’eau est plus douce qu’elle n’en avait l’air** Souvent, ce que nous craignions est plus doux que nous le pensions. L’amour et la foi font leur œuvre."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:18",
+       "show": "1 Jean 4:18",
+       "text": "La crainte n'est pas dans l'amour, mais l'amour parfait bannit la crainte; car la crainte suppose un châtiment, et celui qui craint n'est pas parfait dans l'amour."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’amour du Christ remplacera la peur par la foi !"
+      },
+      {
+       "t": "p",
+       "text": "La foi remplace la peur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ne restez pas figé sur le ponton** Certaines personnes restent au bord tout l’été. Nous n’y sommes pas obligés. Nous pouvons avancer."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:6",
+       "show": "Doctrine et Alliances 68:6",
+       "text": "C’est pourquoi, prenez courage et ne craignez pas, car moi, le Seigneur, je suis avec vous et je me tiendrai à vos côtés; et vous rendrez témoignage de moi, Jésus-Christ; vous rendrez témoignage que je suis le Fils du Dieu vivant, que j’étais, que je suis et que je vais venir."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que peuple de l’alliance, nous n’avons pas à être paralysés par la peur que de mauvaises choses arrivent."
+      },
+      {
+       "t": "p",
+       "text": "Ne restez pas figé."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il est entré malgré la peur. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Daniel dans la fosse aux lions",
+    "ref": "Daniel 6:10, 22",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Daniel connaissait l’ordre du roi. Il a prié quand même, comme il l’avait toujours fait."
+     },
+     {
+      "t": "quote",
+      "text": "Lorsque Daniel sut que le décret était écrit, il se retira dans sa maison, où les fenêtres de la chambre supérieure étaient ouvertes dans la direction de Jérusalem; et trois fois le jour il se mettait à genoux, il priait, et il louait son Dieu, comme il le faisait auparavant. Mon Dieu a envoyé son ange et fermé la gueule des lions, qui ne m'ont fait aucun mal, parce que j'ai été trouvé innocent devant lui; et devant toi non plus, ô roi, je n'ai rien fait de mauvais."
+     },
+     {
+      "t": "p",
+      "text": "Daniel n’a pas changé son habitude par peur. Il a continué de prier. Et Dieu l’a gardé en sécurité."
+     }
+    ],
+    "show": "Daniel 6:10, 22"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une chose devant laquelle vous restez au bord. Deuxièmement, priez pour avoir la confiance d’entrer. Troisièmement, faites le premier pas cette semaine, même s’il est petit."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur garde ceux qui se confient en Lui. Je sais que la peur se tait quand nous entrons. Je sais que je n’entre pas seul. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un lac froid",
+   "invitations": [
+    "Je vous invite à choisir une chose devant laquelle vous restez au bord.",
+    "Je vous invite à prier pour avoir la confiance d’entrer.",
+    "Je vous invite à faire le premier pas cette semaine, même s’il est petit."
+   ],
+   "blessings": [
+    "Vous aurez de la confiance.",
+    "Vous sentirez sa force.",
+    "Vous avancerez."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 31:6",
+    "text": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Éternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point.",
+    "show": "Deutéronome 31:6"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un petit enfant qui traverse une rue passante tient la main d’un parent. Les voitures sont bruyantes. La rue est large. L’enfant a encore un peu peur. Mais la main est ferme, et l’enfant marche. La peur et la confiance peuvent coexister. Nous pouvons avoir peur et traverser quand même, parce que quelqu’un nous tient la main."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous pouvons avoir peur et traverser quand même, parce que le Seigneur nous tient la main."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tous les enfants le ressentent** Aucun enfant ne traverse la rue sans rien ressentir. La peur fait partie de la vie depuis le début."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 3:10",
+       "show": "Genèse 3:10",
+       "text": "Il répondit: J'ai entendu ta voix dans le jardin, et j'ai eu peur, parce que je suis nu, et je me suis caché."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la peur n’est pas nouvelle."
+      },
+      {
+       "t": "p",
+       "text": "Tous le ressentent."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que voit l’enfant** De grosses voitures. Une circulation rapide. L’autre côté très loin. Nous avons nos propres versions de cela."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Nous craignons l’échec, le rejet, la déception et l’inconnu."
+      },
+      {
+       "t": "p",
+       "text": "Voyez-le honnêtement."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Regardez des deux côtés** Un parent apprend à l’enfant à regarder des deux côtés. La préparation fait partie d’une traversée sûre."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 38:30",
+       "show": "Doctrine et Alliances 38:30",
+       "text": "Je vous dis ces choses à cause de vos prières; amassez donc de la sagesse dans votre sein, de peur que la méchanceté des hommes ne vous révèle ces choses par leur méchanceté, d’une manière qui parlera à vos oreilles d’une voix plus forte que celle qui ébranlera la terre; mais si vous êtes préparés, vous ne craindrez pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Be Not Troubled » (titre original anglais) à la conférence générale d’octobre 2018 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Oui, nous vivons des temps périlleux, mais tant que nous restons sur le chemin de l’alliance, nous n’avons pas à craindre."
+      },
+      {
+       "t": "p",
+       "text": "Regardez des deux côtés."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Marchez avec confiance** L’enfant qui fait confiance à son parent marche d’un pas plus léger. Nous le pouvons aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons mettre de côté nos peurs et vivre plutôt avec joie, humilité, espérance et une confiance audacieuse que le Seigneur est avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Marchez avec confiance."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La main qui nous tient** L’enfant n’a pas peur de la main. La main est amour. L’amour du Christ nous tient, et la peur cède la place à la foi."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:18",
+       "show": "1 Jean 4:18",
+       "text": "La crainte n'est pas dans l'amour, mais l'amour parfait bannit la crainte; car la crainte suppose un châtiment, et celui qui craint n'est pas parfait dans l'amour."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’amour du Christ remplacera la peur par la foi !"
+      },
+      {
+       "t": "p",
+       "text": "Tenez la main."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ne restez pas figé sur le trottoir** Un enfant qui refuse de traverser n’atteint jamais l’autre côté. Nous n’avons pas à rester bloqués."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:6",
+       "show": "Doctrine et Alliances 68:6",
+       "text": "C’est pourquoi, prenez courage et ne craignez pas, car moi, le Seigneur, je suis avec vous et je me tiendrai à vos côtés; et vous rendrez témoignage de moi, Jésus-Christ; vous rendrez témoignage que je suis le Fils du Dieu vivant, que j’étais, que je suis et que je vais venir."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Perfect Love Casteth Out Fear » (titre original anglais) à la conférence générale d’avril 2017 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "En tant que peuple de l’alliance, nous n’avons pas à être paralysés par la peur que de mauvaises choses arrivent."
+      },
+      {
+       "t": "p",
+       "text": "Traversez."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un lui a tenu la main pendant un moment effrayant. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les femmes au tombeau vide",
+    "ref": "Matthew 28:5, 10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Deux femmes sont venues au tombeau de bonne heure. Elles avaient peur. Un ange leur a parlé, puis le Sauveur."
+     },
+     {
+      "t": "quote",
+      "text": "Mais l'ange prit la parole, et dit aux femmes: Pour vous, ne craignez pas; car je sais que vous cherchez Jésus qui a été crucifié. Alors Jésus leur dit: Ne craignez pas; allez dire à mes frères de se rendre en Galilée: c'est là qu'ils me verront."
+     },
+     {
+      "t": "p",
+      "text": "Elles avaient peur, et on leur a dit d’y aller quand même. Elles y sont allées. Elles ont rencontré le Seigneur ressuscité."
+     }
+    ],
+    "show": "Matthieu 28:5, 10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une chose à venir qui vous fait peur. Deuxièmement, demandez à notre Père céleste de vous tenir la main pendant cette épreuve. Troisièmement, faites le premier pas cette semaine et parlez-en à quelqu’un en qui vous avez confiance."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur nous tient la main. Je sais que le Christ ressuscité dit : « Ne craignez pas. » Je sais que la peur peut marcher à côté de la foi. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La main d’un enfant qui traverse une rue",
+   "invitations": [
+    "Je vous invite à penser à une chose à venir qui vous fait peur.",
+    "Je vous invite à demander à notre Père céleste de vous tenir la main pendant cette épreuve.",
+    "Je vous invite à faire le premier pas cette semaine et à en parler à quelqu’un en qui vous avez confiance."
+   ],
+   "blessings": [
+    "Vous sentirez sa main.",
+    "Vous n’irez pas seul.",
+    "Quelqu’un vous soutiendra."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 43:2",
+    "text": "Si tu traverses les eaux, je serai avec toi; Et les fleuves, ils ne te submergeront point; Si tu marches dans le feu, tu ne te brûleras pas, Et la flamme ne t'embrasera pas.",
+    "show": "Ésaïe 43:2"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Ronald A. Rasband, du Collège des douze apôtres",
+    "Talk": "« Be Not Troubled » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2018 (session du samedi matin)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Ronald A. Rasband, du Collège des douze apôtres",
+    "Talk": "« Be Not Troubled » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2018 (session du samedi matin)"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Ronald A. Rasband, du Collège des douze apôtres",
+    "Talk": "« Be Not Troubled » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2018 (session du samedi matin)"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Perfect Love Casteth Out Fear » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2017 (session du dimanche matin)"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Perfect Love Casteth Out Fear » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2017 (session du dimanche matin)"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Perfect Love Casteth Out Fear » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2017 (session du dimanche matin)"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une veilleuse",
+    "Story": "La tempête sur la mer",
+    "Reference": "Marc 4:38–40"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Le premier jour dans une nouvelle école",
+    "Story": "Le serviteur d’Élisée voit l’armée",
+    "Reference": "2 Rois 6:15–17"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un détecteur de fumée",
+    "Story": "Moïse à la mer Rouge",
+    "Reference": "Exode 14:13–14, 21"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un lac froid",
+    "Story": "Daniel dans la fosse aux lions",
+    "Reference": "Daniel 6:10, 22"
+   },
+   {
+    "Version": "5",
+    "Analogy": "La main d’un enfant qui traverse une rue",
+    "Story": "Les femmes au tombeau vide",
+    "Reference": "Matthieu 28:5, 10"
+   }
+  ],
+  "verses": "Genèse 3:10; Ésaïe 41:10; Doctrine et Alliances 38:30; 2 Timothée 1:7; 1 Jean 4:18; Doctrine et Alliances 68:6; Marc 4:38–40; 2 Rois 6:15–17; Exode 14:13–14, 21; Daniel 6:10, 22; Matthieu 28:5, 10."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

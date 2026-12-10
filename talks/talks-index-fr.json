@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 22,
- "count": 55,
+ "indexVersion": 23,
+ "count": 57,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -443,6 +443,22 @@
    "order": 1,
    "file": "fr/trials-and-adversity.json",
    "bytes": 49835
+  },
+  {
+   "id": "overcoming-doubt",
+   "title": "Surmonter le doute",
+   "phase": 9,
+   "order": 2,
+   "file": "fr/overcoming-doubt.json",
+   "bytes": 52999
+  },
+  {
+   "id": "facing-fear",
+   "title": "Affronter la peur",
+   "phase": 9,
+   "order": 3,
+   "file": "fr/facing-fear.json",
+   "bytes": 50925
   }
  ]
 }
