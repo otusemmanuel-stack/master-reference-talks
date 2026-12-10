@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 31,
- "count": 73,
+ "indexVersion": 32,
+ "count": 75,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -587,6 +587,22 @@
    "order": null,
    "file": "fr/baptism.json",
    "bytes": 115168
+  },
+  {
+   "id": "charity",
+   "title": "La charité",
+   "phase": null,
+   "order": null,
+   "file": "fr/charity.json",
+   "bytes": 113329
+  },
+  {
+   "id": "enduring-to-the-end",
+   "title": "Persévérer jusqu’à la fin",
+   "phase": null,
+   "order": null,
+   "file": "fr/enduring-to-the-end.json",
+   "bytes": 120599
   }
  ]
 }

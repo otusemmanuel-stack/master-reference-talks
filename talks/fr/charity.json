@@ -1,0 +1,2041 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "charity",
+ "title": "La charité",
+ "phase": null,
+ "order": null,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à une nuit froide en montagne. Un groupe de randonneurs est blotti ensemble. Le vent est coupant. Quelqu’un frotte une allumette et allume un feu. Au début, il est petit. Mais quand le bois prend, la chaleur se répand. Les mains se détendent. Les visages s’adoucissent. Ceux qui se taisaient se mettent à parler."
+    },
+    {
+     "t": "p",
+     "text": "Un feu ne demande pas qui mérite d’avoir chaud. Il donne simplement sa chaleur à tous ceux qui sont près de lui."
+    },
+    {
+     "t": "p",
+     "text": "C’est une bonne image de la charité. Elle est une chaleur qui vient de Jésus-Christ, et elle atteint quiconque est proche."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Beaucoup d’entre nous pensent que la charité consiste à donner de l’argent ou de vieux vêtements aux personnes dans le besoin. C’est une bonne chose à faire. Mais dans les Écritures, la charité signifie quelque chose de plus profond. C’est l’amour pur du Christ. C’est sa façon d’aimer, et c’est ainsi qu’Il veut que nous aimions."
+    },
+    {
+     "t": "p",
+     "text": "Cet amour n’est pas un sentiment qui va et vient. C’est un don de Dieu, et il change ce que nous sommes. Quand nous l’avons, nous traitons les gens différemment. Nous parlons différemment. Nous pardonnons plus facilement et nous servons plus volontiers."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons aujourd’hui six parties. Ce qu’est la charité. D’où elle vient. Comment elle se manifeste dans nos paroles et nos habitudes. Comment elle traite les défauts des autres. Comment elle nous conduit à servir. Et comment elle nous relie au Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par la meilleure description de la charité de toutes les Écritures. Mormon l’a donnée à son peuple."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:45–47",
+       "show": "Moroni 7:45–47",
+       "text": "Et la charité est patiente, et est pleine de bonté, et n’est pas envieuse, et ne s’enfle pas d’orgueil, ne cherche pas son intérêt, ne s’irrite pas, ne soupçonne pas le mal, et ne se réjouit pas de l’injustice, mais se réjouit de la vérité, excuse tout, croit tout, espère tout, supporte tout. C’est pourquoi, mes frères bien-aimés, si vous n’avez pas la charité, vous n’êtes rien, car la charité ne périt jamais. C’est pourquoi, attachez-vous à la charité, qui est ce qu’il y a de plus grand, car tout succombera; Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Lisez ces mots lentement. Elle est patiente. Elle est pleine de bonté. Elle n’est pas envieuse. Elle ne soupçonne pas le mal. Elle supporte tout. Chaque expression est une façon d’aimer. Et à la fin, la définition. La charité est l’amour pur du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Paul a dit la même chose quelques centaines d’années plus tôt."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 13:13",
+       "show": "1 Corinthiens 13:13",
+       "text": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité."
+      },
+      {
+       "t": "p",
+       "text": "La foi, l’espérance et la charité. Trois dons qui vont ensemble. Et le plus grand est la charité."
+      },
+      {
+       "t": "p",
+       "text": "Elder Joseph B. Wirthlin, du Collège des douze apôtres, a expliqué comment ces trois dons agissent ensemble. Dans son discours « Cultivating Divine Attributes » (titre original anglais), à la conférence générale d’octobre 1998, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité peut être l’expression extérieure de la foi et de l’espérance, et que, si nous les recherchons et les obtenons, ces trois éléments fondamentaux du caractère céleste demeureront avec nous dans cette vie et, au-delà du voile, dans la vie suivante."
+      },
+      {
+       "t": "p",
+       "text": "L’expression extérieure. C’est une façon utile de voir les choses. La foi et l’espérance sont ce que nous gardons au-dedans. La charité est ce que les gens voient. C’est la façon dont notre foi et notre espérance se montrent dans notre manière de traiter les autres. Comme un feu dans une cabane, on voit qu’il est allumé à la chaleur des fenêtres."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "D’où vient cet amour ? Nous ne pouvons pas faire un feu à partir de rien. Il nous faut une étincelle."
+      },
+      {
+       "t": "p",
+       "text": "Jean a donné la réponse en mots simples."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:10–11",
+       "show": "1 Jean 4:10–11",
+       "text": "Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés. Bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a aimés le premier. C’est de là que vient l’étincelle. Nous n’avons pas à bâtir l’amour avec notre petite réserve. Nous le recevons de Dieu, puis nous le partageons. Parce qu’Il nous a aimés, nous devons nous aimer les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, nous a aidés à voir combien cet amour est grand. Dans son discours « Lessons from Laman and Lemuel » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu (voir 1 Néphi 11:25), que l’amour de Dieu pour ses enfants s’exprime de la façon la plus profonde dans le don de Jésus-Christ comme Rédempteur, et que goûter à l’amour de Dieu, c’est goûter à l’expiation de Jésus-Christ et aux délivrances et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "L’arbre de vie est l’amour de Dieu. Quand nous y goûtons, nous sommes remplis. Et quand nous sommes remplis, il y en a assez pour partager. Un feu qui a beaucoup de combustible peut réchauffer tout le camp."
+      },
+      {
+       "t": "p",
+       "text": "Alors comment en recevoir davantage ? Mormon nous l’a dit."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:48",
+       "show": "Moroni 7:48",
+       "text": "C’est pourquoi, mes frères bien-aimés, priez le Père de toute l’énergie de votre cœur, afin d’être remplis de cet amour qu’il a accordé à tous ceux qui sont de vrais disciples de son Fils, Jésus-Christ; afin de devenir les fils de Dieu; afin que lorsqu’il apparaîtra, nous soyons semblables à lui, car nous le verrons tel qu’il est; afin que nous ayons cette espérance; afin que nous soyons purifiés comme il est pur. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Priez de toute l’énergie de votre cœur. Cela demande beaucoup d’efforts. La charité est un don, mais on nous demande de la demander, et de la demander avec un vrai désir. Et elle est donnée aux vrais disciples du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin en a dit davantage dans le même discours, « Cultivating Divine Attributes » (titre original anglais). Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité n’est donnée qu’à ceux qui la recherchent, qui prient avec ferveur pour l’obtenir et qui sont disciples du Christ, et qu’avant de pouvoir être remplis de cet amour pur, nous devons commencer par le commencement, le premier principe de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Donnée à ceux qui la recherchent. Cela veut dire que nous pouvons demander. Si vous sentez que votre amour est petit, fatigué ou difficile, vous pouvez prier pour en recevoir davantage. Vous pouvez dire : Père, aide-moi à aimer comme Jésus. C’est une prière à laquelle Il veut répondre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "À quoi ressemble ce feu dans la vie quotidienne ? Souvent, il paraît petit. Une parole aimable. Une réponse patiente. Une correction douce."
+      },
+      {
+       "t": "p",
+       "text": "Paul a écrit aux saints de Colosses sur la façon de revêtir notre âme."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:12–14",
+       "show": "Colossiens 3:12–14",
+       "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Revêtez-vous. La charité est comme un manteau. Nous choisissons de la porter. Miséricorde, bonté, humilité, douceur, patience. Et par-dessus tout, la charité, qui lie tout ensemble."
+      },
+      {
+       "t": "p",
+       "text": "Il a aussi écrit une version courte aux saints d’Éphèse."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Bons les uns envers les autres. Compatissants. Pardonnant. Ce sont les étincelles qui entretiennent le feu dans un foyer, une paroisse ou un lieu de travail."
+      },
+      {
+       "t": "p",
+       "text": "Elder Marvin J. Ashton, du Collège des douze apôtres, a donné une image très concrète. Dans son discours « The Tongue Can Be a Sharp Sword » (titre original anglais), à la conférence générale d’avril 1992, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la plus grande charité vient peut-être quand nous sommes bons les uns envers les autres, quand nous ne jugeons pas ni ne classons autrui, quand nous donnons simplement aux autres le bénéfice du doute ou restons silencieux. Il a enseigné que la charité est d’accepter les différences, les faiblesses et les défauts de quelqu’un, d’être patient avec celui qui nous a déçus, de résister à l’envie de nous offenser quand quelqu’un ne s’y prend pas comme nous l’aurions espéré. Il a enseigné que la charité est de refuser de profiter de la faiblesse d’autrui, d’être prêt à pardonner à celui qui nous a blessés, et d’attendre le meilleur les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Attendre le meilleur les uns des autres. C’est simple à dire et difficile à faire. Mais cela peut changer un mariage, une famille, un collège ou une classe. Donner à quelqu’un le bénéfice du doute ne nous coûte rien, et cela peut réchauffer une pièce très froide."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Maintenant, une question plus difficile. Que fait la charité quand les gens sont difficiles ? Quand ils nous déçoivent, ou quand ils sont différents de nous ?"
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup d’entre nous aimeraient n’aimer que les gens faciles. Mais le Sauveur a fixé une barre plus haute. Un homme Lui a demandé un jour quel était le plus grand commandement. Jésus a répondu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–40",
+       "show": "Matthieu 22:37–40",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même. De ces deux commandements dépendent toute la loi et les prophètes."
+      },
+      {
+       "t": "p",
+       "text": "Deux commandements. Aimer Dieu. Aimer son prochain. Tout le reste dépend de ceux-là. Comme un manteau sur deux crochets, tout l’Évangile est suspendu là."
+      },
+      {
+       "t": "p",
+       "text": "Et la nuit avant sa mort, Jésus a ajouté quelque chose."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Comme je vous ai aimés. Voilà la mesure. Pas autant que nous en avons envie. Comme Il nous a aimés. Et c’est ainsi que les gens sauront qui sont ses disciples. Non par nos titres ou nos appels, mais par notre amour."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, en a parlé dans son discours « You Are My Hands » (titre original anglais), à la conférence générale d’avril 2010. Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il ne suggère pas d’accepter le péché ni de fermer les yeux sur le mal, dans notre vie personnelle ou dans le monde. Il a enseigné que, dans notre zèle, nous confondons parfois le péché et le pécheur, et que nous condamnons trop vite et avec trop peu de compassion. Il a enseigné que nos cœurs et nos mains doivent s’étendre avec compassion vers les autres, car chacun suit son propre chemin difficile."
+      },
+      {
+       "t": "p",
+       "text": "Chacun suit un chemin difficile. Cette seule phrase peut adoucir un cœur dur. La personne qui vous a coupé la route, le collègue qui vous a rembarré, l’enfant qui fait des siennes. Chacun porte quelque chose que nous ne pouvons pas voir. La compassion commence quand nous nous en souvenons. Un feu ne fait pas la leçon à celui qui a froid. Il lui donne simplement de la chaleur."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Qu’est-ce que la charité nous conduit à faire ? Elle nous conduit à servir."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin était un roi qui travaillait de ses propres mains. Il a dit à son peuple pourquoi."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous servons nos semblables, nous servons Dieu. Cela rend important chaque petit acte de service. Porter des courses. Rendre visite à un voisin. Préparer un repas. Être là. Pour Dieu, ce ne sont pas de petites choses."
+      },
+      {
+       "t": "p",
+       "text": "Jésus a enseigné la même vérité quand Il a parlé du jugement dernier."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Toutes les fois que vous l’avez fait à l’un de ces plus petits. Celui qui a faim. Celui qui est seul. Celui qu’on oublie. Quand nous les atteignons, nous L’avons atteint."
+      },
+      {
+       "t": "p",
+       "text": "La charité n’attend pas un grand moment. Un feu se propage par de petits morceaux de bois, un à la fois. Une visite. Un coup de téléphone. Un repas. Une porte ouverte."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Où tout cela mène-t-il ? Cela nous conduit au Christ, et à devenir comme Lui."
+      },
+      {
+       "t": "p",
+       "text": "Jésus nous a montré la plus haute forme d’amour."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "C’est ce qu’Il a fait. Il a donné sa vie pour nous. Et Il l’a fait volontairement, dans un acte d’amour pur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin en a parlé dans son discours « Christians in Belief and Action » (titre original anglais), à la conférence générale d’octobre 1996. Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’expiation de Jésus-Christ, acte d’amour pur, a vaincu les effets de la chute et ouvert à toute l’humanité la voie du retour en la présence de Dieu. Il a enseigné que, dans le cadre de l’expiation, le Sauveur a vaincu la mort physique et donné l’immortalité à chacun des enfants de Dieu par la résurrection, et qu’Il a aussi vaincu la mort spirituelle et rendu possible la vie éternelle, la vie que Dieu vit et le plus grand de tous les dons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Un acte d’amour pur. C’est de là que vient la charité. Elle a commencé avec Lui. Et Moroni nous a dit combien elle compte."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:21",
+       "show": "Moroni 10:21",
+       "text": "Et si vous n’avez pas la charité, vous ne pouvez en aucune façon être sauvés dans le royaume de Dieu; et vous ne pouvez pas non plus être sauvés dans le royaume de Dieu si vous n’avez pas la foi; et vous ne le pouvez pas non plus si vous n’avez pas l’espérance."
+      },
+      {
+       "t": "p",
+       "text": "Si vous n’avez pas la charité. C’est une déclaration grave. La charité n’est pas un supplément. Elle fait partie de ce qui nous prépare à vivre avec Dieu. Et la bonne nouvelle est qu’elle est un don. Nous pouvons la demander. Et en l’exerçant, elle grandit."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où on lui a témoigné, ou où il a témoigné, une vraie bonté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le bon Samaritain",
+    "ref": "Luke 10:33–35",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus a raconté l’histoire d’un homme battu et laissé sur la route. Un prêtre est passé. Un Lévite est passé. Puis un Samaritain, quelqu’un que les Juifs méprisaient, est arrivé près de lui."
+     },
+     {
+      "t": "quote",
+      "text": "Mais un Samaritain, qui voyageait, étant venu là, fut ému de compassion lorsqu'il le vit. Il s'approcha, et banda ses plaies, en y versant de l'huile et du vin; puis il le mit sur sa propre monture, le conduisit à une hôtellerie, et prit soin de lui. Le lendemain, il tira deux deniers, les donna à l'hôte, et dit: Aie soin de lui, et ce que tu dépenseras de plus, je te le rendrai à mon retour."
+     },
+     {
+      "t": "p",
+      "text": "Regardez les verbes. Il a vu. Il a eu compassion. Il s’est approché. Il a bandé ses plaies. Il l’a mis sur sa propre monture. Il a payé la note. Et il a promis de revenir. C’est cela, la charité. Elle voit, elle ressent et elle agit. Et elle ne demande pas qui est la personne."
+     }
+    ],
+    "show": "Luc 10:33–35"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, demandez le don. Chaque matin, dites la prière de Mormon avec vos propres mots. Demandez au Père de vous remplir de l’amour pur du Christ. Faites-le pendant sept jours et remarquez ce qui change."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, accordez le bénéfice du doute. Choisissez une personne que vous trouvez difficile. Cette semaine, quand elle vous agace, attendez le meilleur d’elle. Répondez avec bonté, même de façon minime."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, allumez un feu. Choisissez un acte de service pour quelqu’un qui ne peut pas vous rendre la pareille. Un repas, un trajet, une visite. Faites-le discrètement."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la charité est l’amour pur du Christ. Je sais qu’Il nous a aimés le premier, et qu’Il donne cet amour à tous ceux qui le demandent avec un vrai désir. J’ai ressenti son amour par la bonté des autres, et je l’ai senti remplir mon propre cœur quand j’ai servi. Je sais que cet amour ne périt jamais. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un feu de camp dans le froid",
+   "invitations": [
+    "Je vous invite à prier chaque matin cette semaine pour recevoir l’amour pur du Christ.",
+    "Je vous invite à accorder le bénéfice du doute à une personne que vous trouvez difficile.",
+    "Je vous invite à rendre un service discret à quelqu’un qui ne peut pas vous rendre la pareille."
+   ],
+   "blessings": [
+    "Vous serez rempli de l’amour du Christ.",
+    "Votre cœur s’adoucira envers les autres.",
+    "Vous deviendrez plus semblable au Sauveur."
+   ],
+   "closingVerse": {
+    "ref": "1 John 4:19",
+    "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier.",
+    "show": "1 Jean 4:19"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Il y a une rivière près d’une petite ville. Il y a des années, les gens d’un côté connaissaient à peine ceux de l’autre. L’eau était trop large. Puis quelqu’un a construit un pont. C’était un pont simple, en bois. Mais tout a changé. Les voisins se rendaient visite. Les enfants traversaient pour aller à l’école. Des familles qui ne s’étaient jamais rencontrées se sont assises à la même table."
+    },
+    {
+     "t": "p",
+     "text": "Un pont ne rend pas la rivière plus petite. Il rend la distance franchissable."
+    },
+    {
+     "t": "p",
+     "text": "C’est ce que fait la charité. Elle est l’amour qui nous permet de traverser les uns vers les autres."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Il y a beaucoup de rivières entre les gens. Des différences d’âge, d’origine, d’opinion ou de douleur. Parfois la rivière n’est qu’une petite dispute. Parfois ce sont des années de silence. La charité est le pont. Elle est l’amour pur du Christ, et elle nous permet d’atteindre ceux qui semblent loin."
+    },
+    {
+     "t": "p",
+     "text": "L’Évangile enseigne que cet amour est un don. Nous ne le construisons pas seuls. Le Sauveur fournit la force, et nous fournissons la bonne volonté."
+    },
+    {
+     "t": "p",
+     "text": "Voici les six parties que nous verrons. Ce qu’est la charité. Où elle commence. Comment elle façonne nos paroles quotidiennes. Comment elle change notre regard sur les autres. Comment elle nous pousse à servir. Et comment elle nous unit au Sauveur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Premièrement, qu’est-ce que la charité ? Mormon en a parlé à son peuple en des mots que nous lisons encore aujourd’hui."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:45–47",
+       "show": "Moroni 7:45–47",
+       "text": "Et la charité est patiente, et est pleine de bonté, et n’est pas envieuse, et ne s’enfle pas d’orgueil, ne cherche pas son intérêt, ne s’irrite pas, ne soupçonne pas le mal, et ne se réjouit pas de l’injustice, mais se réjouit de la vérité, excuse tout, croit tout, espère tout, supporte tout. C’est pourquoi, mes frères bien-aimés, si vous n’avez pas la charité, vous n’êtes rien, car la charité ne périt jamais. C’est pourquoi, attachez-vous à la charité, qui est ce qu’il y a de plus grand, car tout succombera; Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Une longue liste de qualités. Patiente. Pleine de bonté. Pas envieuse. Pas orgueilleuse. Pas égoïste. Pas prompte à s’irriter. Lente à soupçonner le mal. Ce sont les planches du pont. Et puis la définition simple. La charité est l’amour pur du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Paul a écrit la même vérité dans une célèbre lettre aux Corinthiens."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 13:13",
+       "show": "1 Corinthiens 13:13",
+       "text": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité."
+      },
+      {
+       "t": "p",
+       "text": "De tous les dons, la charité est le plus grand. C’est celui qui dure."
+      },
+      {
+       "t": "p",
+       "text": "Elder Joseph B. Wirthlin, du Collège des douze apôtres, a décrit comment la foi, l’espérance et la charité s’articulent. Dans son discours « Cultivating Divine Attributes » (titre original anglais), à la conférence générale d’octobre 1998, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité peut être l’expression extérieure de la foi et de l’espérance, et que, si nous les recherchons et les obtenons, ces trois éléments fondamentaux du caractère céleste demeureront avec nous dans cette vie et, au-delà du voile, dans la vie suivante."
+      },
+      {
+       "t": "p",
+       "text": "L’expression extérieure. La foi et l’espérance sont les fondations sur les rives de la rivière. La charité est la travée du milieu que les gens traversent vraiment. Elle prend ce que nous croyons et le met là où d’autres peuvent s’en servir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Où commence ce pont ? Du côté de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Jean a écrit à ce sujet avec une grande simplicité."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:10–11",
+       "show": "1 Jean 4:10–11",
+       "text": "Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés. Bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a aimés le premier. La première planche a été posée par Lui. Il a envoyé son Fils. Grâce à ce don, nous pouvons traverser vers Lui. Et puisqu’Il a traversé vers nous, nous devons traverser les uns vers les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a parlé de la grandeur de cet amour. Dans son discours « Lessons from Laman and Lemuel » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu (voir 1 Néphi 11:25), que l’amour de Dieu pour ses enfants s’exprime de la façon la plus profonde dans le don de Jésus-Christ comme Rédempteur, et que goûter à l’amour de Dieu, c’est goûter à l’expiation de Jésus-Christ et aux délivrances et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "Goûter à l’amour de Dieu, c’est goûter à l’expiation. Pensez-y. L’amour de Dieu et l’expiation sont le même don vu sous deux angles. Et la joie qui en vient est faite pour être partagée."
+      },
+      {
+       "t": "p",
+       "text": "Comment en recevoir davantage ? Mormon a donné une instruction simple."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:48",
+       "show": "Moroni 7:48",
+       "text": "C’est pourquoi, mes frères bien-aimés, priez le Père de toute l’énergie de votre cœur, afin d’être remplis de cet amour qu’il a accordé à tous ceux qui sont de vrais disciples de son Fils, Jésus-Christ; afin de devenir les fils de Dieu; afin que lorsqu’il apparaîtra, nous soyons semblables à lui, car nous le verrons tel qu’il est; afin que nous ayons cette espérance; afin que nous soyons purifiés comme il est pur. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Priez pour l’obtenir. De toute l’énergie de votre cœur. C’est ainsi que l’on renforce le pont. Et la promesse est grande. Nous pouvons devenir les fils et les filles de Dieu. Nous serons semblables à Lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin l’a enseigné dans le même discours, « Cultivating Divine Attributes » (titre original anglais). Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité n’est donnée qu’à ceux qui la recherchent, qui prient avec ferveur pour l’obtenir et qui sont disciples du Christ, et qu’avant de pouvoir être remplis de cet amour pur, nous devons commencer par le commencement, le premier principe de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Le premier principe de l’Évangile est la foi au Seigneur Jésus-Christ. C’est là que commence la route. Celui qui essaie de Le suivre et qui demande l’amour le recevra. Il n’est pas réservé à ceux qui sont naturellement bons. Il est donné à ceux qui sont disposés."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Comment la charité façonne-t-elle nos paroles et nos habitudes de tous les jours ? Souvent d’une manière que personne d’autre ne voit."
+      },
+      {
+       "t": "p",
+       "text": "Paul a donné une liste de choses à revêtir chaque jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:12–14",
+       "show": "Colossiens 3:12–14",
+       "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Le lien de la perfection. Un lien tient les choses ensemble. La charité est le boulon qui fixe le pont aux deux rives. Sans elle, même les plus belles qualités peuvent se disperser."
+      },
+      {
+       "t": "p",
+       "text": "Paul a donné la version la plus courte dans sa lettre aux Éphésiens."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Bons. Compatissants. Pardonnant. Si vous voulez savoir si vous avez la charité, demandez-vous si vous êtes ces trois choses un mardi ordinaire."
+      },
+      {
+       "t": "p",
+       "text": "Elder Marvin J. Ashton, du Collège des douze apôtres, a porté un regard honnête sur ce qu’est la charité dans la vie quotidienne. Dans son discours « The Tongue Can Be a Sharp Sword » (titre original anglais), à la conférence générale d’avril 1992, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la plus grande charité vient peut-être quand nous sommes bons les uns envers les autres, quand nous ne jugeons pas ni ne classons autrui, quand nous donnons simplement aux autres le bénéfice du doute ou restons silencieux. Il a enseigné que la charité est d’accepter les différences, les faiblesses et les défauts de quelqu’un, d’être patient avec celui qui nous a déçus, de résister à l’envie de nous offenser quand quelqu’un ne s’y prend pas comme nous l’aurions espéré. Il a enseigné que la charité est de refuser de profiter de la faiblesse d’autrui, d’être prêt à pardonner à celui qui nous a blessés, et d’attendre le meilleur les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Ou rester silencieux. C’est un don aussi. Parfois, la chose la plus aimante que nous puissions faire est de retenir notre langue. Et attendre le meilleur est la planche qui rend tout le pont solide. Souvent, les gens deviennent ce que nous attendons d’eux."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Certaines rivières sont larges. Comment aimer ceux qu’il nous est difficile d’aimer ? Comment traverser vers quelqu’un qui nous a blessés, ou qui voit le monde autrement ?"
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur nous a donné le point de départ. Un docteur de la loi Lui a demandé de nommer le grand commandement."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–40",
+       "show": "Matthieu 22:37–40",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même. De ces deux commandements dépendent toute la loi et les prophètes."
+      },
+      {
+       "t": "p",
+       "text": "Aimer Dieu. Aimer son prochain. Ce sont les deux extrémités du pont. S’il en manque une, nous n’atteignons pas l’autre rive. Le second est semblable au premier. Aimer Dieu et aimer les gens vont ensemble."
+      },
+      {
+       "t": "p",
+       "text": "Et dans la chambre haute, la nuit avant la croix, Jésus a donné un commandement nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Comme je vous ai aimés. Il est l’ingénieur. Il nous montre comment construire. Son amour était patient, constant et généreux, même envers ceux qui L’ont renié et abandonné. Et à cela, a-t-Il dit, tous connaîtront que nous sommes ses disciples."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a donné un rappel plein de douceur dans son discours « You Are My Hands » (titre original anglais), à la conférence générale d’avril 2010. Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il ne suggère pas d’accepter le péché ni de fermer les yeux sur le mal, dans notre vie personnelle ou dans le monde. Il a enseigné que, dans notre zèle, nous confondons parfois le péché et le pécheur, et que nous condamnons trop vite et avec trop peu de compassion. Il a enseigné que nos cœurs et nos mains doivent s’étendre avec compassion vers les autres, car chacun suit son propre chemin difficile."
+      },
+      {
+       "t": "p",
+       "text": "Le président Uchtdorf ne nous dit pas d’abandonner ce qui est juste. Il nous dit de ne pas confondre le péché avec le pécheur. Nous pouvons tenir à nos principes et montrer quand même de la compassion. Quand nous nous souvenons que chacun suit un chemin difficile, un passage s’ouvre là où il n’y avait que de l’eau."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que fait un pont ? Il fait passer les gens de l’autre côté. La charité fait de même. Elle nous pousse à servir."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin travaillait de ses mains pour subvenir aux besoins de son peuple. Il voulait qu’il comprenne pourquoi."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous servons nos semblables, nous servons notre Dieu. C’est aussi direct que cela. Il n’y a pas d’étape intermédiaire. Le repas que vous portez à un voisin est un repas que vous Lui portez."
+      },
+      {
+       "t": "p",
+       "text": "Jésus l’a dit Lui-même quand Il a décrit le jour du jugement."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Les plus petits. Ce ne sont pas les puissants ni les populaires qu’Il mentionne. Ce sont les affamés, l’étranger, les malades, les prisonniers. Ceux devant qui les gens passent. Quand nous nous arrêtons pour eux, nous nous arrêtons pour le Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Un pont est construit avec de nombreux petits morceaux de bois. Chaque acte de service est une planche. Nous ne verrons peut-être jamais tout le pont. Mais quelqu’un le traversera."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Où la charité nous conduit-elle ? Au Christ, qui est le pont."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a parlé du plus grand amour."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "C’est exactement ce qu’Il a fait. Il a tout donné pour nous. Il est devenu le pont entre Dieu et les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin en a parlé dans son discours « Christians in Belief and Action » (titre original anglais), à la conférence générale d’octobre 1996. Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’expiation de Jésus-Christ, acte d’amour pur, a vaincu les effets de la chute et ouvert à toute l’humanité la voie du retour en la présence de Dieu. Il a enseigné que, dans le cadre de l’expiation, le Sauveur a vaincu la mort physique et donné l’immortalité à chacun des enfants de Dieu par la résurrection, et qu’Il a aussi vaincu la mort spirituelle et rendu possible la vie éternelle, la vie que Dieu vit et le plus grand de tous les dons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "La voie du retour en la présence de Dieu pour toute l’humanité. Voilà le pont. Ce fut un acte d’amour pur. Quand nous aimons les autres de cet amour, nous les aidons à trouver le chemin pour traverser."
+      },
+      {
+       "t": "p",
+       "text": "Et Moroni a dit combien cela est essentiel."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:21",
+       "show": "Moroni 10:21",
+       "text": "Et si vous n’avez pas la charité, vous ne pouvez en aucune façon être sauvés dans le royaume de Dieu; et vous ne pouvez pas non plus être sauvés dans le royaume de Dieu si vous n’avez pas la foi; et vous ne le pouvez pas non plus si vous n’avez pas l’espérance."
+      },
+      {
+       "t": "p",
+       "text": "Même la foi et l’espérance ne suffisent pas sans la charité. Elles sont les fondations, mais la charité est la travée. Nous ne pouvons pas atteindre l’autre rive sans elle."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un a traversé un fossé pour l’atteindre, ou où il en a traversé un pour quelqu’un d’autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ruth et Naomi",
+    "ref": "Ruth 1:16–17",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Naomi avait perdu son mari et ses deux fils. Elle a décidé de retourner dans son pays, à Bethléhem. Elle a dit à ses belles-filles de retourner dans leurs familles. L’une d’elles, Ruth, n’a pas voulu partir."
+     },
+     {
+      "t": "quote",
+      "text": "Ruth répondit: Ne me presse pas de te laisser, de retourner loin de toi! Où tu iras j'irai, où tu demeureras je demeurerai; ton peuple sera mon peuple, et ton Dieu sera mon Dieu; où tu mourras je mourrai, et j'y serai enterrée. Que l'Éternel me traite dans toute sa rigueur, si autre chose que la mort vient à me séparer de toi!"
+     },
+     {
+      "t": "p",
+      "text": "Ruth était de Moab. Naomi était israélite. Il y avait entre elles une rivière de culture, de religion et de deuil. Ruth a construit un pont avec une seule phrase. Ton peuple sera mon peuple. Elle a traversé et elle est restée. C’est cela, la charité. Elle n’attend pas que les choses soient faciles. Elle choisit de rester auprès de quelqu’un dans sa saison la plus dure."
+     }
+    ],
+    "show": "Ruth 1:16–17"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez votre rivière. Pensez à une relation où il y a un fossé. Un membre de la famille. Un collègue. Un voisin. Notez une petite chose que vous pourriez faire pour le traverser."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, priez pour le don. Prenez Moroni 7:48 comme guide. Demandez au Père de vous remplir de l’amour pur du Christ. Faites-le chaque jour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, posez une planche. Faites un acte de bonté pour quelqu’un que vous ne connaissez pas bien. Un mot, un repas ou un trajet. Faites-le sans qu’on vous le demande."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’amour du Christ est réel, et qu’il traverse toutes les rivières. Je sais qu’Il est le pont entre nous et le Père. J’ai senti cet amour m’atteindre quand j’étais loin, et je l’ai senti grandir en moi quand je tendais la main aux autres. Je sais que la charité ne périt jamais. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un pont sur une rivière",
+   "invitations": [
+    "Je vous invite à penser à une relation où il y a un fossé et à noter un petit pas pour le traverser.",
+    "Je vous invite à prier chaque jour cette semaine pour le don de la charité.",
+    "Je vous invite à faire un acte de bonté pour quelqu’un que vous ne connaissez pas bien."
+   ],
+   "blessings": [
+    "Le fossé commencera à se refermer.",
+    "Vous sentirez l’amour du Sauveur.",
+    "Quelqu’un se sentira pensé."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:2",
+    "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.",
+    "show": "Galates 6:2"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans beaucoup de villages du monde, le puits est le cœur du lieu. Femmes et enfants s’y rendent chaque matin avec des seaux. Les voyageurs s’y arrêtent pour boire. Les fermiers remplissent leurs cruches. Personne ne demande de billet. Personne ne vérifie si vous en êtes digne. Le puits donne, tout simplement."
+    },
+    {
+     "t": "p",
+     "text": "Mais un puits a un secret. Il ne fabrique pas l’eau. Il puise dans une source profonde. Un puits coupé de sa source se dessèche."
+    },
+    {
+     "t": "p",
+     "text": "La charité est ainsi. Nous ne pouvons donner de l’amour aux autres que si nous sommes reliés à la Source."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’Évangile appelle cette source l’amour pur du Christ. C’est le plus profond des amours. Il ne dépend ni de l’humeur ni du mérite. Il coule du Sauveur jusqu’à nous, et par nous jusqu’aux autres."
+    },
+    {
+     "t": "p",
+     "text": "Certains jours, notre propre amour est à sec. Nous sommes fatigués, blessés ou agacés. C’est alors qu’il faut nous rappeler d’où vient l’eau. Si nous restons reliés au Christ, nous pouvons continuer de donner sans nous tarir."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six parties. Ce qu’est la charité. D’où vient l’eau. Comment elle coule dans la vie quotidienne. Comment elle atteint les personnes difficiles. Comment elle se montre dans le service. Et comment elle nous ramène au Sauveur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par la façon dont Mormon a décrit la charité. C’est le tableau le plus complet des Écritures."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:45–47",
+       "show": "Moroni 7:45–47",
+       "text": "Et la charité est patiente, et est pleine de bonté, et n’est pas envieuse, et ne s’enfle pas d’orgueil, ne cherche pas son intérêt, ne s’irrite pas, ne soupçonne pas le mal, et ne se réjouit pas de l’injustice, mais se réjouit de la vérité, excuse tout, croit tout, espère tout, supporte tout. C’est pourquoi, mes frères bien-aimés, si vous n’avez pas la charité, vous n’êtes rien, car la charité ne périt jamais. C’est pourquoi, attachez-vous à la charité, qui est ce qu’il y a de plus grand, car tout succombera; Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "La charité ne périt jamais. Un bon puits ne s’épuise pas en saison sèche. Il tient. Et tout ira bien pour quiconque sera trouvé la possédant au dernier jour. C’est une promesse qui vaut la peine d’être atteinte."
+      },
+      {
+       "t": "p",
+       "text": "Paul a mis la charité en tête de la liste."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 13:13",
+       "show": "1 Corinthiens 13:13",
+       "text": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité."
+      },
+      {
+       "t": "p",
+       "text": "La foi, l’espérance et la charité. Les trois comptent. Mais la plus grande est la charité."
+      },
+      {
+       "t": "p",
+       "text": "Elder Joseph B. Wirthlin, du Collège des douze apôtres, a montré comment elles sont liées. Dans son discours « Cultivating Divine Attributes » (titre original anglais), à la conférence générale d’octobre 1998, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité peut être l’expression extérieure de la foi et de l’espérance, et que, si nous les recherchons et les obtenons, ces trois éléments fondamentaux du caractère céleste demeureront avec nous dans cette vie et, au-delà du voile, dans la vie suivante."
+      },
+      {
+       "t": "p",
+       "text": "Un puits a besoin de trois choses : un puits profond, une source pure et un seau. La foi est le puits. L’espérance est la source. La charité est le seau, la partie qui remonte l’eau pour que d’autres puissent boire. Sans lui, l’eau reste en bas."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "D’où vient l’eau ? Elle vient de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Jean a écrit à ce sujet une leçon courte et belle."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:10–11",
+       "show": "1 Jean 4:10–11",
+       "text": "Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés. Bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Non pas que nous ayons aimé Dieu, mais qu’Il nous a aimés. La source est la sienne. Bien avant que nous puissions L’aimer, Il nous aimait. Et à cause de cela, nous avons quelque chose à donner."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a expliqué la profondeur de cet amour. Dans son discours « Lessons from Laman and Lemuel » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu (voir 1 Néphi 11:25), que l’amour de Dieu pour ses enfants s’exprime de la façon la plus profonde dans le don de Jésus-Christ comme Rédempteur, et que goûter à l’amour de Dieu, c’est goûter à l’expiation de Jésus-Christ et aux délivrances et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "Goûter à l’amour de Dieu. Nous buvons. Et quand nous avons bu profondément, nous avons quelque chose à partager. Ceux qui n’ont jamais senti l’amour de Dieu ont souvent du mal à le donner. Ceux qui y ont goûté constatent qu’il coule d’eux sans grand effort."
+      },
+      {
+       "t": "p",
+       "text": "Comment puiser davantage ? Mormon nous a donné le seau."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:48",
+       "show": "Moroni 7:48",
+       "text": "C’est pourquoi, mes frères bien-aimés, priez le Père de toute l’énergie de votre cœur, afin d’être remplis de cet amour qu’il a accordé à tous ceux qui sont de vrais disciples de son Fils, Jésus-Christ; afin de devenir les fils de Dieu; afin que lorsqu’il apparaîtra, nous soyons semblables à lui, car nous le verrons tel qu’il est; afin que nous ayons cette espérance; afin que nous soyons purifiés comme il est pur. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Priez de toute l’énergie de votre cœur. Ce n’est pas une prière rapide. C’est la prière de quelqu’un qui a soif. Et la promesse est que nous serons remplis."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin a expliqué qui reçoit ce don. Dans le même discours, « Cultivating Divine Attributes » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité n’est donnée qu’à ceux qui la recherchent, qui prient avec ferveur pour l’obtenir et qui sont disciples du Christ, et qu’avant de pouvoir être remplis de cet amour pur, nous devons commencer par le commencement, le premier principe de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Seulement à ceux qui la recherchent. C’est autant une invitation qu’une condition. Cherchez-la. Priez pour l’obtenir. Suivez-Le. Et elle sera donnée."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Comment l’eau coule-t-elle dans la vie de tous les jours ? Dans les choses ordinaires que nous disons et faisons."
+      },
+      {
+       "t": "p",
+       "text": "Paul a écrit à quoi ressemble une personne remplie de charité."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:12–14",
+       "show": "Colossiens 3:12–14",
+       "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Miséricorde, bonté, humilité, douceur, patience. Se supporter les uns les autres. Se pardonner les uns aux autres. Et par-dessus tout, la charité. C’est elle qui maintient les autres qualités en place."
+      },
+      {
+       "t": "p",
+       "text": "Paul l’a dit plus brièvement aux Éphésiens."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Comme Dieu vous a pardonné en Christ. Voilà la raison. Nous pardonnons parce que nous avons été pardonnés. Nous sommes bons parce qu’on nous a montré de la bonté. L’eau que nous versons est l’eau que nous avons reçue."
+      },
+      {
+       "t": "p",
+       "text": "Elder Marvin J. Ashton, du Collège des douze apôtres, a décrit à quoi cela ressemble. Dans son discours « The Tongue Can Be a Sharp Sword » (titre original anglais), à la conférence générale d’avril 1992, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la plus grande charité vient peut-être quand nous sommes bons les uns envers les autres, quand nous ne jugeons pas ni ne classons autrui, quand nous donnons simplement aux autres le bénéfice du doute ou restons silencieux. Il a enseigné que la charité est d’accepter les différences, les faiblesses et les défauts de quelqu’un, d’être patient avec celui qui nous a déçus, de résister à l’envie de nous offenser quand quelqu’un ne s’y prend pas comme nous l’aurions espéré. Il a enseigné que la charité est de refuser de profiter de la faiblesse d’autrui, d’être prêt à pardonner à celui qui nous a blessés, et d’attendre le meilleur les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez combien de ces choses sont des choses que nous ne faisons pas. Nous ne jugeons pas. Nous ne classons pas. Nous ne nous offensons pas. Nous ne profitons pas des autres. Parfois la charité la plus forte est ce que nous retenons. Et puis il y a le côté actif. Nous donnons le bénéfice du doute. Nous pardonnons. Nous attendons le meilleur."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Comment l’eau atteint-elle ceux qui sont difficiles à aimer ? Certains viennent au puits avec une langue acérée ou un cœur froid. Comment les servir ?"
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a donné la norme. Quand on Lui a demandé ce qui comptait le plus, Il a nommé deux choses."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–40",
+       "show": "Matthieu 22:37–40",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même. De ces deux commandements dépendent toute la loi et les prophètes."
+      },
+      {
+       "t": "p",
+       "text": "D’abord Dieu. Ensuite notre prochain. Et le second est semblable au premier. Celui qui aime vraiment Dieu voudra aimer ceux que Dieu aime."
+      },
+      {
+       "t": "p",
+       "text": "Lors de sa dernière nuit avec les Douze, Il a placé la barre plus haut."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Comme je vous ai aimés. C’est la nouveauté. Il ne suffit pas d’aimer comme nous nous aimons nous-mêmes. On nous demande d’aimer comme Il aime. Avec patience, avec miséricorde et sans conditions."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a donné un rappel clair sur la façon d’y arriver. Dans son discours « You Are My Hands » (titre original anglais), à la conférence générale d’avril 2010, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il ne suggère pas d’accepter le péché ni de fermer les yeux sur le mal, dans notre vie personnelle ou dans le monde. Il a enseigné que, dans notre zèle, nous confondons parfois le péché et le pécheur, et que nous condamnons trop vite et avec trop peu de compassion. Il a enseigné que nos cœurs et nos mains doivent s’étendre avec compassion vers les autres, car chacun suit son propre chemin difficile."
+      },
+      {
+       "t": "p",
+       "text": "Nous condamnons trop vite. C’est une phrase honnête. Nous voyons le comportement de quelqu’un et nous décidons de ce qu’il est. Mais nous ne voyons qu’un morceau du chemin. La compassion nous demande de nous souvenir qu’il y a des choses que nous ne savons pas. Le puits donne au grincheux autant qu’au bon."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un puits existe pour servir. Et la charité est faite pour bouger. Elle nous pousse à servir."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a enseigné cela à son peuple quand il était âgé. Il les avait servis toute sa vie, et il a dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Quand vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu. Cela change notre regard sur une tâche ordinaire. Aider un enfant à faire ses devoirs. Conduire un voisin âgé à un rendez-vous. Rester avec un ami en deuil. Tout cela est du service rendu à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur l’a dit directement."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Toutes les fois que. Ce petit mot est plein d’espérance. Chaque fois que nous le faisons, même une seule fois, cela compte. Un verre d’eau donné à un voyageur assoiffé est un don au Sauveur Lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Un puits ne donne pas de l’eau seulement aux grands. Il en donne à quiconque vient avec un seau. Nous pouvons être ce genre de puits."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Où la charité nous conduit-elle à la fin ? À Celui qui est la source d’eau vive."
+      },
+      {
+       "t": "p",
+       "text": "Jésus nous a donné une déclaration d’amour qui n’a jamais été dépassée."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a fait. Il a donné sa vie pour nous, librement, par amour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin a enseigné sur l’expiation dans son discours « Christians in Belief and Action » (titre original anglais), à la conférence générale d’octobre 1996. Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’expiation de Jésus-Christ, acte d’amour pur, a vaincu les effets de la chute et ouvert à toute l’humanité la voie du retour en la présence de Dieu. Il a enseigné que, dans le cadre de l’expiation, le Sauveur a vaincu la mort physique et donné l’immortalité à chacun des enfants de Dieu par la résurrection, et qu’Il a aussi vaincu la mort spirituelle et rendu possible la vie éternelle, la vie que Dieu vit et le plus grand de tous les dons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Un acte d’amour pur. C’est la source qui remplit chaque puits. Quand nous aimons comme Il a aimé, nous puisons à la source la plus profonde qui soit."
+      },
+      {
+       "t": "p",
+       "text": "Et Moroni nous rappelle ce qui est en jeu."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:21",
+       "show": "Moroni 10:21",
+       "text": "Et si vous n’avez pas la charité, vous ne pouvez en aucune façon être sauvés dans le royaume de Dieu; et vous ne pouvez pas non plus être sauvés dans le royaume de Dieu si vous n’avez pas la foi; et vous ne le pouvez pas non plus si vous n’avez pas l’espérance."
+      },
+      {
+       "t": "p",
+       "text": "Sans la charité, nous ne pouvons pas être sauvés dans le royaume de Dieu. Ce n’est pas fait pour nous faire peur. C’est fait pour montrer combien la charité est centrale. C’est par elle que nous devenons semblables à Lui. Et c’est ainsi que nous sommes prêts à vivre avec Lui."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un l’a servi avec humilité, ou où il a servi quelqu’un d’autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus lave les pieds des disciples",
+    "ref": "John 13:4–5",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "La nuit avant ses souffrances, Jésus a fait quelque chose que personne n’attendait. Il était le Maître. Il était leur Seigneur. Et pourtant Il a fait le travail du plus humble serviteur."
+     },
+     {
+      "t": "quote",
+      "text": "se leva de table, ôta ses vêtements, et prit un linge, dont il se ceignit. Ensuite il versa de l'eau dans un bassin, et il se mit à laver les pieds des disciples, et à les essuyer avec le linge dont il était ceint."
+     },
+     {
+      "t": "p",
+      "text": "Il a versé de l’eau dans un bassin. Il s’est agenouillé. Il a lavé la poussière des pieds de ses amis. L’un d’eux allait Le trahir. Un autre allait Le renier. Et Il leur a lavé les pieds quand même. C’est cela, la charité. Elle sert ceux qui ne le méritent pas, et elle le fait avec humilité. La Source de toute eau vive s’est penchée et l’a versée."
+     }
+    ],
+    "show": "Jean 13:4–5"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes à essayer cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, buvez d’abord. Passez quelques minutes chaque jour à lire sur l’amour du Sauveur. Laissez-le vous remplir avant d’essayer de le donner. Un puits plein donne librement."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, lavez une paire de pieds. Pensez à un acte de service humble que vous pourriez faire. Quelque chose que personne ne remarquera. Laver une assiette. Tondre une pelouse. Porter un sac. Faites-le avec amour."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, accordez à quelqu’un le bénéfice du doute. Cette semaine, choisissez une personne qui met votre patience à l’épreuve. Quand elle fait quelque chose qui vous dérange, supposez le meilleur. Souvenez-vous qu’elle suit un chemin difficile."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est la source de tout amour véritable. Je sais que son amour nous remplit et coule à travers nous quand nous le demandons. J’ai ressenti son amour dans ma propre vie, et je l’ai vu dans la vie d’autres qui servent. Je sais que la charité ne périt jamais. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un puits alimenté par une source",
+   "invitations": [
+    "Je vous invite à passer quelques minutes chaque jour à lire sur l’amour du Sauveur.",
+    "Je vous invite à faire un acte de service humble que personne ne remarquera.",
+    "Je vous invite à supposer le meilleur de quelqu’un qui met votre patience à l’épreuve."
+   ],
+   "blessings": [
+    "Vous serez rempli pour pouvoir donner.",
+    "Vous servirez avec amour.",
+    "La patience grandira en vous."
+   ],
+   "closingVerse": {
+    "ref": "Luke 10:36-37",
+    "text": "Lequel de ces trois te semble avoir été le prochain de celui qui était tombé au milieu des brigands? C'est celui qui a exercé la miséricorde envers lui, répondit le docteur de la loi. Et Jésus lui dit: Va, et toi, fais de même.",
+    "show": "Luc 10:36–37"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez une longue table dressée pour un repas de famille. Il y a plus d’assiettes que de personnes. Quelqu’un dit : « Pourquoi tant ? » Et la réponse est simple. « Au cas où quelqu’un passerait. »"
+    },
+    {
+     "t": "p",
+     "text": "Une table comme celle-là dit quelque chose. Elle dit qu’il y a de la place. Elle dit qu’un étranger est le bienvenu et qu’un voisin est attendu. Elle dit que l’amour ne compte pas les têtes avant de poser la nourriture."
+    },
+    {
+     "t": "p",
+     "text": "Quand je pense à la charité, je pense à cette table. La charité est la place ouverte. Elle est l’amour pur du Christ, rendu visible dans la façon dont nous faisons de la place les uns aux autres."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La charité ne se résume pas à de grands sacrifices. La plupart du temps, elle consiste en de petites invitations. Tire une chaise. Assieds-toi avec moi. Dis-moi comment tu vas. C’est l’amour qui fait de la place."
+    },
+    {
+     "t": "p",
+     "text": "Cet amour vient du Sauveur. Il est l’Hôte de la plus grande table de toutes. Il nous invite à manger, puis Il nous demande d’inviter d’autres personnes."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six parties. Ce qu’est la charité. Qui la fournit. Comment elle remplit nos habitudes quotidiennes. Comment elle fait de la place à ceux qu’il est difficile d’accueillir. Comment elle nous pousse à servir. Et comment elle nous prépare au festin avec Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par la façon dont les Écritures décrivent la charité. Mormon en a donné le tableau le plus complet."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:45–47",
+       "show": "Moroni 7:45–47",
+       "text": "Et la charité est patiente, et est pleine de bonté, et n’est pas envieuse, et ne s’enfle pas d’orgueil, ne cherche pas son intérêt, ne s’irrite pas, ne soupçonne pas le mal, et ne se réjouit pas de l’injustice, mais se réjouit de la vérité, excuse tout, croit tout, espère tout, supporte tout. C’est pourquoi, mes frères bien-aimés, si vous n’avez pas la charité, vous n’êtes rien, car la charité ne périt jamais. C’est pourquoi, attachez-vous à la charité, qui est ce qu’il y a de plus grand, car tout succombera; Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Si vous n’avez pas la charité, vous n’êtes rien. Voilà à quel point c’est sérieux. Et vient ensuite la phrase qui explique tout. La charité est l’amour pur du Christ. Quand nous essayons d’aimer comme Lui, nous pratiquons la charité."
+      },
+      {
+       "t": "p",
+       "text": "Paul était d’accord. Il l’a placée au sommet."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 13:13",
+       "show": "1 Corinthiens 13:13",
+       "text": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité."
+      },
+      {
+       "t": "p",
+       "text": "Des trois, la plus grande est la charité. C’est celle qui a le plus de portée. Elle touche les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Joseph B. Wirthlin, du Collège des douze apôtres, a enseigné comment ces dons sont liés. Dans son discours « Cultivating Divine Attributes » (titre original anglais), à la conférence générale d’octobre 1998, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité peut être l’expression extérieure de la foi et de l’espérance, et que, si nous les recherchons et les obtenons, ces trois éléments fondamentaux du caractère céleste demeureront avec nous dans cette vie et, au-delà du voile, dans la vie suivante."
+      },
+      {
+       "t": "p",
+       "text": "Ce que nous croyons, nous le montrons. Une famille qui croit au Christ et espère ses promesses finira par mettre une assiette de plus. La charité est la foi et l’espérance en action à table."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Qui fournit la nourriture ? Pas nous. C’est le Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Jean a écrit une courte vérité sur l’origine de l’amour."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:10–11",
+       "show": "1 Jean 4:10–11",
+       "text": "Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés. Bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a aimés le premier. Nous sommes assis à sa table parce qu’Il nous a invités. Et puisqu’Il a été si généreux, nous devons être généreux aussi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a parlé de l’amour de Dieu et de l’arbre de vie. Dans son discours « Lessons from Laman and Lemuel » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu (voir 1 Néphi 11:25), que l’amour de Dieu pour ses enfants s’exprime de la façon la plus profonde dans le don de Jésus-Christ comme Rédempteur, et que goûter à l’amour de Dieu, c’est goûter à l’expiation de Jésus-Christ et aux délivrances et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "Goûter. C’est un mot de table. Nous goûtons au fruit. Nous mangeons et nous sommes rassasiés. Et ce dont nous sommes remplis, c’est l’amour de Dieu, venu à nous par l’expiation. C’est le meilleur repas qui soit."
+      },
+      {
+       "t": "p",
+       "text": "Comment en avoir davantage ? Mormon nous a dit de demander."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:48",
+       "show": "Moroni 7:48",
+       "text": "C’est pourquoi, mes frères bien-aimés, priez le Père de toute l’énergie de votre cœur, afin d’être remplis de cet amour qu’il a accordé à tous ceux qui sont de vrais disciples de son Fils, Jésus-Christ; afin de devenir les fils de Dieu; afin que lorsqu’il apparaîtra, nous soyons semblables à lui, car nous le verrons tel qu’il est; afin que nous ayons cette espérance; afin que nous soyons purifiés comme il est pur. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Priez de toute l’énergie de votre cœur. La prière de quelqu’un qui a faim. Et la promesse est que nous serons remplis, et qu’avec le temps nous deviendrons comme Lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin en a dit davantage dans « Cultivating Divine Attributes » (titre original anglais). Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité n’est donnée qu’à ceux qui la recherchent, qui prient avec ferveur pour l’obtenir et qui sont disciples du Christ, et qu’avant de pouvoir être remplis de cet amour pur, nous devons commencer par le commencement, le premier principe de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Seulement à ceux qui la recherchent. C’est un doux rappel que nous avons notre part. Le Seigneur a dressé la table, mais nous devons venir nous asseoir. Nous cherchons, nous prions, nous Le suivons. Et nous sommes rassasiés."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Comment la charité se montre-t-elle à nos tables de tous les jours, si l’on peut dire ? Dans les paroles et les petits actes."
+      },
+      {
+       "t": "p",
+       "text": "Paul a écrit aux saints de Colosses une liste de choses à revêtir chaque jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:12–14",
+       "show": "Colossiens 3:12–14",
+       "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Le lien de la perfection. C’est la nappe qui lie tout le couvert. Bonté, miséricorde, humilité, patience et pardon s’accordent mieux quand la charité les tient ensemble."
+      },
+      {
+       "t": "p",
+       "text": "Il a repris l’idée sous une forme plus courte pour les Éphésiens."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Bons. Compatissants. Pardonnant. Si un foyer avait ces trois choses, ce serait un bon endroit où vivre."
+      },
+      {
+       "t": "p",
+       "text": "Elder Marvin J. Ashton, du Collège des douze apôtres, a parlé de la façon dont cela fonctionne dans la vie réelle. Dans son discours « The Tongue Can Be a Sharp Sword » (titre original anglais), à la conférence générale d’avril 1992, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la plus grande charité vient peut-être quand nous sommes bons les uns envers les autres, quand nous ne jugeons pas ni ne classons autrui, quand nous donnons simplement aux autres le bénéfice du doute ou restons silencieux. Il a enseigné que la charité est d’accepter les différences, les faiblesses et les défauts de quelqu’un, d’être patient avec celui qui nous a déçus, de résister à l’envie de nous offenser quand quelqu’un ne s’y prend pas comme nous l’aurions espéré. Il a enseigné que la charité est de refuser de profiter de la faiblesse d’autrui, d’être prêt à pardonner à celui qui nous a blessés, et d’attendre le meilleur les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Pensez à la table de votre foyer. Est-ce un endroit où les gens peuvent être eux-mêmes ? Où ils ne seront pas jugés pour un verre renversé, une mauvaise note ou une mauvaise journée ? C’est cela, la charité. Une table où chacun est censé donner le meilleur de lui-même, et est aimé même quand il ne le donne pas."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Certains invités sont faciles à placer. D’autres demandent plus d’efforts. Comment faire de la place à celui qu’il est difficile d’accueillir ?"
+      },
+      {
+       "t": "p",
+       "text": "Quand un homme a demandé au Sauveur quel était le plus grand commandement, Il en a donné deux. L’un sur Dieu. L’autre sur les gens."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–40",
+       "show": "Matthieu 22:37–40",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même. De ces deux commandements dépendent toute la loi et les prophètes."
+      },
+      {
+       "t": "p",
+       "text": "Ton prochain. Pas le voisin qui est d’accord avec nous. Pas celui qui nous répond d’un signe de la main. Le prochain, quel qu’il soit, celui qui est près. Le second commandement est semblable au premier. Si nous aimons Dieu, nous faisons de la place à table à ceux qu’Il aime."
+      },
+      {
+       "t": "p",
+       "text": "Puis, lors de la dernière cène, Jésus a donné un commandement nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Comme je vous ai aimés. À cette table même, Il avait rompu le pain avec celui qui allait Le trahir. Il avait lavé les pieds de celui qui allait Le renier. Il savait, et Il aimait quand même. Voilà l’exemple qui nous est donné."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, en a parlé dans son discours « You Are My Hands » (titre original anglais), à la conférence générale d’avril 2010. Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il ne suggère pas d’accepter le péché ni de fermer les yeux sur le mal, dans notre vie personnelle ou dans le monde. Il a enseigné que, dans notre zèle, nous confondons parfois le péché et le pécheur, et que nous condamnons trop vite et avec trop peu de compassion. Il a enseigné que nos cœurs et nos mains doivent s’étendre avec compassion vers les autres, car chacun suit son propre chemin difficile."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons tenir à ce qui est juste et faire de la place quand même. Le président Uchtdorf trace cette ligne clairement. Nous n’acceptons pas le péché. Mais nous ne confondons pas le péché avec le pécheur. Et nous tendons les mains. Une main tendue, c’est ainsi qu’on avance une chaise pour quelqu’un."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une table n’est pas faite seulement pour s’asseoir. Elle est faite pour servir. Et la charité nous pousse à donner."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin était un roi qui travaillait aux champs à côté de son peuple. Il voulait qu’il sache pourquoi."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Au service de vos semblables. Un repas est un service. Un trajet est un service. Une oreille attentive est un service. Et chacun est un don à Dieu Lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Jésus a enseigné la même chose dans une parabole du jugement dernier. Il a parlé de celui qui a faim, de celui qui a soif, de l’étranger, du malade et du prisonnier."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Toutes les fois que vous l’avez fait. C’est le langage de table du ciel. Il ne s’agit pas de grands dons. Il s’agit de savoir si nous avons remarqué. Si nous nous sommes arrêtés. Si nous avons fait de la place."
+      },
+      {
+       "t": "p",
+       "text": "Si vous voulez pratiquer la charité, cherchez celui qui mange seul, celui qui est nouveau ou celui que personne n’a invité. Avancez-lui une chaise."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quelle est la fin de cette route ? Un festin avec le Sauveur, et un cœur fait comme le sien."
+      },
+      {
+       "t": "p",
+       "text": "Jésus nous a enseigné à quoi ressemble l’amour à son plus haut niveau."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "Il a bien donné sa vie. Et Il l’a fait par amour, pour chacun de nous par son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin a enseigné sur ce don dans son discours « Christians in Belief and Action » (titre original anglais), à la conférence générale d’octobre 1996. Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’expiation de Jésus-Christ, acte d’amour pur, a vaincu les effets de la chute et ouvert à toute l’humanité la voie du retour en la présence de Dieu. Il a enseigné que, dans le cadre de l’expiation, le Sauveur a vaincu la mort physique et donné l’immortalité à chacun des enfants de Dieu par la résurrection, et qu’Il a aussi vaincu la mort spirituelle et rendu possible la vie éternelle, la vie que Dieu vit et le plus grand de tous les dons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "La voie du retour en la présence de Dieu pour toute l’humanité. C’est une invitation à la plus grande table de toutes. À cause de son amour, la porte est ouverte à tous."
+      },
+      {
+       "t": "p",
+       "text": "Et Moroni a dit ce qui doit nous accompagner quand nous venons."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:21",
+       "show": "Moroni 10:21",
+       "text": "Et si vous n’avez pas la charité, vous ne pouvez en aucune façon être sauvés dans le royaume de Dieu; et vous ne pouvez pas non plus être sauvés dans le royaume de Dieu si vous n’avez pas la foi; et vous ne le pouvez pas non plus si vous n’avez pas l’espérance."
+      },
+      {
+       "t": "p",
+       "text": "La charité, la foi et l’espérance. Ces trois choses sont l’invitation que nous apportons à la table. Et parmi elles, la charité est celle qui montre le mieux qui nous suivons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un a donné tout ce qu’il pouvait, ou où il l’a fait. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les deux pites de la veuve",
+    "ref": "Mark 12:41–44",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus s’est un jour assis près du trésor du temple et a regardé les gens y mettre leurs offrandes. Beaucoup de riches donnaient de grosses sommes. Puis une pauvre veuve est venue."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus, s'étant assis vis-à-vis du tronc, regardait comment la foule y mettait de l'argent. Plusieurs riches mettaient beaucoup. Il vint aussi une pauvre veuve, elle y mit deux petites pièces, faisant un quart de sou. Alors Jésus, ayant appelé ses disciples, leur dit: Je vous le dis en vérité, cette pauvre veuve a donné plus qu'aucun de ceux qui ont mis dans le tronc; car tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu'elle possédait, tout ce qu'elle avait pour vivre."
+     },
+     {
+      "t": "p",
+      "text": "Deux petites pièces. Presque rien. Mais Jésus a dit qu’elle avait donné plus que tous les autres. Pourquoi ? Parce que la charité se mesure au cœur, non à la somme. Les riches donnaient de leur superflu. Elle a donné de son nécessaire. Quand nous donnons avec amour, même ce qui semble petit, cela peut être un festin aux yeux du ciel. Il ne faut pas beaucoup pour mettre une assiette de plus."
+     }
+    ],
+    "show": "Marc 12:41–44"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, mettez une assiette de plus. Invitez quelqu’un à un repas ou à une visite. Ce peut être un voisin, un nouveau membre ou quelqu’un qui vit seul. L’invitation elle-même est le don."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, donnez de ce que vous avez. N’attendez pas d’avoir plus de temps ou d’argent. Choisissez une petite chose que vous pouvez donner cette semaine. Deux pites suffisent."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, priez pour avoir un cœur qui fait de la place. Utilisez les paroles de Mormon. Demandez à être rempli de l’amour pur du Christ. Puis soyez attentif aux personnes qu’Il met sur votre chemin."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est l’hôte du plus grand festin de tous. Je sais que son amour fait de la place pour tous. J’ai ressenti qu’une place m’était réservée à sa table, et j’ai vu comment cet amour change les gens. Je sais que la charité ne périt jamais. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une table avec une place de plus",
+   "invitations": [
+    "Je vous invite à mettre une place de plus à votre table pour un voisin, un nouveau membre ou quelqu’un qui vit seul.",
+    "Je vous invite à donner une petite chose cette semaine de ce que vous avez.",
+    "Je vous invite à prier pour avoir un cœur qui fait de la place aux autres."
+   ],
+   "blessings": [
+    "Quelqu’un se sentira le bienvenu.",
+    "Vous trouverez de la joie à donner.",
+    "Le Seigneur mettra des personnes sur votre chemin."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 25:35",
+    "text": "Car j'ai eu faim, et vous m'avez donné à manger; j'ai eu soif, et vous m'avez donné à boire; j'étais étranger, et vous m'avez recueilli;",
+    "show": "Matthieu 25:35"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "C’est un matin froid. Un garçon attend à un arrêt de bus dans une veste trop légère. Ses bras sont croisés. Ses dents claquent. Une femme debout à côté le remarque. Elle ne dit pas grand-chose. Elle retire son écharpe et la lui enroule autour du cou. Il lève les yeux, surpris. Elle sourit. Le bus arrive. C’est tout."
+    },
+    {
+     "t": "p",
+     "text": "Mais le garçon s’en souviendra. Un petit morceau de tissu. Un moment de chaleur. Quelqu’un l’avait vu et avait agi."
+    },
+    {
+     "t": "p",
+     "text": "Voilà à quoi ressemble la charité. C’est l’amour pur du Christ, qui passe par des gens ordinaires, une écharpe à la fois."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous pensons souvent que la charité est une grande chose. Un don immense. Un sacrifice qui se remarque. Mais le plus souvent, la charité est discrète. C’est une écharpe. C’est une parole aimable au bon moment. C’est faire attention à la personne à côté de nous."
+    },
+    {
+     "t": "p",
+     "text": "Cet amour, nous ne l’inventons pas. C’est un don de Dieu, donné à ceux qui le recherchent. Il façonne notre façon de parler, d’écouter et de traiter ceux qui ne sont pas faciles à aimer."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six parties. Ce qu’est la charité. D’où elle vient. Comment elle se montre dans les habitudes quotidiennes. Comment elle traite les personnes difficiles. Comment elle nous conduit à servir. Et comment elle nous relie au Sauveur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par une définition claire. Mormon en a donné une à son peuple."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:45–47",
+       "show": "Moroni 7:45–47",
+       "text": "Et la charité est patiente, et est pleine de bonté, et n’est pas envieuse, et ne s’enfle pas d’orgueil, ne cherche pas son intérêt, ne s’irrite pas, ne soupçonne pas le mal, et ne se réjouit pas de l’injustice, mais se réjouit de la vérité, excuse tout, croit tout, espère tout, supporte tout. C’est pourquoi, mes frères bien-aimés, si vous n’avez pas la charité, vous n’êtes rien, car la charité ne périt jamais. C’est pourquoi, attachez-vous à la charité, qui est ce qu’il y a de plus grand, car tout succombera; Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "L’amour pur du Christ. C’est la réponse simple. Toutes les autres expressions, patiente, pleine de bonté, pas envieuse, pas prompte à s’irriter, sont des manières dont cet amour se montre. Une personne qui a la charité est patiente avec les autres et douce dans sa pensée."
+      },
+      {
+       "t": "p",
+       "text": "Paul l’a placée au-dessus de tous les autres dons."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 13:13",
+       "show": "1 Corinthiens 13:13",
+       "text": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité."
+      },
+      {
+       "t": "p",
+       "text": "La plus grande de ces choses est la charité. Non parce que la foi et l’espérance sont moindres. Mais parce que la charité est la façon dont elles atteignent les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Joseph B. Wirthlin, du Collège des douze apôtres, l’a dit simplement. Dans son discours « Cultivating Divine Attributes » (titre original anglais), à la conférence générale d’octobre 1998, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité peut être l’expression extérieure de la foi et de l’espérance, et que, si nous les recherchons et les obtenons, ces trois éléments fondamentaux du caractère céleste demeureront avec nous dans cette vie et, au-delà du voile, dans la vie suivante."
+      },
+      {
+       "t": "p",
+       "text": "L’expression extérieure. La foi et l’espérance sont ce que nous portons dessous. La charité est le manteau que les gens peuvent voir. Et comme un bon manteau, elle tient chaud aux autres aussi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "D’où vient cet amour ? Pas de nous."
+      },
+      {
+       "t": "p",
+       "text": "Jean l’a expliqué en deux versets."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:10–11",
+       "show": "1 Jean 4:10–11",
+       "text": "Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés. Bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a aimés le premier. La chaleur que nous avons nous a été donnée. Et nous devons donc la transmettre. La femme à l’arrêt de bus n’était pas la source de la chaleur. Elle était simplement porteuse de ce qu’elle avait reçu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a décrit ce qu’est cet amour. Dans son discours « Lessons from Laman and Lemuel » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu (voir 1 Néphi 11:25), que l’amour de Dieu pour ses enfants s’exprime de la façon la plus profonde dans le don de Jésus-Christ comme Rédempteur, et que goûter à l’amour de Dieu, c’est goûter à l’expiation de Jésus-Christ et aux délivrances et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "Goûter à l’amour de Dieu, c’est goûter à l’expiation de Jésus-Christ. L’amour et l’expiation sont le même don. Quand nous nous sentons pardonnés, nous nous sentons aimés. Quand nous nous sentons aimés, nous pouvons aimer."
+      },
+      {
+       "t": "p",
+       "text": "Comment en demander davantage ? Mormon a donné une direction simple."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:48",
+       "show": "Moroni 7:48",
+       "text": "C’est pourquoi, mes frères bien-aimés, priez le Père de toute l’énergie de votre cœur, afin d’être remplis de cet amour qu’il a accordé à tous ceux qui sont de vrais disciples de son Fils, Jésus-Christ; afin de devenir les fils de Dieu; afin que lorsqu’il apparaîtra, nous soyons semblables à lui, car nous le verrons tel qu’il est; afin que nous ayons cette espérance; afin que nous soyons purifiés comme il est pur. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Toute l’énergie du cœur. C’est une prière qui demande de l’effort. Et la promesse à la fin est grande. Nous pouvons être purifiés comme Il est pur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin a dit autre chose sur ceux qui peuvent recevoir ce don. Dans le même discours, « Cultivating Divine Attributes » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la charité n’est donnée qu’à ceux qui la recherchent, qui prient avec ferveur pour l’obtenir et qui sont disciples du Christ, et qu’avant de pouvoir être remplis de cet amour pur, nous devons commencer par le commencement, le premier principe de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Seulement à ceux qui la recherchent. C’est une aimable invitation. Elle dit que la porte est ouverte. Si vous voulez plus d’amour, demandez-le, et continuez de suivre le Christ."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Comment la charité se montre-t-elle dans les petites habitudes de la vie quotidienne ? Dans ce que nous revêtons chaque matin."
+      },
+      {
+       "t": "p",
+       "text": "Paul a utilisé l’image des vêtements. Elle s’accorde bien avec notre manteau."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:12–14",
+       "show": "Colossiens 3:12–14",
+       "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Revêtez-vous. Nous choisissons ce que nous portons. Miséricorde, bonté, humilité, douceur, patience. Et par-dessus tout, la charité, qui tient le tout ensemble comme les coutures d’un manteau."
+      },
+      {
+       "t": "p",
+       "text": "Il a donné une version plus courte aux Éphésiens."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Bons, compatissants, pardonnant. Nous pouvons les revêtir avant de sortir de chez nous."
+      },
+      {
+       "t": "p",
+       "text": "Elder Marvin J. Ashton, du Collège des douze apôtres, a décrit à quoi cela ressemble au jour le jour. Dans son discours « The Tongue Can Be a Sharp Sword » (titre original anglais), à la conférence générale d’avril 1992, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la plus grande charité vient peut-être quand nous sommes bons les uns envers les autres, quand nous ne jugeons pas ni ne classons autrui, quand nous donnons simplement aux autres le bénéfice du doute ou restons silencieux. Il a enseigné que la charité est d’accepter les différences, les faiblesses et les défauts de quelqu’un, d’être patient avec celui qui nous a déçus, de résister à l’envie de nous offenser quand quelqu’un ne s’y prend pas comme nous l’aurions espéré. Il a enseigné que la charité est de refuser de profiter de la faiblesse d’autrui, d’être prêt à pardonner à celui qui nous a blessés, et d’attendre le meilleur les uns des autres."
+      },
+      {
+       "t": "p",
+       "text": "Être patient avec quelqu’un qui nous a déçus. Résister à l’envie de s’offenser. Ce sont des formes discrètes de charité que personne n’applaudit. Mais elles gardent un foyer chaud. Elles gardent une paroisse chaude. Et elles empêchent un cœur de geler."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Et si la personne qui a froid est celle que nous avons le plus de mal à aimer ? Et si elle a été désagréable avec nous ?"
+      },
+      {
+       "t": "p",
+       "text": "Jésus savait que nous y serions confrontés. Quand on Lui a demandé de nommer le plus grand commandement, Il n’a pas donné une seule réponse. Il en a donné deux."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–40",
+       "show": "Matthieu 22:37–40",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même. De ces deux commandements dépendent toute la loi et les prophètes."
+      },
+      {
+       "t": "p",
+       "text": "Aimer Dieu. Aimer son prochain comme soi-même. Ce second commandement n’est pas facultatif. Il est semblable au premier. Celui qui aime Dieu ne peut pas ignorer les gens que Dieu a faits."
+      },
+      {
+       "t": "p",
+       "text": "Et la nuit avant sa mort, Il a donné un commandement nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Comme je vous ai aimés. Voilà la norme. Il a aimé ceux qui Le raillaient. Il a aimé ceux qui L’ont abandonné. Et Il nous demande d’aimer de la même façon. Le signe d’un disciple n’est pas un badge ni un titre. C’est l’amour."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a parlé de la manière d’y arriver. Dans son discours « You Are My Hands » (titre original anglais), à la conférence générale d’avril 2010, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il ne suggère pas d’accepter le péché ni de fermer les yeux sur le mal, dans notre vie personnelle ou dans le monde. Il a enseigné que, dans notre zèle, nous confondons parfois le péché et le pécheur, et que nous condamnons trop vite et avec trop peu de compassion. Il a enseigné que nos cœurs et nos mains doivent s’étendre avec compassion vers les autres, car chacun suit son propre chemin difficile."
+      },
+      {
+       "t": "p",
+       "text": "Chacun suit un chemin difficile. Le voisin grincheux est peut-être en deuil. L’employé désagréable est peut-être épuisé. L’adolescent qui rembarre a peut-être peur. Nous ne savons pas. Mais quand nous supposons qu’il y a une histoire derrière le comportement, il est plus facile de leur tendre une écharpe."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que fait ensuite la charité ? Elle sert."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a enseigné le service à son peuple. Il avait passé sa vie au service des autres, et il voulait qu’il comprenne pourquoi."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous servons les gens, nous servons Dieu. Quand la femme a donné son écharpe au garçon, elle était au service de son Dieu. Elle n’y a peut-être pas pensé ainsi. Mais c’était vrai."
+      },
+      {
+       "t": "p",
+       "text": "Jésus l’a décrit dans une parabole du jugement dernier."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:40",
+       "show": "Matthieu 25:40",
+       "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites."
+      },
+      {
+       "t": "p",
+       "text": "Les plus petits. C’est une expression qui devrait nous faire regarder autour de nous. Qui, dans notre entourage, est le plus petit ? Celui qui porte une veste trop légère. Celui qui n’a pas de moyen de transport. Celui qu’on n’a pas invité. Quand nous les aidons, nous L’aidons."
+      },
+      {
+       "t": "p",
+       "text": "La charité n’a pas besoin d’être grande. Elle a seulement besoin d’être réelle."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Où tout cela mène-t-il ? Au Sauveur, qui nous a donné le plus grand don."
+      },
+      {
+       "t": "p",
+       "text": "Il a décrit le plus grand amour en une seule ligne."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "C’est exactement ce qu’Il a fait. Il a donné sa vie pour nous, non parce que nous étions parfaits, mais parce qu’Il nous aimait."
+      },
+      {
+       "t": "p",
+       "text": "Elder Wirthlin a parlé de cet amour dans son discours « Christians in Belief and Action » (titre original anglais), à la conférence générale d’octobre 1996. Il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’expiation de Jésus-Christ, acte d’amour pur, a vaincu les effets de la chute et ouvert à toute l’humanité la voie du retour en la présence de Dieu. Il a enseigné que, dans le cadre de l’expiation, le Sauveur a vaincu la mort physique et donné l’immortalité à chacun des enfants de Dieu par la résurrection, et qu’Il a aussi vaincu la mort spirituelle et rendu possible la vie éternelle, la vie que Dieu vit et le plus grand de tous les dons de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Un acte d’amour pur. Pensez à tout ce qu’Il a donné. Il l’a fait pour que nous puissions rentrer chez nous. Et maintenant Il nous demande de porter cet amour aux autres."
+      },
+      {
+       "t": "p",
+       "text": "Moroni nous rappelle pourquoi cela compte tant."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:21",
+       "show": "Moroni 10:21",
+       "text": "Et si vous n’avez pas la charité, vous ne pouvez en aucune façon être sauvés dans le royaume de Dieu; et vous ne pouvez pas non plus être sauvés dans le royaume de Dieu si vous n’avez pas la foi; et vous ne le pouvez pas non plus si vous n’avez pas l’espérance."
+      },
+      {
+       "t": "p",
+       "text": "La charité, la foi et l’espérance. Les trois. Nous avons besoin des trois pour être prêts à vivre avec Dieu. Et celle qui montre le mieux qui nous suivons est la charité."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où on lui a donné ce dont il avait besoin, ou où il l’a donné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "David et Jonathan",
+    "ref": "1 Samuel 18:3–4",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jonathan était le fils du roi Saül. Il aurait pu devenir roi un jour. David était un jeune berger qui venait de vaincre Goliath. Selon les règles habituelles, ils auraient pu être rivaux. Au contraire, ils sont devenus amis."
+     },
+     {
+      "t": "quote",
+      "text": "Jonathan fit alliance avec David, parce qu'il l'aimait comme son âme. Il ôta le manteau qu'il portait, pour le donner à David; et il lui donna ses vêtements, même son épée, son arc et sa ceinture."
+     },
+     {
+      "t": "p",
+      "text": "Il l’aimait comme son âme. Et il l’a montré en donnant. Il a ôté son propre manteau et le lui a remis. Ce n’était pas un petit don. C’était le manteau d’un prince, et il l’a donné librement. La charité ne garde pas jalousement ce qu’elle a. Elle donne, et elle est heureuse de le faire."
+     }
+    ],
+    "show": "1 Samuel 18:3–4"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, portez une écharpe. Cherchez chaque jour une occasion de donner quelque chose de petit. Une parole aimable. Un trajet. Un sourire. Quelques minutes d’écoute. Faites-le sans qu’on vous le demande."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, priez pour le don. Prenez Moroni 7:48 comme prière. Demandez à être rempli de l’amour pur du Christ. Puis soyez attentif à ceux que le Seigneur met sur votre chemin."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, choisissez la compassion. Pensez à une personne difficile à aimer. Souvenez-vous qu’elle suit un chemin difficile. Faites une chose aimable pour elle cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la charité est l’amour pur du Christ, et qu’elle ne périt jamais. Je sais qu’Il a tout donné pour nous, et qu’Il nous demande de partager cet amour avec les autres. J’ai senti sa chaleur par les petites bontés des autres. Je sais que ceux qui recherchent ce don le recevront. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une écharpe par un matin froid",
+   "invitations": [
+    "Je vous invite à chercher chaque jour une occasion de donner quelque chose de petit, comme une parole aimable, un trajet ou quelques minutes d’écoute.",
+    "Je vous invite à prier pour être rempli de l’amour pur du Christ.",
+    "Je vous invite à faire une chose aimable pour quelqu’un qui est difficile à aimer."
+   ],
+   "blessings": [
+    "Vous verrez les gens comme le Seigneur les voit.",
+    "Votre cœur changera.",
+    "L’amour grandira là où il était difficile."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 19:17",
+    "text": "Celui qui a pitié du pauvre prête à l'Éternel, Qui lui rendra selon son œuvre.",
+    "show": "Proverbes 19:17"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Joseph B. Wirthlin",
+    "Talk": "« Cultivating Divine Attributes » (titre original anglais), octobre 1998",
+    "Source": "Ensign, novembre 1998, 25–28"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Neal A. Maxwell",
+    "Talk": "« Lessons from Laman and Lemuel » (titre original anglais), octobre 1999",
+    "Source": "Ensign, novembre 1999, 8"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Joseph B. Wirthlin",
+    "Talk": "« Cultivating Divine Attributes » (titre original anglais), octobre 1998",
+    "Source": "Ensign, novembre 1998, 25–28"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Marvin J. Ashton",
+    "Talk": "« The Tongue Can Be a Sharp Sword » (titre original anglais), avril 1992",
+    "Source": "Ensign, mai 1992, 18–19"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Dieter F. Uchtdorf",
+    "Talk": "« You Are My Hands » (titre original anglais), avril 2010",
+    "Source": "Ensign, mai 2010, 68–69"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Joseph B. Wirthlin",
+    "Talk": "« Christians in Belief and Action » (titre original anglais), octobre 1996",
+    "Source": "Ensign, novembre 1996, 71"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un feu de camp dans le froid",
+    "Story": "Le bon Samaritain",
+    "Reference": "Luc 10:33–35"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un pont sur une rivière",
+    "Story": "Ruth et Naomi",
+    "Reference": "Ruth 1:16–17"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un puits alimenté par une source",
+    "Story": "Jésus lave les pieds des disciples",
+    "Reference": "Jean 13:4–5"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une table avec une place de plus",
+    "Story": "Les deux pites de la veuve",
+    "Reference": "Marc 12:41–44"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une écharpe par un matin froid",
+    "Story": "David et Jonathan",
+    "Reference": "1 Samuel 18:3–4"
+   }
+  ],
+  "verses": "Moroni 7:45–47; 1 Corinthiens 13:13; 1 Jean 4:10–11; Moroni 7:48; Colossiens 3:12–14; Éphésiens 4:32; Matthieu 22:37–40; Jean 13:34–35; Mosiah 2:17; Matthieu 25:40; Jean 15:13; Moroni 10:21. Versets des récits : Luc 10:33–35; Ruth 1:16–17; Jean 13:4–5; Marc 12:41–44; 1 Samuel 18:3–4."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
