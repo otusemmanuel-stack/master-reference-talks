@@ -1,0 +1,1565 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "pondering",
+ "title": "Méditer",
+ "phase": 5,
+ "order": 1,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un plat mijoté lentement a meilleur goût qu’un plat expédié. On ne peut pas le presser. La saveur a besoin de temps."
+    },
+    {
+     "t": "p",
+     "text": "Méditer, c’est mijoter lentement pour l’âme. Nous prenons une vérité et nous la laissons reposer. Voici pourquoi cela vaut la peine."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Méditer, c’est réfléchir profondément et prier au sujet de ce que nous avons lu ou appris. Ce n’est pas une tâche rapide. La vérité vient par petits morceaux. Quand nous méditons, Dieu nous instruit. Nous tenons un journal, et nous nous approchons de Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Ralentissez."
+      },
+      {
+       "t": "p",
+       "text": "Marie gardait dans son cœur ce qu’elle avait entendu au sujet de son fils et y réfléchissait. Les Proverbes disent de peser le chemin de nos pas."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:19",
+       "show": "Luc 2:19",
+       "text": "Marie gardait toutes ces choses, et les repassait dans son cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:26",
+       "show": "Proverbes 4:26",
+       "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la réflexion priante apporte une meilleure compréhension."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes choses demandent du temps."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Laissez mijoter pendant la nuit."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a dit au peuple de rentrer chez lui et de méditer ses paroles. Ils devaient interroger le Père et se préparer pour le lendemain."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:2–3",
+       "show": "3 Néphi 17:2–3",
+       "text": "Je vois que vous êtes faibles, que vous ne pouvez comprendre toutes les paroles que mon Père me commande de vous dire maintenant. C’est pourquoi, rentrez chez vous, et méditez les choses que j’ai dites, et demandez au Père, en mon nom, de pouvoir comprendre, et préparez votre esprit pour demain, et je viendrai de nouveau à vous."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "La vérité précieuse vient petit à petit, par la foi, avec de grands efforts et parfois des luttes déchirantes."
+      },
+      {
+       "t": "p",
+       "text": "Toute vérité ne vient pas vite."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Ajoutez une question."
+      },
+      {
+       "t": "p",
+       "text": "Néphi méditait en rentrant chez lui. Alma a dit que nous pouvons mettre la parole à l’épreuve en lui donnant une chance d’agir en nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 10:2",
+       "show": "Hélaman 10:2",
+       "text": "Et il arriva que Néphi s’en alla vers sa maison, méditant sur les choses que le Seigneur lui avait montrées."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Acquérir la connaissance spirituelle n’est pas un processus mécanique."
+      },
+      {
+       "t": "p",
+       "text": "Il faut un cœur vrai."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Méditez la miséricorde du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Moroni nous a demandé de nous souvenir combien le Seigneur a été miséricordieux et d’y réfléchir dans notre cœur. Joseph Smith et Sidney Rigdon ont médité, et le Seigneur a ouvert leur intelligence."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:3",
+       "show": "Moroni 10:3",
+       "text": "Voici, je voudrais vous exhorter, lorsque vous lirez ces choses, si Dieu juge sage que vous les lisiez, à vous souvenir combien le Seigneur a été miséricordieux envers les enfants des hommes, depuis la création d’Adam jusqu’au moment où vous recevrez ces choses, et à méditer cela dans votre cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:19",
+       "show": "Doctrine et Alliances 76:19",
+       "text": "Et tandis que nous méditions sur ces choses, le Seigneur toucha les yeux de notre entendement, et ils furent ouverts, et la gloire du Seigneur resplendit alentour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une vérité spirituelle profonde ne peut pas simplement passer d’un esprit et d’un cœur à un autre."
+      },
+      {
+       "t": "p",
+       "text": "Chacun de nous doit la recevoir par lui-même."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Écrivez-le."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a dit que son cœur méditait continuellement sur ce qu’il avait vu et entendu. On a dit à Josué de penser jour et nuit à la loi de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 4:16",
+       "show": "2 Néphi 4:16",
+       "text": "Voici, mon âme fait ses délices des choses du Seigneur, et mon cœur médite continuellement les choses que j’ai vues et entendues."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:8",
+       "show": "Josué 1:8",
+       "text": "Que ce livre de la loi ne s'éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une connaissance soigneusement consignée est disponible au moment du besoin."
+      },
+      {
+       "t": "p",
+       "text": "Ce que nous écrivons, nous le gardons."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Parlez-Lui-en."
+      },
+      {
+       "t": "p",
+       "text": "Le psalmiste méditait les préceptes de Dieu. Alma a jeûné et prié pendant de nombreux jours, et alors il a su."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 119:15",
+       "show": "Psaumes 119:15",
+       "text": "Je médite tes ordonnances, J'ai tes sentiers sous les yeux."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 5:46",
+       "show": "Alma 5:46",
+       "text": "Voici, je vous dis qu’elles me sont révélées par l’Esprit-Saint de Dieu. Voici, j’ai jeûné et prié de nombreux jours afin de connaître ces choses par moi-même. Et maintenant, je sais par moi-même qu’elles sont vraies; car le Seigneur Dieu me les a manifestées par son Esprit-Saint; et c’est là l’esprit de révélation qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "La méditation et la prière vont de pair."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la méditation l’a aidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Marie gardait ces choses",
+    "ref": "Luke 2:51",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus avait douze ans. On l’avait trouvé dans le temple, et Il était rentré chez Lui avec ses parents."
+     },
+     {
+      "t": "quote",
+      "text": "Puis il descendit avec eux pour aller à Nazareth, et il leur était soumis. Sa mère gardait toutes ces choses dans son cœur."
+     },
+     {
+      "t": "p",
+      "text": "Marie ne s’est pas pressée de tout expliquer. Elle a gardé cela près de son cœur et y a réfléchi. Méditer peut être silencieux, et c’est un don que l’on se fait à soi-même."
+     }
+    ],
+    "show": "Luc 2:51"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un verset et lisez-le lentement. Deuxièmement, restez cinq minutes avec lui et demandez à Dieu ce qu’il signifie pour vous. Troisièmement, écrivez une phrase sur ce que vous avez ressenti."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que lorsque nous méditons, Dieu nous instruit. Je sais que la vérité vient lentement et demeure. Je sais que Jésus-Christ est la source de toute vérité. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un plat mijoté lentement",
+   "invitations": [
+    "Je vous invite à choisir un verset et à le lire lentement.",
+    "Je vous invite à rester cinq minutes avec lui et à demander à Dieu ce qu’il signifie pour vous.",
+    "Je vous invite à écrire une phrase sur ce que vous avez ressenti."
+   ],
+   "blessings": [
+    "La compréhension viendra lentement et profondément.",
+    "L’Esprit vous enseignera ce que le verset signifie pour vous.",
+    "Vous vous souviendrez de ce que vous avez ressenti."
+   ],
+   "closingVerse": {
+    "ref": "D&C 9:8",
+    "text": "Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste.",
+    "show": "Doctrine et Alliances 9:8"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "La pâte à pain a besoin de temps pour lever. Si on la cuit trop tôt, elle reste plate. Si on lui laisse du temps, elle gonfle."
+    },
+    {
+     "t": "p",
+     "text": "Méditer, c’est le temps que nous donnons à une vérité pour qu’elle lève. Voyons comment faire."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Méditer, c’est réfléchir profondément et prier au sujet de ce que nous apprenons. Nous lui donnons du temps. Nous posons des questions et nous écrivons ce que nous ressentons. Avec le temps, Dieu nous aide à comprendre."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Laissez-lui de la place."
+      },
+      {
+       "t": "p",
+       "text": "Marie gardait ces choses dans son cœur et y réfléchissait. Les Proverbes nous disent de peser le chemin où nous marchons."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:19",
+       "show": "Luc 2:19",
+       "text": "Marie gardait toutes ces choses, et les repassait dans son cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:26",
+       "show": "Proverbes 4:26",
+       "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la réflexion priante apporte une meilleure compréhension."
+      },
+      {
+       "t": "p",
+       "text": "La croissance demande du temps."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Attendez jusqu’au lendemain."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a dit au peuple de rentrer chez lui, de méditer et de revenir. Il leur a laissé du temps avant d’enseigner davantage."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:2–3",
+       "show": "3 Néphi 17:2–3",
+       "text": "Je vois que vous êtes faibles, que vous ne pouvez comprendre toutes les paroles que mon Père me commande de vous dire maintenant. C’est pourquoi, rentrez chez vous, et méditez les choses que j’ai dites, et demandez au Père, en mon nom, de pouvoir comprendre, et préparez votre esprit pour demain, et je viendrai de nouveau à vous."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "La vérité précieuse vient petit à petit, par la foi, avec de grands efforts et parfois des luttes déchirantes."
+      },
+      {
+       "t": "p",
+       "text": "La pâte ne lève pas en une minute."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pétrissez-la."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne pâte demande du travail. Néphi méditait sur ce qu’il avait vu. Alma a dit que nous devons faire l’expérience de la parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 10:2",
+       "show": "Hélaman 10:2",
+       "text": "Et il arriva que Néphi s’en alla vers sa maison, méditant sur les choses que le Seigneur lui avait montrées."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Acquérir la connaissance spirituelle n’est pas un processus mécanique."
+      },
+      {
+       "t": "p",
+       "text": "On ne peut pas le faire mécaniquement."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’endroit chaud."
+      },
+      {
+       "t": "p",
+       "text": "La pâte lève mieux dans un endroit chaud. Nous méditons mieux quand nous pensons à la bonté de Dieu. Moroni nous a invités à méditer sa miséricorde."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:3",
+       "show": "Moroni 10:3",
+       "text": "Voici, je voudrais vous exhorter, lorsque vous lirez ces choses, si Dieu juge sage que vous les lisiez, à vous souvenir combien le Seigneur a été miséricordieux envers les enfants des hommes, depuis la création d’Adam jusqu’au moment où vous recevrez ces choses, et à méditer cela dans votre cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:19",
+       "show": "Doctrine et Alliances 76:19",
+       "text": "Et tandis que nous méditions sur ces choses, le Seigneur toucha les yeux de notre entendement, et ils furent ouverts, et la gloire du Seigneur resplendit alentour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une vérité spirituelle profonde ne peut pas simplement passer d’un esprit et d’un cœur à un autre."
+      },
+      {
+       "t": "p",
+       "text": "Chacun de nous doit la laisser lever par lui-même."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Gardez la recette."
+      },
+      {
+       "t": "p",
+       "text": "Quand un pain réussit, nous notons les étapes. Néphi gardait ses pensées près de lui. On a dit à Josué de garder le livre de Dieu près de lui."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 4:16",
+       "show": "2 Néphi 4:16",
+       "text": "Voici, mon âme fait ses délices des choses du Seigneur, et mon cœur médite continuellement les choses que j’ai vues et entendues."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:8",
+       "show": "Josué 1:8",
+       "text": "Que ce livre de la loi ne s'éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une connaissance soigneusement consignée est disponible au moment du besoin."
+      },
+      {
+       "t": "p",
+       "text": "Écrivez-le pour pouvoir le refaire."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Partagez ce que vous avez trouvé."
+      },
+      {
+       "t": "p",
+       "text": "Le psalmiste a choisi de méditer les préceptes de Dieu. Alma a jeûné et prié pour savoir par lui-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 119:15",
+       "show": "Psaumes 119:15",
+       "text": "Je médite tes ordonnances, J'ai tes sentiers sous les yeux."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 5:46",
+       "show": "Alma 5:46",
+       "text": "Voici, je vous dis qu’elles me sont révélées par l’Esprit-Saint de Dieu. Voici, j’ai jeûné et prié de nombreux jours afin de connaître ces choses par moi-même. Et maintenant, je sais par moi-même qu’elles sont vraies; car le Seigneur Dieu me les a manifestées par son Esprit-Saint; et c’est là l’esprit de révélation qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "La prière est la façon de dire au Boulanger ce dont nous avons besoin."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la méditation l’a aidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Isaac dans les champs",
+    "ref": "Genesis 24:63",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Isaac est sorti un soir pour être seul avec ses pensées."
+     },
+     {
+      "t": "quote",
+      "text": "Un soir qu'Isaac était sorti pour méditer dans les champs, il leva les yeux, et regarda; et voici, des chameaux arrivaient."
+     },
+     {
+      "t": "p",
+      "text": "Il a pris un moment de calme, et il était prêt pour ce qui allait suivre. Les moments calmes peuvent nous préparer à ce que la journée apporte."
+     }
+    ],
+    "show": "Genèse 24:63"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un moment calme et réglez un minuteur sur cinq minutes. Deuxièmement, méditez une chose que vous avez lue aujourd’hui. Troisièmement, posez à Dieu une question à ce sujet."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu répond à ceux qui méditent et qui prient. Je sais qu’Il nous instruit en son temps. Je sais que Jésus-Christ est la voie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "De la pâte à pain qui lève",
+   "invitations": [
+    "Je vous invite à choisir un moment calme et à régler un minuteur sur cinq minutes.",
+    "Je vous invite à méditer une chose que vous avez lue aujourd’hui.",
+    "Je vous invite à poser à Dieu une question à ce sujet."
+   ],
+   "blessings": [
+    "Votre esprit deviendra calme.",
+    "Les mots que vous avez lus prendront racine.",
+    "Vous recevrez de la lumière sur votre question."
+   ],
+   "closingVerse": {
+    "ref": "Lamentations 3:25-26",
+    "text": "L'Éternel a de la bonté pour qui espère en lui, Pour l'âme qui le cherche. Il est bon d'attendre en silence Le secours de l'Éternel.",
+    "show": "Lamentations 3:25–26"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un puits profond ne donne pas d’eau à celui qui se contente de regarder dedans. Il faut descendre le seau et attendre. Alors on remonte quelque chose de frais et de limpide."
+    },
+    {
+     "t": "p",
+     "text": "Méditer, c’est descendre le seau. Nous allons en profondeur, et nous attendons ce que Dieu nous donne."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Méditer, c’est réfléchir profondément et prier au sujet de ce que nous apprenons. Cela demande de la patience. Cela demande un effort sincère. Le Seigneur donne l’intelligence par petits morceaux, et nous pouvons en garder une trace."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Descendez le seau."
+      },
+      {
+       "t": "p",
+       "text": "Marie conservait ce qu’elle avait entendu et y réfléchissait. Les Proverbes nous disent de penser à où vont nos pieds."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:19",
+       "show": "Luc 2:19",
+       "text": "Marie gardait toutes ces choses, et les repassait dans son cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:26",
+       "show": "Proverbes 4:26",
+       "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la réflexion priante apporte une meilleure compréhension."
+      },
+      {
+       "t": "p",
+       "text": "Allez plus loin que la surface."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Attendez l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a renvoyé le peuple chez lui pour méditer, prier et revenir le lendemain. Il savait qu’ils avaient besoin de temps."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:2–3",
+       "show": "3 Néphi 17:2–3",
+       "text": "Je vois que vous êtes faibles, que vous ne pouvez comprendre toutes les paroles que mon Père me commande de vous dire maintenant. C’est pourquoi, rentrez chez vous, et méditez les choses que j’ai dites, et demandez au Père, en mon nom, de pouvoir comprendre, et préparez votre esprit pour demain, et je viendrai de nouveau à vous."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "La vérité précieuse vient petit à petit, par la foi, avec de grands efforts et parfois des luttes déchirantes."
+      },
+      {
+       "t": "p",
+       "text": "Elle vient rarement d’un seul coup."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Tirez avec soin."
+      },
+      {
+       "t": "p",
+       "text": "Néphi méditait en marchant. Alma nous a invités à faire l’expérience de la parole, même avec un faible désir de croire."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 10:2",
+       "show": "Hélaman 10:2",
+       "text": "Et il arriva que Néphi s’en alla vers sa maison, méditant sur les choses que le Seigneur lui avait montrées."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Acquérir la connaissance spirituelle n’est pas un processus mécanique."
+      },
+      {
+       "t": "p",
+       "text": "Aucune machine ne peut puiser l’eau à notre place."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Fraîche et limpide."
+      },
+      {
+       "t": "p",
+       "text": "Moroni nous a demandé de nous souvenir de la miséricorde du Seigneur et d’y réfléchir. Joseph Smith et Sidney Rigdon ont médité, et le Seigneur a ouvert leur intelligence."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:3",
+       "show": "Moroni 10:3",
+       "text": "Voici, je voudrais vous exhorter, lorsque vous lirez ces choses, si Dieu juge sage que vous les lisiez, à vous souvenir combien le Seigneur a été miséricordieux envers les enfants des hommes, depuis la création d’Adam jusqu’au moment où vous recevrez ces choses, et à méditer cela dans votre cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:19",
+       "show": "Doctrine et Alliances 76:19",
+       "text": "Et tandis que nous méditions sur ces choses, le Seigneur toucha les yeux de notre entendement, et ils furent ouverts, et la gloire du Seigneur resplendit alentour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une vérité spirituelle profonde ne peut pas simplement passer d’un esprit et d’un cœur à un autre."
+      },
+      {
+       "t": "p",
+       "text": "Chacun de nous doit la remonter."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Mettez-la en réserve."
+      },
+      {
+       "t": "p",
+       "text": "L’eau puisée dans un puits peut être conservée. Le cœur de Néphi méditait continuellement. Josué gardait le livre de Dieu près de lui jour et nuit."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 4:16",
+       "show": "2 Néphi 4:16",
+       "text": "Voici, mon âme fait ses délices des choses du Seigneur, et mon cœur médite continuellement les choses que j’ai vues et entendues."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:8",
+       "show": "Josué 1:8",
+       "text": "Que ce livre de la loi ne s'éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une connaissance soigneusement consignée est disponible au moment du besoin."
+      },
+      {
+       "t": "p",
+       "text": "Ce que nous consignons est là quand nous avons soif."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Buvez et rendez grâces."
+      },
+      {
+       "t": "p",
+       "text": "Le psalmiste a choisi de méditer les voies de Dieu. Alma a jeûné et prié, puis il a su par lui-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 119:15",
+       "show": "Psaumes 119:15",
+       "text": "Je médite tes ordonnances, J'ai tes sentiers sous les yeux."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 5:46",
+       "show": "Alma 5:46",
+       "text": "Voici, je vous dis qu’elles me sont révélées par l’Esprit-Saint de Dieu. Voici, j’ai jeûné et prié de nombreux jours afin de connaître ces choses par moi-même. Et maintenant, je sais par moi-même qu’elles sont vraies; car le Seigneur Dieu me les a manifestées par son Esprit-Saint; et c’est là l’esprit de révélation qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "La prière achève la méditation."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la méditation l’a aidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi médite dans son cœur",
+    "ref": "1 Nephi 11:1",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi voulait savoir ce que son père avait vu."
+     },
+     {
+      "t": "quote",
+      "text": "Car il arriva, après que j’eus désiré connaître les choses que mon père avait vues, et croyant que le Seigneur était capable de me les faire connaître, que tandis que j’étais assis à méditer dans mon cœur, je fus ravi dans l’Esprit du Seigneur, oui, sur une montagne extrêmement haute que je n’avais encore jamais vue et sur laquelle je n’avais encore jamais mis le pied."
+     },
+     {
+      "t": "p",
+      "text": "Il a désiré, il a cru et il a médité. Alors le Seigneur lui a montré. Nous pouvons aussi commencer par un désir."
+     }
+    ],
+    "show": "1 Néphi 11:1"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, écrivez une question que vous portez en vous. Deuxièmement, méditez-la chaque jour pendant une semaine. Troisièmement, notez toute pensée, même petite."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu donne l’intelligence à ceux qui Le cherchent. Je sais qu’Il est patient avec nous. Je sais que Jésus-Christ vit. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un puits profond",
+   "invitations": [
+    "Je vous invite à écrire une question que vous portez en vous.",
+    "Je vous invite à la méditer chaque jour pendant une semaine.",
+    "Je vous invite à noter toute pensée, même petite."
+   ],
+   "blessings": [
+    "Votre question deviendra plus claire.",
+    "Des pensées viendront pendant que vous méditez.",
+    "Vous verrez comment le Seigneur a répondu."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 4:7",
+    "text": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence.",
+    "show": "Proverbes 4:7"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant un long voyage, un voyageur sage regarde la carte. Il pense à la route, aux étapes et à ce dont il aura besoin. Le voyage se passe mieux."
+    },
+    {
+     "t": "p",
+     "text": "Méditer, c’est regarder la carte de notre vie. Cela nous aide à voir la route."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Méditer, c’est réfléchir et prier au sujet de ce que nous apprenons afin de le comprendre. Cela apporte direction, paix et sagesse. Nous le faisons lentement, nous interrogeons Dieu et nous écrivons ce que nous ressentons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Étudiez la carte."
+      },
+      {
+       "t": "p",
+       "text": "Marie pensait à ce qu’elle avait entendu. Les Proverbes disent de penser à où nos pas nous mèneront."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:19",
+       "show": "Luc 2:19",
+       "text": "Marie gardait toutes ces choses, et les repassait dans son cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:26",
+       "show": "Proverbes 4:26",
+       "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la réflexion priante apporte une meilleure compréhension."
+      },
+      {
+       "t": "p",
+       "text": "La carte aide quand on la regarde avec soin."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Faites le voyage par étapes."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a dit au peuple de méditer chez lui et de revenir le lendemain. Il les a laissés avancer par étapes."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:2–3",
+       "show": "3 Néphi 17:2–3",
+       "text": "Je vois que vous êtes faibles, que vous ne pouvez comprendre toutes les paroles que mon Père me commande de vous dire maintenant. C’est pourquoi, rentrez chez vous, et méditez les choses que j’ai dites, et demandez au Père, en mon nom, de pouvoir comprendre, et préparez votre esprit pour demain, et je viendrai de nouveau à vous."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "La vérité précieuse vient petit à petit, par la foi, avec de grands efforts et parfois des luttes déchirantes."
+      },
+      {
+       "t": "p",
+       "text": "Nous n’avons pas besoin de tout le voyage d’un seul coup."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Demandez votre chemin."
+      },
+      {
+       "t": "p",
+       "text": "Néphi méditait en rentrant chez lui. Alma a dit de faire l’expérience de la parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 10:2",
+       "show": "Hélaman 10:2",
+       "text": "Et il arriva que Néphi s’en alla vers sa maison, méditant sur les choses que le Seigneur lui avait montrées."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Acquérir la connaissance spirituelle n’est pas un processus mécanique."
+      },
+      {
+       "t": "p",
+       "text": "C’est une conversation, pas une recherche."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les repères de la miséricorde."
+      },
+      {
+       "t": "p",
+       "text": "Un voyageur cherche des repères. Moroni nous a demandé de nous souvenir de la miséricorde du Seigneur. Joseph Smith et Sidney Rigdon ont médité les Écritures, et le Seigneur a ouvert leur esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:3",
+       "show": "Moroni 10:3",
+       "text": "Voici, je voudrais vous exhorter, lorsque vous lirez ces choses, si Dieu juge sage que vous les lisiez, à vous souvenir combien le Seigneur a été miséricordieux envers les enfants des hommes, depuis la création d’Adam jusqu’au moment où vous recevrez ces choses, et à méditer cela dans votre cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:19",
+       "show": "Doctrine et Alliances 76:19",
+       "text": "Et tandis que nous méditions sur ces choses, le Seigneur toucha les yeux de notre entendement, et ils furent ouverts, et la gloire du Seigneur resplendit alentour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une vérité spirituelle profonde ne peut pas simplement passer d’un esprit et d’un cœur à un autre."
+      },
+      {
+       "t": "p",
+       "text": "Vous devez voir vous-même les repères."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Marquez l’itinéraire."
+      },
+      {
+       "t": "p",
+       "text": "Les voyageurs sages marquent leur itinéraire. Le cœur de Néphi méditait continuellement. On a dit à Josué de garder le livre près de lui."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 4:16",
+       "show": "2 Néphi 4:16",
+       "text": "Voici, mon âme fait ses délices des choses du Seigneur, et mon cœur médite continuellement les choses que j’ai vues et entendues."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:8",
+       "show": "Josué 1:8",
+       "text": "Que ce livre de la loi ne s'éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une connaissance soigneusement consignée est disponible au moment du besoin."
+      },
+      {
+       "t": "p",
+       "text": "Les notes sont là quand nous sommes perdus."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dites au Guide où vous êtes."
+      },
+      {
+       "t": "p",
+       "text": "Le psalmiste méditait les voies de Dieu. Alma a jeûné et prié pour connaître la vérité."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 119:15",
+       "show": "Psaumes 119:15",
+       "text": "Je médite tes ordonnances, J'ai tes sentiers sous les yeux."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 5:46",
+       "show": "Alma 5:46",
+       "text": "Voici, je vous dis qu’elles me sont révélées par l’Esprit-Saint de Dieu. Voici, j’ai jeûné et prié de nombreux jours afin de connaître ces choses par moi-même. Et maintenant, je sais par moi-même qu’elles sont vraies; car le Seigneur Dieu me les a manifestées par son Esprit-Saint; et c’est là l’esprit de révélation qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "Il est le meilleur guide, et Il écoute."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la méditation l’a aidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Méditer les Écritures",
+    "ref": "Doctrine and Covenants 138:2",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le 3 octobre 1918, le président Joseph F. Smith était assis dans sa chambre et pensait aux Écritures. Il pensait à l’expiation de Jésus-Christ."
+     },
+     {
+      "t": "quote",
+      "text": "Je réfléchissais au grand sacrifice expiatoire que le Fils de Dieu avait fait pour racheter le monde,"
+     },
+     {
+      "t": "p",
+      "text": "Sa méditation a ouvert une vision du monde des esprits. Le temps passé à penser au Sauveur peut mener à la lumière."
+     }
+    ],
+    "show": "Doctrine et Alliances 138:2"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un verset sur Jésus-Christ et lisez-le lentement. Deuxièmement, méditez ce qu’il dit de Lui. Troisièmement, écrivez ce que vous ressentez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la méditation fait venir l’Esprit. Je sais qu’elle m’aide à voir ma vie plus clairement. Je sais que Jésus-Christ est la voie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une carte avant un voyage",
+   "invitations": [
+    "Je vous invite à choisir un verset sur Jésus-Christ et à le lire lentement.",
+    "Je vous invite à méditer ce qu’il dit de Lui.",
+    "Je vous invite à écrire ce que vous ressentez."
+   ],
+   "blessings": [
+    "Votre amour pour le Sauveur s’approfondira.",
+    "Vous Le verrez plus clairement.",
+    "Vous vous souviendrez de ce que vous avez ressenti."
+   ],
+   "closingVerse": {
+    "ref": "Luke 24:32",
+    "text": "Et ils se dirent l'un à l'autre: Notre cœur ne brûlait-il pas au dedans de nous, lorsqu'il nous parlait en chemin et nous expliquait les Écritures?",
+    "show": "Luc 24:32"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Regardez un étang calme par un matin tranquille. On y voit les arbres et le ciel. Remuez l’eau, et l’image disparaît."
+    },
+    {
+     "t": "p",
+     "text": "Méditer, c’est laisser l’eau se calmer. Quand notre esprit est paisible, nous voyons plus clairement ce que Dieu nous montre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Méditer, c’est réfléchir et prier au sujet de ce que nous apprenons. Il faut du calme. Il faut du temps. Quand nous le faisons, Dieu nous aide à voir, et nous nous souvenons de ce que nous apprenons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Calmez l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Marie conservait ce qu’elle avait entendu et le gardait dans son cœur. Les Proverbes disent de peser le chemin où nous marchons."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:19",
+       "show": "Luc 2:19",
+       "text": "Marie gardait toutes ces choses, et les repassait dans son cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:26",
+       "show": "Proverbes 4:26",
+       "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la réflexion priante apporte une meilleure compréhension."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous sommes calmes, nous voyons davantage."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Laissez-la se déposer."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a renvoyé le peuple chez lui pour méditer et se préparer. L’eau avait besoin de temps pour se déposer."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:2–3",
+       "show": "3 Néphi 17:2–3",
+       "text": "Je vois que vous êtes faibles, que vous ne pouvez comprendre toutes les paroles que mon Père me commande de vous dire maintenant. C’est pourquoi, rentrez chez vous, et méditez les choses que j’ai dites, et demandez au Père, en mon nom, de pouvoir comprendre, et préparez votre esprit pour demain, et je viendrai de nouveau à vous."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "La vérité précieuse vient petit à petit, par la foi, avec de grands efforts et parfois des luttes déchirantes."
+      },
+      {
+       "t": "p",
+       "text": "L’eau claire demande du temps."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Regardez avec désir."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a pensé à ce que le Seigneur lui avait montré. Alma a dit que même un désir de croire est un point de départ."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 10:2",
+       "show": "Hélaman 10:2",
+       "text": "Et il arriva que Néphi s’en alla vers sa maison, méditant sur les choses que le Seigneur lui avait montrées."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Acquérir la connaissance spirituelle n’est pas un processus mécanique."
+      },
+      {
+       "t": "p",
+       "text": "Il faut un cœur calme et bien disposé."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Voyez le reflet de la miséricorde."
+      },
+      {
+       "t": "p",
+       "text": "Moroni nous a demandé de nous souvenir de la miséricorde du Seigneur et d’y réfléchir. Quand Joseph Smith et Sidney Rigdon ont médité, le Seigneur a ouvert leur intelligence."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:3",
+       "show": "Moroni 10:3",
+       "text": "Voici, je voudrais vous exhorter, lorsque vous lirez ces choses, si Dieu juge sage que vous les lisiez, à vous souvenir combien le Seigneur a été miséricordieux envers les enfants des hommes, depuis la création d’Adam jusqu’au moment où vous recevrez ces choses, et à méditer cela dans votre cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:19",
+       "show": "Doctrine et Alliances 76:19",
+       "text": "Et tandis que nous méditions sur ces choses, le Seigneur toucha les yeux de notre entendement, et ils furent ouverts, et la gloire du Seigneur resplendit alentour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une vérité spirituelle profonde ne peut pas simplement passer d’un esprit et d’un cœur à un autre."
+      },
+      {
+       "t": "p",
+       "text": "Nous le voyons par nous-mêmes."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Gardez une image."
+      },
+      {
+       "t": "p",
+       "text": "Une photographie garde un instant. Un journal garde une impression. Le cœur de Néphi méditait continuellement. Josué gardait le livre de Dieu près de lui."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 4:16",
+       "show": "2 Néphi 4:16",
+       "text": "Voici, mon âme fait ses délices des choses du Seigneur, et mon cœur médite continuellement les choses que j’ai vues et entendues."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:8",
+       "show": "Josué 1:8",
+       "text": "Que ce livre de la loi ne s'éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans son discours « Acquiring Spiritual Knowledge » (titre original anglais) à la conférence générale d’octobre 1993."
+      },
+      {
+       "t": "p",
+       "text": "Une connaissance soigneusement consignée est disponible au moment du besoin."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons le regarder de nouveau."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Parlez à Celui qui a fait l’étang."
+      },
+      {
+       "t": "p",
+       "text": "Le psalmiste méditait les voies de Dieu. Alma a jeûné et prié, puis il a su."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 119:15",
+       "show": "Psaumes 119:15",
+       "text": "Je médite tes ordonnances, J'ai tes sentiers sous les yeux."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 5:46",
+       "show": "Alma 5:46",
+       "text": "Voici, je vous dis qu’elles me sont révélées par l’Esprit-Saint de Dieu. Voici, j’ai jeûné et prié de nombreux jours afin de connaître ces choses par moi-même. Et maintenant, je sais par moi-même qu’elles sont vraies; car le Seigneur Dieu me les a manifestées par son Esprit-Saint; et c’est là l’esprit de révélation qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur calme peut prier avec honnêteté."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la méditation l’a aidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Surveillez vos pensées",
+    "ref": "Mosiah 4:30",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le roi Benjamin a enseigné à son peuple ce qui se passe dans l’esprit."
+     },
+     {
+      "t": "quote",
+      "text": "Mais il y a une chose que je peux vous dire, c’est que si vous ne veillez pas à vous-mêmes, et à vos pensées, et à vos paroles, et à vos actes, et n’observez pas les commandements de Dieu, et ne continuez pas dans la foi de ce que vous avez entendu concernant la venue de notre Seigneur jusqu’à la fin de votre vie, vous périrez. Et maintenant, ô homme, souviens-toi, et ne péris pas."
+     },
+     {
+      "t": "p",
+      "text": "Ce à quoi nous pensons façonne ce que nous faisons. Méditer de bonnes choses nous aide à bien choisir."
+     }
+    ],
+    "show": "Mosiah 4:30"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, rangez votre téléphone pendant cinq minutes. Deuxièmement, asseyez-vous tranquillement et pensez à une chose que Dieu a faite pour vous. Troisièmement, écrivez-la."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le calme m’aide à entendre Dieu. Je sais que la méditation apporte la paix. Je sais que Jésus-Christ est près de ceux qui Le cherchent. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un étang calme",
+   "invitations": [
+    "Je vous invite à ranger votre téléphone pendant cinq minutes.",
+    "Je vous invite à vous asseoir tranquillement et à penser à une chose que Dieu a faite pour vous.",
+    "Je vous invite à l’écrire."
+   ],
+   "blessings": [
+    "Votre cœur deviendra calme.",
+    "Vous reconnaîtrez sa main dans votre vie.",
+    "La reconnaissance remplira votre cœur."
+   ],
+   "closingVerse": {
+    "ref": "D&C 85:6",
+    "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:",
+    "show": "Doctrine et Alliances 85:6"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Richard G. Scott",
+    "Talk": "« Acquiring Spiritual Knowledge » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1993 (Ensign, nov. 1993, p. 86)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Richard G. Scott",
+    "Talk": "« Acquiring Spiritual Knowledge » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1993"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Richard G. Scott",
+    "Talk": "« Acquiring Spiritual Knowledge » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1993"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Richard G. Scott",
+    "Talk": "« Acquiring Spiritual Knowledge » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1993"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Richard G. Scott",
+    "Talk": "« Acquiring Spiritual Knowledge » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1993"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« Revelation for the Church, Revelation for Our Lives » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un plat mijoté lentement",
+    "Story": "Marie gardait ces choses",
+    "Reference": "Luc 2:51"
+   },
+   {
+    "Version": "2",
+    "Analogy": "De la pâte à pain qui lève",
+    "Story": "Isaac dans les champs",
+    "Reference": "Genèse 24:63"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un puits profond",
+    "Story": "Néphi médite dans son cœur",
+    "Reference": "1 Néphi 11:1"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une carte avant un voyage",
+    "Story": "Méditer les Écritures",
+    "Reference": "Doctrine et Alliances 138:2"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un étang calme",
+    "Story": "Surveillez vos pensées",
+    "Reference": "Mosiah 4:30"
+   }
+  ],
+  "verses": "Luc 2:19; Proverbes 4:26; 3 Néphi 17:2–3; Doctrine et Alliances 88:63; Hélaman 10:2; Alma 32:27; Moroni 10:3; Doctrine et Alliances 76:19; 2 Néphi 4:16; Josué 1:8; Psalm 119:15; Alma 5:46."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

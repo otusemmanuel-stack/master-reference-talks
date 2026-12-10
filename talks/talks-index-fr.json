@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 5,
- "count": 17,
+ "indexVersion": 6,
+ "count": 20,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -139,6 +139,30 @@
    "order": 8,
    "file": "fr/living-prophets.json",
    "bytes": 64445
+  },
+  {
+   "id": "sustaining-church-leaders",
+   "title": "Soutenir les dirigeants de l’Église",
+   "phase": 4,
+   "order": 9,
+   "file": "fr/sustaining-church-leaders.json",
+   "bytes": 61945
+  },
+  {
+   "id": "pondering",
+   "title": "Méditer",
+   "phase": 5,
+   "order": 1,
+   "file": "fr/pondering.json",
+   "bytes": 61165
+  },
+  {
+   "id": "the-restoration",
+   "title": "Le Rétablissement",
+   "phase": 5,
+   "order": 2,
+   "file": "fr/the-restoration.json",
+   "bytes": 67281
   }
  ]
 }

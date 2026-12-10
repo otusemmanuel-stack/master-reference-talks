@@ -1,0 +1,1395 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-restoration",
+ "title": "Le Rétablissement",
+ "phase": 5,
+ "order": 2,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez une vieille maison qui a tenu des siècles. Avec le temps, des parties se sont perdues. Un mur est tombé. Un toit a cédé. Puis un jour, le propriétaire envoie des bâtisseurs pour la remettre comme elle avait été dessinée au départ. C’est cela, le Rétablissement. Dieu n’a pas rapiécé une vieille maison. Il a rétabli ce qu’Il avait bâti."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Rétablissement, c’est Dieu qui rétablit l’Évangile de Jésus-Christ, la prêtrise et son Église. Il l’a fait par un jeune prophète, et Il le fait encore aujourd’hui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Rétablissement avait été promis** Dieu avait dit à ses prophètes que ce jour viendrait. Pierre en a parlé. Amos a parlé de la faim qui le précéderait."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:19–21",
+       "show": "Actes 3:19–21",
+       "text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés, afin que des temps de rafraîchissement viennent de la part du Seigneur, et qu'il envoie celui qui vous a été destiné, Jésus-Christ, que le ciel doit recevoir jusqu'aux temps du rétablissement de toutes choses, dont Dieu a parlé anciennement par la bouche de ses saints prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 8:11",
+       "show": "Amos 8:11",
+       "text": "Voici, les jours viennent, dit le Seigneur, l'Éternel, Où j'enverrai la famine dans le pays, Non pas la disette du pain et la soif de l'eau, Mais la faim et la soif d'entendre les paroles de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans « The Restoration of the Fulness of the Gospel of Jesus Christ: A Bicentennial Proclamation to the World » (titre original anglais). C’est une proclamation, et non un discours de conférence. Le président Russell M. Nelson l’a lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec joie que le Rétablissement promis continue d’avancer grâce à la révélation continue."
+      },
+      {
+       "t": "p",
+       "text": "Dieu l’a promis, et Dieu tient ses promesses."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pourquoi la maison avait besoin de travaux** Avec le temps, les gens ont perdu la vérité. Paul l’a annoncé. Ésaïe a décrit les ténèbres."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Thessalonians 2:3",
+       "show": "2 Thessaloniciens 2:3",
+       "text": "Que personne ne vous séduise d'aucune manière; car il faut que l'apostasie soit arrivée auparavant, et qu'on ait vu paraître l'homme du péché, le fils de la perdition,"
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 60:2",
+       "show": "Ésaïe 60:2",
+       "text": "Voici, les ténèbres couvrent la terre, Et l'obscurité les peuples; Mais sur toi l'Éternel se lève, Sur toi sa gloire apparaît."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont invité, avec révérence et reconnaissance, tous les hommes à savoir, comme eux, que les cieux sont ouverts."
+      },
+      {
+       "t": "p",
+       "text": "Les ténèbres ne sont pas restées. La lumière est revenue."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un garçon dans un bosquet** Joseph Smith avait quatorze ans. Il a demandé à Dieu à quelle Église se joindre. Dieu lui a répondu en personne."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:17",
+       "show": "Joseph Smith, Histoire 1:17",
+       "text": "À peine était-elle apparue que je me sentis délivré de l’ennemi qui m’enserrait. Quand la lumière se posa sur moi, je vis deux Personnages dont l’éclat et la gloire défient toute description, et qui se tenaient au-dessus de moi dans les airs. L’un d’eux me parla, m’appelant par mon nom, et dit, en me montrant l’autre: Celui-ci est mon Fils bien-aimé. Écoute-le!"
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:19",
+       "show": "Joseph Smith, Histoire 1:19",
+       "text": "Il me fut répondu de ne me joindre à aucune, car elles étaient toutes dans l’erreur; et le Personnage qui me parlait dit que tous leurs credo étaient une abomination à ses yeux; que ces docteurs étaient tous corrompus; que: «ils s’approchent de moi des lèvres, mais leur cœur est éloigné de moi; ils enseignent pour doctrine des commandements d’hommes, ayant une forme de piété, mais ils en nient la puissance.»"
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec humilité qu’en réponse à sa prière, Dieu le Père et son Fils, Jésus-Christ, sont apparus à Joseph."
+      },
+      {
+       "t": "p",
+       "text": "Le Père et le Fils nous connaissent par notre nom."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un livre sorti de la poussière** Moroni a parlé à Joseph de plaques d’or. Le livre qui s’y trouve contient l’Évangile tel que le Sauveur l’a enseigné."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:33",
+       "show": "Joseph Smith, Histoire 1:33",
+       "text": "Il m’appela par mon nom et me dit qu’il était un messager envoyé de la présence de Dieu vers moi et que son nom était Moroni; que Dieu avait une œuvre à me faire accomplir, et que mon nom serait connu en bien et en mal parmi toutes les nations, familles et langues, ou qu’on en dirait du bien et du mal parmi tous les peuples."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il enseigne le but de la vie et explique la doctrine du Christ, qui est essentielle à ce but."
+      },
+      {
+       "t": "p",
+       "text": "Le livre n’est pas une histoire à part. Il nous dirige vers le Christ."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’autorité est revenue** Les paroles seules ne suffisent pas. Dieu a aussi donné l’autorité d’agir en son nom. Des messagers célestes l’ont donnée."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 65:2",
+       "show": "Doctrine et Alliances 65:2",
+       "text": "Les clefs du royaume de Dieu sont remises à l’homme sur la terre, et c’est de là que l’Évangile roulera jusqu’aux extrémités de la terre, comme la pierre, détachée de la montagne sans le secours d’aucune main, roulera jusqu’à remplir toute la terre."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Pierre, Jacques et Jean, trois des douze apôtres d’origine, ont rétabli l’apostolat et les clés de l’autorité de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "Une clé ouvre une porte. Ces clés ouvrent la voie aux ordonnances de Dieu."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’Église rebâtie** Le 6 avril 1830, l’Église a été organisée. Elle continue de grandir, et elle est pour tous."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:30",
+       "show": "Doctrine et Alliances 1:30",
+       "text": "Et aussi afin que ceux à qui ces commandements ont été donnés aient le pouvoir de poser les fondements de l’Église et de la faire sortir de l’obscurité et des ténèbres, elle qui est la seule Église vraie et vivante sur toute la surface de la terre et en laquelle moi, le Seigneur, je me complais — et je parle ici à l’Église dans son ensemble et non aux membres individuellement —"
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 2:44",
+       "show": "Daniel 2:44",
+       "text": "Dans le temps de ces rois, le Dieu des cieux suscitera un royaume qui ne sera jamais détruit, et qui ne passera point sous la domination d'un autre peuple; il brisera et anéantira tous ces royaumes-là, et lui-même subsistera éternellement."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "L’Église de Jésus-Christ des Saints des Derniers Jours, organisée le 6 avril 1830, est l’Église du Nouveau Testament du Christ rétablie."
+      },
+      {
+       "t": "p",
+       "text": "Le royaume tiendra, et il y a une place pour vous."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a vu l’Évangile rétabli dans sa propre vie. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néhémie reconstruit la muraille",
+    "ref": "Nehemiah 2:17–18",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jérusalem était en ruine. Néhémie n’a pas attendu qu’un autre agisse. Il a appelé le peuple à reconstruire."
+     },
+     {
+      "t": "quote",
+      "text": "Je leur dis alors: Vous voyez le malheureux état où nous sommes! Jérusalem est détruite, et ses portes sont consumées par le feu! Venez, rebâtissons la muraille de Jérusalem, et nous ne serons plus dans l'opprobre. Et je leur racontai comment la bonne main de mon Dieu avait été sur moi, et quelles paroles le roi m'avait adressées. Ils dirent: Levons-nous, et bâtissons! Et ils se fortifièrent dans cette bonne résolution."
+     },
+     {
+      "t": "p",
+      "text": "Le peuple a vu les ruines, et il a vu aussi la main de Dieu. Nous pouvons faire de même. Nous pouvons voir ce qui était perdu, et nous pouvons voir ce que Dieu a rétabli. Alors nous pouvons aider à bâtir."
+     }
+    ],
+    "show": "Néhémie 2:17–18"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, lisez un chapitre du Livre de Mormon cette semaine et demandez s’il est vrai. Deuxièmement, nommez une chose que le Rétablissement vous a apportée et que vous n’aviez pas avant. Troisièmement, dites à une personne, avec vos propres mots, ce que vous avez trouvé."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu vit. Je sais qu’Il a répondu à un garçon dans un bosquet. Je sais que les cieux sont ouverts aujourd’hui. L’Évangile est de nouveau entier, et il est pour tous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une vieille maison rétablie",
+   "invitations": [
+    "Je vous invite à lire un chapitre du Livre de Mormon cette semaine et à demander s’il est vrai.",
+    "Je vous invite à nommer une chose que le Rétablissement vous a apportée et que vous n’aviez pas avant.",
+    "Je vous invite à dire à une personne, avec vos propres mots, ce que vous avez trouvé."
+   ],
+   "blessings": [
+    "Vous recevrez un témoignage du Saint-Esprit.",
+    "Vous chérirez les vérités rétablies.",
+    "Votre témoignage grandira quand vous le partagerez."
+   ],
+   "closingVerse": {
+    "ref": "Moroni 10:5",
+    "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses.",
+    "show": "Moroni 10:5"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une femme perd une pièce de monnaie dans sa maison. Elle allume une lampe. Elle balaie tous les coins. Elle ne s’arrête pas avant de l’avoir trouvée. Le Rétablissement ressemble un peu à cela. Dieu a cherché ses enfants. Il a rallumé la lampe et rendu ce qui était perdu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’Évangile avait été perdu pendant un temps, et Dieu l’a rétabli. Il est venu par Joseph Smith, et il est ouvert à nous tous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dieu avait dit que cela arriverait** Rien dans le Rétablissement n’a surpris Dieu. Il l’avait annoncé depuis longtemps à ses prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:19–21",
+       "show": "Actes 3:19–21",
+       "text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés, afin que des temps de rafraîchissement viennent de la part du Seigneur, et qu'il envoie celui qui vous a été destiné, Jésus-Christ, que le ciel doit recevoir jusqu'aux temps du rétablissement de toutes choses, dont Dieu a parlé anciennement par la bouche de ses saints prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 8:11",
+       "show": "Amos 8:11",
+       "text": "Voici, les jours viennent, dit le Seigneur, l'Éternel, Où j'enverrai la famine dans le pays, Non pas la disette du pain et la soif de l'eau, Mais la faim et la soif d'entendre les paroles de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans « The Restoration of the Fulness of the Gospel of Jesus Christ: A Bicentennial Proclamation to the World » (titre original anglais). C’est une proclamation, et non un discours de conférence. Le président Russell M. Nelson l’a lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec joie que le Rétablissement promis continue d’avancer grâce à la révélation continue."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a dit, et Il l’a fait."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quand la lampe s’est éteinte** La vérité s’est affaiblie. Les gens avaient faim sans savoir de quoi."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Thessalonians 2:3",
+       "show": "2 Thessaloniciens 2:3",
+       "text": "Que personne ne vous séduise d'aucune manière; car il faut que l'apostasie soit arrivée auparavant, et qu'on ait vu paraître l'homme du péché, le fils de la perdition,"
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 60:2",
+       "show": "Ésaïe 60:2",
+       "text": "Voici, les ténèbres couvrent la terre, Et l'obscurité les peuples; Mais sur toi l'Éternel se lève, Sur toi sa gloire apparaît."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont invité, avec révérence et reconnaissance, tous les hommes à savoir, comme eux, que les cieux sont ouverts."
+      },
+      {
+       "t": "p",
+       "text": "Cette faim a maintenant une réponse."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une question et une réponse** Joseph était un adolescent avec une question sincère. Il a prié, et Dieu est venu."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:17",
+       "show": "Joseph Smith, Histoire 1:17",
+       "text": "À peine était-elle apparue que je me sentis délivré de l’ennemi qui m’enserrait. Quand la lumière se posa sur moi, je vis deux Personnages dont l’éclat et la gloire défient toute description, et qui se tenaient au-dessus de moi dans les airs. L’un d’eux me parla, m’appelant par mon nom, et dit, en me montrant l’autre: Celui-ci est mon Fils bien-aimé. Écoute-le!"
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:19",
+       "show": "Joseph Smith, Histoire 1:19",
+       "text": "Il me fut répondu de ne me joindre à aucune, car elles étaient toutes dans l’erreur; et le Personnage qui me parlait dit que tous leurs credo étaient une abomination à ses yeux; que ces docteurs étaient tous corrompus; que: «ils s’approchent de moi des lèvres, mais leur cœur est éloigné de moi; ils enseignent pour doctrine des commandements d’hommes, ayant une forme de piété, mais ils en nient la puissance.»"
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec humilité qu’en réponse à sa prière, Dieu le Père et son Fils, Jésus-Christ, sont apparus à Joseph."
+      },
+      {
+       "t": "p",
+       "text": "Dieu répond encore aux questions sincères."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un second témoin** Le Livre de Mormon est venu par un messager nommé Moroni. Il se tient à côté de la Bible comme autre témoin du Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:33",
+       "show": "Joseph Smith, Histoire 1:33",
+       "text": "Il m’appela par mon nom et me dit qu’il était un messager envoyé de la présence de Dieu vers moi et que son nom était Moroni; que Dieu avait une œuvre à me faire accomplir, et que mon nom serait connu en bien et en mal parmi toutes les nations, familles et langues, ou qu’on en dirait du bien et du mal parmi tous les peuples."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il enseigne le but de la vie et explique la doctrine du Christ, qui est essentielle à ce but."
+      },
+      {
+       "t": "p",
+       "text": "Si vous voulez savoir pourquoi vous êtes ici, lisez-le."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le droit d’agir pour Dieu** La prêtrise est le pouvoir de Dieu donné à des hommes pour servir en son nom. Elle a été perdue, puis rendue par ceux qui la détenaient."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 65:2",
+       "show": "Doctrine et Alliances 65:2",
+       "text": "Les clefs du royaume de Dieu sont remises à l’homme sur la terre, et c’est de là que l’Évangile roulera jusqu’aux extrémités de la terre, comme la pierre, détachée de la montagne sans le secours d’aucune main, roulera jusqu’à remplir toute la terre."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Pierre, Jacques et Jean, trois des douze apôtres d’origine, ont rétabli l’apostolat et les clés de l’autorité de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "Ceux qui détenaient les clés les ont rendues."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une seule Église, qui grandit encore** L’Église a été organisée en 1830. Elle n’est pas achevée. Elle continue d’avancer."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:30",
+       "show": "Doctrine et Alliances 1:30",
+       "text": "Et aussi afin que ceux à qui ces commandements ont été donnés aient le pouvoir de poser les fondements de l’Église et de la faire sortir de l’obscurité et des ténèbres, elle qui est la seule Église vraie et vivante sur toute la surface de la terre et en laquelle moi, le Seigneur, je me complais — et je parle ici à l’Église dans son ensemble et non aux membres individuellement —"
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 2:44",
+       "show": "Daniel 2:44",
+       "text": "Dans le temps de ces rois, le Dieu des cieux suscitera un royaume qui ne sera jamais détruit, et qui ne passera point sous la domination d'un autre peuple; il brisera et anéantira tous ces royaumes-là, et lui-même subsistera éternellement."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "L’Église de Jésus-Christ des Saints des Derniers Jours, organisée le 6 avril 1830, est l’Église du Nouveau Testament du Christ rétablie."
+      },
+      {
+       "t": "p",
+       "text": "Dieu l’a établie pour qu’elle demeure."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est senti retrouvé par Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La pièce perdue",
+    "ref": "Luke 15:8–9",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une femme avait dix pièces et en a perdu une. Elle n’a pas abandonné."
+     },
+     {
+      "t": "quote",
+      "text": "Ou quelle femme, si elle a dix drachmes, et qu'elle en perde une, n'allume une lampe, ne balaie la maison, et ne cherche avec soin, jusqu'à ce qu'elle la retrouve? Lorsqu'elle l'a retrouvée, elle appelle ses amies et ses voisines, et dit: Réjouissez-vous avec moi, car j'ai retrouvé la drachme que j'avais perdue."
+     },
+     {
+      "t": "p",
+      "text": "Dieu nous cherche de la même façon. Le Rétablissement fait partie de cette recherche. Quand nous nous sentons retrouvés, nous voulons appeler nos amis et partager la joie."
+     }
+    ],
+    "show": "Luc 15:8–9"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, réservez dix minutes de calme cette semaine pour prier sur ce que le Rétablissement signifie pour vous. Deuxièmement, écrivez une façon dont Dieu vous a cherché. Troisièmement, invitez un ami à lire ou à en parler avec vous."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu ne nous a pas laissés dans les ténèbres. Il a rallumé la lampe. Il a envoyé son Fils, et Il a envoyé des prophètes. Je suis reconnaissant d’avoir été retrouvé. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une pièce perdue et une lampe",
+   "invitations": [
+    "Je vous invite à réserver dix minutes de calme cette semaine pour prier sur ce que le Rétablissement signifie pour vous.",
+    "Je vous invite à écrire une façon dont Dieu vous a cherché.",
+    "Je vous invite à inviter un ami à lire ou à en parler avec vous."
+   ],
+   "blessings": [
+    "Vous sentirez l’amour de Dieu pour vous.",
+    "Vous verrez qu’Il vous a cherché.",
+    "Un ami sentira votre invitation."
+   ],
+   "closingVerse": {
+    "ref": "Ezekiel 34:16",
+    "text": "Je chercherai celle qui était perdue, je ramènerai celle qui était égarée, je panserai celle qui est blessée, et je fortifierai celle qui est malade. Mais je détruirai celles qui sont grasses et vigoureuses. Je veux les paître avec justice.",
+    "show": "Ézéchiel 34:16"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un jardinier trouve un champ redevenu sauvage. La terre est encore bonne. La semence est encore bonne. Il défriche, replante et attend. Le Rétablissement est une œuvre de ce genre. Dieu a défriché le sol et a replanté l’Évangile."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Rétablissement est la réponse de Dieu à un monde qui avait besoin que sa vérité lui soit rendue. Il a commencé par une prière, et il continue de grandir."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un jour que les prophètes ont vu** Des prophètes ont regardé vers un temps où toutes choses seraient rétablies. D’autres ont annoncé une faim de la parole de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:19–21",
+       "show": "Actes 3:19–21",
+       "text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés, afin que des temps de rafraîchissement viennent de la part du Seigneur, et qu'il envoie celui qui vous a été destiné, Jésus-Christ, que le ciel doit recevoir jusqu'aux temps du rétablissement de toutes choses, dont Dieu a parlé anciennement par la bouche de ses saints prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 8:11",
+       "show": "Amos 8:11",
+       "text": "Voici, les jours viennent, dit le Seigneur, l'Éternel, Où j'enverrai la famine dans le pays, Non pas la disette du pain et la soif de l'eau, Mais la faim et la soif d'entendre les paroles de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans « The Restoration of the Fulness of the Gospel of Jesus Christ: A Bicentennial Proclamation to the World » (titre original anglais). C’est une proclamation, et non un discours de conférence. Le président Russell M. Nelson l’a lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec joie que le Rétablissement promis continue d’avancer grâce à la révélation continue."
+      },
+      {
+       "t": "p",
+       "text": "Il avance. Il ne s’est pas arrêté en 1820."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un sol redevenu sauvage** Paul a dit qu’une apostasie viendrait. Ésaïe a vu la terre couverte de ténèbres."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Thessalonians 2:3",
+       "show": "2 Thessaloniciens 2:3",
+       "text": "Que personne ne vous séduise d'aucune manière; car il faut que l'apostasie soit arrivée auparavant, et qu'on ait vu paraître l'homme du péché, le fils de la perdition,"
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 60:2",
+       "show": "Ésaïe 60:2",
+       "text": "Voici, les ténèbres couvrent la terre, Et l'obscurité les peuples; Mais sur toi l'Éternel se lève, Sur toi sa gloire apparaît."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont invité, avec révérence et reconnaissance, tous les hommes à savoir, comme eux, que les cieux sont ouverts."
+      },
+      {
+       "t": "p",
+       "text": "Après les ténèbres, Dieu a ouvert les cieux."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le matin dans les bois** En 1820, un garçon est entré dans un bosquet avec une seule question. Il en est sorti avec un témoignage."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:17",
+       "show": "Joseph Smith, Histoire 1:17",
+       "text": "À peine était-elle apparue que je me sentis délivré de l’ennemi qui m’enserrait. Quand la lumière se posa sur moi, je vis deux Personnages dont l’éclat et la gloire défient toute description, et qui se tenaient au-dessus de moi dans les airs. L’un d’eux me parla, m’appelant par mon nom, et dit, en me montrant l’autre: Celui-ci est mon Fils bien-aimé. Écoute-le!"
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:19",
+       "show": "Joseph Smith, Histoire 1:19",
+       "text": "Il me fut répondu de ne me joindre à aucune, car elles étaient toutes dans l’erreur; et le Personnage qui me parlait dit que tous leurs credo étaient une abomination à ses yeux; que ces docteurs étaient tous corrompus; que: «ils s’approchent de moi des lèvres, mais leur cœur est éloigné de moi; ils enseignent pour doctrine des commandements d’hommes, ayant une forme de piété, mais ils en nient la puissance.»"
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec humilité qu’en réponse à sa prière, Dieu le Père et son Fils, Jésus-Christ, sont apparus à Joseph."
+      },
+      {
+       "t": "p",
+       "text": "Deux personnages, un seul message : écoutez-Le."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une semence tirée de la terre** Le Livre de Mormon est resté enfoui pendant des siècles. Moroni a dit à Joseph où le trouver."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:33",
+       "show": "Joseph Smith, Histoire 1:33",
+       "text": "Il m’appela par mon nom et me dit qu’il était un messager envoyé de la présence de Dieu vers moi et que son nom était Moroni; que Dieu avait une œuvre à me faire accomplir, et que mon nom serait connu en bien et en mal parmi toutes les nations, familles et langues, ou qu’on en dirait du bien et du mal parmi tous les peuples."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il enseigne le but de la vie et explique la doctrine du Christ, qui est essentielle à ce but."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne semence porte du fruit. Ce livre en a porté pour des millions de personnes."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des clés entre les mains de serviteurs** Un champ a besoin d’un jardinier qui a le droit de le travailler. Dieu a aussi rétabli son autorité."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 65:2",
+       "show": "Doctrine et Alliances 65:2",
+       "text": "Les clefs du royaume de Dieu sont remises à l’homme sur la terre, et c’est de là que l’Évangile roulera jusqu’aux extrémités de la terre, comme la pierre, détachée de la montagne sans le secours d’aucune main, roulera jusqu’à remplir toute la terre."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Pierre, Jacques et Jean, trois des douze apôtres d’origine, ont rétabli l’apostolat et les clés de l’autorité de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "Des apôtres d’autrefois ont rendu ce qu’ils avaient autrefois porté."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un petit début, une grande récolte** L’Église a commencé avec six membres en 1830. Elle s’étend maintenant sur toute la terre."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:30",
+       "show": "Doctrine et Alliances 1:30",
+       "text": "Et aussi afin que ceux à qui ces commandements ont été donnés aient le pouvoir de poser les fondements de l’Église et de la faire sortir de l’obscurité et des ténèbres, elle qui est la seule Église vraie et vivante sur toute la surface de la terre et en laquelle moi, le Seigneur, je me complais — et je parle ici à l’Église dans son ensemble et non aux membres individuellement —"
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 2:44",
+       "show": "Daniel 2:44",
+       "text": "Dans le temps de ces rois, le Dieu des cieux suscitera un royaume qui ne sera jamais détruit, et qui ne passera point sous la domination d'un autre peuple; il brisera et anéantira tous ces royaumes-là, et lui-même subsistera éternellement."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "L’Église de Jésus-Christ des Saints des Derniers Jours, organisée le 6 avril 1830, est l’Église du Nouveau Testament du Christ rétablie."
+      },
+      {
+       "t": "p",
+       "text": "C’est l’Église du Christ, et c’est Lui qui la dirige."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une chose petite est devenue grande dans sa foi. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le grain de sénevé",
+    "ref": "Matthew 13:31–32",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus a enseigné que son royaume commence petit."
+     },
+     {
+      "t": "quote",
+      "text": "Il leur proposa une autre parabole, et il dit: Le royaume des cieux est semblable à un grain de sénevé qu'un homme a pris et semé dans son champ. C'est la plus petite de toutes les semences; mais, quand il a poussé, il est plus grand que les légumes et devient un arbre, de sorte que les oiseaux du ciel viennent habiter dans ses branches."
+     },
+     {
+      "t": "p",
+      "text": "Une prière dans un bosquet semblait petite. Regardez l’arbre maintenant. Votre propre foi peut grandir de la même façon, d’une petite graine à un abri pour les autres."
+     }
+    ],
+    "show": "Matthieu 13:31–32"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un petit pas de foi que vous pouvez faire cette semaine. Deuxièmement, plantez-le en le faisant. Troisièmement, observez ce qui pousse et écrivez-le."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la graine est bonne. Je l’ai sentie grandir. Dieu a commencé quelque chose dans un bosquet, et cela grandit encore aujourd’hui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un champ sauvage replanté",
+   "invitations": [
+    "Je vous invite à penser à un petit pas de foi que vous pouvez faire cette semaine.",
+    "Je vous invite à le planter en le faisant.",
+    "Je vous invite à observer ce qui pousse et à l’écrire."
+   ],
+   "blessings": [
+    "Votre foi grandira à mesure que vous agirez.",
+    "De petits pas mèneront à un changement durable.",
+    "Vous verrez le fruit de vos efforts."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:9",
+    "text": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+    "show": "Galates 6:9"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Deux bâtons. Sur l’un est écrit Juda. Sur l’autre, Joseph. Tenus ensemble, ils n’en font plus qu’un. Cette image date de plus de deux mille cinq cents ans. Elle nous aide à voir ce que le Rétablissement a fait. Il a réuni ce qui était séparé."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu a rétabli ce qui était perdu, pièce par pièce : une vision, un livre, l’autorité et une Église. Chaque pièce montre Jésus-Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qui avait été dit auparavant** Dieu a parlé de cela par tous ses saints prophètes. Une famine de sa parole prendrait fin."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:19–21",
+       "show": "Actes 3:19–21",
+       "text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés, afin que des temps de rafraîchissement viennent de la part du Seigneur, et qu'il envoie celui qui vous a été destiné, Jésus-Christ, que le ciel doit recevoir jusqu'aux temps du rétablissement de toutes choses, dont Dieu a parlé anciennement par la bouche de ses saints prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 8:11",
+       "show": "Amos 8:11",
+       "text": "Voici, les jours viennent, dit le Seigneur, l'Éternel, Où j'enverrai la famine dans le pays, Non pas la disette du pain et la soif de l'eau, Mais la faim et la soif d'entendre les paroles de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans « The Restoration of the Fulness of the Gospel of Jesus Christ: A Bicentennial Proclamation to the World » (titre original anglais). C’est une proclamation, et non un discours de conférence. Le président Russell M. Nelson l’a lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec joie que le Rétablissement promis continue d’avancer grâce à la révélation continue."
+      },
+      {
+       "t": "p",
+       "text": "Le Rétablissement a un passé et un avenir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le long silence** Il y a eu un temps où la pleine vérité de Dieu était difficile à trouver. Beaucoup de personnes sincères ont cherché sans la trouver."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Thessalonians 2:3",
+       "show": "2 Thessaloniciens 2:3",
+       "text": "Que personne ne vous séduise d'aucune manière; car il faut que l'apostasie soit arrivée auparavant, et qu'on ait vu paraître l'homme du péché, le fils de la perdition,"
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 60:2",
+       "show": "Ésaïe 60:2",
+       "text": "Voici, les ténèbres couvrent la terre, Et l'obscurité les peuples; Mais sur toi l'Éternel se lève, Sur toi sa gloire apparaît."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont invité, avec révérence et reconnaissance, tous les hommes à savoir, comme eux, que les cieux sont ouverts."
+      },
+      {
+       "t": "p",
+       "text": "Le silence est terminé."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La première pièce : une vision** Un garçon de quatorze ans a demandé, et Dieu est venu. Ce fut la première pièce du Rétablissement."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:17",
+       "show": "Joseph Smith, Histoire 1:17",
+       "text": "À peine était-elle apparue que je me sentis délivré de l’ennemi qui m’enserrait. Quand la lumière se posa sur moi, je vis deux Personnages dont l’éclat et la gloire défient toute description, et qui se tenaient au-dessus de moi dans les airs. L’un d’eux me parla, m’appelant par mon nom, et dit, en me montrant l’autre: Celui-ci est mon Fils bien-aimé. Écoute-le!"
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:19",
+       "show": "Joseph Smith, Histoire 1:19",
+       "text": "Il me fut répondu de ne me joindre à aucune, car elles étaient toutes dans l’erreur; et le Personnage qui me parlait dit que tous leurs credo étaient une abomination à ses yeux; que ces docteurs étaient tous corrompus; que: «ils s’approchent de moi des lèvres, mais leur cœur est éloigné de moi; ils enseignent pour doctrine des commandements d’hommes, ayant une forme de piété, mais ils en nient la puissance.»"
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec humilité qu’en réponse à sa prière, Dieu le Père et son Fils, Jésus-Christ, sont apparus à Joseph."
+      },
+      {
+       "t": "p",
+       "text": "Le Père a présenté le Fils, et le Fils dirige son Église."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La deuxième pièce : un livre** Dieu a envoyé Moroni avec des annales. Elles se tiennent à côté de la Bible, comme Ézéchiel avait dit que les deux bâtons le feraient."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:33",
+       "show": "Joseph Smith, Histoire 1:33",
+       "text": "Il m’appela par mon nom et me dit qu’il était un messager envoyé de la présence de Dieu vers moi et que son nom était Moroni; que Dieu avait une œuvre à me faire accomplir, et que mon nom serait connu en bien et en mal parmi toutes les nations, familles et langues, ou qu’on en dirait du bien et du mal parmi tous les peuples."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il enseigne le but de la vie et explique la doctrine du Christ, qui est essentielle à ce but."
+      },
+      {
+       "t": "p",
+       "text": "Davantage du Christ, et non moins."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La troisième pièce : l’autorité** Certaines pièces ne peuvent pas être fabriquées par des hommes. Seul Dieu peut donner les clés de la prêtrise, et Il l’a fait."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 65:2",
+       "show": "Doctrine et Alliances 65:2",
+       "text": "Les clefs du royaume de Dieu sont remises à l’homme sur la terre, et c’est de là que l’Évangile roulera jusqu’aux extrémités de la terre, comme la pierre, détachée de la montagne sans le secours d’aucune main, roulera jusqu’à remplir toute la terre."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Pierre, Jacques et Jean, trois des douze apôtres d’origine, ont rétabli l’apostolat et les clés de l’autorité de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "Les apôtres qui ont marché avec Jésus ont rétabli son autorité."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La quatrième pièce : l’Église** Quand la vérité, un livre et l’autorité ont été en place, l’Église a été organisée le 6 avril 1830."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:30",
+       "show": "Doctrine et Alliances 1:30",
+       "text": "Et aussi afin que ceux à qui ces commandements ont été donnés aient le pouvoir de poser les fondements de l’Église et de la faire sortir de l’obscurité et des ténèbres, elle qui est la seule Église vraie et vivante sur toute la surface de la terre et en laquelle moi, le Seigneur, je me complais — et je parle ici à l’Église dans son ensemble et non aux membres individuellement —"
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 2:44",
+       "show": "Daniel 2:44",
+       "text": "Dans le temps de ces rois, le Dieu des cieux suscitera un royaume qui ne sera jamais détruit, et qui ne passera point sous la domination d'un autre peuple; il brisera et anéantira tous ces royaumes-là, et lui-même subsistera éternellement."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "L’Église de Jésus-Christ des Saints des Derniers Jours, organisée le 6 avril 1830, est l’Église du Nouveau Testament du Christ rétablie."
+      },
+      {
+       "t": "p",
+       "text": "Les pièces s’ajustent parce qu’un seul Bâtisseur les a faites."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où deux choses se sont rejointes dans sa vie, par exemple les Écritures et la prière. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Deux bâtons qui n’en font plus qu’un",
+    "ref": "Ezekiel 37:16–17",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dieu a dit à Ézéchiel d’écrire sur deux bâtons et de les tenir ensemble."
+     },
+     {
+      "t": "quote",
+      "text": "Et toi, fils de l'homme, prends une pièce de bois, et écris dessus: Pour Juda et pour les enfants d'Israël qui lui sont associés. Prends une autre pièce de bois, et écris dessus: Pour Joseph, bois d'Éphraïm et de toute la maison d'Israël qui lui est associée. Rapproche-les l'une et l'autre pour en former une seule pièce, en sorte qu'elles soient unies dans ta main."
+     },
+     {
+      "t": "p",
+      "text": "De nombreux saints des derniers jours voient dans cette image la Bible et le Livre de Mormon. Deux annales, un seul témoignage du Christ. Elles ne rivalisent pas. Elles œuvrent ensemble."
+     }
+    ],
+    "show": "Ézéchiel 37:16–17"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, lisez quelques versets de la Bible et quelques versets du Livre de Mormon le même jour. Deuxièmement, remarquez ce qu’ils enseignent sur Jésus-Christ. Troisièmement, partagez ce que vous avez remarqué avec un membre de votre famille."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les pièces s’ajustent. Je sais que Jésus-Christ est au centre. Je suis reconnaissant que Dieu ait rétabli son Église, son livre et sa prêtrise à notre époque. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Deux bâtons réunis",
+   "invitations": [
+    "Je vous invite à lire quelques versets de la Bible et quelques versets du Livre de Mormon le même jour.",
+    "Je vous invite à remarquer ce qu’ils enseignent sur Jésus-Christ.",
+    "Je vous invite à partager ce que vous avez remarqué avec un membre de votre famille."
+   ],
+   "blessings": [
+    "Vous verrez comment les deux livres rendent témoignage du Sauveur.",
+    "Votre foi en Lui grandira.",
+    "Votre famille sera fortifiée."
+   ],
+   "closingVerse": {
+    "ref": "John 17:21",
+    "text": "afin que tous soient un, comme toi, Père, tu es en moi, et comme je suis en toi, afin qu'eux aussi soient un en nous, pour que le monde croie que tu m'as envoyé.",
+    "show": "Jean 17:21"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un musée fait venir un expert pour restaurer un vieux tableau. Des couches de poussière et de mauvaises réparations cachent les couleurs. L’expert travaille lentement. Peu à peu, l’original réapparaît. Le Rétablissement est ainsi. L’Église du Christ n’a pas été remplacée par quelque chose de nouveau. Elle a été ramenée à ce qu’Il avait fait au début."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Rétablissement nous dit trois choses. Dieu parle. Dieu donne l’autorité. Et Dieu n’a pas fini."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le plan a toujours été là** Dieu a dit à ses prophètes qu’un temps de rétablissement viendrait."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:19–21",
+       "show": "Actes 3:19–21",
+       "text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés, afin que des temps de rafraîchissement viennent de la part du Seigneur, et qu'il envoie celui qui vous a été destiné, Jésus-Christ, que le ciel doit recevoir jusqu'aux temps du rétablissement de toutes choses, dont Dieu a parlé anciennement par la bouche de ses saints prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 8:11",
+       "show": "Amos 8:11",
+       "text": "Voici, les jours viennent, dit le Seigneur, l'Éternel, Où j'enverrai la famine dans le pays, Non pas la disette du pain et la soif de l'eau, Mais la faim et la soif d'entendre les paroles de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans « The Restoration of the Fulness of the Gospel of Jesus Christ: A Bicentennial Proclamation to the World » (titre original anglais). C’est une proclamation, et non un discours de conférence. Le président Russell M. Nelson l’a lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec joie que le Rétablissement promis continue d’avancer grâce à la révélation continue."
+      },
+      {
+       "t": "p",
+       "text": "Ce que Dieu promet, Il l’accomplit."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la poussière sur les couleurs** La vérité était encore là, mais elle était couverte. Paul l’a annoncé. Ésaïe l’a vu."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Thessalonians 2:3",
+       "show": "2 Thessaloniciens 2:3",
+       "text": "Que personne ne vous séduise d'aucune manière; car il faut que l'apostasie soit arrivée auparavant, et qu'on ait vu paraître l'homme du péché, le fils de la perdition,"
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 60:2",
+       "show": "Ésaïe 60:2",
+       "text": "Voici, les ténèbres couvrent la terre, Et l'obscurité les peuples; Mais sur toi l'Éternel se lève, Sur toi sa gloire apparaît."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont invité, avec révérence et reconnaissance, tous les hommes à savoir, comme eux, que les cieux sont ouverts."
+      },
+      {
+       "t": "p",
+       "text": "Ce qui couvrait a été levé."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier coup de pinceau** L’œuvre a commencé quand un garçon s’est agenouillé dans un bosquet et que Dieu a répondu."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:17",
+       "show": "Joseph Smith, Histoire 1:17",
+       "text": "À peine était-elle apparue que je me sentis délivré de l’ennemi qui m’enserrait. Quand la lumière se posa sur moi, je vis deux Personnages dont l’éclat et la gloire défient toute description, et qui se tenaient au-dessus de moi dans les airs. L’un d’eux me parla, m’appelant par mon nom, et dit, en me montrant l’autre: Celui-ci est mon Fils bien-aimé. Écoute-le!"
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:19",
+       "show": "Joseph Smith, Histoire 1:19",
+       "text": "Il me fut répondu de ne me joindre à aucune, car elles étaient toutes dans l’erreur; et le Personnage qui me parlait dit que tous leurs credo étaient une abomination à ses yeux; que ces docteurs étaient tous corrompus; que: «ils s’approchent de moi des lèvres, mais leur cœur est éloigné de moi; ils enseignent pour doctrine des commandements d’hommes, ayant une forme de piété, mais ils en nient la puissance.»"
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont déclaré avec humilité qu’en réponse à sa prière, Dieu le Père et son Fils, Jésus-Christ, sont apparus à Joseph."
+      },
+      {
+       "t": "p",
+       "text": "Dieu n’a pas besoin d’une personne parfaite. Il a besoin d’une personne bien disposée."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des couleurs qui ne passent pas** Le Livre de Mormon montre l’Évangile en couleurs claires. Il vient de plaques que Moroni a gardées."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:33",
+       "show": "Joseph Smith, Histoire 1:33",
+       "text": "Il m’appela par mon nom et me dit qu’il était un messager envoyé de la présence de Dieu vers moi et que son nom était Moroni; que Dieu avait une œuvre à me faire accomplir, et que mon nom serait connu en bien et en mal parmi toutes les nations, familles et langues, ou qu’on en dirait du bien et du mal parmi tous les peuples."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il enseigne le but de la vie et explique la doctrine du Christ, qui est essentielle à ce but."
+      },
+      {
+       "t": "p",
+       "text": "Son message est simple : le Christ est le centre."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les bonnes mains pour l’œuvre** Un restaurateur a besoin de la permission de toucher l’œuvre. Dieu l’a donnée par ceux qui détenaient les clés auparavant."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 65:2",
+       "show": "Doctrine et Alliances 65:2",
+       "text": "Les clefs du royaume de Dieu sont remises à l’homme sur la terre, et c’est de là que l’Évangile roulera jusqu’aux extrémités de la terre, comme la pierre, détachée de la montagne sans le secours d’aucune main, roulera jusqu’à remplir toute la terre."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Pierre, Jacques et Jean, trois des douze apôtres d’origine, ont rétabli l’apostolat et les clés de l’autorité de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "Le ciel a envoyé les mêmes hommes qui avaient marché avec le Sauveur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une œuvre vivante** L’Église a été organisée en 1830. L’œuvre ne s’est pas arrêtée là. Elle continue aujourd’hui."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:30",
+       "show": "Doctrine et Alliances 1:30",
+       "text": "Et aussi afin que ceux à qui ces commandements ont été donnés aient le pouvoir de poser les fondements de l’Église et de la faire sortir de l’obscurité et des ténèbres, elle qui est la seule Église vraie et vivante sur toute la surface de la terre et en laquelle moi, le Seigneur, je me complais — et je parle ici à l’Église dans son ensemble et non aux membres individuellement —"
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 2:44",
+       "show": "Daniel 2:44",
+       "text": "Dans le temps de ces rois, le Dieu des cieux suscitera un royaume qui ne sera jamais détruit, et qui ne passera point sous la domination d'un autre peuple; il brisera et anéantira tous ces royaumes-là, et lui-même subsistera éternellement."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres ont déclaré ceci dans la même proclamation. C’est une proclamation, et non un discours de conférence. Elle a été lue à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "L’Église de Jésus-Christ des Saints des Derniers Jours, organisée le 6 avril 1830, est l’Église du Nouveau Testament du Christ rétablie."
+      },
+      {
+       "t": "p",
+       "text": "C’est l’Église du Seigneur, et vous y êtes invité."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a senti que le ciel était proche. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Sur la montagne",
+    "ref": "Matthew 17:1–3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Pierre, Jacques et Jean ont vu Jésus avec Moïse et Élie. Le ciel et la terre se sont rencontrés sur une montagne."
+     },
+     {
+      "t": "quote",
+      "text": "Six jours après, Jésus prit avec lui Pierre, Jacques, et Jean, son frère, et il les conduisit à l'écart sur une haute montagne. Il fut transfiguré devant eux; son visage resplendit comme le soleil, et ses vêtements devinrent blancs comme la lumière. Et voici, Moïse et Élie leur apparurent, s'entretenant avec lui."
+     },
+     {
+      "t": "p",
+      "text": "Le Rétablissement nous dit que ce n’était pas un événement unique. Le ciel est toujours proche. Les mêmes apôtres sont revenus plus tard pour rétablir les clés. Quand nous prions, nous sommes sur une petite montagne à nous."
+     }
+    ],
+    "show": "Matthieu 17:1–3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une vérité de l’Évangile que vous aimez et écrivez pourquoi. Deuxièmement, partagez-la avec un ami dans un court message. Troisièmement, remerciez notre Père céleste dans la prière pour le Rétablissement."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’Évangile est de nouveau entier. Je sais que Joseph Smith a vu le Père et le Fils. Je sais que le Livre de Mormon est vrai. Je sais que Jésus-Christ dirige son Église. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un tableau restauré",
+   "invitations": [
+    "Je vous invite à choisir une vérité de l’Évangile que vous aimez et à écrire pourquoi.",
+    "Je vous invite à la partager avec un ami dans un court message.",
+    "Je vous invite à remercier notre Père céleste dans la prière pour le Rétablissement."
+   ],
+   "blessings": [
+    "Vous verrez combien la vérité est précieuse.",
+    "Votre lumière brillera pour les autres.",
+    "Votre reconnaissance s’approfondira."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 115:5",
+    "text": "En vérité, je vous le dis à tous: Levez-vous, brillez, afin que votre lumière soit une bannière pour les nations.",
+    "show": "Doctrine et Alliances 115:5"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "La Première Présidence et le Collège des douze apôtres",
+    "Talk": "« The Restoration of the Fulness of the Gospel of Jesus Christ: A Bicentennial Proclamation to the World » (titre original anglais)",
+    "Source": "Une proclamation, et non un discours de conférence. Lue par le président Russell M. Nelson à la conférence générale d’avril 2020."
+   },
+   {
+    "Point": "2",
+    "Speaker": "Même source",
+    "Talk": "Même source",
+    "Source": "Même source"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Même source",
+    "Talk": "Même source",
+    "Source": "Même source"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Même source",
+    "Talk": "Même source",
+    "Source": "Même source"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Même source",
+    "Talk": "Même source",
+    "Source": "Même source"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Même source",
+    "Talk": "Même source",
+    "Source": "Même source"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une vieille maison rétablie",
+    "Story": "Néhémie reconstruit la muraille",
+    "Reference": "Néhémie 2:17–18"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une pièce perdue et une lampe",
+    "Story": "La pièce perdue",
+    "Reference": "Luc 15:8–9"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un champ sauvage replanté",
+    "Story": "Le grain de sénevé",
+    "Reference": "Matthieu 13:31–32"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Deux bâtons réunis",
+    "Story": "Deux bâtons qui n’en font plus qu’un",
+    "Reference": "Ézéchiel 37:16–17"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un tableau restauré",
+    "Story": "Sur la montagne",
+    "Reference": "Matthieu 17:1–3"
+   }
+  ],
+  "verses": "Actes 3:19–21; Amos 8:11; 2 Thessaloniciens 2:3; Ésaïe 60:2; Joseph Smith—History 1:17, 1:19, 1:33, 1:34; Doctrine et Alliances 65:2, 1:30; Daniel 2:44; Néhémie 2:17–18; Luc 15:8–9; Matthieu 13:31–32; Ézéchiel 37:16–17; Matthieu 17:1–3."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
