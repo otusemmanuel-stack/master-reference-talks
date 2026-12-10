@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "preparing-for-the-temple",
+ "title": "Se préparer pour le temple",
+ "phase": 6,
+ "order": 7,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à préparer ses bagages pour un long voyage. On ne jette pas des affaires dans un sac à la dernière minute. On vérifie la météo. On fait une liste. On emporte ce qui compte le plus. Mieux on prépare, mieux le voyage se passe. Le temple est ainsi. Notre préparation influence ce que nous y trouvons."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Aller au temple est un voyage saint. Quelques bagages préparés avec soin, dans le cœur et dans la maison, le rendent meilleur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pourquoi préparer ses bagages** Le temple est l’endroit où nous sommes changés. C’est pourquoi la préparation compte."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:3",
+       "show": "Ésaïe 2:3",
+       "text": "Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la maison du Seigneur est l’endroit où nous pouvons être transformés de manières plus élevées et plus saintes."
+      },
+      {
+       "t": "p",
+       "text": "Nous y allons pour être changés."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Toujours prêt à partir** Certains gardent un sac prêt près de la porte. Nous pouvons faire de même avec le temple. Prêts à tout moment."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Nous devrions tous nous préparer continuellement à aller à la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Gardez le sac près de la porte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Commencez à préparer vos bagages aujourd’hui** On ne prépare pas ses bagages en une minute. Vivre dignement prend du temps. Commencez maintenant, sans attendre une date."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à commencer dès maintenant le processus pour devenir recommandé au Seigneur, afin que son Esprit soit avec nous en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Commencez aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**On prépare ses bagages à la maison** Une grande partie de notre préparation se fait dans notre propre salon. La prière, l’étude des Écritures et la bonté à la maison en font partie."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la préparation au temple est la plus efficace dans nos foyers."
+      },
+      {
+       "t": "p",
+       "text": "C’est à la maison que l’on se prépare."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sachez où mène le voyage** Un bon voyage a une destination. Dans le temple, tout mène au Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:6",
+       "show": "Jean 14:6",
+       "text": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est la maison du Seigneur. Tout dans le temple nous dirige vers notre Sauveur, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Gardez les yeux fixés sur Lui."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le laissez-passer qui permet d’entrer** Une recommandation à l’usage du temple est comme un titre de voyage. Elle vous permet d’entrer. Mais elle fait plus qu’ouvrir une porte."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:41",
+       "show": "2 Néphi 9:41",
+       "text": "Oh! alors, mes frères bien-aimés, venez au Seigneur, le Saint. Souvenez-vous que ses sentiers sont justes. Voici, le chemin pour l’homme est étroit, mais il va en ligne droite devant lui, et le gardien de la porte est le Saint d’Israël, et il n’y emploie aucun serviteur, et il n’y a aucun autre chemin que par la porte, car on ne peut le tromper, car Seigneur Dieu est son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Votre recommandation à l’usage du temple vous ouvre, ainsi qu’à d’autres, les portes du ciel par des rites et des ordonnances d’une portée éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Elle ouvre plus qu’une porte."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est préparé pour le temple ou pour quelque chose de sacré. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Moïse devant le buisson ardent",
+    "ref": "Exodus 3:4–5",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Moïse s’est détourné pour voir cet étrange spectacle. Alors Dieu lui a parlé."
+     },
+     {
+      "t": "quote",
+      "text": "L'Éternel vit qu'il se détournait pour voir; et Dieu l'appela du milieu du buisson, et dit: Moïse! Moïse! Et il répondit: Me voici! Dieu dit: N'approche pas d'ici, ôte tes souliers de tes pieds, car le lieu sur lequel tu te tiens est une terre sainte."
+     },
+     {
+      "t": "p",
+      "text": "Moïse a dû ralentir et montrer du respect avant de pouvoir entendre Dieu. Les lieux saints l’exigent. Le temple en est un."
+     }
+    ],
+    "show": "Exode 3:4–5"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une chose à la maison qui vous aiderait à vous sentir prêt pour le temple. Deuxièmement, faites-la chaque jour cette semaine. Troisièmement, fixez une date pour aller au temple, même une petite."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le temple est la maison du Seigneur. Je sais que s’y préparer nous bénit. Je sais que Jésus-Christ est au centre de chaque temple. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Préparer ses bagages pour un long voyage",
+   "invitations": [
+    "Je vous invite à choisir une chose à la maison qui vous aiderait à vous sentir prêt pour le temple.",
+    "Je vous invite à la faire chaque jour cette semaine.",
+    "Je vous invite à fixer une date pour aller au temple, même une petite."
+   ],
+   "blessings": [
+    "Vous sentirez davantage l’Esprit dans votre foyer.",
+    "Vous serez prêt à entrer dans la maison du Seigneur.",
+    "Vous aurez un but vers lequel avancer."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 109:13",
+    "text": "et que tous ceux qui passeront le seuil de la maison du Seigneur sentent ta puissance et se sentent contraints de reconnaître que tu l’as sanctifiée et qu’elle est ta maison, lieu de ta sainteté.",
+    "show": "Doctrine et Alliances 109:13"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Aucun coureur ne se présente le jour de la course en espérant simplement que tout se passe bien. Il s’entraîne pendant des semaines. Il mange bien et se repose. Il apprend le parcours. Quand le jour vient, il est prêt. Aller au temple est un jour sacré, et nous pouvons nous y entraîner aussi."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous pouvons entraîner notre cœur pour le temple. De petites habitudes quotidiennes nous aident à entrer prêts et à ressortir changés."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pourquoi s’entraîner ?** Le but est un cœur changé. C’est ce que le temple offre."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:3",
+       "show": "Ésaïe 2:3",
+       "text": "Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la maison du Seigneur est l’endroit où nous pouvons être transformés de manières plus élevées et plus saintes."
+      },
+      {
+       "t": "p",
+       "text": "Le prix est un cœur changé."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Entraînez-vous toute l’année, pas seulement avant la course** Les bons coureurs ne s’entraînent pas seulement la semaine d’avant. Nous pouvons garder notre cœur prêt en tout temps."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Nous devrions tous nous préparer continuellement à aller à la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Continuez à vous entraîner."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier jour, c’est aujourd’hui** Personne ne se met en forme en attendant. Nous commençons là où nous sommes, avec les habitudes que nous pouvons bâtir maintenant."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à commencer dès maintenant le processus pour devenir recommandé au Seigneur, afin que son Esprit soit avec nous en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Commencez maintenant."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La meilleure salle de sport, c’est votre maison** Vous n’avez pas besoin d’équipement spécial. Un foyer avec la prière, les Écritures et l’amour est le meilleur terrain d’entraînement."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la préparation au temple est la plus efficace dans nos foyers."
+      },
+      {
+       "t": "p",
+       "text": "Entraînez-vous là où vous vivez."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardez la ligne d’arrivée en vue** Les coureurs gardent les yeux sur l’arrivée. Nos yeux restent sur le Sauveur. Chaque partie du temple mène à Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:6",
+       "show": "Jean 14:6",
+       "text": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est la maison du Seigneur. Tout dans le temple nous dirige vers notre Sauveur, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il est le but."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La récompense à la porte** Une recommandation vous permet d’entrer. Mais la vraie récompense, c’est ce que le temple vous donne, à vous et à votre famille."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:41",
+       "show": "2 Néphi 9:41",
+       "text": "Oh! alors, mes frères bien-aimés, venez au Seigneur, le Saint. Souvenez-vous que ses sentiers sont justes. Voici, le chemin pour l’homme est étroit, mais il va en ligne droite devant lui, et le gardien de la porte est le Saint d’Israël, et il n’y emploie aucun serviteur, et il n’y a aucun autre chemin que par la porte, car on ne peut le tromper, car Seigneur Dieu est son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Votre recommandation à l’usage du temple vous ouvre, ainsi qu’à d’autres, les portes du ciel par des rites et des ordonnances d’une portée éternelle."
+      },
+      {
+       "t": "p",
+       "text": "La porte s’ouvre sur des bénédictions."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est entraîné ou préparé pour quelque chose de difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Josué dit à Israël de se sanctifier",
+    "ref": "Joshua 3:5",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Israël allait traverser le Jourdain. Josué savait qu’ils devaient d’abord se préparer."
+     },
+     {
+      "t": "quote",
+      "text": "Josué dit au peuple: Sanctifiez-vous, car demain l'Éternel fera des prodiges au milieu de vous."
+     },
+     {
+      "t": "p",
+      "text": "Les merveilles sont venues après la préparation. Dieu attend souvent que nous nous préparions, puis Il agit."
+     }
+    ],
+    "show": "Josué 3:5"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une petite habitude qui vous rapproche de Dieu. Deuxièmement, pratiquez-la chaque jour pendant une semaine. Troisièmement, notez ce que vous remarquez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur fait des prodiges parmi nous quand nous nous préparons. Je sais que le temple change les cœurs. Je sais que Jésus-Christ est au centre. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "S’entraîner pour une course",
+   "invitations": [
+    "Je vous invite à choisir une petite habitude qui vous rapproche de Dieu.",
+    "Je vous invite à la pratiquer chaque jour pendant une semaine.",
+    "Je vous invite à noter ce que vous remarquez."
+   ],
+   "blessings": [
+    "Vous deviendrez spirituellement plus fort.",
+    "L’habitude fera partie de vous.",
+    "Vous verrez vos progrès."
+   ],
+   "closingVerse": {
+    "ref": "Hebrews 12:1",
+    "text": "Nous donc aussi, puisque nous sommes environnés d'une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte,",
+    "show": "Hébreux 12:1"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant un concert, chaque musicien accorde son instrument. Cela prend quelques minutes tranquilles. Personne ne trouve cela passionnant. Mais sans cela, même le meilleur musicien sonne faux. Notre cœur a aussi besoin d’être accordé avant le temple. Quand il est accordé, nous pouvons entendre ce que dit le Seigneur."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Se préparer pour le temple ressemble à l’accord d’un instrument. Cela nous aide à entendre clairement l’Esprit."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La musique en vaut la peine** Le temple nous change. C’est pourquoi l’accord compte."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:3",
+       "show": "Ésaïe 2:3",
+       "text": "Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la maison du Seigneur est l’endroit où nous pouvons être transformés de manières plus élevées et plus saintes."
+      },
+      {
+       "t": "p",
+       "text": "Il nous y enseigne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Accordez souvent** Les musiciens accordent avant chaque représentation. Nous pouvons accorder notre cœur encore et encore."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Nous devrions tous nous préparer continuellement à aller à la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Accordez encore et encore."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**N’attendez pas le concert** Il est trop tard pour accorder sur scène. Nous pouvons commencer maintenant, une note à la fois."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à commencer dès maintenant le processus pour devenir recommandé au Seigneur, afin que son Esprit soit avec nous en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Accordez avant de jouer."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Exercez-vous à la maison** Personne n’apprend un instrument seulement dans la salle de concert. Nous nous exerçons à la maison. La prière et l’étude des Écritures à la maison sont notre pratique quotidienne."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la préparation au temple est la plus efficace dans nos foyers."
+      },
+      {
+       "t": "p",
+       "text": "Exercez-vous là où vous vivez."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Écoutez la mélodie** Chaque morceau de musique a un thème. Dans le temple, le thème est Jésus-Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:6",
+       "show": "Jean 14:6",
+       "text": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est la maison du Seigneur. Tout dans le temple nous dirige vers notre Sauveur, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il est le thème."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le billet ouvre les portes** Un billet permet d’entrer dans la salle. Une recommandation à l’usage du temple permet d’entrer dans la maison du Seigneur, et ce qui s’y passe dure pour toujours."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:41",
+       "show": "2 Néphi 9:41",
+       "text": "Oh! alors, mes frères bien-aimés, venez au Seigneur, le Saint. Souvenez-vous que ses sentiers sont justes. Voici, le chemin pour l’homme est étroit, mais il va en ligne droite devant lui, et le gardien de la porte est le Saint d’Israël, et il n’y emploie aucun serviteur, et il n’y a aucun autre chemin que par la porte, car on ne peut le tromper, car Seigneur Dieu est son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Votre recommandation à l’usage du temple vous ouvre, ainsi qu’à d’autres, les portes du ciel par des rites et des ordonnances d’une portée éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Ce qui s’ouvre dure."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait quelque chose de simple que le Seigneur avait demandé, et où cela a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Naaman reçoit l’ordre de se laver",
+    "ref": "2 Kings 5:10, 14",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Naaman avait une grave maladie. Le prophète lui a donné une instruction simple. Au début, il s’est mis en colère. Cela lui semblait trop facile."
+     },
+     {
+      "t": "quote",
+      "text": "Élisée lui fit dire par un messager: Va, et lave-toi sept fois dans le Jourdain; ta chair redeviendra saine, et tu seras pur. Il descendit alors et se plongea sept fois dans le Jourdain, selon la parole de l'homme de Dieu; et sa chair redevint comme la chair d'un jeune enfant, et il fut pur."
+     },
+     {
+      "t": "p",
+      "text": "Des étapes simples peuvent sembler petites. Mais elles ouvrent la voie à de grandes bénédictions. Se préparer pour le temple, c’est souvent une liste de petites choses faites fidèlement."
+     }
+    ],
+    "show": "2 Rois 5:10, 14"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une chose simple que le Seigneur vous a demandée. Deuxièmement, faites-la cette semaine sans discuter avec vous-même. Troisièmement, remarquez ce que vous ressentez ensuite."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur demande des choses simples qui apportent de grandes bénédictions. Je sais que le temple est saint. Je sais que Jésus-Christ est Celui vers qui il mène. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Accorder un instrument",
+   "invitations": [
+    "Je vous invite à nommer une chose simple que le Seigneur vous a demandée.",
+    "Je vous invite à la faire cette semaine sans discuter avec vous-même.",
+    "Je vous invite à remarquer ce que vous ressentez ensuite."
+   ],
+   "blessings": [
+    "Vous serez en paix.",
+    "Vous deviendrez plus disposé à suivre.",
+    "Le Seigneur bénira votre obéissance."
+   ],
+   "closingVerse": {
+    "ref": "D&C 82:10",
+    "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse.",
+    "show": "Doctrine et Alliances 82:10"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un agriculteur ne jette pas la semence sur un sol dur en espérant que cela marche. Il enlève les pierres. Il ameublit la terre. Il l’arrose. Ensuite seulement, il sème. Le temple est un lieu de grande croissance. Mais le sol de notre cœur doit d’abord être prêt."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous préparons le sol de notre cœur, et le temple nous aide à grandir."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La croissance est la récolte** Le temple nous change. C’est la récolte que nous attendons."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:3",
+       "show": "Ésaïe 2:3",
+       "text": "Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la maison du Seigneur est l’endroit où nous pouvons être transformés de manières plus élevées et plus saintes."
+      },
+      {
+       "t": "p",
+       "text": "La croissance est le but."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soigner le champ à chaque saison** Un champ demande des soins toute l’année. Notre cœur aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Nous devrions tous nous préparer continuellement à aller à la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Soignez-le à chaque saison."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Commencez à enlever les pierres** Personne ne dégage un champ en un jour. Mais chaque pierre déplacée aide. Commencez maintenant."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à commencer dès maintenant le processus pour devenir recommandé au Seigneur, afin que son Esprit soit avec nous en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Déplacez une pierre aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le jardin est à la maison** Le meilleur sol est tout près. La maison est l’endroit où nous arrosons notre foi chaque jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la préparation au temple est la plus efficace dans nos foyers."
+      },
+      {
+       "t": "p",
+       "text": "Arrosez-la chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les plantes se tournent vers le soleil** Les plantes se penchent vers la lumière. Dans le temple, tout se tourne vers Jésus-Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:6",
+       "show": "Jean 14:6",
+       "text": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est la maison du Seigneur. Tout dans le temple nous dirige vers notre Sauveur, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Tournez-vous vers la lumière."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La porte du jardin** Une recommandation est la porte. Par elle, nous entrons dans un lieu de bénédictions sacrées pour nous-mêmes et pour les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:41",
+       "show": "2 Néphi 9:41",
+       "text": "Oh! alors, mes frères bien-aimés, venez au Seigneur, le Saint. Souvenez-vous que ses sentiers sont justes. Voici, le chemin pour l’homme est étroit, mais il va en ligne droite devant lui, et le gardien de la porte est le Saint d’Israël, et il n’y emploie aucun serviteur, et il n’y a aucun autre chemin que par la porte, car on ne peut le tromper, car Seigneur Dieu est son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Votre recommandation à l’usage du temple vous ouvre, ainsi qu’à d’autres, les portes du ciel par des rites et des ordonnances d’une portée éternelle."
+      },
+      {
+       "t": "p",
+       "text": "La porte s’ouvre tout grand."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a jeûné ou fait un sacrifice pour se préparer à quelque chose d’important. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Esther se prépare à voir le roi",
+    "ref": "Esther 4:16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Esther devait se présenter devant le roi, et c’était dangereux. Elle ne s’est pas précipitée. Elle a d’abord demandé à son peuple de jeûner avec elle."
+     },
+     {
+      "t": "quote",
+      "text": "Va, rassemble tous les Juifs qui se trouvent à Suse, et jeûnez pour moi, sans manger ni boire pendant trois jours, ni la nuit ni le jour. Moi aussi, je jeûnerai de même avec mes servantes, puis j'entrerai chez le roi, malgré la loi; et si je dois périr, je périrai."
+     },
+     {
+      "t": "p",
+      "text": "Esther s’est préparée avec foi, puis elle est entrée avec courage. Se préparer nous aide à entrer sans crainte."
+     }
+    ],
+    "show": "Esther 4:16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, réfléchissez à ce qui vous aiderait à vous sentir spirituellement prêt cette semaine. Deuxièmement, ajoutez un acte de foi, comme la prière ou le jeûne. Troisièmement, prévoyez quand vous irez au temple."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que se préparer apporte la paix. Je sais que le temple nous aide à grandir. Je sais que Jésus-Christ est la lumière vers laquelle nous grandissons. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Préparer le sol",
+   "invitations": [
+    "Je vous invite à réfléchir à ce qui vous aiderait à vous sentir spirituellement prêt cette semaine.",
+    "Je vous invite à ajouter un acte de foi, comme la prière ou le jeûne.",
+    "Je vous invite à prévoir quand vous irez au temple."
+   ],
+   "blessings": [
+    "Vous vous sentirez spirituellement prêt.",
+    "Votre foi grandira.",
+    "Vous aurez un plan clair."
+   ],
+   "closingVerse": {
+    "ref": "D&C 64:33",
+    "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand.",
+    "show": "Doctrine et Alliances 64:33"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand des invités arrivent, nous préparons la maison. Nous nettoyons. Nous mettons la table. Nous allumons les lumières. Nous voulons qu’ils se sentent les bienvenus. Le temple est la maison du Seigneur. Et quand nous y allons, c’est nous les invités. Mais nous pouvons d’abord nous préparer dans notre propre maison."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous nous préparons à la maison du Seigneur en préparant notre propre maison. Ensuite, nous entrons en étant accueillis."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pourquoi la maison compte** La maison du Seigneur est l’endroit où nous sommes changés. Cela vaut un peu de travail."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 2:3",
+       "show": "Ésaïe 2:3",
+       "text": "Des peuples s'y rendront en foule, et diront: Venez, et montons à la montagne de l'Éternel, A la maison du Dieu de Jacob, Afin qu'il nous enseigne ses voies, Et que nous marchions dans ses sentiers. Car de Sion sortira la loi, Et de Jérusalem la parole de l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la maison du Seigneur est l’endroit où nous pouvons être transformés de manières plus élevées et plus saintes."
+      },
+      {
+       "t": "p",
+       "text": "Sa maison nous change."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardez la maison prête** Certains gardent la chambre d’amis prête, au cas où. Nous pouvons garder notre cœur prêt de cette façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ulisses Soares, du Collège des douze apôtres, a donné cet enseignement dans son discours « Covenant Confidence through Jesus Christ » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Nous devrions tous nous préparer continuellement à aller à la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Gardez la chambre prête."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**N’attendez pas la sonnette** Nous ne nettoyons pas quand les invités sont à la porte. Nous commençons tôt. Nous commençons maintenant."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 97:15–16",
+       "show": "Doctrine et Alliances 97:15–16",
+       "text": "Et si mon peuple me bâtit une maison au nom du Seigneur et ne permet à rien d’impur d’y entrer, afin qu’elle ne soit pas souillée, ma gloire reposera sur elle. Oui, et ma présence y sera, car j’y entrerai, et tous ceux qui ont le cœur pur, qui y viendront, verront Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à commencer dès maintenant le processus pour devenir recommandé au Seigneur, afin que son Esprit soit avec nous en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Commencez avant qu’on frappe."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**D’abord notre propre maison** La maison que nous préparons est la nôtre. La prière, l’étude, l’ordre et la foi y ont leur place."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:119",
+       "show": "Doctrine et Alliances 88:119",
+       "text": "Organisez-vous, préparez tout ce qui est nécessaire et établissez une maison qui sera une maison de prière, une maison de jeûne, une maison de foi, une maison de connaissance, une maison de gloire, une maison d’ordre, une maison de Dieu;"
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la préparation au temple est la plus efficace dans nos foyers."
+      },
+      {
+       "t": "p",
+       "text": "Commencez à votre propre porte."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’hôte est le Sauveur** Quand on va chez quelqu’un, on pense à l’hôte. Dans le temple, l’hôte est Jésus-Christ. Tout mène à Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:6",
+       "show": "Jean 14:6",
+       "text": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prepared to Obtain Every Needful Thing » (titre original anglais) à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est la maison du Seigneur. Tout dans le temple nous dirige vers notre Sauveur, Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il est l’hôte."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une porte ouverte** Une recommandation est une invitation à entrer. Et ce que le Seigneur donne à l’intérieur est pour nous et pour ceux que nous aimons."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:41",
+       "show": "2 Néphi 9:41",
+       "text": "Oh! alors, mes frères bien-aimés, venez au Seigneur, le Saint. Souvenez-vous que ses sentiers sont justes. Voici, le chemin pour l’homme est étroit, mais il va en ligne droite devant lui, et le gardien de la porte est le Saint d’Israël, et il n’y emploie aucun serviteur, et il n’y a aucun autre chemin que par la porte, car on ne peut le tromper, car Seigneur Dieu est son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Recommended to the Lord » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Votre recommandation à l’usage du temple vous ouvre, ainsi qu’à d’autres, les portes du ciel par des rites et des ordonnances d’une portée éternelle."
+      },
+      {
+       "t": "p",
+       "text": "La porte est ouverte."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il était prêt, ou pas prêt, pour quelque chose d’important. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les dix vierges",
+    "ref": "Matthew 25:1–4",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dix jeunes femmes attendaient un époux. Cinq étaient prêtes. Cinq ne l’étaient pas."
+     },
+     {
+      "t": "quote",
+      "text": "Alors le royaume des cieux sera semblable à dix vierges qui, ayant pris leurs lampes, allèrent à la rencontre de l'époux. Cinq d'entre elles étaient folles, et cinq sages. Les folles, en prenant leurs lampes, ne prirent point d'huile avec elles; mais les sages prirent, avec leurs lampes, de l'huile dans des vases."
+     },
+     {
+      "t": "p",
+      "text": "Les sages ne savaient pas quand il viendrait. Alors elles gardaient de l’huile à portée de main. Nous gardons notre cœur prêt de la même façon, peu à peu."
+     }
+    ],
+    "show": "Matthieu 25:1–4"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, décidez de quelle « huile » vous avez besoin à portée de main, comme la prière, l’étude des Écritures ou la bonté. Deuxièmement, ajoutez-en un peu chaque jour. Troisièmement, prévoyez votre prochaine visite au temple et tenez la date."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la maison du Seigneur est un don. Je sais que s’y préparer la rend plus douce. Je sais que Jésus-Christ est Celui qui nous accueille. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Préparer la maison pour des invités",
+   "invitations": [
+    "Je vous invite à décider de quelle « huile » vous avez besoin à portée de main, comme la prière, l’étude des Écritures ou la bonté.",
+    "Je vous invite à en ajouter un peu chaque jour.",
+    "Je vous invite à prévoir votre prochaine visite au temple et à tenir la date."
+   ],
+   "blessings": [
+    "Vous serez préparé.",
+    "Votre esprit sera rempli.",
+    "Vous serez prêt quand le jour viendra."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 25:13",
+    "text": "Veillez donc, puisque vous ne savez ni le jour, ni l'heure.",
+    "show": "Matthieu 25:13"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Ulisses Soares, du Collège des douze apôtres",
+    "Talk": "« Covenant Confidence through Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Ulisses Soares, du Collège des douze apôtres",
+    "Talk": "« Covenant Confidence through Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Ronald A. Rasband, du Collège des douze apôtres",
+    "Talk": "« Recommended to the Lord » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2020"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder David A. Bednar, du Collège des douze apôtres",
+    "Talk": "« Prepared to Obtain Every Needful Thing » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2019"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder David A. Bednar, du Collège des douze apôtres",
+    "Talk": "« Prepared to Obtain Every Needful Thing » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2019"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Ronald A. Rasband, du Collège des douze apôtres",
+    "Talk": "« Recommended to the Lord » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2020"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Préparer ses bagages pour un long voyage",
+    "Story": "Moïse devant le buisson ardent",
+    "Reference": "Exode 3:4–5"
+   },
+   {
+    "Version": "2",
+    "Analogy": "S’entraîner pour une course",
+    "Story": "Josué dit à Israël de se sanctifier",
+    "Reference": "Josué 3:5"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Accorder un instrument",
+    "Story": "Naaman reçoit l’ordre de se laver",
+    "Reference": "2 Rois 5:10, 14"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Préparer le sol",
+    "Story": "Esther se prépare à voir le roi",
+    "Reference": "Esther 4:16"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Préparer la maison pour des invités",
+    "Story": "Les dix vierges",
+    "Reference": "Matthieu 25:1–4"
+   }
+  ],
+  "verses": "Ésaïe 2:3. Alma 34:32. Doctrine et Alliances 97:15–16. Doctrine et Alliances 88:119. Jean 14:6. 2 Néphi 9:41. Exode 3:4–5. Josué 3:5. 2 Rois 5:10, 14. Esther 4:16. Matthieu 25:1–4."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 11,
- "count": 32,
+ "indexVersion": 12,
+ "count": 34,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -253,12 +253,28 @@
    "bytes": 56186
   },
   {
+   "id": "eternal-marriage",
+   "title": "Le mariage éternel",
+   "phase": 6,
+   "order": 5,
+   "file": "fr/eternal-marriage.json",
+   "bytes": 50995
+  },
+  {
    "id": "eternal-families",
    "title": "Les familles éternelles",
    "phase": 6,
    "order": 6,
    "file": "fr/eternal-families.json",
    "bytes": 53278
+  },
+  {
+   "id": "preparing-for-the-temple",
+   "title": "Se préparer pour le temple",
+   "phase": 6,
+   "order": 7,
+   "file": "fr/preparing-for-the-temple.json",
+   "bytes": 51923
   }
  ]
 }

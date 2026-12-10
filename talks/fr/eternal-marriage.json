@@ -1,0 +1,1275 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "eternal-marriage",
+ "title": "Le mariage éternel",
+ "phase": 6,
+ "order": 5,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à un long voyage en voiture avec quelqu’un que vous aimez. Il y a de bons kilomètres et des kilomètres ennuyeux. Il y a un pneu crevé quelque part. Il y a des chansons et des silences. Mais le plus beau, ce n’est pas l’endroit où l’on arrive. C’est celui qui est assis à côté de vous. Un mariage qui dure éternellement ressemble à ce voyage."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le mariage éternel n’est pas une ligne d’arrivée. C’est un voyage que nous faisons ensemble, avec Dieu dans la voiture."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La route commence par une promesse** Dès le commencement, Dieu a dit qu’il n’est pas bon que nous soyons seuls. Il nous a donné les uns aux autres pour voyager ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le voyage est plus long que cette vie."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dieu joint les deux** Le Sauveur a enseigné que Dieu Lui-même joint un mari et une femme. Dans le temple, ce lien est scellé."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 19:5–6",
+       "show": "Matthieu 19:5–6",
+       "text": "et qu'il dit: C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et les deux deviendront une seule chair? Ainsi ils ne sont plus deux, mais ils sont une seule chair. Que l'homme donc ne sépare pas ce que Dieu a joint."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "L’ordonnance sacrée nous lie à notre compagnon éternel et à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Ils sont trois dans ce mariage : le mari, la femme et Dieu."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun a besoin de l’autre** Paul a dit que, dans le Seigneur, l’un n’est pas sans l’autre. Chacun apporte ce qui manque à l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:11",
+       "show": "1 Corinthiens 11:11",
+       "text": "Toutefois, dans le Seigneur, la femme n'est point sans l'homme, ni l'homme sans la femme."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’être ensemble pour toujours avec le conjoint que l’on aime, c’est vraiment cela, le ciel."
+      },
+      {
+       "t": "p",
+       "text": "Ensemble, c’est mieux."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La bonté sur la longue route** Sur un long voyage, les petites attentions comptent le plus. Paul a dit d’être bons, compatissants et prêts à pardonner."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre amour pour le Sauveur grandit, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "Aimez le Sauveur, et l’amour l’un pour l’autre grandit."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le plus haut lieu** Le Seigneur enseigne que le plus haut degré de gloire exige l’alliance nouvelle et éternelle du mariage."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 131:1–2",
+       "show": "Doctrine et Alliances 131:1–2",
+       "text": "Il y a, dans la gloire céleste, trois cieux ou degrés. Pour obtenir le plus haut, l’homme doit entrer dans cet ordre de la prêtrise [à savoir: la nouvelle alliance éternelle du mariage],"
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Le mariage céleste est une part essentielle de la préparation à la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Cette route mène quelque part de merveilleux."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**À deux, avec le Seigneur, nous sommes forts** Salomon a écrit que deux valent mieux qu’un. Une corde à trois fils se rompt difficilement."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Nous croyons au mariage éternel, nous enseignons le mariage éternel et nous cherchons un mariage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Cherchez-le, et continuez à le chercher."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où l’amour dans le mariage s’est montré par la patience ou le sacrifice. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jacob travaille pour Rachel",
+    "ref": "Genesis 29:20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jacob aimait Rachel. Il a travaillé sept ans pour l’épouser."
+     },
+     {
+      "t": "quote",
+      "text": "Ainsi Jacob servit sept années pour Rachel: et elles furent à ses yeux comme quelques jours, parce qu'il l'aimait."
+     },
+     {
+      "t": "p",
+      "text": "L’amour rend une longue attente courte. L’amour éternel vaut la patience."
+     }
+    ],
+    "show": "Genèse 29:20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une chose que votre conjoint fait et qui vous aide. Deuxièmement, remerciez-le pour cela aujourd’hui. Troisièmement, prévoyez un petit moment ensemble cette semaine, sans téléphone."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le mariage est ordonné de Dieu. Je sais que l’amour peut durer au-delà de cette vie. Je sais que Jésus-Christ le rend possible. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un long voyage en voiture",
+   "invitations": [
+    "Je vous invite à penser à une chose que votre conjoint fait et qui vous aide.",
+    "Je vous invite à le remercier pour cela aujourd’hui.",
+    "Je vous invite à prévoir un petit moment ensemble cette semaine, sans téléphone."
+   ],
+   "blessings": [
+    "Votre conjoint se sentira apprécié.",
+    "Votre amour s’approfondira.",
+    "Votre lien se renforcera."
+   ],
+   "closingVerse": {
+    "ref": "John 13:34",
+    "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres.",
+    "show": "Jean 13:34"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une barque a deux avirons. Si une seule personne rame, la barque tourne en rond. Mais quand les deux tirent ensemble, elle glisse. Un bon mariage ressemble à cette barque. Deux personnes, chacune avec un aviron, qui travaillent vers la même rive."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le mariage éternel fonctionne quand les deux conjoints rament ensemble, avec le Seigneur qui fixe le cap."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La barque a été faite pour deux** Dieu nous a faits pour la compagnie. Il a dit qu’il n’est pas bon d’être seul."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le voyage se poursuit pour toujours."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Seigneur met la barque à l’eau** Dieu joint un mari et une femme. Dans le temple, Il les scelle ensemble pour le temps et pour l’éternité."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 19:5–6",
+       "show": "Matthieu 19:5–6",
+       "text": "et qu'il dit: C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et les deux deviendront une seule chair? Ainsi ils ne sont plus deux, mais ils sont une seule chair. Que l'homme donc ne sépare pas ce que Dieu a joint."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "L’ordonnance sacrée nous lie à notre compagnon éternel et à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a mise à l’eau, et Il est dedans."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un aviron ne suffit pas** Une barque avec un seul aviron tourne sur elle-même. Le mari et la femme apportent chacun ce dont l’autre a besoin."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:11",
+       "show": "1 Corinthiens 11:11",
+       "text": "Toutefois, dans le Seigneur, la femme n'est point sans l'homme, ni l'homme sans la femme."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’être ensemble pour toujours avec le conjoint que l’on aime, c’est vraiment cela, le ciel."
+      },
+      {
+       "t": "p",
+       "text": "Deux avirons font avancer la barque tout droit."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’eau calme demande de la bonté** Quand l’eau est agitée, des paroles bienveillantes stabilisent une barque. Paul a dit d’être bons et prêts à pardonner."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre amour pour le Sauveur grandit, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "L’amour pour le Sauveur stabilise la barque."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La rive lointaine** La rive devant nous est le royaume céleste. Le Seigneur dit que le plus haut degré exige l’alliance nouvelle et éternelle."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 131:1–2",
+       "show": "Doctrine et Alliances 131:1–2",
+       "text": "Il y a, dans la gloire céleste, trois cieux ou degrés. Pour obtenir le plus haut, l’homme doit entrer dans cet ordre de la prêtrise [à savoir: la nouvelle alliance éternelle du mariage],"
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Le mariage céleste est une part essentielle de la préparation à la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Continuez à ramer vers la rive lointaine."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un troisième fil dans la corde** La barque est attachée au quai par une corde à trois fils. Avec Dieu comme troisième, elle se rompt difficilement."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Nous croyons au mariage éternel, nous enseignons le mariage éternel et nous cherchons un mariage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Avec Dieu, la corde tient."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où lui et son conjoint ont travaillé ensemble pour traverser une épreuve. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Isaac et Rebecca",
+    "ref": "Genesis 24:67",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Rebecca a quitté sa famille pour épouser un homme qu’elle n’avait jamais rencontré. Isaac l’a accueillie."
+     },
+     {
+      "t": "quote",
+      "text": "Isaac conduisit Rebecca dans la tente de Sara, sa mère; il prit Rebecca, qui devint sa femme, et il l'aima. Ainsi fut consolé Isaac, après avoir perdu sa mère."
+     },
+     {
+      "t": "p",
+      "text": "Leur mariage a commencé par la confiance, et Isaac a trouvé du réconfort auprès de sa femme. Le mariage peut être un lieu de réconfort pour les deux."
+     }
+    ],
+    "show": "Genèse 24:67"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez à votre conjoint ce qui l’aiderait le plus cette semaine. Deuxièmement, faites cette chose. Troisièmement, dites ce que vous avez ressenti ensuite."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu bénit les mariages qui rament ensemble. Je sais que c’est Lui qui fixe le cap. Je sais que Jésus-Christ est le Prince de la paix. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une barque à deux avirons",
+   "invitations": [
+    "Je vous invite à demander à votre conjoint ce qui l’aiderait le plus cette semaine.",
+    "Je vous invite à faire cette chose.",
+    "Je vous invite à dire ce que vous avez ressenti ensuite."
+   ],
+   "blessings": [
+    "Votre conjoint se sentira aimé.",
+    "Vous grandirez dans un amour désintéressé.",
+    "Vous vous rapprocherez."
+   ],
+   "closingVerse": {
+    "ref": "Philippians 2:3-5",
+    "text": "Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. Ayez en vous les sentiments qui étaient en Jésus-Christ,",
+    "show": "Philippiens 2:3–5"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un grand pont repose sur deux tours. Aucune tour ne le porte seule. Chacune soutient son côté, et les câbles entre elles se partagent le poids. Si une tour est faible, tout le pont est en danger. Un mariage ressemble beaucoup à cela. Deux personnes, chacune bien debout, avec un lien solide entre elles."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le mariage éternel est un pont bâti sur deux tours et renforcé par Dieu. Les deux doivent tenir, et les deux doivent rester reliées."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le pont était prévu** Dès le commencement, Dieu a prévu que deux personnes partagent le fardeau de la vie. Il a dit qu’il n’est pas bon d’être seul."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Un pont est fait pour la longue traversée."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’ancrage est profond** Les ponts les plus solides sont ancrés profondément dans le roc. Dans le temple, un mari et une femme sont ancrés l’un à l’autre et à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 19:5–6",
+       "show": "Matthieu 19:5–6",
+       "text": "et qu'il dit: C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et les deux deviendront une seule chair? Ainsi ils ne sont plus deux, mais ils sont une seule chair. Que l'homme donc ne sépare pas ce que Dieu a joint."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "L’ordonnance sacrée nous lie à notre compagnon éternel et à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le lien descend jusqu’au roc."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Deux tours, une seule travée** Si une tour manque, il n’y a pas de pont. Paul a dit que, dans le Seigneur, l’un n’est pas sans l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:11",
+       "show": "1 Corinthiens 11:11",
+       "text": "Toutefois, dans le Seigneur, la femme n'est point sans l'homme, ni l'homme sans la femme."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’être ensemble pour toujours avec le conjoint que l’on aime, c’est vraiment cela, le ciel."
+      },
+      {
+       "t": "p",
+       "text": "Les deux tours comptent."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’entretien, pas de l’abandon** Les ponts ont besoin de soins réguliers. Les mariages aussi. De petites réparations, de la bonté et du pardon gardent le pont solide."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre amour pour le Sauveur grandit, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "Réparez tôt les petites fissures."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Là où mène le pont** Le pont mène à la plus haute gloire. Le Seigneur dit qu’elle exige l’alliance nouvelle et éternelle du mariage."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 131:1–2",
+       "show": "Doctrine et Alliances 131:1–2",
+       "text": "Il y a, dans la gloire céleste, trois cieux ou degrés. Pour obtenir le plus haut, l’homme doit entrer dans cet ordre de la prêtrise [à savoir: la nouvelle alliance éternelle du mariage],"
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Le mariage céleste est une part essentielle de la préparation à la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Le pont se termine dans la gloire."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un câble à trois brins** Les câbles qui soutiennent un pont sont tressés de nombreux brins. Avec Dieu comme troisième brin, le mariage se rompt difficilement."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Nous croyons au mariage éternel, nous enseignons le mariage éternel et nous cherchons un mariage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Bâtissez pour durer."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où lui et son conjoint sont restés unis dans une épreuve. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Adam et Ève se réjouissent ensemble",
+    "ref": "Moses 5:10–11",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Adam et Ève ont affronté ensemble un monde difficile. Ils ont aussi trouvé la joie ensemble."
+     },
+     {
+      "t": "quote",
+      "text": "Et ce jour-là, Adam bénit Dieu, fut rempli (du Saint-Esprit) et commença à prophétiser concernant toutes les familles de la terre, disant: Béni soit le nom de Dieu, car à cause de ma transgression, mes yeux sont ouverts, et j’aurai de la joie dans cette vie, et je verrai de nouveau Dieu dans la chair. Et Ève, sa femme, entendit tout cela et se réjouit, disant: Sans notre transgression, nous n’aurions jamais eu de postérité et nous n’aurions jamais connu le bien et le mal, la joie de notre rédemption et la vie éternelle que Dieu donne à tous ceux qui obéissent."
+     },
+     {
+      "t": "p",
+      "text": "Ils se sont tenus côte à côte et ont regardé vers l’avenir avec espérance. Un mariage solide fait de même."
+     }
+    ],
+    "show": "Moïse 5:10–11"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un point faible dans votre relation. Deuxièmement, choisissez un geste de bonté qui le renforcerait. Troisièmement, faites ce geste cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu a conçu le mariage pour qu’il soit solide. Je sais qu’Il le tient uni quand nous nous tournons vers Lui. Je sais que Jésus-Christ en est le fondement. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un pont sur deux tours",
+   "invitations": [
+    "Je vous invite à penser à un point faible dans votre relation.",
+    "Je vous invite à choisir un geste de bonté qui le renforcerait.",
+    "Je vous invite à faire ce geste cette semaine."
+   ],
+   "blessings": [
+    "Votre relation sera renforcée.",
+    "La bonté adoucira vos cœurs.",
+    "Vous sentirez l’aide du Seigneur."
+   ],
+   "closingVerse": {
+    "ref": "Colossians 3:13",
+    "text": "Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi.",
+    "show": "Colossiens 3:13"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un beau jardin ne vient pas par hasard. Quelqu’un l’arrose. Quelqu’un arrache les mauvaises herbes. Quelqu’un est là chaque jour, même quand il fait chaud. Au bout d’un moment, les choses se mettent à fleurir. Un mariage est comme ce jardin. Il demande des soins quotidiens. Quand il les reçoit, il grandit magnifiquement."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le mariage éternel grandit grâce à des soins quotidiens. De petits gestes d’amour constants sont l’eau et le soleil."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le jardin était l’idée de Dieu** Au commencement, Dieu a planté un jardin et y a mis deux personnes. Il a dit qu’elles ne devaient pas être seules."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Les jardins grandissent au fil des saisons."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Planté par Dieu** Un jardin planté par Dieu a des racines profondes. Dans le temple, Dieu Lui-même joint un mari et une femme."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 19:5–6",
+       "show": "Matthieu 19:5–6",
+       "text": "et qu'il dit: C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et les deux deviendront une seule chair? Ainsi ils ne sont plus deux, mais ils sont une seule chair. Que l'homme donc ne sépare pas ce que Dieu a joint."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "L’ordonnance sacrée nous lie à notre compagnon éternel et à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Les racines sont profondes."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Deux sortes de soins** L’un des jardiniers arrose peut-être, et l’autre désherbe. Chacun fait ce que l’autre ne peut pas faire. Aucun n’est complet sans l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:11",
+       "show": "1 Corinthiens 11:11",
+       "text": "Toutefois, dans le Seigneur, la femme n'est point sans l'homme, ni l'homme sans la femme."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’être ensemble pour toujours avec le conjoint que l’on aime, c’est vraiment cela, le ciel."
+      },
+      {
+       "t": "p",
+       "text": "Ensemble, le jardin prospère."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Arrachez les mauvaises herbes de la blessure** Le ressentiment pousse comme une mauvaise herbe si personne ne l’arrache. La bonté et le pardon gardent le jardin propre."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre amour pour le Sauveur grandit, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "Pardonnez vite, et le jardin reste en bonne santé."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La récolte** Le fruit de ce jardin est éternel. Le Seigneur dit que la plus haute gloire exige l’alliance nouvelle et éternelle du mariage."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 131:1–2",
+       "show": "Doctrine et Alliances 131:1–2",
+       "text": "Il y a, dans la gloire céleste, trois cieux ou degrés. Pour obtenir le plus haut, l’homme doit entrer dans cet ordre de la prêtrise [à savoir: la nouvelle alliance éternelle du mariage],"
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Le mariage céleste est une part essentielle de la préparation à la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "La récolte vaut le travail."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Traversez les tempêtes ensemble** Des tempêtes arrivent dans chaque jardin. Deux personnes, tenues par un troisième fil, peuvent les supporter."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Nous croyons au mariage éternel, nous enseignons le mariage éternel et nous cherchons un mariage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Continuez à l’entretenir."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où travailler côte à côte avec son conjoint les a rapprochés. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Aquilas et Priscille",
+    "ref": "Acts 18:2–3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Aquilas et Priscille étaient un couple marié qui exerçait le même métier. Paul est resté chez eux et a travaillé à leurs côtés."
+     },
+     {
+      "t": "quote",
+      "text": "Il y trouva un Juif nommé Aquilas, originaire du Pont, récemment arrivé d'Italie avec sa femme Priscille, parce que Claude avait ordonné à tous les Juifs de sortir de Rome. Il se lia avec eux; et, comme il avait le même métier, il demeura chez eux et y travailla: ils étaient faiseurs de tentes."
+     },
+     {
+      "t": "p",
+      "text": "Ils sont toujours nommés ensemble. Ils travaillaient, servaient et enseignaient en équipe. Voilà à quoi ressemble un jardin entretenu à deux."
+     }
+    ],
+    "show": "Actes 18:2–3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une habitude quotidienne pour votre mariage, comme une parole aimable chaque matin. Deuxièmement, tenez-la pendant sept jours. Troisièmement, remarquez ce qui pousse."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le mariage grandit avec des soins. Je sais que Dieu bénit ceux qui l’entretiennent. Je sais que Jésus-Christ est le Maître Jardinier. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un jardin entretenu chaque jour",
+   "invitations": [
+    "Je vous invite à choisir une habitude quotidienne pour votre mariage, comme une parole aimable chaque matin.",
+    "Je vous invite à la tenir pendant sept jours.",
+    "Je vous invite à remarquer ce qui pousse."
+   ],
+   "blessings": [
+    "Votre mariage deviendra plus stable.",
+    "La bonté deviendra une habitude.",
+    "Votre foyer sera plus chaleureux."
+   ],
+   "closingVerse": {
+    "ref": "Colossians 3:12",
+    "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience.",
+    "show": "Colossiens 3:12"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Deux arbres peuvent grandir côte à côte. Au fil des ans, leurs racines s’étendent sous terre. Bientôt les racines sont si profondément emmêlées qu’on ne sait plus où l’une finit et où l’autre commence. Quand la tempête frappe, ils se soutiennent l’un l’autre. Un mariage qui dure est comme cela. Deux vies qui grandissent ensemble, enracinées dans le même sol."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le mariage éternel, ce sont deux vies qui grandissent ensemble, enracinées en Jésus-Christ, jusqu’à se soutenir l’une l’autre."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des graines plantées pour deux** Dès le commencement, Dieu a planté deux personnes ensemble. Il a dit qu’il n’est pas bon que nous soyons seuls."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:18",
+       "show": "Genèse 2:18",
+       "text": "L'Éternel Dieu dit: Il n'est pas bon que l'homme soit seul; je lui ferai une aide semblable à lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 2:24",
+       "show": "Genèse 2:24",
+       "text": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils deviendront une seule chair."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le mariage éternel est un voyage éternel."
+      },
+      {
+       "t": "p",
+       "text": "La croissance prend toute une vie et plus encore."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Unis sous la surface** Les liens les plus forts sont ceux que nous ne voyons pas. Dieu joint un mari et une femme par une alliance qui va en profondeur."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 19:5–6",
+       "show": "Matthieu 19:5–6",
+       "text": "et qu'il dit: C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et les deux deviendront une seule chair? Ainsi ils ne sont plus deux, mais ils sont une seule chair. Que l'homme donc ne sépare pas ce que Dieu a joint."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "L’ordonnance sacrée nous lie à notre compagnon éternel et à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Les racines profondes tiennent dans le vent."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**S’appuyer l’un sur l’autre** Quand un arbre plie sous le vent, l’autre reste ferme. Aucun n’est complet sans l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:11",
+       "show": "1 Corinthiens 11:11",
+       "text": "Toutefois, dans le Seigneur, la femme n'est point sans l'homme, ni l'homme sans la femme."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’être ensemble pour toujours avec le conjoint que l’on aime, c’est vraiment cela, le ciel."
+      },
+      {
+       "t": "p",
+       "text": "Penchez-vous l’un vers l’autre quand le vent souffle."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un sol meuble** Les racines poussent bien dans un sol meuble. La bonté et le pardon ameublissent le sol entre deux personnes."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:32",
+       "show": "Éphésiens 4:32",
+       "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "À mesure que notre amour pour le Sauveur grandit, notre amour l’un pour l’autre grandit."
+      },
+      {
+       "t": "p",
+       "text": "Un terrain bienveillant aide l’amour à grandir."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tendus vers la même lumière** Les deux arbres grandissent vers le soleil. Deux personnes tendent ensemble vers la plus haute gloire que le Seigneur a promise."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 131:1–2",
+       "show": "Doctrine et Alliances 131:1–2",
+       "text": "Il y a, dans la gloire céleste, trois cieux ou degrés. Pour obtenir le plus haut, l’homme doit entrer dans cet ordre de la prêtrise [à savoir: la nouvelle alliance éternelle du mariage],"
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew L. Carpenter, des soixante-dix, a donné cet enseignement dans son discours « Fruit That Remains » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Le mariage céleste est une part essentielle de la préparation à la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Grandissez vers la même lumière."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un troisième fil sous terre** Les racines sont entrelacées. Avec Dieu comme troisième fil, elles sont difficiles à séparer."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Eternal Marriage Is an Eternal Journey » (titre original anglais) à la conférence générale d’avril 2026."
+      },
+      {
+       "t": "p",
+       "text": "Nous croyons au mariage éternel, nous enseignons le mariage éternel et nous cherchons un mariage éternel."
+      },
+      {
+       "t": "p",
+       "text": "Cherchez-le chaque jour."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a choisi de rester aux côtés de son conjoint dans une tempête. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph prend Marie pour épouse",
+    "ref": "Matthew 1:24",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph avait de nombreuses raisons d’avoir peur. Un ange lui a parlé dans un songe. Il a choisi de rester."
+     },
+     {
+      "t": "quote",
+      "text": "Joseph s'étant réveillé fit ce que l'ange du Seigneur lui avait ordonné, et il prit sa femme avec lui."
+     },
+     {
+      "t": "p",
+      "text": "Il a fait confiance à Dieu et il est resté à ses côtés. Les mariages fidèles se bâtissent souvent par des choix comme celui-là."
+     }
+    ],
+    "show": "Matthieu 1:24"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une tempête que votre mariage a traversée. Deuxièmement, remerciez votre conjoint d’être resté à vos côtés. Troisièmement, demandez ce que vous pouvez faire maintenant pour l’aider à se sentir soutenu."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’amour s’approfondit avec le temps. Je sais que Dieu unit les familles. Je sais que Jésus-Christ rend tout cela possible. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Deux arbres aux racines emmêlées",
+   "invitations": [
+    "Je vous invite à penser à une tempête que votre mariage a traversée.",
+    "Je vous invite à remercier votre conjoint d’être resté à vos côtés.",
+    "Je vous invite à demander ce que vous pouvez faire maintenant pour l’aider à se sentir soutenu."
+   ],
+   "blessings": [
+    "La gratitude vous rapprochera.",
+    "Votre conjoint se sentira apprécié et soutenu.",
+    "Votre amour survivra aux tempêtes."
+   ],
+   "closingVerse": {
+    "ref": "Moroni 7:47",
+    "text": "Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour.",
+    "show": "Moroni 7:47"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Neil L. Andersen",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Matthew L. Carpenter, des soixante-dix",
+    "Talk": "« Fruit That Remains » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Neil L. Andersen",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Matthew L. Carpenter",
+    "Talk": "« Fruit That Remains » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Neil L. Andersen",
+    "Talk": "« Eternal Marriage Is an Eternal Journey » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2026"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un long voyage en voiture",
+    "Story": "Jacob travaille pour Rachel",
+    "Reference": "Genèse 29:20"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une barque à deux avirons",
+    "Story": "Isaac et Rebecca",
+    "Reference": "Genèse 24:67"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un pont sur deux tours",
+    "Story": "Adam et Ève se réjouissent ensemble",
+    "Reference": "Moïse 5:10–11"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un jardin entretenu chaque jour",
+    "Story": "Aquilas et Priscille",
+    "Reference": "Actes 18:2–3"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Deux arbres aux racines emmêlées",
+    "Story": "Joseph prend Marie pour épouse",
+    "Reference": "Matthieu 1:24"
+   }
+  ],
+  "verses": "Genèse 2:18; Genèse 2:24; Matthieu 19:5–6; 1 Corinthiens 11:11; Éphésiens 4:32; Doctrine et Alliances 131:1–2; Ecclésiaste 4:9–12; Genèse 29:20; Genèse 24:67; Moïse 5:10–11; Actes 18:2–3; Matthieu 1:24."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
