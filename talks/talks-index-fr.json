@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 12,
- "count": 34,
+ "indexVersion": 13,
+ "count": 37,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -275,6 +275,30 @@
    "order": 7,
    "file": "fr/preparing-for-the-temple.json",
    "bytes": 51923
+  },
+  {
+   "id": "the-gathering-of-israel",
+   "title": "Le rassemblement d’Israël",
+   "phase": 6,
+   "order": 8,
+   "file": "fr/the-gathering-of-israel.json",
+   "bytes": 49199
+  },
+  {
+   "id": "ordinances",
+   "title": "Les ordonnances",
+   "phase": 6,
+   "order": 9,
+   "file": "fr/ordinances.json",
+   "bytes": 52941
+  },
+  {
+   "id": "tithing",
+   "title": "La dîme",
+   "phase": 7,
+   "order": 1,
+   "file": "fr/tithing.json",
+   "bytes": 51558
   }
  ]
 }

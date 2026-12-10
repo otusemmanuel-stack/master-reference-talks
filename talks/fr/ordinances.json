@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "ordinances",
+ "title": "Les ordonnances",
+ "phase": 6,
+ "order": 9,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez traverser une large rivière sur des pierres plates. Vous ne pouvez pas sauter jusqu’au bout. Mais si vous posez le pied sur chaque pierre, l’une après l’autre, vous atteignez l’autre rive. Les ordonnances sont comme ces pierres. Le baptême. Le don du Saint-Esprit. Le temple. Chacune est un pas. Chacune nous rapproche de Dieu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les ordonnances sont des pas sacrés qui nous font traverser vers Dieu. Chacune est accompagnée d’une promesse."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la lumière sur le chemin** Les ordonnances apportent de la lumière dans notre vie. C’est l’une des grandes raisons de les recevoir."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 2:9",
+       "show": "1 Pierre 2:9",
+       "text": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les ordonnances de salut nous apportent, à vous et à moi, une lumière merveilleuse."
+      },
+      {
+       "t": "p",
+       "text": "Chaque pas apporte plus de lumière."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque pierre a une promesse** Chaque ordonnance est accompagnée d’une alliance. Quand nous posons le pied sur une pierre, nous faisons une promesse à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:17",
+       "show": "2 Néphi 31:17",
+       "text": "C’est pourquoi, faites les choses dont je vous ai dit que j’ai vu que votre Seigneur et votre Rédempteur les ferait; car c’est pour cela qu’elles m’ont été montrées, afin que vous connaissiez la porte par laquelle vous devez entrer. Car la porte par laquelle vous devez entrer est le repentir et le baptême d’eau; et ensuite vient le pardon de vos péchés par le feu et par le Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Comme une pièce de monnaie a deux faces, toutes les ordonnances de salut sont accompagnées d’alliances avec Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Deux faces, une seule pièce."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dieu tient sa part** Quand nous honorons nos promesses, Dieu honore les siennes. Nous pouvons compter là-dessus."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous a promis des bénédictions si nous honorons fidèlement ces alliances."
+      },
+      {
+       "t": "p",
+       "text": "La promesse est sûre."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la puissance dans les pierres** Les pierres ne sont pas qu’une tradition. Une vraie puissance passe par elles."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–21",
+       "show": "Doctrine et Alliances 84:20–21",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces pouvoirs deviennent accessibles à chacun de nous, personnellement, par les ordonnances et les alliances du temple."
+      },
+      {
+       "t": "p",
+       "text": "La puissance est réelle."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les dernières pierres sont dans le temple** Le temple est l’endroit où nous posons le pied sur les pierres les plus hautes. C’est la maison de Dieu, et nous pouvons y apprendre à connaître sa puissance."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:13",
+       "show": "Doctrine et Alliances 109:13",
+       "text": "et que tous ceux qui passeront le seuil de la maison du Seigneur sentent ta puissance et se sentent contraints de reconnaître que tu l’as sanctifiée et qu’elle est ta maison, lieu de ta sainteté."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque temple est la maison sainte et sacrée de Dieu, et chacun de nous peut y apprendre et y connaître les pouvoirs de la piété."
+      },
+      {
+       "t": "p",
+       "text": "Les pierres les plus hautes sont là."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**On ne peut pas sauter les pierres** Nous ne pouvons pas sauter par-dessus la rivière. Jésus a enseigné qu’il faut naître d’eau et d’Esprit. Le chemin passe par les pierres."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Let This House Be Built unto My Name » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les alliances et les ordonnances de la prêtrise les plus sacrées sont reçues uniquement dans un temple, la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le chemin est la voie pour traverser."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a reçu une ordonnance et ressenti quelque chose de réel. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus est baptisé",
+    "ref": "Matthew 3:13–15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus n’avait aucun péché. Mais Il est quand même venu pour être baptisé."
+     },
+     {
+      "t": "quote",
+      "text": "Alors Jésus vint de la Galilée au Jourdain vers Jean, pour être baptisé par lui. Mais Jean s'y opposait, en disant: C'est moi qui ai besoin d'être baptisé par toi, et tu viens à moi! Jésus lui répondit: Laisse faire maintenant, car il est convenable que nous accomplissions ainsi tout ce qui est juste. Et Jean ne lui résista plus."
+     },
+     {
+      "t": "p",
+      "text": "Si le Sauveur a posé le pied sur cette pierre, nous le pouvons aussi. Il nous a montré le chemin, et Il l’a parcouru le premier."
+     }
+    ],
+    "show": "Matthieu 3:13–15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez aux ordonnances que vous avez reçues. Deuxièmement, rappelez-vous les promesses qui accompagnaient chacune d’elles. Troisièmement, choisissez une promesse à mieux vivre cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les ordonnances sont réelles et sacrées. Je sais que Dieu tient ses promesses. Je sais que Jésus-Christ est allé le premier et nous montre le chemin. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des pierres plates pour traverser une rivière",
+   "invitations": [
+    "Je vous invite à penser aux ordonnances que vous avez reçues.",
+    "Je vous invite à vous rappeler les promesses qui accompagnaient chacune d’elles.",
+    "Je vous invite à choisir une promesse à mieux vivre cette semaine."
+   ],
+   "blessings": [
+    "Vous ressentirez de la gratitude pour ce que vous avez reçu.",
+    "Vous grandirez dans la fidélité.",
+    "Le Seigneur bénira vos efforts."
+   ],
+   "closingVerse": {
+    "ref": "John 14:15",
+    "text": "Si vous m'aimez, gardez mes commandements.",
+    "show": "Jean 14:15"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une lampe peut rester sur une table toute la journée, et elle ne donne aucune lumière tant qu’elle n’est pas branchée. La lampe est bonne. Le courant est là. Mais c’est la connexion qui la fait briller. Les ordonnances sont comme cette prise. Elles nous relient à la puissance de Dieu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les ordonnances nous relient à la puissance de Dieu. Sans la connexion, la lumière ne s’allume pas."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière s’allume** Quand nous sommes reliés, la lumière entre dans notre vie. C’est ce qu’apportent les ordonnances."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 2:9",
+       "show": "1 Pierre 2:9",
+       "text": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les ordonnances de salut nous apportent, à vous et à moi, une lumière merveilleuse."
+      },
+      {
+       "t": "p",
+       "text": "La lumière s’allume."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une connexion dans les deux sens** Une prise a deux broches. Une ordonnance a deux parties : ce que Dieu donne et ce que nous promettons."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:17",
+       "show": "2 Néphi 31:17",
+       "text": "C’est pourquoi, faites les choses dont je vous ai dit que j’ai vu que votre Seigneur et votre Rédempteur les ferait; car c’est pour cela qu’elles m’ont été montrées, afin que vous connaissiez la porte par laquelle vous devez entrer. Car la porte par laquelle vous devez entrer est le repentir et le baptême d’eau; et ensuite vient le pardon de vos péchés par le feu et par le Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Comme une pièce de monnaie a deux faces, toutes les ordonnances de salut sont accompagnées d’alliances avec Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Deux parties, une seule connexion."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La puissance ne s’épuise jamais** Une lampe reste allumée tant qu’elle reste branchée. Les promesses de Dieu durent aussi longtemps que nous restons fidèles."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous a promis des bénédictions si nous honorons fidèlement ces alliances."
+      },
+      {
+       "t": "p",
+       "text": "Restez branchés."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un vrai courant** Ce n’est pas un symbole sans rien derrière. Une vraie puissance circule quand les ordonnances sont reçues et que les alliances sont tenues."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–21",
+       "show": "Doctrine et Alliances 84:20–21",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces pouvoirs deviennent accessibles à chacun de nous, personnellement, par les ordonnances et les alliances du temple."
+      },
+      {
+       "t": "p",
+       "text": "Le courant est réel."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La source principale d’énergie** Le temple est l’endroit où nous nous relions le plus pleinement. Dans la maison de Dieu, nous pouvons connaître sa puissance et la ressentir."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:13",
+       "show": "Doctrine et Alliances 109:13",
+       "text": "et que tous ceux qui passeront le seuil de la maison du Seigneur sentent ta puissance et se sentent contraints de reconnaître que tu l’as sanctifiée et qu’elle est ta maison, lieu de ta sainteté."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque temple est la maison sainte et sacrée de Dieu, et chacun de nous peut y apprendre et y connaître les pouvoirs de la piété."
+      },
+      {
+       "t": "p",
+       "text": "La source principale est là."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une seule prise** Le Seigneur a établi une seule façon de recevoir les plus hautes bénédictions. Nous suivons son modèle."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Let This House Be Built unto My Name » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les alliances et les ordonnances de la prêtrise les plus sacrées sont reçues uniquement dans un temple, la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Sa voie est la voie."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a pris la Sainte-Cène et s’est senti relié au Christ. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La première Sainte-Cène",
+    "ref": "Luke 22:19–20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "La nuit avant sa mort, Jésus a réuni ses apôtres. Il leur a donné quelque chose de simple pour se souvenir de Lui."
+     },
+     {
+      "t": "quote",
+      "text": "Ensuite il prit du pain; et, après avoir rendu grâces, il le rompit, et le leur donna, en disant: Ceci est mon corps, qui est donné pour vous; faites ceci en mémoire de moi. Il prit de même la coupe, après le souper, et la leur donna, en disant: Cette coupe est la nouvelle alliance en mon sang, qui est répandu pour vous."
+     },
+     {
+      "t": "p",
+      "text": "La Sainte-Cène est une ordonnance que nous pouvons recevoir chaque semaine. Elle nous rebranche."
+     }
+    ],
+    "show": "Luc 22:19–20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, décidez de vous préparer à la Sainte-Cène ce dimanche. Deuxièmement, pensez à une promesse que vous allez renouveler. Troisièmement, écoutez attentivement les prières."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les ordonnances nous apportent la puissance de Dieu. Je sais que la Sainte-Cène nous renouvelle. Je sais que Jésus-Christ est la source de toute lumière. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lampe et une prise de courant",
+   "invitations": [
+    "Je vous invite à vous préparer à la Sainte-Cène ce dimanche.",
+    "Je vous invite à penser à une promesse que vous allez renouveler.",
+    "Je vous invite à écouter attentivement les prières."
+   ],
+   "blessings": [
+    "Vous ressentirez l’Esprit plus fortement.",
+    "Votre alliance sera renouvelée.",
+    "Vous prendrez la Sainte-Cène avec plus de respect."
+   ],
+   "closingVerse": {
+    "ref": "3 Nephi 18:7",
+    "text": "Et cela, vous le ferez en souvenir de mon corps, que je vous ai montré. Et ce sera un témoignage pour le Père que vous vous souvenez toujours de moi. Et si vous vous souvenez toujours de moi, vous aurez mon Esprit avec vous.",
+    "show": "3 Néphi 18:7"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Sur un sentier de randonnée, il y a parfois un portail. On ne peut pas le contourner. On l’ouvre, on passe, et on le referme derrière soi. Puis le sentier continue de monter. Les ordonnances sont comme ces portails. Chacune ouvre la voie vers ce qui est devant."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les ordonnances sont des portails sur le chemin de la maison. Chacune ouvre la voie à plus de lumière."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un portail vers la lumière** Le sentier mène quelque part de bon. Après chaque portail, il y a plus de lumière."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 2:9",
+       "show": "1 Pierre 2:9",
+       "text": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les ordonnances de salut nous apportent, à vous et à moi, une lumière merveilleuse."
+      },
+      {
+       "t": "p",
+       "text": "Le portail mène à la lumière."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le loquet est une promesse** Pour ouvrir un portail, on actionne le loquet. Pour recevoir une ordonnance, nous faisons une alliance."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:17",
+       "show": "2 Néphi 31:17",
+       "text": "C’est pourquoi, faites les choses dont je vous ai dit que j’ai vu que votre Seigneur et votre Rédempteur les ferait; car c’est pour cela qu’elles m’ont été montrées, afin que vous connaissiez la porte par laquelle vous devez entrer. Car la porte par laquelle vous devez entrer est le repentir et le baptême d’eau; et ensuite vient le pardon de vos péchés par le feu et par le Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Comme une pièce de monnaie a deux faces, toutes les ordonnances de salut sont accompagnées d’alliances avec Dieu."
+      },
+      {
+       "t": "p",
+       "text": "L’alliance ouvre le portail."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qui attend de l’autre côté** Dieu a placé des bénédictions au-delà de chaque portail. Il les promet à ceux qui tiennent parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous a promis des bénédictions si nous honorons fidèlement ces alliances."
+      },
+      {
+       "t": "p",
+       "text": "Des bénédictions attendent devant."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le portail s’ouvre sur la puissance** En passant, nous recevons une vraie force de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–21",
+       "show": "Doctrine et Alliances 84:20–21",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces pouvoirs deviennent accessibles à chacun de nous, personnellement, par les ordonnances et les alliances du temple."
+      },
+      {
+       "t": "p",
+       "text": "La force est de l’autre côté."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le dernier portail** Le temple est le portail vers les plus hautes bénédictions. Dans la maison de Dieu, nous apprenons combien sa puissance est grande."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:13",
+       "show": "Doctrine et Alliances 109:13",
+       "text": "et que tous ceux qui passeront le seuil de la maison du Seigneur sentent ta puissance et se sentent contraints de reconnaître que tu l’as sanctifiée et qu’elle est ta maison, lieu de ta sainteté."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque temple est la maison sainte et sacrée de Dieu, et chacun de nous peut y apprendre et y connaître les pouvoirs de la piété."
+      },
+      {
+       "t": "p",
+       "text": "Le dernier portail est saint."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas moyen de contourner** Nous ne pouvons pas escalader la clôture et sauter le portail. Le Seigneur nous a demandé d’entrer par sa porte."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Let This House Be Built unto My Name » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les alliances et les ordonnances de la prêtrise les plus sacrées sont reçues uniquement dans un temple, la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Nous passons par le portail."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a dit oui à une invitation à faire alliance. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "L’Éthiopien est baptisé",
+    "ref": "Acts 8:36–39",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un haut fonctionnaire éthiopien lisait les Écritures quand Philippe l’a rejoint. Quand ils sont arrivés près d’un peu d’eau, il a posé une question simple."
+     },
+     {
+      "t": "quote",
+      "text": "Comme ils continuaient leur chemin, ils rencontrèrent de l'eau. Et l'eunuque dit: Voici de l'eau; qu'est-ce qui empêche que je sois baptisé? Philippe dit: Si tu crois de tout ton cœur, cela est possible. L'eunuque répondit: Je crois que Jésus-Christ est le Fils de Dieu. Il fit arrêter le char; Philippe et l'eunuque descendirent tous deux dans l'eau, et Philippe baptisa l'eunuque. Quand ils furent sortis de l'eau, l'Esprit du Seigneur enleva Philippe, et l'eunuque ne le vit plus. Tandis que, joyeux, il poursuivait sa route,"
+     },
+     {
+      "t": "p",
+      "text": "Il n’a pas attendu. Il est passé par le portail. Et il a poursuivi sa route, plein de joie. Voilà ce que le portail nous donne."
+     }
+    ],
+    "show": "Actes 8:36–39"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un portail que vous êtes prêt à franchir, comme un baptême, une visite au temple ou une promesse renouvelée. Deuxièmement, parlez à quelqu’un qui peut vous aider à faire ce pas. Troisièmement, fixez une date."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les ordonnances ouvrent la voie vers Dieu. Je sais quelle joie vient ensuite. Je sais que Jésus-Christ est le gardien du portail. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des portails sur un sentier de randonnée",
+   "invitations": [
+    "Je vous invite à penser à un portail que vous êtes prêt à franchir, comme un baptême, une visite au temple ou une promesse renouvelée.",
+    "Je vous invite à parler à quelqu’un qui peut vous aider à faire ce pas.",
+    "Je vous invite à fixer une date."
+   ],
+   "blessings": [
+    "Vous avancerez avec foi.",
+    "Vous aurez de l’aide pour vous guider.",
+    "Vous ressentirez de la joie dans le progrès."
+   ],
+   "closingVerse": {
+    "ref": "Acts 3:19",
+    "text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés, afin que des temps de rafraîchissement viennent de la part du Seigneur,",
+    "show": "Actes 3:19"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une porte fermée à clé n’a qu’une bonne clé. On peut en essayer cent autres. Aucune ne marchera. Mais quand on trouve la bonne, la porte s’ouvre sans effort. Dieu nous a donné des clés pour ouvrir la porte de la vie éternelle. Les clés sont des ordonnances, données par son autorité."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les ordonnances sont les clés que Dieu nous a données pour ouvrir la porte de ses plus grandes bénédictions."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La porte s’ouvre sur la lumière** Ce qu’il y a derrière la porte est merveilleux. C’est la lumière de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 2:9",
+       "show": "1 Pierre 2:9",
+       "text": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les ordonnances de salut nous apportent, à vous et à moi, une lumière merveilleuse."
+      },
+      {
+       "t": "p",
+       "text": "La clé ouvre sur la lumière."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La clé a deux côtés** Une clé est taillée des deux côtés pour s’ajuster. Une ordonnance a aussi deux côtés : le don de Dieu et notre promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:17",
+       "show": "2 Néphi 31:17",
+       "text": "C’est pourquoi, faites les choses dont je vous ai dit que j’ai vu que votre Seigneur et votre Rédempteur les ferait; car c’est pour cela qu’elles m’ont été montrées, afin que vous connaissiez la porte par laquelle vous devez entrer. Car la porte par laquelle vous devez entrer est le repentir et le baptême d’eau; et ensuite vient le pardon de vos péchés par le feu et par le Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Comme une pièce de monnaie a deux faces, toutes les ordonnances de salut sont accompagnées d’alliances avec Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Les deux côtés s’ajustent à la serrure."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardez la clé en sécurité** Une clé ne sert à rien si nous la perdons. Nous tenons nos alliances, et Dieu tient ses promesses."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous a promis des bénédictions si nous honorons fidèlement ces alliances."
+      },
+      {
+       "t": "p",
+       "text": "Gardez-la près de vous."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La clé libère une vraie puissance** La serrure est réelle, et la puissance qui suit l’ouverture de la porte l’est aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–21",
+       "show": "Doctrine et Alliances 84:20–21",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces pouvoirs deviennent accessibles à chacun de nous, personnellement, par les ordonnances et les alliances du temple."
+      },
+      {
+       "t": "p",
+       "text": "La puissance est derrière la porte."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La porte maîtresse** Le temple est l’endroit où s’ouvrent les portes les plus importantes. C’est la maison de Dieu, et nous pouvons y apprendre à Le connaître."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:13",
+       "show": "Doctrine et Alliances 109:13",
+       "text": "et que tous ceux qui passeront le seuil de la maison du Seigneur sentent ta puissance et se sentent contraints de reconnaître que tu l’as sanctifiée et qu’elle est ta maison, lieu de ta sainteté."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque temple est la maison sainte et sacrée de Dieu, et chacun de nous peut y apprendre et y connaître les pouvoirs de la piété."
+      },
+      {
+       "t": "p",
+       "text": "Les portes maîtresses sont là."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une serrure, une clé** Le Seigneur a décidé comment la porte s’ouvre. Nous n’avons pas à deviner. Il nous l’a dit."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Let This House Be Built unto My Name » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les alliances et les ordonnances de la prêtrise les plus sacrées sont reçues uniquement dans un temple, la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a dit le chemin."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a demandé ce qu’il devait faire pour suivre Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Que ferons-nous ?",
+    "ref": "Acts 2:37–38",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Pierre venait d’enseigner à une foule au sujet de Jésus. Ils ont été touchés au cœur. Ils ont posé une question directe."
+     },
+     {
+      "t": "quote",
+      "text": "Après avoir entendu ce discours, ils eurent le cœur vivement touché, et ils dirent à Pierre et aux autres apôtres: Hommes frères, que ferons-nous? Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit."
+     },
+     {
+      "t": "p",
+      "text": "Leur question était sincère, et la réponse était claire. Dieu rend le chemin simple pour ceux qui demandent."
+     }
+    ],
+    "show": "Actes 2:37–38"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez à Dieu dans la prière : « Que dois-je faire ensuite ? » Deuxièmement, notez ce que vous ressentez. Troisièmement, agissez en conséquence cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous a donné les clés de la vie éternelle. Je sais qu’Il répond quand nous demandons. Je sais que Jésus-Christ ouvre la porte. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une clé et une serrure",
+   "invitations": [
+    "Je vous invite à demander à Dieu dans la prière : « Que dois-je faire ensuite ? »",
+    "Je vous invite à noter ce que vous ressentez.",
+    "Je vous invite à agir en conséquence cette semaine."
+   ],
+   "blessings": [
+    "Vous recevrez une direction.",
+    "Vous vous souviendrez de l’inspiration de l’Esprit.",
+    "Votre foi grandira à mesure que vous agirez."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une échelle ne vous demande pas de la gravir d’un seul coup. Vous posez la main sur un barreau et le pied sur le suivant. Barreau après barreau, vous montez. Les ordonnances sont comme cette échelle. Le baptême est un barreau. La Sainte-Cène est un barreau. Le temple est un barreau. Chacun nous élève un peu plus vers Dieu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les ordonnances sont des barreaux d’une échelle qui nous élève vers Dieu. Nous les gravissons un à un."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus haut, c’est plus lumineux** Plus nous montons, plus nous voyons de lumière. C’est le don de chaque ordonnance."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 2:9",
+       "show": "1 Pierre 2:9",
+       "text": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les ordonnances de salut nous apportent, à vous et à moi, une lumière merveilleuse."
+      },
+      {
+       "t": "p",
+       "text": "Chaque barreau nous élève vers la lumière."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Prise et pas** Un grimpeur a besoin d’une prise et d’un pas. Une ordonnance nous donne les deux : ce que Dieu offre et ce que nous promettons."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:17",
+       "show": "2 Néphi 31:17",
+       "text": "C’est pourquoi, faites les choses dont je vous ai dit que j’ai vu que votre Seigneur et votre Rédempteur les ferait; car c’est pour cela qu’elles m’ont été montrées, afin que vous connaissiez la porte par laquelle vous devez entrer. Car la porte par laquelle vous devez entrer est le repentir et le baptême d’eau; et ensuite vient le pardon de vos péchés par le feu et par le Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Comme une pièce de monnaie a deux faces, toutes les ordonnances de salut sont accompagnées d’alliances avec Dieu."
+      },
+      {
+       "t": "p",
+       "text": "La main et le pied, la promesse et le don."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’échelle est tenue** Quelqu’un tient le bas. Dieu tient ses promesses envers ceux qui tiennent les leurs."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Taniela B. Wakolo, des soixante-dix, a donné cet enseignement dans son discours « Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous a promis des bénédictions si nous honorons fidèlement ces alliances."
+      },
+      {
+       "t": "p",
+       "text": "Il tient l’échelle."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’échelle est solide** Cette échelle n’est pas un dessin. Elle est réelle, et elle supporte notre poids. Une vraie puissance passe par chaque barreau."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–21",
+       "show": "Doctrine et Alliances 84:20–21",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces pouvoirs deviennent accessibles à chacun de nous, personnellement, par les ordonnances et les alliances du temple."
+      },
+      {
+       "t": "p",
+       "text": "Elle supporte notre poids."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les derniers barreaux** Le temple est l’endroit où nous atteignons les derniers barreaux. Dans la maison de Dieu, nous apprenons à connaître sa puissance."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 109:13",
+       "show": "Doctrine et Alliances 109:13",
+       "text": "et que tous ceux qui passeront le seuil de la maison du Seigneur sentent ta puissance et se sentent contraints de reconnaître que tu l’as sanctifiée et qu’elle est ta maison, lieu de ta sainteté."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, a donné cet enseignement dans son discours « The Power of Godliness » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Chaque temple est la maison sainte et sacrée de Dieu, et chacun de nous peut y apprendre et y connaître les pouvoirs de la piété."
+      },
+      {
+       "t": "p",
+       "text": "Les derniers barreaux sont saints."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Aucun barreau ne peut être sauté** Nous ne pouvons pas bondir jusqu’au sommet. Jésus a enseigné qu’il faut naître d’eau et d’Esprit. Nous montons dans l’ordre."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Let This House Be Built unto My Name » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les alliances et les ordonnances de la prêtrise les plus sacrées sont reçues uniquement dans un temple, la maison du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Nous montons un barreau à la fois."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où lui ou quelqu’un de proche a fait un pas de foi vers une ordonnance. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Corneille et sa maison",
+    "ref": "Acts 10:47–48",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Corneille était un homme bon qui n’avait jamais entendu l’Évangile en entier. Quand Pierre lui a enseigné, le Saint-Esprit est descendu sur sa maison. Pierre a alors posé une question."
+     },
+     {
+      "t": "quote",
+      "text": "Peut-on refuser l'eau du baptême à ceux qui ont reçu le Saint-Esprit aussi bien que nous? Et il ordonna qu'ils fussent baptisés au nom du Seigneur. Sur quoi ils le prièrent de rester quelques jours auprès d'eux."
+     },
+     {
+      "t": "p",
+      "text": "Ils étaient prêts, et Pierre ne les a pas fait attendre. Quand notre cœur est prêt, le barreau suivant est là."
+     }
+    ],
+    "show": "Actes 10:47–48"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à votre prochain barreau. Ce peut être le baptême, le renouvellement des alliances par la Sainte-Cène ou une visite au temple. Deuxièmement, parlez à quelqu’un qui peut vous aider à vous préparer. Troisièmement, faites le pas."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les ordonnances nous élèvent vers Dieu. Je sais que la puissance est réelle. Je sais que Jésus-Christ tient l’échelle et marche à nos côtés. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Les barreaux d’une échelle",
+   "invitations": [
+    "Je vous invite à penser à votre prochain barreau : le baptême, le renouvellement des alliances par la Sainte-Cène ou une visite au temple.",
+    "Je vous invite à parler à votre évêque, président de branche ou autre dirigeant de la prêtrise de la façon de vous préparer.",
+    "Je vous invite à faire le pas."
+   ],
+   "blessings": [
+    "Vous aurez l’aide du Seigneur.",
+    "Votre dirigeant vous guidera avec amour.",
+    "Vous monterez pas à pas."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 14:7",
+    "text": "Et si tu gardes mes commandements et persévères jusqu’à la fin, tu auras la vie éternelle, don qui est le plus grand de tous les dons de Dieu.",
+    "show": "Doctrine et Alliances 14:7"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Taniela B. Wakolo, des soixante-dix",
+    "Talk": "« Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Taniela B. Wakolo, des soixante-dix",
+    "Talk": "« Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Taniela B. Wakolo, des soixante-dix",
+    "Talk": "« Saving Ordinances Will Bring Us Marvelous Light » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Kent F. Richards, des soixante-dix",
+    "Talk": "« The Power of Godliness » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Kent F. Richards, des soixante-dix",
+    "Talk": "« The Power of Godliness » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder David A. Bednar, du Collège des douze apôtres",
+    "Talk": "« Let This House Be Built unto My Name » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2020"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Des pierres plates pour traverser une rivière",
+    "Story": "Jésus est baptisé",
+    "Reference": "Matthieu 3:13–15"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une lampe et une prise de courant",
+    "Story": "La première Sainte-Cène",
+    "Reference": "Luc 22:19–20"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Des portails sur un sentier de randonnée",
+    "Story": "L’Éthiopien est baptisé",
+    "Reference": "Actes 8:36–39"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une clé et une serrure",
+    "Story": "Que ferons-nous ?",
+    "Reference": "Actes 2:37–38"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Les barreaux d’une échelle",
+    "Story": "Corneille et sa maison",
+    "Reference": "Actes 10:47–48"
+   }
+  ],
+  "verses": "1 Pierre 2:9. 2 Néphi 31:17. Mosiah 2:41. Doctrine et Alliances 84:20–21. Doctrine et Alliances 109:13. Jean 3:5. Matthieu 3:13–15. Luc 22:19–20. Actes 8:36–39. Actes 2:37–38. Actes 10:47–48."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

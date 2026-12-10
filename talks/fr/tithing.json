@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "tithing",
+ "title": "La dîme",
+ "phase": 7,
+ "order": 1,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un jardinier a un petit sac de graines. Il pourrait les manger. Ou il pourrait les planter. Les premières graines vont en terre avant tout le reste. Puis il attend. Il faut de la foi pour planter des graines dont on aurait pu se servir aujourd’hui. La dîme est comme ce premier semis. Nous donnons la première part, et nous faisons confiance à Dieu pour faire pousser quelque chose de bon."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La dîme est la première graine que nous plantons. Dieu fait grandir ce que nous Lui donnons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don que nous avons le privilège de faire** La dîme n’est pas une facture. C’est une occasion de mettre Dieu en premier."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:9–10",
+       "show": "Proverbes 3:9–10",
+       "text": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu: Alors tes greniers seront remplis d'abondance, Et tes cuves regorgeront de moût."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald E. Poelman, des soixante-dix, a donné cet enseignement dans son discours « Tithing: A Privilege » (titre original anglais) à la conférence générale d’avril 1998."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous faisons maintenant partie de ces générations à qui est donné le privilège de connaître et de vivre la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "C’est un privilège."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière par la fenêtre** Malachie a parlé des écluses des cieux. Les fenêtres laissent entrer la lumière. La dîme ouvre un passage pour que la lumière du Seigneur entre dans notre vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:10",
+       "show": "Malachie 3:10",
+       "text": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Éternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Les fenêtres laissent entrer la lumière naturelle dans un bâtiment."
+      },
+      {
+       "t": "p",
+       "text": "La fenêtre laisse entrer la lumière."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il tient parole** Le Seigneur a fait une promesse au sujet de la dîme. Il ne l’oublie pas."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis que, si nous faisons confiance au Seigneur, les bénédictions du ciel suivront."
+      },
+      {
+       "t": "p",
+       "text": "La promesse est réelle."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des bénédictions de bien des sortes** Les bénédictions peuvent être financières, de santé ou de paix. Souvent, ce sont des choses que nous ne pouvons pas compter. Elles viennent de plus d’une façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:38",
+       "show": "Luc 6:38",
+       "text": "Donnez, et il vous sera donné: on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde; car on vous mesurera avec la mesure dont vous vous serez servis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que des bénédictions spirituelles et temporelles entrent dans notre vie quand nous vivons la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "Les bénédictions viennent de bien des façons."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Là où est notre cœur** Jésus a dit que notre cœur suit notre trésor. La dîme aide à tourner notre cœur vers Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:19–21",
+       "show": "Matthieu 6:19–21",
+       "text": "Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent; mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent. Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le paiement honnête de la dîme est bien plus qu’un devoir : c’est une étape importante dans le processus de sanctification personnelle."
+      },
+      {
+       "t": "p",
+       "text": "Elle façonne le cœur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La confiance est la puissance** La dîme nous demande de faire confiance, même quand les chiffres sont serrés. C’est là que commence la puissance."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "La puissance vient du fait de placer notre confiance dans le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Commencez par la confiance."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a payé la dîme et vu une bénédiction, même petite. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La veuve et le prophète",
+    "ref": "1 Kings 17:13–16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une veuve n’avait plus qu’un peu de farine et d’huile. Le prophète Élie lui a demandé de le nourrir d’abord."
+     },
+     {
+      "t": "quote",
+      "text": "Élie lui dit: Ne crains point, rentre, fais comme tu as dit. Seulement, prépare-moi d'abord avec cela un petit gâteau, et tu me l'apporteras; tu en feras ensuite pour toi et pour ton fils. Car ainsi parle l'Éternel, le Dieu d'Israël: La farine qui est dans le pot ne manquera point et l'huile qui est dans la cruche ne diminuera point, jusqu'au jour où l'Éternel fera tomber de la pluie sur la face du sol. Elle alla, et elle fit selon la parole d'Élie. Et pendant longtemps elle eut de quoi manger, elle et sa famille, aussi bien qu'Élie. La farine qui était dans le pot ne manqua point, et l'huile qui était dans la cruche ne diminua point, selon la parole que l'Éternel avait prononcée par Élie."
+     },
+     {
+      "t": "p",
+      "text": "Elle a donné en premier, et elle a eu assez. Dieu a honoré sa foi, jour après jour."
+     }
+    ],
+    "show": "1 Rois 17:13–16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, mettez de côté le premier dixième quand vous êtes payé. Deuxièmement, dites une courte prière de remerciement en le faisant. Troisièmement, remarquez ce que vous recevez en retour."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la dîme est un don à Dieu. Je sais qu’Il tient ses promesses. Je sais que Jésus-Christ est le donateur de tout ce qui est bon. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La première graine dans le jardin",
+   "invitations": [
+    "Je vous invite à mettre de côté le premier dixième quand vous êtes payé.",
+    "Je vous invite à dire une courte prière de remerciement en le faisant.",
+    "Je vous invite à remarquer ce que vous recevez en retour."
+   ],
+   "blessings": [
+    "Vous recevrez les bénédictions que le Seigneur a promises.",
+    "Votre gratitude grandira.",
+    "Vous verrez sa main dans votre vie."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 6:33",
+    "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
+    "show": "Matthieu 6:33"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans un petit village, un seul puits servait toutes les familles. Tout le monde y puisait. Et tout le monde aidait à le garder propre et profond. Si certaines familles cessaient d’aider, le puits en souffrait. Si tous participaient, personne n’avait soif. La dîme est comme ce puits. C’est un don partagé. Et il bénit chaque personne qui donne."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La dîme remplit un puits pour nous tous. Quand nous donnons, nous recevons aussi."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Honorer le puits** Nous donnons le premier et le meilleur de ce que nous avons. Cela montre que nous mettons Dieu en premier."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:9–10",
+       "show": "Proverbes 3:9–10",
+       "text": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu: Alors tes greniers seront remplis d'abondance, Et tes cuves regorgeront de moût."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald E. Poelman, des soixante-dix, a donné cet enseignement dans son discours « Tithing: A Privilege » (titre original anglais) à la conférence générale d’avril 1998."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous faisons maintenant partie de ces générations à qui est donné le privilège de connaître et de vivre la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "Le privilège nous est donné."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Laissez entrer la lumière** Les fenêtres des cieux laissent entrer la lumière. Quand nous donnons, le Seigneur laisse entrer sa lumière."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:10",
+       "show": "Malachie 3:10",
+       "text": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Éternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Les fenêtres laissent entrer la lumière naturelle dans un bâtiment."
+      },
+      {
+       "t": "p",
+       "text": "La lumière entre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une promesse au puits** Le Seigneur a promis de bénir ceux qui Lui font confiance. Il fera ce qu’Il a dit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis que, si nous faisons confiance au Seigneur, les bénédictions du ciel suivront."
+      },
+      {
+       "t": "p",
+       "text": "Il tiendra parole."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’eau vient de plus d’une façon** Certaines bénédictions sont évidentes, comme avoir assez. D’autres sont discrètes, comme la paix de l’esprit. Les deux sont réelles."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:38",
+       "show": "Luc 6:38",
+       "text": "Donnez, et il vous sera donné: on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde; car on vous mesurera avec la mesure dont vous vous serez servis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que des bénédictions spirituelles et temporelles entrent dans notre vie quand nous vivons la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "Les deux sortes sont réelles."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un cœur bien entretenu** Le puits fait vivre le village. La dîme garde notre cœur proche de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:19–21",
+       "show": "Matthieu 6:19–21",
+       "text": "Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent; mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent. Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le paiement honnête de la dîme est bien plus qu’un devoir : c’est une étape importante dans le processus de sanctification personnelle."
+      },
+      {
+       "t": "p",
+       "text": "Elle nous rend meilleurs."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites confiance au puits** Personne ne doute que le puits aura de l’eau. Nous pouvons faire confiance au Seigneur de la même façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "La puissance vient du fait de placer notre confiance dans le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Faites confiance à la source."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a donné pour quelque chose de plus grand que lui. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Abram donne la dîme",
+    "ref": "Genesis 14:18–20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Après une dure bataille, Abram a rencontré un prêtre nommé Melchisédek. Abram lui a donné le dixième de tout ce qu’il avait."
+     },
+     {
+      "t": "quote",
+      "text": "Melchisédek, roi de Salem, fit apporter du pain et du vin: il était sacrificateur du Dieu Très-Haut. Il bénit Abram, et dit: Béni soit Abram par le Dieu Très-Haut, maître du ciel et de la terre! Béni soit le Dieu Très-Haut, qui a livré tes ennemis entre tes mains! Et Abram lui donna la dîme de tout."
+     },
+     {
+      "t": "p",
+      "text": "Abram savait d’où venait sa victoire. Il a donné par reconnaissance. La dîme a commencé comme un remerciement."
+     }
+    ],
+    "show": "Genèse 14:18–20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, notez trois choses pour lesquelles vous êtes reconnaissant. Deuxièmement, payez votre dîme comme une façon de dire merci. Troisièmement, remerciez Dieu à voix haute en le faisant."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la dîme est une façon de dire merci à Dieu. Je sais que les bénédictions viennent. Je sais que Jésus-Christ nous a tout donné. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un puits de village",
+   "invitations": [
+    "Je vous invite à noter trois choses pour lesquelles vous êtes reconnaissant.",
+    "Je vous invite à payer votre dîme comme une façon de dire merci.",
+    "Je vous invite à remercier Dieu à voix haute en le faisant."
+   ],
+   "blessings": [
+    "Votre cœur sera plein de gratitude.",
+    "Vous vous sentirez plus proche de Dieu.",
+    "Vous verrez combien vous avez reçu."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 100:4",
+    "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!",
+    "show": "Psaumes 100:4"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un tonneau de récupération est placé sous une gouttière. Quand l’orage arrive, il se remplit. L’agriculteur n’a pas fait la pluie. Mais il a mis le tonneau en place. Quand viennent les semaines sèches, il a de l’eau. La dîme est une façon de placer un tonneau sous la gouttière. Nous préparons une place, et le Seigneur la remplit."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La dîme place un tonneau sous la gouttière. Nous faisons de la place, et le Seigneur y verse."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Placer le tonneau** Nous mettons de côté le premier dixième. Cela montre que Dieu passe en premier."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:9–10",
+       "show": "Proverbes 3:9–10",
+       "text": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu: Alors tes greniers seront remplis d'abondance, Et tes cuves regorgeront de moût."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald E. Poelman, des soixante-dix, a donné cet enseignement dans son discours « Tithing: A Privilege » (titre original anglais) à la conférence générale d’avril 1998."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous faisons maintenant partie de ces générations à qui est donné le privilège de connaître et de vivre la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "C’est un honneur de le placer."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La pluie tombe** Malachie a enseigné que les écluses des cieux s’ouvrent. La lumière et la pluie viennent par les fenêtres et par le ciel."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:10",
+       "show": "Malachie 3:10",
+       "text": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Éternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Les fenêtres laissent entrer la lumière naturelle dans un bâtiment."
+      },
+      {
+       "t": "p",
+       "text": "Le ciel ouvre la fenêtre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le ciel tient parole** Nous ne pouvons pas faire venir la pluie. Mais nous pouvons compter sur la parole de Dieu. Il l’a promis."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis que, si nous faisons confiance au Seigneur, les bénédictions du ciel suivront."
+      },
+      {
+       "t": "p",
+       "text": "Sa parole tient."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’eau pour bien des usages** Le tonneau donne de l’eau pour boire, pour le jardin et pour se laver. De la même façon, les bénédictions de la dîme répondent à de nombreux besoins."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:38",
+       "show": "Luc 6:38",
+       "text": "Donnez, et il vous sera donné: on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde; car on vous mesurera avec la mesure dont vous vous serez servis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que des bénédictions spirituelles et temporelles entrent dans notre vie quand nous vivons la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "De nombreux besoins sont comblés."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le tonneau change l’agriculteur** Celui qui place un tonneau devient quelqu’un qui prévoit et qui fait confiance. La dîme nous change de cette façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:19–21",
+       "show": "Matthieu 6:19–21",
+       "text": "Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent; mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent. Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le paiement honnête de la dîme est bien plus qu’un devoir : c’est une étape importante dans le processus de sanctification personnelle."
+      },
+      {
+       "t": "p",
+       "text": "Elle façonne ce que nous sommes."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La confiance avant l’orage** L’agriculteur place le tonneau avant qu’il pleuve. Cela demande de la confiance. Nous payons avant de voir le résultat."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "La puissance vient du fait de placer notre confiance dans le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "La confiance vient d’abord."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a donné un peu et senti que cela comptait. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les deux petites pièces de la veuve",
+    "ref": "Mark 12:41–44",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus s’est assis près du trésor du temple et a regardé les gens donner. Beaucoup de riches donnaient beaucoup. Puis une pauvre veuve est venue."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus, s'étant assis vis-à-vis du tronc, regardait comment la foule y mettait de l'argent. Plusieurs riches mettaient beaucoup. Il vint aussi une pauvre veuve, elle y mit deux petites pièces, faisant un quart de sou. Alors Jésus, ayant appelé ses disciples, leur dit: Je vous le dis en vérité, cette pauvre veuve a donné plus qu'aucun de ceux qui ont mis dans le tronc; car tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu'elle possédait, tout ce qu'elle avait pour vivre."
+     },
+     {
+      "t": "p",
+      "text": "Jésus a vu son cœur. Il regarde la foi, pas la taille du don. Il en va de même pour la dîme : un dixième de peu est quand même un don entier."
+     }
+    ],
+    "show": "Marc 12:41–44"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, payez votre dîme avant de dépenser pour autre chose ce mois-ci. Deuxièmement, ne comparez pas votre montant à celui de quelqu’un d’autre. Troisièmement, remerciez le Seigneur pour ce que vous avez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur voit chaque don. Je sais qu’Il remplit ce que nous Lui présentons. Je sais que Jésus-Christ a vu la veuve et nous voit chacun. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un tonneau de récupération",
+   "invitations": [
+    "Je vous invite à payer votre dîme avant de dépenser pour autre chose ce mois-ci.",
+    "Je vous invite à ne pas comparer votre montant à celui de quelqu’un d’autre.",
+    "Je vous invite à remercier le Seigneur pour ce que vous avez."
+   ],
+   "blessings": [
+    "Vous mettrez Dieu en premier.",
+    "Vous ressentirez la paix et le contentement.",
+    "Votre gratitude grandira."
+   ],
+   "closingVerse": {
+    "ref": "Hebrews 13:5-6",
+    "text": "Ne vous livrez pas à l'amour de l'argent; contentez-vous de ce que vous avez; car Dieu lui-même a dit: Je ne te délaisserai point, et je ne t'abandonnerai point. C'est donc avec assurance que nous pouvons dire: Le Seigneur est mon aide, je ne craindrai rien; Que peut me faire un homme?",
+    "show": "Hébreux 13:5–6"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "À la moisson, un agriculteur remplit des paniers de fruits. Les meilleurs sont mis de côté en premier. Ce sont les prémices. Autrefois, les gens les apportaient au temple pour dire merci. Le reste était pour la famille. La dîme est un panier de moisson. Nous apportons les premiers fruits de ce que nous récoltons, et nous faisons confiance qu’il y en aura assez."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La dîme est le premier panier de la moisson. Nous l’apportons avec reconnaissance."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier et le meilleur** Le premier panier est un don. Nous le donnons avant de savoir combien il restera."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:9–10",
+       "show": "Proverbes 3:9–10",
+       "text": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu: Alors tes greniers seront remplis d'abondance, Et tes cuves regorgeront de moût."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald E. Poelman, des soixante-dix, a donné cet enseignement dans son discours « Tithing: A Privilege » (titre original anglais) à la conférence générale d’avril 1998."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous faisons maintenant partie de ces générations à qui est donné le privilège de connaître et de vivre la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "Nous donnons avec honneur."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une fenêtre ouverte sur le champ** La lumière du soleil et la pluie tombent du ciel sur le champ. Malachie a dit que les écluses des cieux s’ouvrent pour ceux qui donnent."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:10",
+       "show": "Malachie 3:10",
+       "text": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Éternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Les fenêtres laissent entrer la lumière naturelle dans un bâtiment."
+      },
+      {
+       "t": "p",
+       "text": "La lumière atteint le champ."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La moisson est promise** Un agriculteur ne connaît pas le rendement exact. Mais il fait confiance aux saisons. Nous faisons confiance à la promesse du Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis que, si nous faisons confiance au Seigneur, les bénédictions du ciel suivront."
+      },
+      {
+       "t": "p",
+       "text": "La saison viendra."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des fruits de toute sorte** Un bon champ produit plus d’une récolte. La dîme apporte plus d’une sorte de bénédiction."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:38",
+       "show": "Luc 6:38",
+       "text": "Donnez, et il vous sera donné: on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde; car on vous mesurera avec la mesure dont vous vous serez servis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que des bénédictions spirituelles et temporelles entrent dans notre vie quand nous vivons la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup de récoltes poussent."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un cœur qui suit le panier** Là où va le premier panier, le cœur va aussi. Donner à Dieu tourne notre cœur vers Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:19–21",
+       "show": "Matthieu 6:19–21",
+       "text": "Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent; mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent. Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le paiement honnête de la dîme est bien plus qu’un devoir : c’est une étape importante dans le processus de sanctification personnelle."
+      },
+      {
+       "t": "p",
+       "text": "Elle tourne le cœur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faire confiance au champ** Les agriculteurs sèment avant de voir une récolte. Ils croient que la croissance viendra. C’est la foi qui est derrière la dîme."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "La puissance vient du fait de placer notre confiance dans le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "D’abord la confiance, ensuite la moisson."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une petite offrande s’est révélée suffisante. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le repas du garçon",
+    "ref": "John 6:9–11",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une immense foule s’était rassemblée, et tous avaient faim. Un garçon avait cinq petits pains et deux petits poissons."
+     },
+     {
+      "t": "quote",
+      "text": "Il y a ici un jeune garçon qui a cinq pains d'orge et deux poissons; mais qu'est-ce que cela pour tant de gens? Jésus dit: Faites-les asseoir. Il y avait dans ce lieu beaucoup d'herbe. Ils s'assirent donc, au nombre d'environ cinq mille hommes. Jésus prit les pains, rendit grâces, et les distribua à ceux qui étaient assis; il leur donna de même des poissons, autant qu'ils en voulurent."
+     },
+     {
+      "t": "p",
+      "text": "Le repas du garçon était petit. Dans les mains du Sauveur, il a suffi pour des milliers. Ce que nous offrons, même petit, peut devenir plus dans ses mains."
+     }
+    ],
+    "show": "Jean 6:9–11"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, remerciez Dieu à voix haute pour ce que vous avez. Deuxièmement, mettez de côté votre premier dixième avec cette reconnaissance en tête. Troisièmement, repérez les petites façons dont le Seigneur fait que cela suffit."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur fait que les petits dons suffisent. Je sais qu’Il bénit ceux qui donnent avec reconnaissance. Je sais que Jésus-Christ a tout donné pour nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un panier de moisson",
+   "invitations": [
+    "Je vous invite à remercier Dieu à voix haute pour ce que vous avez.",
+    "Je vous invite à mettre de côté votre premier dixième avec cette reconnaissance en tête.",
+    "Je vous invite à repérer les petites façons dont le Seigneur fait que cela suffit."
+   ],
+   "blessings": [
+    "Votre reconnaissance élèvera votre esprit.",
+    "Vous verrez comment le Seigneur pourvoit.",
+    "Votre foi grandira."
+   ],
+   "closingVerse": {
+    "ref": "D&C 78:19",
+    "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage.",
+    "show": "Doctrine et Alliances 78:19"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un pilote qui vole dans les nuages ne voit pas le sol. Les vitres ne montrent que du gris. Mais le pilote fait confiance aux instruments. Ils ont été testés. Ils ont eu raison avant. Alors le pilote continue de voler et atterrit en sécurité. La dîme peut ressembler à un vol dans les nuages. Nous ne voyons pas toujours comment cela se passera. Mais nous faisons confiance à Celui qui a fait la promesse."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La dîme est de la confiance en action. Nous suivons la parole du Seigneur, même quand nous ne voyons pas le sol."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une confiance qui commence par l’honneur** Nous honorons le Seigneur avec notre premier et notre meilleur. C’est là que commence la confiance."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:9–10",
+       "show": "Proverbes 3:9–10",
+       "text": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu: Alors tes greniers seront remplis d'abondance, Et tes cuves regorgeront de moût."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald E. Poelman, des soixante-dix, a donné cet enseignement dans son discours « Tithing: A Privilege » (titre original anglais) à la conférence générale d’avril 1998."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous faisons maintenant partie de ces générations à qui est donné le privilège de connaître et de vivre la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "Une occasion de faire confiance nous est donnée."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une fenêtre dans les nuages** Parfois les nuages s’écartent, et la lumière se déverse. Malachie a dit que les écluses des cieux s’ouvrent pour ceux qui donnent."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:10",
+       "show": "Malachie 3:10",
+       "text": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Éternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Les fenêtres laissent entrer la lumière naturelle dans un bâtiment."
+      },
+      {
+       "t": "p",
+       "text": "La lumière perce."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les instruments sont testés** Les pilotes font confiance aux instruments parce qu’ils ont fait leurs preuves. Le Seigneur a prouvé sa parole à beaucoup, encore et encore."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a promis que, si nous faisons confiance au Seigneur, les bénédictions du ciel suivront."
+      },
+      {
+       "t": "p",
+       "text": "Il s’est montré fidèle."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus d’un atterrissage en sécurité** Il y a bien des façons d’arriver sain et sauf. Les bénédictions de la dîme prennent aussi bien des formes."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:38",
+       "show": "Luc 6:38",
+       "text": "Donnez, et il vous sera donné: on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde; car on vous mesurera avec la mesure dont vous vous serez servis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que des bénédictions spirituelles et temporelles entrent dans notre vie quand nous vivons la loi de la dîme."
+      },
+      {
+       "t": "p",
+       "text": "Les bénédictions prennent bien des formes."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le pilote est changé** Un pilote qui fait confiance aux instruments devient plus stable. La dîme stabilise notre cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:19–21",
+       "show": "Matthieu 6:19–21",
+       "text": "Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent; mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent. Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le paiement honnête de la dîme est bien plus qu’un devoir : c’est une étape importante dans le processus de sanctification personnelle."
+      },
+      {
+       "t": "p",
+       "text": "Elle stabilise l’âme."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Voler par la confiance** Le pilote vole grâce à sa confiance dans les instruments. Nous vivons par la confiance en Dieu. La puissance commence là."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Tithing: Opening the Windows of Heaven » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "La puissance vient du fait de placer notre confiance dans le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "La confiance est la puissance."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait confiance à Dieu pour son argent, même si c’était difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La promesse de Jacob à Béthel",
+    "ref": "Genesis 28:20–22",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jacob fuyait sa maison et dormait sur une pierre. Il n’avait rien. Il a fait une promesse à Dieu."
+     },
+     {
+      "t": "quote",
+      "text": "Jacob fit un vœu, en disant: Si Dieu est avec moi et me garde pendant ce voyage que je fais, s'il me donne du pain à manger et des habits pour me vêtir, et si je retourne en paix à la maison de mon père, alors l'Éternel sera mon Dieu; cette pierre, que j'ai dressée pour monument, sera la maison de Dieu; et je te donnerai la dîme de tout ce que tu me donneras."
+     },
+     {
+      "t": "p",
+      "text": "Jacob a promis un dixième alors qu’il n’avait presque rien. Il a fait confiance à Dieu avant d’avoir quoi que ce soit à montrer. Voilà ce qu’est la foi."
+     }
+    ],
+    "show": "Genèse 28:20–22"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à ce qui rend la confiance difficile pour vous. Deuxièmement, parlez-en au Seigneur dans la prière. Troisièmement, faites un pas fidèle, comme payer la dîme en premier, et voyez ce qu’Il fait."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que je peux faire confiance au Seigneur avec mon premier et mon meilleur. Je sais qu’Il n’a jamais manqué à une promesse. Je sais que Jésus-Christ est Celui qui nous guide à travers les nuages. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un pilote qui vole dans les nuages",
+   "invitations": [
+    "Je vous invite à penser à ce qui rend la confiance difficile pour vous.",
+    "Je vous invite à en parler au Seigneur dans la prière.",
+    "Je vous invite à faire un pas fidèle, comme payer la dîme en premier, et à voir ce qu’Il fait."
+   ],
+   "blessings": [
+    "Votre confiance en Lui s’approfondira.",
+    "Le Seigneur entendra votre prière.",
+    "Vous verrez ses bénédictions en son temps."
+   ],
+   "closingVerse": {
+    "ref": "2 Nephi 22:2",
+    "text": "Voici, Dieu est ma délivrance, je serai plein de confiance, et je ne craindrai rien; car le Seigneur, le Seigneur est ma force et le sujet de mes louanges; c’est lui qui m’a sauvé.",
+    "show": "2 Néphi 22:2"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Ronald E. Poelman, des soixante-dix",
+    "Talk": "« Tithing: A Privilege » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1998"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder David A. Bednar, du Collège des douze apôtres",
+    "Talk": "« The Windows of Heaven » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2013"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Tithing: Opening the Windows of Heaven » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2023"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder David A. Bednar, du Collège des douze apôtres",
+    "Talk": "« The Windows of Heaven » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2013"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder David A. Bednar, du Collège des douze apôtres",
+    "Talk": "« The Windows of Heaven » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2013"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Tithing: Opening the Windows of Heaven » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2023"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "La première graine dans le jardin",
+    "Story": "La veuve et le prophète",
+    "Reference": "1 Rois 17:13–16"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un puits de village",
+    "Story": "Abram donne la dîme",
+    "Reference": "Genèse 14:18–20"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un tonneau de récupération",
+    "Story": "Les deux petites pièces de la veuve",
+    "Reference": "Marc 12:41–44"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un panier de moisson",
+    "Story": "Le repas du garçon",
+    "Reference": "Jean 6:9–11"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un pilote qui vole dans les nuages",
+    "Story": "La promesse de Jacob à Béthel",
+    "Reference": "Genèse 28:20–22"
+   }
+  ],
+  "verses": "Proverbes 3:9–10. Malachie 3:10. Doctrine et Alliances 82:10. Luc 6:38. Matthieu 6:19–21. Proverbes 3:5–6. 1 Rois 17:13–16. Genèse 14:18–20. Marc 12:41–44. Jean 6:9–11. Genèse 28:20–22."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
