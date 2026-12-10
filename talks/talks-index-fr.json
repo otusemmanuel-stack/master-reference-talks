@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 30,
- "count": 71,
+ "indexVersion": 31,
+ "count": 73,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -571,6 +571,22 @@
    "order": 8,
    "file": "fr/learning-and-education.json",
    "bytes": 56557
+  },
+  {
+   "id": "using-time-well",
+   "title": "Bien utiliser son temps",
+   "phase": 10,
+   "order": 9,
+   "file": "fr/using-time-well.json",
+   "bytes": 52916
+  },
+  {
+   "id": "baptism",
+   "title": "Le baptême",
+   "phase": null,
+   "order": null,
+   "file": "fr/baptism.json",
+   "bytes": 115168
   }
  ]
 }

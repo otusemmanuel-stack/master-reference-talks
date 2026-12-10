@@ -1,0 +1,1879 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "baptism",
+ "title": "Le baptême",
+ "phase": null,
+ "order": null,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à la première fois où vous êtes entré dans une maison où vous alliez habiter. Peut-être étiez-vous un enfant qui déménageait dans une nouvelle ville. Peut-être veniez-vous de vous marier. Vous étiez devant la porte d’entrée. Quelqu’un vous a remis une clé."
+    },
+    {
+     "t": "p",
+     "text": "Cette porte n’a pas fait de la maison la vôtre. Mais elle était le chemin d’entrée. Avant de la franchir, vous étiez un visiteur. Après l’avoir franchie, vous étiez chez vous."
+    },
+    {
+     "t": "p",
+     "text": "Le baptême est une porte de ce genre. Il est la première porte d’entrée du royaume de Dieu. Avant lui, nous pouvons croire en Jésus-Christ et vouloir Le suivre. Après lui, nous avons fait une promesse, et Il nous a fait une promesse. Nous ne sommes plus dehors."
+    },
+    {
+     "t": "p",
+     "text": "Je veux parler de cette porte aujourd’hui. Pourquoi Jésus l’a franchie le premier. Pourquoi nous la franchissons aussi. Et ce que signifie vivre dans la maison après y être entrés."
+    },
+    {
+     "t": "p",
+     "text": "Le baptême n’est pas seulement quelque chose que nous avons fait à huit ans, ou que nous regardons faire un ami. C’est quelque chose à quoi nous pouvons penser et que nous pouvons renouveler toute notre vie."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le baptême est la porte du royaume du Christ. Jésus nous a montré le chemin, et quand nous descendons dans l’eau et en ressortons, nous concluons une alliance avec Dieu et commençons une vie nouvelle."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par celui qui est passé le premier."
+      },
+      {
+       "t": "p",
+       "text": "Jésus-Christ n’avait pas de péché. Il n’avait besoin d’être pardonné de rien. Et pourtant Il est allé au Jourdain pour être baptisé par Jean. Jean a été surpris. Il a essayé de Le dissuader."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 3:13–17",
+       "show": "Matthieu 3:13–17",
+       "text": "Alors Jésus vint de la Galilée au Jourdain vers Jean, pour être baptisé par lui. Mais Jean s'y opposait, en disant: C'est moi qui ai besoin d'être baptisé par toi, et tu viens à moi! Jésus lui répondit: Laisse faire maintenant, car il est convenable que nous accomplissions ainsi tout ce qui est juste. Et Jean ne lui résista plus. Dès que Jésus eut été baptisé, il sortit de l'eau. Et voici, les cieux s'ouvrirent, et il vit l'Esprit de Dieu descendre comme une colombe et venir sur lui. Et voici, une voix fit entendre des cieux ces paroles: Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection."
+      },
+      {
+       "t": "p",
+       "text": "Regardez qui est présent. Le Fils est dans l’eau. Le Saint-Esprit descend comme une colombe. Le Père parle du ciel. Tous les trois sont là. C’est un moment sacré, et le Père dit qu’Il est satisfait."
+      },
+      {
+       "t": "p",
+       "text": "Néphi, qui a vécu 600 ans plus tôt, a vu cela en vision et a expliqué pourquoi c’était important."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:5–7",
+       "show": "2 Néphi 31:5–7",
+       "text": "Et maintenant, si l’Agneau de Dieu, qui est saint, a besoin d’être baptisé d’eau pour accomplir tout ce qui est juste, oh! alors, à combien plus forte raison nous, qui ne sommes pas saints, avons-nous besoin d’être baptisés, oui, d’eau! Et maintenant, je voudrais vous demander, mes frères bien-aimés, en quoi l’Agneau de Dieu a accompli tout ce qui est juste en étant baptisé d’eau? Ne savez-vous pas qu’il était saint? Mais malgré qu’il soit saint, il montre aux enfants des hommes que, selon la chair, il s’humilie devant le Père et témoigne au Père qu’il lui obéira en gardant ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "À combien plus forte raison en avons-nous besoin. C’est la question qui règle tout pour moi. Si le saint Fils de Dieu a choisi d’être baptisé, je n’ai pas à me demander si je dois l’être. Il a fixé le modèle. Il m’a montré ce qu’est l’obéissance."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Alors pourquoi le baptême est-il nécessaire ? Le Sauveur l’a expliqué à un homme nommé Nicodème, un dirigeant qui était venu Le trouver de nuit."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Né d’eau et d’Esprit. Deux parties. Nous sommes baptisés d’eau. Puis nous recevons le don du Saint-Esprit. Ensemble, elles forment une nouvelle naissance."
+      },
+      {
+       "t": "p",
+       "text": "Après le puissant discours de Pierre le jour de la Pentecôte, la foule a demandé ce qu’il fallait faire. Sa réponse a été courte et claire."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 2:37–38",
+       "show": "Actes 2:37–38",
+       "text": "Après avoir entendu ce discours, ils eurent le cœur vivement touché, et ils dirent à Pierre et aux autres apôtres: Hommes frères, que ferons-nous? Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Voyez l’ordre. Repentez-vous. Soyez baptisés. Recevez le don du Saint-Esprit. Et le résultat est la rémission des péchés. Cela veut dire que nos péchés sont pardonnés."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar a parlé de ce qui se passe après l’eau. Dans son discours « Clean Hands and a Pure Heart » (titre original anglais), à la conférence générale d’octobre 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque nous naissons de nouveau et nous efforçons d’avoir toujours son Esprit avec nous, le Saint-Esprit sanctifie et affine notre âme comme par le feu, et qu’en fin de compte nous devons nous tenir sans tache devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Voilà la promesse. L’eau est le début. Puis l’Esprit continue de nous purifier et de nous façonner, jour après jour. Le baptême ouvre la porte, et le Saint-Esprit nous accompagne dans toute la maison."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pourquoi descendons-nous sous l’eau ? Quelle est l’image ?"
+      },
+      {
+       "t": "p",
+       "text": "L’apôtre Paul nous a donné l’image."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:3–5",
+       "show": "Romains 6:3–5",
+       "text": "Ignorez-vous que nous tous qui avons été baptisés en Jésus-Christ, c'est en sa mort que nous avons été baptisés? Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, de même nous aussi nous marchions en nouveauté de vie. En effet, si nous sommes devenus une même plante avec lui par la conformité à sa mort, nous le serons aussi par la conformité à sa résurrection,"
+      },
+      {
+       "t": "p",
+       "text": "Nous sommes ensevelis. Nous sommes ressuscités. Telle est la forme du baptême par immersion. Quand nous descendons sous l’eau, c’est comme l’ensevelissement de l’ancienne manière de vivre. Quand nous en sortons, c’est comme la résurrection de Jésus. Nous marchons en nouveauté de vie."
+      },
+      {
+       "t": "p",
+       "text": "Ce n’est pas un petit changement. Elder David A. Bednar l’a expliqué dans son discours « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007 :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans les mérites, la miséricorde et la grâce du saint Messie. En choisissant de suivre le Maître, nous choisissons d’être changés, c’est-à-dire de renaître spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Renaître spirituellement. Pas seulement avoir une cérémonie. Être changé."
+      },
+      {
+       "t": "p",
+       "text": "Si vous vous souvenez de votre baptême, vous vous rappelez peut-être un sentiment d’être propre. Pour beaucoup, c’est l’un des souvenirs les plus nets de l’enfance. Si vous avez été baptisé plus tard dans la vie, vous vous rappelez peut-être le sentiment d’avoir enfin franchi le pas. Dans les deux cas, gardez-le. Ce sentiment montre quelque chose de réel. C’est le début d’une vie nouvelle avec le Christ."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une porte mène quelque part. Qu’y a-t-il dans la maison du baptême ?"
+      },
+      {
+       "t": "p",
+       "text": "Une alliance. C’est une promesse sacrée entre nous et Dieu. Quand Alma a enseigné aux eaux de Mormon, il a dit au peuple à quoi il s’engageait vraiment."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "J’aime la façon dont cela se lit. Ce n’est pas une liste de règles. C’est la description du genre de personnes que nous voulons être. Des personnes qui portent les fardeaux les unes des autres. Des personnes qui pleurent avec ceux qui pleurent. Des personnes qui consolent. Et en retour, Dieu déverse plus abondamment son Esprit."
+      },
+      {
+       "t": "p",
+       "text": "De nos jours, le Seigneur a donné une description claire de ceux qui sont prêts pour le baptême."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:37",
+       "show": "Doctrine et Alliances 20:37",
+       "text": "De plus, à titre de commandement à l’Église, concernant la manière de baptiser: Tous ceux qui s’humilient devant Dieu, désirent être baptisés, se présentent le cœur brisé et l’esprit contrit, témoignent devant l’Église qu’ils se sont sincèrement repentis de tous leurs péchés et sont disposés à prendre sur eux le nom de Jésus-Christ, étant déterminés à le servir jusqu’à la fin, et montrent vraiment par leurs œuvres qu’ils ont reçu de l’Esprit du Christ pour la rémission de leurs péchés, ceux-là seront reçus par le baptême dans son Église."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur humble. Une volonté de se repentir. Le désir de prendre sur soi son nom. La détermination de Le servir jusqu’à la fin. Voilà les marques de quelqu’un qui franchit la porte."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez les mots « jusqu’à la fin ». Le baptême n’est pas un seul jour. C’est une promesse pour toute la vie."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Maintenant, je veux parler du comment. Le Sauveur a été précis sur la manière dont le baptême est accompli."
+      },
+      {
+       "t": "p",
+       "text": "Quand Il est apparu aux Néphites, Il leur a donné des instructions exactes."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:23–26",
+       "show": "3 Néphi 11:23–26",
+       "text": "En vérité, je vous dis que quiconque se repent de ses péchés à cause de vos paroles et désire être baptisé en mon nom, vous le baptiserez de cette manière: voici, vous descendrez et vous vous tiendrez dans l’eau, et vous le baptiserez en mon nom. Et maintenant, voici, telles sont les paroles que vous direz, les appelant par leur nom, disant: Ayant reçu l’autorité de Jésus-Christ, je te baptise au nom du Père, et du Fils, et du Saint-Esprit. Amen. Et alors, vous les immergerez dans l’eau et ressortirez de l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Trois choses ressortent. La personne est baptisée par quelqu’un qui a l’autorité. La personne est appelée par son nom. Et la personne est entièrement immergée dans l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Pourquoi cela compte-t-il ? Parce que le baptême n’est pas un symbole que nous inventons. C’est une ordonnance que le Seigneur a établie. Il donne l’autorité par sa prêtrise. Il décide de la manière dont elle est accomplie. C’est pourquoi un baptême dans notre Église est accompli par quelqu’un qui détient la prêtrise, et pourquoi les baptêmes accomplis sans cette autorité ne sont pas les mêmes."
+      },
+      {
+       "t": "p",
+       "text": "Et Il a donné une promesse à ceux qui font ce pas."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:33",
+       "show": "3 Néphi 11:33",
+       "text": "Et quiconque croit en moi et est baptisé, celui-là sera sauvé; et ce sont ceux-là qui hériteront le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Quiconque croit et est baptisé. Pas seulement ceux qui ont grandi dans l’Église. Quiconque. La porte est ouverte à chaque enfant de Dieu."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Voici quelque chose qui surprend beaucoup de gens. Le baptême n’est pas une promesse faite une fois et ensuite oubliée. Le Seigneur nous donne un moyen de la renouveler chaque semaine."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous prenons la Sainte-Cène, nous promettons les mêmes choses que nous avons promises dans l’eau. Nous prenons sur nous son nom. Nous nous souvenons de Lui. Nous gardons ses commandements. Et il nous est promis que nous pourrons toujours avoir son Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:77",
+       "show": "Doctrine et Alliances 20:77",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks a relié les deux. Dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, de l’acte en apparence petit de renouveler consciemment et avec respect nos alliances baptismales, vient un renouvellement des bénédictions du baptême d’eau et d’Esprit, afin que nous ayons toujours son Esprit avec nous. Ainsi, nous serons tous guidés, et ainsi nous pourrons tous être purifiés."
+      },
+      {
+       "t": "p",
+       "text": "Un acte en apparence petit. Un morceau de pain. Une gorgée d’eau. Mais il nous ramène à la porte chaque semaine."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar a enseigné que le baptême est le commencement d’une vie, non la fin d’une tâche. Dans « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’après être sortis des eaux du baptême, notre âme a besoin d’être continuellement immergée dans la vérité et la lumière de l’Évangile du Sauveur et imprégnée d’elles. Il a enseigné que tremper de temps en temps et superficiellement dans la doctrine du Christ et participer en partie à son Église rétablie ne peut pas produire la transformation spirituelle qui permet de marcher en nouveauté de vie. Il a enseigné qu’il faut plutôt la fidélité aux alliances, la constance dans l’engagement et le don de toute notre âme à Dieu pour recevoir les bénédictions de l’éternité, et que l’immersion totale dans l’Évangile du Sauveur et l’imprégnation par lui sont des étapes essentielles du processus qui consiste à naître de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Il ne dit pas que nous devons être parfaits. Il dit que nous devons être immergés. Restez dans l’eau, en quelque sorte."
+      },
+      {
+       "t": "p",
+       "text": "Et Elder D. Todd Christofferson a réconforté ceux qui pensent ne pas avoir changé assez vite. Dans son discours « Born Again » (titre original anglais), à la conférence générale d’avril 2008, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on peut se demander pourquoi ce grand changement ne se produit pas plus vite en nous. Il a enseigné que, pour la plupart d’entre nous, les changements sont plus graduels et se produisent avec le temps, que renaître est davantage un processus qu’un événement, et que s’engager dans ce processus est le but central de la condition mortelle."
+      },
+      {
+       "t": "p",
+       "text": "C’est un processus. Si vous y travaillez encore, vous êtes en bonne compagnie. Voilà à quoi ressemble la vie dans la maison."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai à propos de son propre baptême, ou d’un baptême auquel il a assisté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le baptême de l’Éthiopien",
+    "ref": "Acts 8:36–39",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Philippe était un disciple qui a rencontré un haut fonctionnaire d’Éthiopie sur une route du désert. L’homme lisait le livre d’Ésaïe et ne le comprenait pas. Philippe lui a expliqué qu’il parlait de Jésus. Puis quelque chose s’est passé."
+     },
+     {
+      "t": "quote",
+      "text": "Comme ils continuaient leur chemin, ils rencontrèrent de l'eau. Et l'eunuque dit: Voici de l'eau; qu'est-ce qui empêche que je sois baptisé? Philippe dit: Si tu crois de tout ton cœur, cela est possible. L'eunuque répondit: Je crois que Jésus-Christ est le Fils de Dieu. Il fit arrêter le char; Philippe et l'eunuque descendirent tous deux dans l'eau, et Philippe baptisa l'eunuque. Quand ils furent sortis de l'eau, l'Esprit du Seigneur enleva Philippe, et l'eunuque ne le vit plus. Tandis que, joyeux, il poursuivait sa route,"
+     },
+     {
+      "t": "p",
+      "text": "Il a vu de l’eau, et il a demandé ce qui l’empêchait d’être baptisé. Rien ne l’empêchait. Il est descendu, il est remonté, et il a poursuivi sa route plein de joie. Voilà la porte, et la joie de l’autre côté."
+     }
+    ],
+    "show": "Actes 8:36–39"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici trois choses à essayer cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, souvenez-vous de votre baptême. Retrouvez la date. Pensez à ceux qui étaient là et à ce que vous avez ressenti. Si vous le pouvez, regardez une photo ou un certificat. Laissez le souvenir vous rappeler la promesse."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, soyez attentif pendant la Sainte-Cène. Au lieu de laisser votre esprit vagabonder, pensez à une promesse que vous avez faite lors de votre baptême et demandez-vous comment vous l’avez tenue cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous connaissez quelqu’un qui n’est pas baptisé, priez pour avoir l’occasion de lui dire ce que cela représente pour vous. Ne forcez pas. Soyez simplement ouvert. La porte est pour tous."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le baptême est la porte d’une vie nouvelle. Je sais que Jésus-Christ nous a montré le chemin. J’ai ressenti l’Esprit en essayant de tenir les promesses que j’ai faites. Je sais que le Seigneur tient aussi ses promesses. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La porte d’une maison",
+   "invitations": [
+    "Je vous invite à vous souvenir de votre baptême. Retrouvez la date. Pensez à ceux qui étaient là et à ce que vous avez ressenti.",
+    "Je vous invite à utiliser la Sainte-Cène pour penser à une promesse que vous avez faite lors de votre baptême, et à vous demander comment vous l’avez tenue cette semaine.",
+    "Je vous invite à prier pour avoir l’occasion de dire ce que signifie le baptême pour vous à quelqu’un qui n’est pas baptisé."
+   ],
+   "blessings": [
+    "Vous vous souviendrez de la promesse que vous avez faite, et du pardon qui l’a accompagnée.",
+    "Vous aurez son Esprit avec vous toujours.",
+    "Vous connaîtrez la joie d’aider quelqu’un à venir au Christ."
+   ],
+   "closingVerse": {
+    "ref": "2 Nephi 31:17",
+    "text": "C’est pourquoi, faites les choses dont je vous ai dit que j’ai vu que votre Seigneur et votre Rédempteur les ferait; car c’est pour cela qu’elles m’ont été montrées, afin que vous connaissiez la porte par laquelle vous devez entrer. Car la porte par laquelle vous devez entrer est le repentir et le baptême d’eau; et ensuite vient le pardon de vos péchés par le feu et par le Saint-Esprit.",
+    "show": "2 Néphi 31:17"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une alliance de mariage est une petite chose. Un petit cercle de métal. On pourrait en acheter une pour quelques euros. Elle ne fait pas grand-chose par elle-même."
+    },
+    {
+     "t": "p",
+     "text": "Mais mettez-la au doigt de quelqu’un qui vient de faire une promesse, et elle signifie tout. Elle dit : j’appartiens à quelqu’un. Elle dit : j’ai fait un vœu, et j’ai l’intention de le tenir. Elle le rappelle à cette personne chaque jour, chaque fois qu’elle baisse les yeux."
+    },
+    {
+     "t": "p",
+     "text": "Le baptême est ainsi. L’eau elle-même n’est que de l’eau. Un bassin, des fonts, une rivière. Mais quand une personne y descend après s’être repentie et avoir cru en Jésus-Christ, elle devient le signe d’une promesse. La personne dit à Dieu : je suis à Toi. Et Dieu dit : Je suis à toi aussi."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de cette promesse. D’où elle vient, pourquoi elle compte, et comment nous pouvons la porter chaque jour, comme on porte une alliance."
+    },
+    {
+     "t": "p",
+     "text": "Je dirai ce que Jésus a fait, ce que les Écritures disent que le baptême fait pour nous, et ce que nous promettons en entrant dans l’eau."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le baptême est une alliance, une promesse réciproque avec Dieu. Jésus-Christ a donné l’exemple, et quand nous sommes baptisés et recevons le Saint-Esprit, nous naissons de nouveau à une vie nouvelle avec Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La première chose à savoir est que Jésus l’a fait le premier."
+      },
+      {
+       "t": "p",
+       "text": "Il n’a pas envoyé les autres dans l’eau en restant sur la rive. Il y est allé Lui-même. Il est allé au Jourdain et a demandé à Jean de Le baptiser."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 3:13–17",
+       "show": "Matthieu 3:13–17",
+       "text": "Alors Jésus vint de la Galilée au Jourdain vers Jean, pour être baptisé par lui. Mais Jean s'y opposait, en disant: C'est moi qui ai besoin d'être baptisé par toi, et tu viens à moi! Jésus lui répondit: Laisse faire maintenant, car il est convenable que nous accomplissions ainsi tout ce qui est juste. Et Jean ne lui résista plus. Dès que Jésus eut été baptisé, il sortit de l'eau. Et voici, les cieux s'ouvrirent, et il vit l'Esprit de Dieu descendre comme une colombe et venir sur lui. Et voici, une voix fit entendre des cieux ces paroles: Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection."
+      },
+      {
+       "t": "p",
+       "text": "Le ciel s’est ouvert. L’Esprit est descendu. Le Père a parlé. Chaque fois que quelqu’un dit que le baptême n’est qu’une formalité, je pense à cette scène. Elle était tout sauf une formalité."
+      },
+      {
+       "t": "p",
+       "text": "Pourquoi le Fils sans péché de Dieu a-t-Il fait cela ? Néphi a donné la réponse."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:5–7",
+       "show": "2 Néphi 31:5–7",
+       "text": "Et maintenant, si l’Agneau de Dieu, qui est saint, a besoin d’être baptisé d’eau pour accomplir tout ce qui est juste, oh! alors, à combien plus forte raison nous, qui ne sommes pas saints, avons-nous besoin d’être baptisés, oui, d’eau! Et maintenant, je voudrais vous demander, mes frères bien-aimés, en quoi l’Agneau de Dieu a accompli tout ce qui est juste en étant baptisé d’eau? Ne savez-vous pas qu’il était saint? Mais malgré qu’il soit saint, il montre aux enfants des hommes que, selon la chair, il s’humilie devant le Père et témoigne au Père qu’il lui obéira en gardant ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "L’obéissance. L’humilité. Un témoignage au Père. S’Il avait besoin de montrer cela, nous en avons certainement besoin. Quand nous Le suivons dans l’eau, nous disons : je veux être comme Toi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que fait le baptême pour nous ? Les Écritures donnent une réponse claire et simple."
+      },
+      {
+       "t": "p",
+       "text": "Nicodème est venu trouver Jésus de nuit. C’était un homme instruit. Et le Sauveur lui a dit quelque chose qui a dû le surprendre."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Né d’eau et d’Esprit. Une naissance est un commencement. On ne choisit pas de naître la première fois. Mais on choisit cette seconde naissance. C’est ce qui fait du baptême une alliance. C’est quelque chose à quoi nous disons oui."
+      },
+      {
+       "t": "p",
+       "text": "Le jour de la Pentecôte, une foule venait d’entendre qu’elle avait rejeté le Fils de Dieu. Elle était profondément troublée."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 2:37–38",
+       "show": "Actes 2:37–38",
+       "text": "Après avoir entendu ce discours, ils eurent le cœur vivement touché, et ils dirent à Pierre et aux autres apôtres: Hommes frères, que ferons-nous? Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Que ferons-nous ? Une question que tout cœur honnête pose. Et la réponse n’était pas compliquée. Repentez-vous. Soyez baptisés. Recevez le Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar a dit ce que ce Saint-Esprit fait ensuite en nous. Dans son discours « Clean Hands and a Pure Heart » (titre original anglais), à la conférence générale d’octobre 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque nous naissons de nouveau et nous efforçons d’avoir toujours son Esprit avec nous, le Saint-Esprit sanctifie et affine notre âme comme par le feu, et qu’en fin de compte nous devons nous tenir sans tache devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "L’alliance se met au doigt le jour du baptême. Mais l’œuvre qui consiste à devenir sans tache dure toute la vie avec l’aide de l’Esprit. Nous ne la faisons pas seuls."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quelle image le baptême peint-il ? L’apôtre Paul l’explique dans sa lettre aux Romains."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:3–5",
+       "show": "Romains 6:3–5",
+       "text": "Ignorez-vous que nous tous qui avons été baptisés en Jésus-Christ, c'est en sa mort que nous avons été baptisés? Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, de même nous aussi nous marchions en nouveauté de vie. En effet, si nous sommes devenus une même plante avec lui par la conformité à sa mort, nous le serons aussi par la conformité à sa résurrection,"
+      },
+      {
+       "t": "p",
+       "text": "Cela m’explique pourquoi l’immersion compte. Nous descendons. Nous remontons. Cela nous rappelle la mort et la résurrection de Jésus-Christ. Et puis Paul dit : marchez en nouveauté de vie. Pas seulement se sentir nouveau, mais marcher nouveau. Vivre nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar a aidé beaucoup d’entre nous à comprendre ce qu’est vraiment ce changement. Dans son discours « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans les mérites, la miséricorde et la grâce du saint Messie. En choisissant de suivre le Maître, nous choisissons d’être changés, c’est-à-dire de renaître spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez qui fait le plus gros du travail. C’est rendu possible par les mérites, la miséricorde et la grâce du saint Messie. Nous ne changeons pas en serrant les dents. Nous changeons en nous appuyant sur Lui."
+      },
+      {
+       "t": "p",
+       "text": "Pensez à une alliance portée depuis de nombreuses années. Elle fait partie de la main. De la même façon, une vie vécue sous cette alliance devient peu à peu une partie de ce que nous sommes."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Chaque alliance représente un vœu. Quel est le vœu du baptême ?"
+      },
+      {
+       "t": "p",
+       "text": "Alma l’a exposé à un groupe de personnes venues l’entendre enseigner dans le désert. Elles voulaient rejoindre le peuple de Dieu. Il leur a demandé ce qu’elles étaient prêtes à faire."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "C’est un vœu qui concerne les gens. Porter les fardeaux. Pleurer avec ceux qui sont tristes. Consoler ceux qui sont seuls. Être témoin. C’est un vœu sur la façon dont nous traitons ceux qui nous entourent, et dont nous nous présentons devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Et il y a une promesse du côté de Dieu. Il déversera plus abondamment son Esprit. Dans toute vraie alliance, les deux côtés donnent quelque chose."
+      },
+      {
+       "t": "p",
+       "text": "Dans la révélation moderne, le Seigneur a décrit qui est prêt à prendre ce vœu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:37",
+       "show": "Doctrine et Alliances 20:37",
+       "text": "De plus, à titre de commandement à l’Église, concernant la manière de baptiser: Tous ceux qui s’humilient devant Dieu, désirent être baptisés, se présentent le cœur brisé et l’esprit contrit, témoignent devant l’Église qu’ils se sont sincèrement repentis de tous leurs péchés et sont disposés à prendre sur eux le nom de Jésus-Christ, étant déterminés à le servir jusqu’à la fin, et montrent vraiment par leurs œuvres qu’ils ont reçu de l’Esprit du Christ pour la rémission de leurs péchés, ceux-là seront reçus par le baptême dans son Église."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur brisé et un esprit contrit. Disposé à prendre sur soi son nom. Déterminé à servir jusqu’à la fin. Quand on porte une alliance, on dit qu’on ne va pas l’enlever. C’est la même chose ici. Jusqu’à la fin."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Qui peut accomplir cette ordonnance, et comment ? Le Seigneur a été très précis, et pour une bonne raison."
+      },
+      {
+       "t": "p",
+       "text": "Quand le Sauveur ressuscité a rendu visite au peuple des Amériques, Il a dit à ses douze disciples exactement ce qu’ils devaient dire."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:23–26",
+       "show": "3 Néphi 11:23–26",
+       "text": "En vérité, je vous dis que quiconque se repent de ses péchés à cause de vos paroles et désire être baptisé en mon nom, vous le baptiserez de cette manière: voici, vous descendrez et vous vous tiendrez dans l’eau, et vous le baptiserez en mon nom. Et maintenant, voici, telles sont les paroles que vous direz, les appelant par leur nom, disant: Ayant reçu l’autorité de Jésus-Christ, je te baptise au nom du Père, et du Fils, et du Saint-Esprit. Amen. Et alors, vous les immergerez dans l’eau et ressortirez de l’eau."
+      },
+      {
+       "t": "p",
+       "text": "La personne est appelée par son nom. Celui qui baptise a l’autorité de Jésus-Christ. Les paroles sont les mêmes à chaque fois. Et la personne est immergée."
+      },
+      {
+       "t": "p",
+       "text": "Imaginez un mariage célébré par quelqu’un qui n’a pas l’autorité de marier. Le couple serait peut-être sincère, mais le mariage ne serait pas légal. D’une manière bien plus importante, le baptême a besoin de l’autorité du Seigneur pour compter. C’est pourquoi la prêtrise est si importante dans cette œuvre."
+      },
+      {
+       "t": "p",
+       "text": "Et une promesse suit pour chaque personne qui fait ce pas."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:33",
+       "show": "3 Néphi 11:33",
+       "text": "Et quiconque croit en moi et est baptisé, celui-là sera sauvé; et ce sont ceux-là qui hériteront le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Quiconque. Ce mot veut dire tout le monde. Jeune ou vieux. Nouveau dans la foi ou croyant de longue date. Quiconque croit et est baptisé."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Voici la question que je trouve la plus importante. Comment garder cette alliance vivante, pour qu’elle ne devienne pas quelque chose que j’ai fait il y a longtemps ?"
+      },
+      {
+       "t": "p",
+       "text": "Une alliance peut rester au doigt quarante ans. Mais un bon mariage n’est pas maintenu en vie par l’anneau. Il l’est par des choix quotidiens. Il en va de même du baptême."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur nous a donné la Sainte-Cène afin que nous renouvelions l’alliance chaque semaine."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:77",
+       "show": "Doctrine et Alliances 20:77",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Écoutez les paroles. Prendre sur soi son nom. Toujours se souvenir de Lui. Garder ses commandements. Toujours avoir son Esprit. Ce sont les promesses du baptême, prononcées de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks l’a bien dit dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996 :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, de l’acte en apparence petit de renouveler consciemment et avec respect nos alliances baptismales, vient un renouvellement des bénédictions du baptême d’eau et d’Esprit, afin que nous ayons toujours son Esprit avec nous. Ainsi, nous serons tous guidés, et ainsi nous pourrons tous être purifiés."
+      },
+      {
+       "t": "p",
+       "text": "Consciemment. Avec respect. Voilà le secret. Il ne s’agit pas du pain. Il s’agit de la manière dont nous pensons en le prenant."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar, dans « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007, a décrit jusqu’où notre engagement doit aller :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’après être sortis des eaux du baptême, notre âme a besoin d’être continuellement immergée dans la vérité et la lumière de l’Évangile du Sauveur et imprégnée d’elles. Il a enseigné que tremper de temps en temps et superficiellement dans la doctrine du Christ et participer en partie à son Église rétablie ne peut pas produire la transformation spirituelle qui permet de marcher en nouveauté de vie. Il a enseigné qu’il faut plutôt la fidélité aux alliances, la constance dans l’engagement et le don de toute notre âme à Dieu pour recevoir les bénédictions de l’éternité, et que l’immersion totale dans l’Évangile du Sauveur et l’imprégnation par lui sont des étapes essentielles du processus qui consiste à naître de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Une alliance se porte tout le temps, pas seulement le dimanche. C’est ainsi qu’Elder Bednar décrit notre qualité de disciple. Constante. Entière. Pas occasionnelle."
+      },
+      {
+       "t": "p",
+       "text": "Enfin, Elder D. Todd Christofferson a dit quelque chose pour la personne qui pense : « Je ne change pas assez vite. » Dans son discours « Born Again » (titre original anglais), à la conférence générale d’avril 2008, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on peut se demander pourquoi ce grand changement ne se produit pas plus vite en nous. Il a enseigné que, pour la plupart d’entre nous, les changements sont plus graduels et se produisent avec le temps, que renaître est davantage un processus qu’un événement, et que s’engager dans ce processus est le but central de la condition mortelle."
+      },
+      {
+       "t": "p",
+       "text": "Un processus. Comme une alliance qui s’use et devient lisse avec le temps. Soyez patient. Continuez."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai à propos de son propre baptême, ou d’un baptême auquel il a assisté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Alma baptise aux eaux de Mormon",
+    "ref": "Mosiah 18:12–16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un prophète nommé Alma avait fui devant un roi méchant. Il enseignait en secret, et des centaines de personnes ont cru. Près d’un bassin tranquille appelé les eaux de Mormon, il a commencé à les baptiser."
+     },
+     {
+      "t": "quote",
+      "text": "Et alors, il arriva qu’Alma prit Hélam, lequel était un des premiers, et alla se tenir dans l’eau, et s’écria, disant: Ô Seigneur, déverse ton Esprit sur ton serviteur, afin qu’il fasse cette œuvre avec sainteté de cœur. Et lorsqu’il eut dit ces paroles, l’Esprit du Seigneur fut sur lui, et il dit: Hélam, je te baptise, ayant autorité du Dieu Tout-Puissant, en témoignage que tu as conclu l’alliance de le servir jusqu’à ce que tu sois mort quant au corps mortel; et que l’Esprit du Seigneur soit déversé sur toi; et qu’il t’accorde la vie éternelle, par l’intermédiaire de la rédemption du Christ, qu’il a préparé dès la fondation du monde. Et lorsqu’Alma eut dit ces paroles, Alma et Hélam furent tous deux ensevelis dans l’eau; et ils se levèrent et sortirent de l’eau avec allégresse, remplis de l’Esprit. Et ensuite, Alma en prit un autre, et alla une deuxième fois dans l’eau, et le baptisa de la même manière que le premier, seulement il ne s’ensevelit plus dans l’eau. Et c’est de cette manière qu’il baptisa tous ceux qui allèrent dans le lieu de Mormon; et ils étaient au nombre d’environ deux cent quatre âmes; oui, et ils furent baptisés dans les eaux de Mormon, et furent remplis de la grâce de Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Remarquez qu’Alma a d’abord prié. Il a demandé l’Esprit afin de pouvoir faire cette œuvre avec un cœur saint. Et remarquez ce qui s’est passé ensuite. Ils sont sortis de l’eau pleins de joie. Ils ont été remplis de l’Esprit. Et environ deux cent quatre personnes y ont été baptisées."
+     }
+    ],
+    "show": "Mosiah 18:12–16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques façons simples de vivre cela."
+    },
+    {
+     "t": "p",
+     "text": "Pensez au baptême comme à une alliance. Quand avez-vous regardé la vôtre pour la dernière fois ? Prenez quelques minutes tranquilles cette semaine pour penser à la promesse que vous avez faite. Notez une partie que vous voulez mieux tenir."
+    },
+    {
+     "t": "p",
+     "text": "Quand vous prenez la Sainte-Cène, essayez ceci. Avant que le pain n’arrive, choisissez un mot de l’alliance. Prendre. Se souvenir. Garder. Esprit. Laissez ce mot guider vos pensées."
+    },
+    {
+     "t": "p",
+     "text": "Et si quelqu’un près de vous pense au baptême, accueillez-le. Proposez de l’accompagner à une cérémonie. Vous serez peut-être la personne qui l’aidera à mettre l’alliance."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le baptême est réel et que la promesse est réelle des deux côtés. Je sais que Jésus-Christ a été baptisé pour nous montrer le chemin. J’ai ressenti le Saint-Esprit me guider quand j’ai essayé de garder mes alliances. Je sais qu’Il tient sa part. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une alliance de mariage",
+   "invitations": [
+    "Je vous invite à prendre quelques minutes tranquilles cette semaine pour penser à la promesse que vous avez faite lors de votre baptême. Notez une partie que vous voulez mieux tenir.",
+    "Je vous invite à choisir un mot de l’alliance avant la Sainte-Cène : Prendre, Se souvenir, Garder ou Esprit. Laissez ce mot guider vos pensées.",
+    "Je vous invite à accueillir quelqu’un qui pense au baptême. Proposez de l’accompagner à une cérémonie."
+   ],
+   "blessings": [
+    "Vous verrez plus clairement où vous pouvez progresser.",
+    "Vous prendrez la Sainte-Cène avec plus de sens, et l’Esprit sera avec vous.",
+    "Vous partagerez la joie de quelqu’un qui commence une alliance avec Dieu."
+   ],
+   "closingVerse": {
+    "ref": "John 14:15",
+    "text": "Si vous m'aimez, gardez mes commandements.",
+    "show": "Jean 14:15"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avez-vous déjà assisté à une cérémonie de naturalisation ? Une salle pleine de personnes venues de nombreux pays se tient ensemble. Certaines ont attendu des années. Elles ont étudié. Elles ont rempli des formulaires. Elles ont passé des examens. Puis un jour, elles lèvent la main droite et font une promesse à leur nouveau pays."
+    },
+    {
+     "t": "p",
+     "text": "Quand c’est fini, quelque chose a changé. Ce sont les mêmes visages, les mêmes noms, les mêmes histoires. Mais elles appartiennent maintenant. Elles ont des droits qu’elles n’avaient pas avant. Elles portent un nouveau nom : citoyen."
+    },
+    {
+     "t": "p",
+     "text": "Le baptême a quelque chose de ce sentiment. Nous venons de nombreux endroits. Nous avons commis de nombreuses erreurs. Et Jésus-Christ dit : il y a un moyen d’appartenir. Viens, prends mon nom. Fais une promesse. Deviens citoyen de mon royaume."
+    },
+    {
+     "t": "p",
+     "text": "L’apôtre Paul a dit aux nouveaux croyants : « Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu » (Éphésiens 2:19). C’est ce qui arrive au baptême."
+    },
+    {
+     "t": "p",
+     "text": "Je veux parler de la façon dont nous y arrivons. L’exemple que le Christ a donné, ce que le baptême fait, et les promesses que nous faisons en tant que nouveaux citoyens de son royaume."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Par le baptême, nous prenons sur nous le nom de Jésus-Christ et rejoignons son royaume. Il a donné l’exemple, Il nous donne la puissance par le Saint-Esprit, et Il nous demande de vivre comme son peuple toute notre vie."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Regardons le premier citoyen du royaume. Jésus Lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Il est venu au Jourdain et a demandé à Jean de Le baptiser. Jean pensait que ce devrait être l’inverse."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 3:13–17",
+       "show": "Matthieu 3:13–17",
+       "text": "Alors Jésus vint de la Galilée au Jourdain vers Jean, pour être baptisé par lui. Mais Jean s'y opposait, en disant: C'est moi qui ai besoin d'être baptisé par toi, et tu viens à moi! Jésus lui répondit: Laisse faire maintenant, car il est convenable que nous accomplissions ainsi tout ce qui est juste. Et Jean ne lui résista plus. Dès que Jésus eut été baptisé, il sortit de l'eau. Et voici, les cieux s'ouvrirent, et il vit l'Esprit de Dieu descendre comme une colombe et venir sur lui. Et voici, une voix fit entendre des cieux ces paroles: Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection."
+      },
+      {
+       "t": "p",
+       "text": "« Accomplir tout ce qui est juste. » Cette expression veut dire faire tout ce que Dieu exige. Jésus a montré que personne n’en est exempté. Et Il l’a montré devant témoins, avec l’approbation du ciel."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a expliqué le raisonnement par un argument simple."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:5–7",
+       "show": "2 Néphi 31:5–7",
+       "text": "Et maintenant, si l’Agneau de Dieu, qui est saint, a besoin d’être baptisé d’eau pour accomplir tout ce qui est juste, oh! alors, à combien plus forte raison nous, qui ne sommes pas saints, avons-nous besoin d’être baptisés, oui, d’eau! Et maintenant, je voudrais vous demander, mes frères bien-aimés, en quoi l’Agneau de Dieu a accompli tout ce qui est juste en étant baptisé d’eau? Ne savez-vous pas qu’il était saint? Mais malgré qu’il soit saint, il montre aux enfants des hommes que, selon la chair, il s’humilie devant le Père et témoigne au Père qu’il lui obéira en gardant ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "S’Il l’a fait, à combien plus forte raison devrions-nous le faire. C’est un argument qui n’a pas besoin de longue explication. Quand le chef passe le premier, le reste d’entre nous suit."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Maintenant, que fait vraiment le baptême ? Jésus l’a expliqué clairement à un homme nommé Nicodème."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Voilà. L’entrée du royaume. L’eau et l’Esprit. Comme un pays avec une porte, et deux clés. Nous ne pouvons pas nous passer de l’une ou de l’autre."
+      },
+      {
+       "t": "p",
+       "text": "Pierre a dit à peu près la même chose le jour de la Pentecôte."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 2:37–38",
+       "show": "Actes 2:37–38",
+       "text": "Après avoir entendu ce discours, ils eurent le cœur vivement touché, et ils dirent à Pierre et aux autres apôtres: Hommes frères, que ferons-nous? Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Trois choses nous sont données ici. Nous nous repentons. Nous sommes baptisés. Et nous recevons le don du Saint-Esprit. La première est notre changement de cœur. La deuxième est l’alliance. La troisième est le pouvoir de la vivre."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar a décrit ce que cet Esprit fait pour le nouveau citoyen. Dans son discours « Clean Hands and a Pure Heart » (titre original anglais), à la conférence générale d’octobre 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque nous naissons de nouveau et nous efforçons d’avoir toujours son Esprit avec nous, le Saint-Esprit sanctifie et affine notre âme comme par le feu, et qu’en fin de compte nous devons nous tenir sans tache devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le Saint-Esprit est comme un guide qui connaît les lois et les routes du nouveau pays. Il nous enseigne, nous corrige et nous purifie en chemin."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que veut dire naître de nouveau ? Paul en a donné l’image la plus vivante."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:3–5",
+       "show": "Romains 6:3–5",
+       "text": "Ignorez-vous que nous tous qui avons été baptisés en Jésus-Christ, c'est en sa mort que nous avons été baptisés? Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, de même nous aussi nous marchions en nouveauté de vie. En effet, si nous sommes devenus une même plante avec lui par la conformité à sa mort, nous le serons aussi par la conformité à sa résurrection,"
+      },
+      {
+       "t": "p",
+       "text": "Nous entrons dans l’eau comme l’ancienne personne. Nous en sortons comme la nouvelle. C’est un ensevelissement et une résurrection en un seul acte."
+      },
+      {
+       "t": "p",
+       "text": "C’est pourquoi la cérémonie ne peut pas être faite à moitié. L’ancienne vie est déposée, et la nouvelle vie est prise."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar nous a aidés à voir la profondeur de cela. Dans son discours « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans les mérites, la miséricorde et la grâce du saint Messie. En choisissant de suivre le Maître, nous choisissons d’être changés, c’est-à-dire de renaître spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Fondamental et permanent. Un nouveau citoyen ne retourne pas dans l’ancien pays le week-end. Nous sommes changés, et nous vivons ainsi."
+      },
+      {
+       "t": "p",
+       "text": "Et le changement ne vient pas de notre propre force. Il est rendu possible par les mérites, la miséricorde et la grâce du saint Messie. Cela veut dire que nous pouvons commencer, même quand nous nous sentons faibles. Nous ne le faisons pas seuls."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand une personne devient citoyenne, elle prête serment. Quel est le serment du baptême ?"
+      },
+      {
+       "t": "p",
+       "text": "Alma en a donné la description la plus claire aux eaux de Mormon. Il a posé au peuple une série de questions, et chacune était une promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Regardez la première ligne. Entrer dans la bergerie de Dieu. Être appelé son peuple. C’est le langage de l’appartenance. Et les devoirs de cette citoyenneté sont tendres. Porter les fardeaux les uns des autres. Pleurer avec ceux qui pleurent. Consoler ceux qui ont besoin de consolation."
+      },
+      {
+       "t": "p",
+       "text": "Un bon citoyen ne protège pas seulement ses propres droits. Il veille sur ses voisins. Il en va de même pour un disciple."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur décrit qui est prêt pour cela de nos jours."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:37",
+       "show": "Doctrine et Alliances 20:37",
+       "text": "De plus, à titre de commandement à l’Église, concernant la manière de baptiser: Tous ceux qui s’humilient devant Dieu, désirent être baptisés, se présentent le cœur brisé et l’esprit contrit, témoignent devant l’Église qu’ils se sont sincèrement repentis de tous leurs péchés et sont disposés à prendre sur eux le nom de Jésus-Christ, étant déterminés à le servir jusqu’à la fin, et montrent vraiment par leurs œuvres qu’ils ont reçu de l’Esprit du Christ pour la rémission de leurs péchés, ceux-là seront reçus par le baptême dans son Église."
+      },
+      {
+       "t": "p",
+       "text": "Prendre sur soi le nom de Jésus-Christ. C’est la promesse au cœur de tout. Nous prenons son nom. Nous sommes connus par lui. Et nous essayons de vivre d’une manière qui l’honore."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une cérémonie de naturalisation a un officiel qui la dirige. Quelqu’un qui a l’autorité de dire : vous êtes maintenant l’un des nôtres. Le baptême aussi."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a donné à ses disciples les paroles exactes qu’ils devaient utiliser."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:23–26",
+       "show": "3 Néphi 11:23–26",
+       "text": "En vérité, je vous dis que quiconque se repent de ses péchés à cause de vos paroles et désire être baptisé en mon nom, vous le baptiserez de cette manière: voici, vous descendrez et vous vous tiendrez dans l’eau, et vous le baptiserez en mon nom. Et maintenant, voici, telles sont les paroles que vous direz, les appelant par leur nom, disant: Ayant reçu l’autorité de Jésus-Christ, je te baptise au nom du Père, et du Fils, et du Saint-Esprit. Amen. Et alors, vous les immergerez dans l’eau et ressortirez de l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Ayant reçu l’autorité de Jésus-Christ. Cette ligne n’est pas une décoration. Elle est au cœur de ce qui rend cette ordonnance valide. La prêtrise est l’autorité que Dieu donne à ses serviteurs pour agir en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Cela veut dire aussi que la personne baptisée reçoit un témoignage venu du ciel que la promesse est réelle. Les paroles sont les mêmes, que ce soit dans des fonts en ville ou dans une rivière à la campagne."
+      },
+      {
+       "t": "p",
+       "text": "Et Il a donné cette promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:33",
+       "show": "3 Néphi 11:33",
+       "text": "Et quiconque croit en moi et est baptisé, celui-là sera sauvé; et ce sont ceux-là qui hériteront le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Hériter le royaume de Dieu. C’est ce que font les citoyens. Ils héritent de droits et de bénédictions. Et le Sauveur invite chacun à les réclamer."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Maintenant, un citoyen doit vivre dans le pays. Un certificat de nationalité ne signifie rien si l’on ne se présente jamais."
+      },
+      {
+       "t": "p",
+       "text": "Alors comment vivons-nous notre baptême ? L’un des meilleurs moyens est la Sainte-Cène. Chaque semaine, nous renouvelons les promesses que nous avons faites."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:77",
+       "show": "Doctrine et Alliances 20:77",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Chaque dimanche, nous disons de nouveau que nous sommes disposés à prendre sur nous son nom. Chaque dimanche, nous entendons la promesse que nous pourrons toujours avoir son Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks a enseigné comment cela fonctionne. Dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, de l’acte en apparence petit de renouveler consciemment et avec respect nos alliances baptismales, vient un renouvellement des bénédictions du baptême d’eau et d’Esprit, afin que nous ayons toujours son Esprit avec nous. Ainsi, nous serons tous guidés, et ainsi nous pourrons tous être purifiés."
+      },
+      {
+       "t": "p",
+       "text": "Guidés et purifiés. Deux dons qui viennent d’actes petits et respectueux, accomplis encore et encore."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar a lancé un défi sur la manière de vivre cela pleinement. Dans son discours « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’après être sortis des eaux du baptême, notre âme a besoin d’être continuellement immergée dans la vérité et la lumière de l’Évangile du Sauveur et imprégnée d’elles. Il a enseigné que tremper de temps en temps et superficiellement dans la doctrine du Christ et participer en partie à son Église rétablie ne peut pas produire la transformation spirituelle qui permet de marcher en nouveauté de vie. Il a enseigné qu’il faut plutôt la fidélité aux alliances, la constance dans l’engagement et le don de toute notre âme à Dieu pour recevoir les bénédictions de l’éternité, et que l’immersion totale dans l’Évangile du Sauveur et l’imprégnation par lui sont des étapes essentielles du processus qui consiste à naître de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Un citoyen qui vit dans le pays chaque jour connaît ses routes et ses habitants. Un disciple qui vit dans l’Évangile chaque jour connaît la voix du Seigneur et ses voies."
+      },
+      {
+       "t": "p",
+       "text": "Et Elder D. Todd Christofferson a offert de la patience à ceux qui se sentent en retard. Dans son discours « Born Again » (titre original anglais), à la conférence générale d’avril 2008, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on peut se demander pourquoi ce grand changement ne se produit pas plus vite en nous. Il a enseigné que, pour la plupart d’entre nous, les changements sont plus graduels et se produisent avec le temps, que renaître est davantage un processus qu’un événement, et que s’engager dans ce processus est le but central de la condition mortelle."
+      },
+      {
+       "t": "p",
+       "text": "Les nouveaux citoyens mettent du temps à se sentir chez eux. Il en va de même ici. Si vous apprenez encore, vous êtes dans les temps."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai à propos de son propre baptême, ou d’un baptême auquel il a assisté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Corneille et sa maison",
+    "ref": "Acts 10:44–48",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Corneille était un officier romain qui priait et donnait aux pauvres. Dieu a envoyé Pierre pour l’instruire, lui et sa famille. Pendant que Pierre parlait encore, quelque chose s’est produit qui a surpris tout le monde."
+     },
+     {
+      "t": "quote",
+      "text": "Comme Pierre prononçait encore ces mots, le Saint-Esprit descendit sur tous ceux qui écoutaient la parole. Tous les fidèles circoncis qui étaient venus avec Pierre furent étonnés de ce que le don du Saint-Esprit était aussi répandu sur les païens. Car ils les entendaient parler en langues et glorifier Dieu. Alors Pierre dit: Peut-on refuser l'eau du baptême à ceux qui ont reçu le Saint-Esprit aussi bien que nous? Et il ordonna qu'ils fussent baptisés au nom du Seigneur. Sur quoi ils le prièrent de rester quelques jours auprès d'eux."
+     },
+     {
+      "t": "p",
+      "text": "Pierre a posé une question simple. Peut-on refuser l’eau ? La réponse était non. Quiconque a un cœur croyant est bienvenu dans le royaume. Un officier romain, étranger pour la plupart des amis de Pierre, est devenu concitoyen ce jour-là."
+     }
+    ],
+    "show": "Actes 10:44–48"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques choses que vous pouvez faire cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Pensez à votre nom. Quand vous vous présentez, vous dites votre nom. Au baptême, nous prenons aussi son nom. Choisissez une façon d’agir cette semaine qui ferait honneur à son nom."
+    },
+    {
+     "t": "p",
+     "text": "Ensuite, préparez-vous à la Sainte-Cène. Avant la réunion, prenez une minute de calme et demandez-vous : « Qu’ai-je fait cette semaine qui correspond à ma promesse ? Que pourrais-je mieux faire ? »"
+    },
+    {
+     "t": "p",
+     "text": "Enfin, cherchez autour de vous quelqu’un qui se sent étranger à l’église ou dans le quartier. Dites bonjour. Asseyez-vous avec lui. Aidez-le à sentir qu’il appartient."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le baptême est la porte du royaume du Christ. Je sais qu’Il est le Fils de Dieu et qu’Il a donné l’exemple. J’ai senti cette promesse renouvelée dans ma propre vie, et j’ai vu l’Esprit la confirmer. Je témoigne que la porte est ouverte à tous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une cérémonie de naturalisation",
+   "invitations": [
+    "Je vous invite à choisir une façon d’agir cette semaine qui honore le nom de Jésus-Christ, que vous avez pris sur vous lors de votre baptême.",
+    "Je vous invite à vous préparer à la Sainte-Cène en vous demandant : « Qu’ai-je fait cette semaine qui correspond à ma promesse ? Que pourrais-je mieux faire ? »",
+    "Je vous invite à chercher quelqu’un qui se sent étranger à l’église ou dans le quartier. Dites bonjour et asseyez-vous avec lui."
+   ],
+   "blessings": [
+    "Vous sentirez ce que signifie appartenir à Jésus-Christ.",
+    "Vous prendrez la Sainte-Cène prêt à renouveler votre alliance.",
+    "Quelqu’un sentira qu’il appartient, et vous le sentirez aussi."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 3:27",
+    "text": "vous tous, qui avez été baptisés en Christ, vous avez revêtu Christ.",
+    "show": "Galates 3:27"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une graine n’a pas l’air de grand-chose. Un point brun dans le creux de la main. On pourrait la croire morte. Mais plantez-la, et quelque chose de remarquable se produit."
+    },
+    {
+     "t": "p",
+     "text": "D’abord, la graine va dans la terre. Elle est ensevelie. Elle est couverte de terre, et pendant un moment, rien ne semble se passer. L’ancienne graine a disparu. Puis une petite pousse verte perce le sol. Quelque chose de nouveau est sorti de l’ancien."
+    },
+    {
+     "t": "p",
+     "text": "Un fermier connaît ce rythme. L’ensevelissement, puis la vie. Tout jardinier lui fait confiance."
+    },
+    {
+     "t": "p",
+     "text": "L’apôtre Paul a utilisé cette image quand il a parlé du baptême. Il a dit que nous sommes plantés ensemble avec le Christ. Nous descendons dans l’eau comme la graine entre dans le sol. Et nous remontons dans une vie nouvelle."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de la graine et de l’eau. Nous verrons ce que Jésus a fait, ce que le baptême nous donne, et comment aider la vie nouvelle à grandir après être sortis de l’eau."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le baptême ensevelit l’ancienne vie et nous plante dans le Christ afin qu’une vie nouvelle puisse grandir. Par le Saint-Esprit et les alliances que nous gardons, cette vie peut continuer de grandir chaque jour."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La première plantation a été faite par le Sauveur Lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Il a demandé à Jean de Le baptiser dans le Jourdain. Jean ne voulait pas. Jésus a insisté."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 3:13–17",
+       "show": "Matthieu 3:13–17",
+       "text": "Alors Jésus vint de la Galilée au Jourdain vers Jean, pour être baptisé par lui. Mais Jean s'y opposait, en disant: C'est moi qui ai besoin d'être baptisé par toi, et tu viens à moi! Jésus lui répondit: Laisse faire maintenant, car il est convenable que nous accomplissions ainsi tout ce qui est juste. Et Jean ne lui résista plus. Dès que Jésus eut été baptisé, il sortit de l'eau. Et voici, les cieux s'ouvrirent, et il vit l'Esprit de Dieu descendre comme une colombe et venir sur lui. Et voici, une voix fit entendre des cieux ces paroles: Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection."
+      },
+      {
+       "t": "p",
+       "text": "Quand Il est remonté de l’eau, le ciel s’est ouvert. Le Père a dit qu’Il était satisfait. C’est ainsi que commence une bonne plantation."
+      },
+      {
+       "t": "p",
+       "text": "Néphi, dans le Livre de Mormon, a expliqué ce que Jésus enseignait par là."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:5–7",
+       "show": "2 Néphi 31:5–7",
+       "text": "Et maintenant, si l’Agneau de Dieu, qui est saint, a besoin d’être baptisé d’eau pour accomplir tout ce qui est juste, oh! alors, à combien plus forte raison nous, qui ne sommes pas saints, avons-nous besoin d’être baptisés, oui, d’eau! Et maintenant, je voudrais vous demander, mes frères bien-aimés, en quoi l’Agneau de Dieu a accompli tout ce qui est juste en étant baptisé d’eau? Ne savez-vous pas qu’il était saint? Mais malgré qu’il soit saint, il montre aux enfants des hommes que, selon la chair, il s’humilie devant le Père et témoigne au Père qu’il lui obéira en gardant ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Il a été obéissant. Il a été humble. Et Il l’a fait en public, pour que nous sachions quoi faire. À combien plus forte raison en avons-nous besoin. Tout est dit."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une graine est plantée pour que quelque chose puisse grandir. Qu’est-ce que le baptême aide à faire grandir en nous ?"
+      },
+      {
+       "t": "p",
+       "text": "Jésus a dit à Nicodème que la vie nouvelle commence par une seconde naissance."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "L’eau et l’Esprit. Comme la terre et le soleil. Une graine a besoin des deux. Si vous avez déjà fait pousser une plante, vous savez que l’eau seule ne suffit pas. La lumière doit l’atteindre. Au baptême, l’eau vient d’abord, puis le don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Le jour de la Pentecôte, quand des milliers de personnes voulaient savoir comment commencer, la réponse de Pierre a été claire."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 2:37–38",
+       "show": "Actes 2:37–38",
+       "text": "Après avoir entendu ce discours, ils eurent le cœur vivement touché, et ils dirent à Pierre et aux autres apôtres: Hommes frères, que ferons-nous? Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Repentez-vous. Soyez baptisés. Recevez le Saint-Esprit. C’est la plantation complète. Et par elle, nos péchés sont pardonnés. La terre est nettoyée."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar a parlé du long travail du Saint-Esprit après le baptême. Dans son discours « Clean Hands and a Pure Heart » (titre original anglais), à la conférence générale d’octobre 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque nous naissons de nouveau et nous efforçons d’avoir toujours son Esprit avec nous, le Saint-Esprit sanctifie et affine notre âme comme par le feu, et qu’en fin de compte nous devons nous tenir sans tache devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "C’est la saison de croissance. L’Esprit est le soleil qui reste avec nous. Jour après jour, Il nous façonne."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Alors pourquoi la plantation passe-t-elle par l’immersion sous l’eau ?"
+      },
+      {
+       "t": "p",
+       "text": "Paul l’a formulé ainsi, et je pense à une graine chaque fois que je le lis."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:3–5",
+       "show": "Romains 6:3–5",
+       "text": "Ignorez-vous que nous tous qui avons été baptisés en Jésus-Christ, c'est en sa mort que nous avons été baptisés? Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, de même nous aussi nous marchions en nouveauté de vie. En effet, si nous sommes devenus une même plante avec lui par la conformité à sa mort, nous le serons aussi par la conformité à sa résurrection,"
+      },
+      {
+       "t": "p",
+       "text": "Enseveli. Planté. Ressuscité. L’image est pleine de vie. Nous sommes ensevelis avec le Christ, et nous ressuscitons avec Lui pour marcher en nouveauté de vie. Notre ancienne manière est déposée. Une nouvelle manière commence."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar nous a aidés à comprendre la profondeur de cela. Dans son discours « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans les mérites, la miséricorde et la grâce du saint Messie. En choisissant de suivre le Maître, nous choisissons d’être changés, c’est-à-dire de renaître spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Un fermier ne fait pas pousser la graine. Il plante, il arrose et il attend. La croissance elle-même est un don. De la même façon, le changement en nous est rendu possible par le saint Messie. Notre part est de rester dans la terre, de continuer à Le choisir."
+      },
+      {
+       "t": "p",
+       "text": "C’est pourquoi le baptême est un commencement. Une graine en terre n’est pas un arbre achevé. Mais c’est un début, et il est plein d’espoir."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une graine a un but. Une alliance aussi. Quel est le but de la promesse que nous faisons au baptême ?"
+      },
+      {
+       "t": "p",
+       "text": "Alma l’a enseigné à un groupe de croyants rassemblés près d’un bassin d’eau dans le désert. Il leur a demandé ce qu’ils avaient dans le cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "C’est un jardin où l’on grandit ensemble. Porter les fardeaux. Pleurer avec ceux qui pleurent. Consoler. Être témoins. Et en retour, Dieu déverse plus abondamment son Esprit, comme une pluie douce."
+      },
+      {
+       "t": "p",
+       "text": "Voyez que l’alliance concerne aussi ceux qui nous entourent. Une graine dans un champ pousse mieux parmi d’autres. Les racines d’une forêt s’étendent et se touchent. Le peuple de Dieu fait de même."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit aux saints de notre époque qui est prêt pour cela."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:37",
+       "show": "Doctrine et Alliances 20:37",
+       "text": "De plus, à titre de commandement à l’Église, concernant la manière de baptiser: Tous ceux qui s’humilient devant Dieu, désirent être baptisés, se présentent le cœur brisé et l’esprit contrit, témoignent devant l’Église qu’ils se sont sincèrement repentis de tous leurs péchés et sont disposés à prendre sur eux le nom de Jésus-Christ, étant déterminés à le servir jusqu’à la fin, et montrent vraiment par leurs œuvres qu’ils ont reçu de l’Esprit du Christ pour la rémission de leurs péchés, ceux-là seront reçus par le baptême dans son Église."
+      },
+      {
+       "t": "p",
+       "text": "Des cœurs brisés et des esprits contrits. C’est une terre meuble. Une graine ne peut pas prendre racine dans un sol dur. Quand nous venons humbles et prêts, le Seigneur peut faire son œuvre en nous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Qui plante la graine, et comment ? Le Seigneur est clair."
+      },
+      {
+       "t": "p",
+       "text": "Quand le Sauveur est apparu aux Néphites, Il a donné à ses disciples les paroles exactes et la manière exacte."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:23–26",
+       "show": "3 Néphi 11:23–26",
+       "text": "En vérité, je vous dis que quiconque se repent de ses péchés à cause de vos paroles et désire être baptisé en mon nom, vous le baptiserez de cette manière: voici, vous descendrez et vous vous tiendrez dans l’eau, et vous le baptiserez en mon nom. Et maintenant, voici, telles sont les paroles que vous direz, les appelant par leur nom, disant: Ayant reçu l’autorité de Jésus-Christ, je te baptise au nom du Père, et du Fils, et du Saint-Esprit. Amen. Et alors, vous les immergerez dans l’eau et ressortirez de l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Ce verset nous dit trois choses. Les paroles sont les mêmes à chaque fois. La personne est baptisée par quelqu’un qui a l’autorité de Jésus-Christ. Et le baptême se fait par immersion. Cela correspond à l’image de Paul, l’ensevelissement et le relèvement."
+      },
+      {
+       "t": "p",
+       "text": "Un bon jardinier plante à la bonne profondeur et au bon moment. Le Seigneur nous a donné le modèle, et nous le suivons. Alors nous pouvons avoir confiance qu’Il honorera ce que nous faisons."
+      },
+      {
+       "t": "p",
+       "text": "Il a aussi donné une promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:33",
+       "show": "3 Néphi 11:33",
+       "text": "Et quiconque croit en moi et est baptisé, celui-là sera sauvé; et ce sont ceux-là qui hériteront le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Quiconque. Cela veut dire tout le monde. Cette graine peut être plantée dans n’importe quelle vie, à tout âge, dans n’importe quel pays."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Vient maintenant la longue saison de croissance. Une graine ne devient pas un arbre du jour au lendemain. Et un baptême ne se termine pas avec le jour."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur nous a donné une manière hebdomadaire de prendre soin de l’alliance. C’est la Sainte-Cène."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:77",
+       "show": "Doctrine et Alliances 20:77",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Nous renouvelons la promesse. Et nous recevons de nouveau la promesse que nous pourrons toujours avoir son Esprit. Comme l’eau pour une plante, nous en avons besoin souvent."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks l’a expliqué dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996 :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, de l’acte en apparence petit de renouveler consciemment et avec respect nos alliances baptismales, vient un renouvellement des bénédictions du baptême d’eau et d’Esprit, afin que nous ayons toujours son Esprit avec nous. Ainsi, nous serons tous guidés, et ainsi nous pourrons tous être purifiés."
+      },
+      {
+       "t": "p",
+       "text": "De petits actes réguliers. Ils s’additionnent pour faire une plante forte."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar a décrit la régularité que la croissance doit avoir. Dans son discours « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’après être sortis des eaux du baptême, notre âme a besoin d’être continuellement immergée dans la vérité et la lumière de l’Évangile du Sauveur et imprégnée d’elles. Il a enseigné que tremper de temps en temps et superficiellement dans la doctrine du Christ et participer en partie à son Église rétablie ne peut pas produire la transformation spirituelle qui permet de marcher en nouveauté de vie. Il a enseigné qu’il faut plutôt la fidélité aux alliances, la constance dans l’engagement et le don de toute notre âme à Dieu pour recevoir les bénédictions de l’éternité, et que l’immersion totale dans l’Évangile du Sauveur et l’imprégnation par lui sont des étapes essentielles du processus qui consiste à naître de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Une plante arrosée seulement de temps en temps se fane. Une plante qui reçoit des soins réguliers prospère."
+      },
+      {
+       "t": "p",
+       "text": "Et pour ceux qui s’inquiètent de grandir lentement, Elder D. Todd Christofferson a eu un mot bienveillant. Dans son discours « Born Again » (titre original anglais), à la conférence générale d’avril 2008, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on peut se demander pourquoi ce grand changement ne se produit pas plus vite en nous. Il a enseigné que, pour la plupart d’entre nous, les changements sont plus graduels et se produisent avec le temps, que renaître est davantage un processus qu’un événement, et que s’engager dans ce processus est le but central de la condition mortelle."
+      },
+      {
+       "t": "p",
+       "text": "La croissance prend du temps. Vous n’êtes pas en retard. Vous grandissez."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai à propos de son propre baptême, ou d’un baptême auquel il a assisté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le geôlier de Philippes",
+    "ref": "Acts 16:30–34",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Paul et Silas ont été mis en prison dans la ville de Philippes. Dans la nuit, un tremblement de terre a ouvert le bâtiment. Le geôlier, effrayé, a couru vers eux. Il a posé une question."
+     },
+     {
+      "t": "quote",
+      "text": "il les fit sortir, et dit: Seigneurs, que faut-il que je fasse pour être sauvé? Paul et Silas répondirent: Crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille. Et ils lui annoncèrent la parole du Seigneur, ainsi qu'à tous ceux qui étaient dans sa maison. Il les prit avec lui, à cette heure même de la nuit, il lava leurs plaies, et aussitôt il fut baptisé, lui et tous les siens. Les ayant conduits dans son logement, il leur servit à manger, et il se réjouit avec toute sa famille de ce qu'il avait cru en Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Le geôlier est passé de la peur à la foi en quelques heures. Il a lavé les plaies des hommes qu’il avait enfermés. Puis il a été baptisé, lui et toute sa maison. Et ils se sont réjouis. Un cœur dur est devenu une terre meuble en une nuit."
+     }
+    ],
+    "show": "Actes 16:30–34"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques idées à essayer cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à la graine. Quelle petite chose pourriez-vous faire cette semaine pour prendre soin de votre alliance baptismale ? Choisissez quelque chose de simple, comme une prière quotidienne ou quelques minutes de lecture des Écritures."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, pendant la Sainte-Cène, pensez à la croissance. Demandez-vous : « Qu’est-ce qui a grandi en moi depuis dimanche dernier ? » et « Qu’est-ce qui a besoin d’eau ? »"
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, cherchez quelqu’un qui vient d’être baptisé. Proposez-lui un trajet, une place, une parole aimable. Les jeunes plantes ont besoin de soins supplémentaires."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le baptême est un nouveau départ. Je sais que Jésus-Christ est entré le premier dans l’eau, et qu’Il nous invite à Le suivre. J’ai senti le Saint-Esprit me nourrir et me guider quand j’ai essayé de vivre mon alliance. Je sais qu’Il nous aide à grandir. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une graine plantée",
+   "invitations": [
+    "Je vous invite à choisir une petite manière de prendre soin de votre alliance baptismale cette semaine, comme une prière quotidienne ou quelques minutes d’étude des Écritures.",
+    "Je vous invite à vous demander pendant la Sainte-Cène : « Qu’est-ce qui a grandi en moi depuis dimanche dernier ? Qu’est-ce qui a besoin d’eau ? »",
+    "Je vous invite à chercher quelqu’un qui vient d’être baptisé. Proposez-lui un trajet, une place ou une parole aimable."
+   ],
+   "blessings": [
+    "Votre foi grandira un peu chaque jour.",
+    "Vous verrez comment Dieu vous a aidé à grandir.",
+    "Un nouveau membre sera nourri, et votre paroisse ou branche sera plus forte."
+   ],
+   "closingVerse": {
+    "ref": "2 Nephi 31:20",
+    "text": "C’est pourquoi, vous devez marcher résolument, avec constance dans le Christ, ayant une espérance d’une pureté parfaite et l’amour de Dieu et de tous les hommes; c’est pourquoi, si vous marchez résolument, vous faisant un festin de la parole du Christ, et persévérez jusqu’à la fin, voici, ainsi dit le Père: Vous aurez la vie éternelle.",
+    "show": "2 Néphi 31:20"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Au départ de nombreux sentiers de randonnée, il y a un panneau en bois et une petite boîte. Le panneau montre la carte. La boîte contient un carnet où les randonneurs écrivent leur nom avant de partir. C’est une chose simple. On signe son nom, on note la date, et on se met en route."
+    },
+    {
+     "t": "p",
+     "text": "Pourquoi le fait-on ? Pour que quelqu’un sache que vous êtes parti. Pour que, si quelque chose tourne mal, quelqu’un sache où chercher. Et, pour beaucoup de randonneurs, parce que cela fait du bien de s’engager avant le premier pas."
+    },
+    {
+     "t": "p",
+     "text": "Le baptême ressemble un peu à ce départ de sentier. C’est l’endroit où nous disons : je me mets en route. C’est l’endroit où nous écrivons notre nom, en quelque sorte, dans le livre du peuple du Seigneur. Et nous faisons une promesse sur la direction que nous comptons prendre."
+    },
+    {
+     "t": "p",
+     "text": "Le chemin est long. Il monte par moments. Mais nous ne le parcourons pas seuls. Celui qui l’a parcouru le premier nous accompagne."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de ce point de départ. Ce que Jésus a fait au Jourdain, ce que le baptême signifie pour le voyage, et comment continuer de marcher après le premier pas."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le baptême est le premier pas sur le chemin de disciple. Jésus nous a montré la voie, et par l’alliance et le don du Saint-Esprit, nous recevons ce qu’il faut pour continuer jusqu’à la fin."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Regardons les premières empreintes sur ce sentier. Elles sont celles de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Il est allé au Jourdain pour être baptisé. Jean, qui avait été envoyé pour préparer la voie, ne trouvait pas cela logique."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 3:13–17",
+       "show": "Matthieu 3:13–17",
+       "text": "Alors Jésus vint de la Galilée au Jourdain vers Jean, pour être baptisé par lui. Mais Jean s'y opposait, en disant: C'est moi qui ai besoin d'être baptisé par toi, et tu viens à moi! Jésus lui répondit: Laisse faire maintenant, car il est convenable que nous accomplissions ainsi tout ce qui est juste. Et Jean ne lui résista plus. Dès que Jésus eut été baptisé, il sortit de l'eau. Et voici, les cieux s'ouvrirent, et il vit l'Esprit de Dieu descendre comme une colombe et venir sur lui. Et voici, une voix fit entendre des cieux ces paroles: Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection."
+      },
+      {
+       "t": "p",
+       "text": "Il vaut la peine de remarquer ce qui se passe juste après. Les cieux s’ouvrent. Le Saint-Esprit descend. Le Père parle. Le premier pas sur le chemin est accueilli par une bénédiction des trois."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a expliqué pourquoi cela comptait pour nous."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:5–7",
+       "show": "2 Néphi 31:5–7",
+       "text": "Et maintenant, si l’Agneau de Dieu, qui est saint, a besoin d’être baptisé d’eau pour accomplir tout ce qui est juste, oh! alors, à combien plus forte raison nous, qui ne sommes pas saints, avons-nous besoin d’être baptisés, oui, d’eau! Et maintenant, je voudrais vous demander, mes frères bien-aimés, en quoi l’Agneau de Dieu a accompli tout ce qui est juste en étant baptisé d’eau? Ne savez-vous pas qu’il était saint? Mais malgré qu’il soit saint, il montre aux enfants des hommes que, selon la chair, il s’humilie devant le Père et témoigne au Père qu’il lui obéira en gardant ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Il montre aux enfants des hommes. Voilà la clé. Son baptême était une leçon. Il disait à chacun de nous : c’est ainsi que cela commence."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que recevons-nous au départ du sentier ? Le Sauveur a dit à Nicodème que quelque chose de réel et de nouveau est donné."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:5",
+       "show": "Jean 3:5",
+       "text": "Jésus répondit: En vérité, en vérité, je te le dis, si un homme ne naît d'eau et d'Esprit, il ne peut entrer dans le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Il y a une voie d’entrée, et elle a deux parties. L’eau et l’Esprit. Nous ne pouvons pas entrer sans les deux. Et c’est un don du plan de Dieu, non une règle destinée à nous retenir."
+      },
+      {
+       "t": "p",
+       "text": "Le jour de la Pentecôte, des milliers de personnes ont demandé ce qu’il fallait faire."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 2:37–38",
+       "show": "Actes 2:37–38",
+       "text": "Après avoir entendu ce discours, ils eurent le cœur vivement touché, et ils dirent à Pierre et aux autres apôtres: Hommes frères, que ferons-nous? Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Voyez ce que dit Pierre. Repentez-vous. Soyez baptisés. Et vous recevrez le don du Saint-Esprit. Au sens du départ de sentier, c’est la carte et le guide. Nous sommes pardonnés, et nous recevons un Compagnon pour la route."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar a décrit comment agit ce Compagnon. Dans son discours « Clean Hands and a Pure Heart » (titre original anglais), à la conférence générale d’octobre 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque nous naissons de nouveau et nous efforçons d’avoir toujours son Esprit avec nous, le Saint-Esprit sanctifie et affine notre âme comme par le feu, et qu’en fin de compte nous devons nous tenir sans tache devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Sanctifie et affine. Un bon guide ne fait pas que montrer du doigt. Il vous aide à devenir plus fort en marchant. Et à la fin, sans tache. C’est là que le sentier mène."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Maintenant, pourquoi descendons-nous entièrement sous l’eau ?"
+      },
+      {
+       "t": "p",
+       "text": "Parce que l’image compte. Paul l’a expliqué aux saints de Rome."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:3–5",
+       "show": "Romains 6:3–5",
+       "text": "Ignorez-vous que nous tous qui avons été baptisés en Jésus-Christ, c'est en sa mort que nous avons été baptisés? Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, de même nous aussi nous marchions en nouveauté de vie. En effet, si nous sommes devenus une même plante avec lui par la conformité à sa mort, nous le serons aussi par la conformité à sa résurrection,"
+      },
+      {
+       "t": "p",
+       "text": "Nous descendons, et l’ancienne vie descend avec nous. Nous remontons, et une vie nouvelle commence. Et vient alors l’instruction : marchez. Marchez en nouveauté de vie. C’est un mot de sentier. Un mot de marche. Il nous dit que le baptême n’est pas un endroit où l’on reste debout. C’est un endroit où l’on commence."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar l’a dit magnifiquement dans son discours « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007 :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans les mérites, la miséricorde et la grâce du saint Messie. En choisissant de suivre le Maître, nous choisissons d’être changés, c’est-à-dire de renaître spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Nous choisissons d’être changés. C’est la décision du départ. Et le pouvoir de changer n’est pas seulement le nôtre. Il vient par les mérites, la miséricorde et la grâce du saint Messie."
+      },
+      {
+       "t": "p",
+       "text": "Quand le chemin devient raide, c’est à cela que nous nous accrochons. Nous ne marchons pas par notre propre force. Nous sommes portés, en partie, par la sienne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Au départ d’un sentier, on signe son nom et on choisit une direction. À quoi nous engageons-nous par le baptême ?"
+      },
+      {
+       "t": "p",
+       "text": "Alma l’a exposé au peuple aux eaux de Mormon. Ils voulaient suivre Dieu, et il voulait qu’ils sachent ce que cela signifiait."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Nous parcourons ce sentier avec d’autres. Nous portons leurs fardeaux. Nous pleurons avec eux. Nous les consolons. Et nous continuons de marcher, jusqu’à la mort."
+      },
+      {
+       "t": "p",
+       "text": "Cette dernière expression met en vue la longueur du sentier. Ce n’est pas une courte randonnée. C’est un voyage de toute la vie. Mais il est fait pour être parcouru en compagnie, avec son Esprit déversé plus abondamment."
+      },
+      {
+       "t": "p",
+       "text": "De nos jours, le Seigneur nous a dit quel genre de voyageur Il recherche."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:37",
+       "show": "Doctrine et Alliances 20:37",
+       "text": "De plus, à titre de commandement à l’Église, concernant la manière de baptiser: Tous ceux qui s’humilient devant Dieu, désirent être baptisés, se présentent le cœur brisé et l’esprit contrit, témoignent devant l’Église qu’ils se sont sincèrement repentis de tous leurs péchés et sont disposés à prendre sur eux le nom de Jésus-Christ, étant déterminés à le servir jusqu’à la fin, et montrent vraiment par leurs œuvres qu’ils ont reçu de l’Esprit du Christ pour la rémission de leurs péchés, ceux-là seront reçus par le baptême dans son Église."
+      },
+      {
+       "t": "p",
+       "text": "Un esprit humble. Un vrai désir. Une détermination à servir jusqu’à la fin. Remarquez qu’Il ne parle pas d’un dossier parfait. Il parle de repentir et d’un cœur tourné dans la bonne direction."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Qui consigne le départ, et comment ? Le Sauveur a fixé un modèle clair."
+      },
+      {
+       "t": "p",
+       "text": "Quand Il a rendu visite au peuple des Amériques, Il a dit à ses disciples quoi dire et comment le faire."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:23–26",
+       "show": "3 Néphi 11:23–26",
+       "text": "En vérité, je vous dis que quiconque se repent de ses péchés à cause de vos paroles et désire être baptisé en mon nom, vous le baptiserez de cette manière: voici, vous descendrez et vous vous tiendrez dans l’eau, et vous le baptiserez en mon nom. Et maintenant, voici, telles sont les paroles que vous direz, les appelant par leur nom, disant: Ayant reçu l’autorité de Jésus-Christ, je te baptise au nom du Père, et du Fils, et du Saint-Esprit. Amen. Et alors, vous les immergerez dans l’eau et ressortirez de l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Ayant reçu l’autorité de Jésus-Christ. Cette ligne est la raison pour laquelle le baptême est valide. Celui qui l’accomplit détient la prêtrise, qui est l’autorité que Dieu donne. C’est le même modèle à chaque fois, dans chaque pays."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a aussi donné une promesse à ceux qui se mettent en route."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 11:33",
+       "show": "3 Néphi 11:33",
+       "text": "Et quiconque croit en moi et est baptisé, celui-là sera sauvé; et ce sont ceux-là qui hériteront le royaume de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Voilà la destination. Le royaume de Dieu. Et la promesse est pour quiconque croit et est baptisé. Le départ du sentier est ouvert à tous."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Tout randonneur sait que le premier kilomètre n’est pas le plus dur. Le plus dur, c’est le quinzième, quand on est fatigué et que le sommet semble loin."
+      },
+      {
+       "t": "p",
+       "text": "C’est là qu’intervient la Sainte-Cène. Chaque semaine, nous nous arrêtons, nous nous reposons et nous regardons la carte. Nous renouvelons notre promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 20:77",
+       "show": "Doctrine et Alliances 20:77",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Nous renouvelons la promesse de prendre sur nous son nom. Nous promettons de nous souvenir de Lui. Et nous recevons la promesse que nous pourrons toujours avoir son Esprit. C’est un réapprovisionnement en eau et en force pour une longue randonnée."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks l’a enseigné dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996 :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, de l’acte en apparence petit de renouveler consciemment et avec respect nos alliances baptismales, vient un renouvellement des bénédictions du baptême d’eau et d’Esprit, afin que nous ayons toujours son Esprit avec nous. Ainsi, nous serons tous guidés, et ainsi nous pourrons tous être purifiés."
+      },
+      {
+       "t": "p",
+       "text": "Guidés et purifiés. Voilà ce que fait une longue marche avec l’Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bednar nous a appelés à rester pleinement dans le voyage. Dans son discours « Ye Must Be Born Again » (titre original anglais), à la conférence générale d’avril 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’après être sortis des eaux du baptême, notre âme a besoin d’être continuellement immergée dans la vérité et la lumière de l’Évangile du Sauveur et imprégnée d’elles. Il a enseigné que tremper de temps en temps et superficiellement dans la doctrine du Christ et participer en partie à son Église rétablie ne peut pas produire la transformation spirituelle qui permet de marcher en nouveauté de vie. Il a enseigné qu’il faut plutôt la fidélité aux alliances, la constance dans l’engagement et le don de toute notre âme à Dieu pour recevoir les bénédictions de l’éternité, et que l’immersion totale dans l’Évangile du Sauveur et l’imprégnation par lui sont des étapes essentielles du processus qui consiste à naître de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Des randonnées d’une journée ne font pas un alpiniste. Une ascension régulière et engagée, si. C’est ce qu’il décrit."
+      },
+      {
+       "t": "p",
+       "text": "Et Elder D. Todd Christofferson a offert du réconfort à ceux qui sont las. Dans son discours « Born Again » (titre original anglais), à la conférence générale d’avril 2008, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on peut se demander pourquoi ce grand changement ne se produit pas plus vite en nous. Il a enseigné que, pour la plupart d’entre nous, les changements sont plus graduels et se produisent avec le temps, que renaître est davantage un processus qu’un événement, et que s’engager dans ce processus est le but central de la condition mortelle."
+      },
+      {
+       "t": "p",
+       "text": "Un processus, pas un événement. Le voyage est le but. Soyez donc patient avec les kilomètres."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai à propos de son propre baptême, ou d’un baptême auquel il a assisté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Saul est baptisé",
+    "ref": "Acts 9:17–18",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Saul avait été un adversaire féroce des chrétiens. Sur le chemin de Damas, il a rencontré le Seigneur ressuscité et a été frappé de cécité. Un disciple nommé Ananias lui a été envoyé, bien qu’il eût peur."
+     },
+     {
+      "t": "quote",
+      "text": "Ananias sortit; et, lorsqu'il fut arrivé dans la maison, il imposa les mains à Saul, en disant: Saul, mon frère, le Seigneur Jésus, qui t'est apparu sur le chemin par lequel tu venais, m'a envoyé pour que tu recouvres la vue et que tu sois rempli du Saint-Esprit. Au même instant, il tomba de ses yeux comme des écailles, et il recouvra la vue. Il se leva, et fut baptisé;"
+     },
+     {
+      "t": "p",
+      "text": "Il l’a appelé frère Saul. Un homme qui était venu arrêter des chrétiens a été salué comme un frère. Saul a pu voir de nouveau, et il a été baptisé. Il est devenu Paul, l’un des plus grands missionnaires de l’histoire. Son nouveau chemin a commencé par un seul pas dans l’eau."
+     }
+    ],
+    "show": "Actes 9:17–18"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques idées pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Faites une courte promenade, si vous le pouvez. En marchant, pensez au chemin auquel vous vous êtes engagé lors de votre baptême. Où en êtes-vous ? Quel est le prochain pas ?"
+    },
+    {
+     "t": "p",
+     "text": "Écrivez une phrase sur ce que signifie votre baptême pour vous. Gardez-la quelque part où vous la verrez. Quand la route paraît longue, lisez-la."
+    },
+    {
+     "t": "p",
+     "text": "Enfin, marchez à côté de quelqu’un. Y a-t-il une personne qui a du mal à continuer ? Offrez-lui votre compagnie. C’est exactement ce qu’Alma a demandé au peuple aux eaux de Mormon."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le baptême est le début d’un chemin qui mène au Christ. Je sais qu’Il l’a parcouru le premier, et qu’Il marche avec nous. J’ai senti le Saint-Esprit m’aider quand j’étais las. Je sais que le Sauveur tient ses promesses. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un départ de sentier",
+   "invitations": [
+    "Je vous invite à faire une courte promenade et à penser au chemin auquel vous vous êtes engagé lors de votre baptême. Où en êtes-vous ? Quel est votre prochain pas ?",
+    "Je vous invite à écrire une phrase sur ce que signifie votre baptême pour vous, et à la garder là où vous la verrez.",
+    "Je vous invite à marcher à côté de quelqu’un qui a du mal à continuer, comme Alma l’a demandé au peuple aux eaux de Mormon."
+   ],
+   "blessings": [
+    "Vous verrez plus clairement votre prochain pas.",
+    "Vous aurez un rappel à lire quand la route paraîtra longue.",
+    "Vous allégerez le fardeau de quelqu’un et vous y trouverez de la force."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 30:21",
+    "text": "Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche.",
+    "show": "Ésaïe 30:21"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "2",
+    "Speaker": "Elder David A. Bednar",
+    "Talk": "« Clean Hands and a Pure Heart » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2007, p. 81"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder David A. Bednar",
+    "Talk": "« Ye Must Be Born Again » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2007, p. 20"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Always Have His Spirit » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1996, p. 61"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder David A. Bednar",
+    "Talk": "« Ye Must Be Born Again » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2007, p. 21"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder D. Todd Christofferson",
+    "Talk": "« Born Again » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2008, p. 78"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "La porte d’une maison",
+    "Story": "Le baptême de l’Éthiopien",
+    "Reference": "Actes 8:36–39"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une alliance de mariage",
+    "Story": "Alma baptise aux eaux de Mormon",
+    "Reference": "Mosiah 18:12–16"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une cérémonie de naturalisation",
+    "Story": "Corneille et sa maison",
+    "Reference": "Actes 10:44–48"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une graine plantée",
+    "Story": "Le geôlier de Philippes",
+    "Reference": "Actes 16:30–34"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un départ de sentier",
+    "Story": "Saul est baptisé",
+    "Reference": "Actes 9:17–18"
+   }
+  ],
+  "verses": "Point 1: Matthieu 3:13–17, 2 Néphi 31:5–7. Point 2: Jean 3:5, Actes 2:37–38. Point 3: Romains 6:3–5. Point 4: Mosiah 18:8–10, Doctrine et Alliances 20:37. Point 5: 3 Néphi 11:23–26, 3 Néphi 11:33. Point 6: Doctrine et Alliances 20:77. Version 3 also names Éphésiens 2:19 in its opening."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

@@ -1,0 +1,1305 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "using-time-well",
+ "title": "Bien utiliser son temps",
+ "phase": 10,
+ "order": 9,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez que chaque matin quelqu’un vous remette une enveloppe. Dedans, il y a la même somme chaque jour. Vous ne pouvez pas la garder pour demain. Vous ne pouvez pas emprunter sur le lendemain. Ce qui n’est pas dépensé à minuit est perdu."
+    },
+    {
+     "t": "p",
+     "text": "Le temps fonctionne ainsi. Tout le monde reçoit la même enveloppe. Ce qui compte, c’est la façon de la dépenser."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Chaque jour est un don de Dieu, et nous rendrons compte de la façon dont nous l’utilisons. La meilleure utilisation du temps commence par les bonnes priorités. Une courte prière et quelques versets des Écritures le matin peuvent fixer le cap de la journée."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’enveloppe est un don.** Nous n’avons pas mérité aujourd’hui. Il nous a été donné. Chaque jour est une occasion de nous préparer et de servir."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ce jour est un don précieux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Aujourd’hui est un don."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quelqu’un demandera des comptes.** Un bon intendant sait qu’il rendra compte. Dieu nous demande de bien utiliser ses dons, et le temps en est un."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:21",
+       "show": "Matthieu 25:21",
+       "text": "Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Dieu qui nous donne chaque jour comme un trésor exigera que nous Lui rendions compte."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendrons compte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dépensez pour ce qui compte le plus.** Quand nous savons ce qui compte le plus, dépenser est facile. Nos priorités déterminent ce que nous recherchons et ce que nous trouvons."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités déterminent ce que nous recherchons dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "Les priorités décident de ce que nous recherchons."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas de remboursement.** De l’argent mal dépensé peut parfois se regagner. Le temps, non. Une fois qu’une heure est passée, elle est passée."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 5:15–16",
+       "show": "Éphésiens 5:15–16",
+       "text": "Prenez donc garde de vous conduire avec circonspection, non comme des insensés, mais comme des sages; rachetez le temps, car les jours sont mauvais."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous ne pouvons ni recycler ni économiser le temps qui nous est alloué chaque jour."
+      },
+      {
+       "t": "p",
+       "text": "Le temps ne peut pas être économisé."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Regardez les reçus.** Si vous voulez connaître vos priorités, regardez où sont passées vos heures. Notre temps montre ce que nous valorisons vraiment."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:21",
+       "show": "Matthieu 6:21",
+       "text": "Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités sont plus visibles dans la façon dont nous utilisons notre temps."
+      },
+      {
+       "t": "p",
+       "text": "Notre temps montre ce que nous aimons."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dépensez bien la première pièce.** Les premières minutes de la journée donnent le ton. Une prière du matin et une courte recherche dans les Écritures peuvent orienter toute la journée dans la bonne direction."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une prière du matin et une recherche matinale dans les Écritures pour savoir ce que nous devons faire pour le Seigneur peuvent fixer le cap d’une journée."
+      },
+      {
+       "t": "p",
+       "text": "Les premières minutes fixent la journée."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a bien utilisé une journée, ou regretté de ne pas l’avoir fait. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néhémie et la muraille",
+    "ref": "Nehemiah 4:6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néhémie et le peuple de Jérusalem avaient une muraille à rebâtir, et peu de temps. Ils ont travaillé ensemble, jour après jour."
+     },
+     {
+      "t": "quote",
+      "text": "Nous rebâtîmes la muraille, qui fut partout achevée jusqu'à la moitié de sa hauteur. Et le peuple prit à cœur ce travail."
+     },
+     {
+      "t": "p",
+      "text": "Ils n’ont pas attendu un jour parfait. Ils ont utilisé les jours qu’ils avaient."
+     }
+    ],
+    "show": "Néhémie 4:6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, notez vos trois priorités les plus importantes. Puis regardez votre semaine passée. Combien de temps est allé à chacune ?"
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, déplacez un petit bloc de temps, même quinze minutes, d’une chose moins importante vers une chose plus importante."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous avez le sentiment de ne pas trouver de temps pour ce qui compte, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le temps est un don de Dieu. Je sais qu’Il nous aide à bien l’utiliser quand nous Le demandons. J’ai ressenti la paix quand j’ai consacré une journée à ce qui comptait le plus. Je sais que Jésus-Christ a donné sa vie pour nous, et qu’Il nous invite à Le suivre chaque jour. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une enveloppe d’argent quotidienne",
+   "invitations": [
+    "Je vous invite à noter vos trois priorités les plus importantes et à regarder comment la semaine passée y correspondait.",
+    "Je vous invite à déplacer un petit bloc de temps, même quinze minutes, vers quelque chose de plus important.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous ne trouvez pas de temps pour ce qui compte."
+   ],
+   "blessings": [
+    "Vous aurez du temps pour ce qui compte le plus.",
+    "Vous ressentirez plus de paix.",
+    "Vous trouverez de l’aide."
+   ],
+   "closingVerse": {
+    "ref": "Alma 34:33",
+    "text": "Et maintenant, comme je vous l’ai dit précédemment, puisque vous avez eu tant de témoignages, je vous supplie donc de ne pas différer le jour de votre repentir jusqu’à la fin; car après ce jour de vie, qui nous est donné pour nous préparer pour l’éternité, voici, si nous ne faisons pas meilleur usage de notre temps pendant que nous sommes dans cette vie, alors vient la nuit de ténèbres où aucun travail ne peut être accompli.",
+    "show": "Alma 34:33"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant un long voyage, on prépare un sac à dos. Il n’y a qu’une certaine place. On ne peut pas tout emporter. Alors on choisit. On prend ce dont on aura besoin et on laisse le reste à la maison."
+    },
+    {
+     "t": "p",
+     "text": "Chaque jour ressemble à ce sac à dos. Il n’y a qu’un certain nombre d’heures. Nous ne pouvons pas tout y faire entrer. Nous devons choisir."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous ne pouvons pas tout faire, et nous n’étions pas censés le faire. Quand nous remplissons nos journées de ce qui compte le plus, nous portons moins de stress et plus de joie. Dieu nous aide à décider ce qui y entre."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sac à dos nous a été donné.** Quelqu’un nous a remis cette journée. C’est un don, et il est venu avec un but."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ce jour est un don précieux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "La journée est un don."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quelqu’un vérifie le sac.** À la fin du voyage, nous faisons un compte rendu. Dieu demandera comment nous avons utilisé ce qu’Il nous a donné, y compris nos journées."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:21",
+       "show": "Matthieu 25:21",
+       "text": "Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Dieu qui nous donne chaque jour comme un trésor exigera que nous Lui rendions compte."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendrons compte du voyage."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Préparez selon le but.** Un bon voyageur se demande à quoi sert le voyage. Quand nous connaissons notre but, il est plus facile de choisir ce que nous emportons. Les priorités façonnent ce que nous recherchons."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités déterminent ce que nous recherchons dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "Le but décide de ce que nous emportons."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**On ne peut pas défaire le passé.** Une fois la journée préparée et le voyage terminé, nous ne pouvons pas revenir refaire le sac. Le temps ne peut pas être recyclé ni économisé."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 5:15–16",
+       "show": "Éphésiens 5:15–16",
+       "text": "Prenez donc garde de vous conduire avec circonspection, non comme des insensés, mais comme des sages; rachetez le temps, car les jours sont mauvais."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous ne pouvons ni recycler ni économiser le temps qui nous est alloué chaque jour."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne pouvons pas refaire le sac d’hier."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ouvrez le sac et regardez.** Ce qu’il contient montre ce que nous valorisons. Nos priorités se voient le mieux dans la façon dont nous utilisons notre temps."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:21",
+       "show": "Matthieu 6:21",
+       "text": "Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités sont plus visibles dans la façon dont nous utilisons notre temps."
+      },
+      {
+       "t": "p",
+       "text": "Le sac montre ce que nous valorisons."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Préparez-le dès le début.** Le meilleur moment pour préparer le sac est le début de la journée. Une prière et quelques minutes dans les Écritures nous aident à emporter ce que le Seigneur sait qu’il nous faut."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une prière du matin et une recherche matinale dans les Écritures pour savoir ce que nous devons faire pour le Seigneur peuvent fixer le cap d’une journée."
+      },
+      {
+       "t": "p",
+       "text": "Le matin est le moment de préparer."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a choisi de laisser quelque chose de côté pour faire de la place à quelque chose de mieux. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus s’occupe des affaires de son Père",
+    "ref": "Luke 2:49",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "À douze ans, Jésus est resté au temple. Quand ses parents L’ont trouvé, Il leur a expliqué ce qu’Il faisait."
+     },
+     {
+      "t": "quote",
+      "text": "Il leur dit: Pourquoi me cherchiez-vous? Ne saviez-vous pas qu'il faut que je m'occupe des affaires de mon Père?"
+     },
+     {
+      "t": "p",
+      "text": "Même enfant, Jésus connaissait sa priorité. Il l’a placée en premier."
+     }
+    ],
+    "show": "Luc 2:49"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, listez tout ce que vous prévoyez de faire demain. Entourez les trois choses qui comptent le plus."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, faites ces trois choses en premier."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si votre liste vous paraît trop lourde, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu se soucie de la façon dont nous passons nos journées. Je sais qu’Il donne la paix à ceux qui Le placent en premier. J’ai ressenti moins de pression quand j’ai choisi ce qui comptait le plus. Je sais que Jésus-Christ nous montre comment utiliser notre temps. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un sac à dos rempli",
+   "invitations": [
+    "Je vous invite à lister ce que vous prévoyez de faire demain et à entourer les trois choses qui comptent le plus.",
+    "Je vous invite à faire ces trois choses en premier.",
+    "Je vous invite à parler à votre évêque ou président de branche si votre liste vous paraît trop lourde."
+   ],
+   "blessings": [
+    "Vous accomplirez ce qui compte.",
+    "Vous ressentirez moins de stress.",
+    "Vous serez soutenu."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 6:6, 8",
+    "text": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage. Elle prépare en été sa nourriture, Elle amasse pendant la moisson de quoi manger.",
+    "show": "Proverbes 6:6, 8"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Tenez-vous au bord d’une rivière et regardez l’eau passer. On ne peut pas puiser deux fois la même eau. Ce qui est passé il y a une minute est déjà loin en aval. Tout ce que vous pouvez faire, c’est décider que faire de l’eau qui est devant vous maintenant."
+    },
+    {
+     "t": "p",
+     "text": "Le temps coule ainsi. Il n’attend pas. Ce que nous en faisons, nous le faisons maintenant."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le temps continue d’avancer, et chaque jour est un don de Dieu. Nous ne pouvons ni le retenir ni le rappeler. Mais nous pouvons bien l’utiliser en choisissant ce qui compte le plus et en demandant au Seigneur de nous guider."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La rivière est un don.** La rivière coule parce que quelqu’un l’a faite. Nos jours nous sont donnés par Dieu, et ils sont un trésor."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ce jour est un don précieux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "La rivière est un don."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La rivière a un propriétaire.** La rivière appartient à Celui qui l’a faite. Il nous demande d’utiliser sagement ce qu’Il nous donne. Un jour, nous en rendrons compte."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:21",
+       "show": "Matthieu 25:21",
+       "text": "Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Dieu qui nous donne chaque jour comme un trésor exigera que nous Lui rendions compte."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendrons compte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Choisissez où pêcher.** On ne peut pas pêcher toute la rivière. On choisit un endroit. Quand nous savons ce qui compte le plus, nous savons où lancer la ligne. Nos priorités décident de ce que nous recherchons."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités déterminent ce que nous recherchons dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "Les priorités décident où nous lançons la ligne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**On ne met pas la rivière en bouteille.** On peut remplir une tasse, mais la rivière continue. Le temps ne peut pas être mis de côté pour plus tard. Nous pouvons seulement le dépenser."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 5:15–16",
+       "show": "Éphésiens 5:15–16",
+       "text": "Prenez donc garde de vous conduire avec circonspection, non comme des insensés, mais comme des sages; rachetez le temps, car les jours sont mauvais."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous ne pouvons ni recycler ni économiser le temps qui nous est alloué chaque jour."
+      },
+      {
+       "t": "p",
+       "text": "Le temps ne se met pas en bouteille."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Regardez où va l’eau.** Quand une rivière est détournée dans un canal, on peut voir où elle a été envoyée. Nos jours fonctionnent de la même façon. Là où va notre temps montre ce que nous valorisons."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:21",
+       "show": "Matthieu 6:21",
+       "text": "Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités sont plus visibles dans la façon dont nous utilisons notre temps."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons voir où il va."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Commencez à la source.** La source d’une rivière est là-haut, dans les collines. Pour une journée, la source est le matin. Une prière et quelques versets au début peuvent façonner tout le cours."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une prière du matin et une recherche matinale dans les Écritures pour savoir ce que nous devons faire pour le Seigneur peuvent fixer le cap d’une journée."
+      },
+      {
+       "t": "p",
+       "text": "Le matin façonne le cours."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où commencer la journée avec le Seigneur a changé son déroulement. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus prie tôt",
+    "ref": "Mark 1:35",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus avait un emploi du temps chargé. Les gens voulaient son temps toute la journée. Mais Il a fait de la place pour être seul avec son Père."
+     },
+     {
+      "t": "quote",
+      "text": "Vers le matin, pendant qu'il faisait encore très sombre, il se leva, et sortit pour aller dans un lieu désert, où il pria."
+     },
+     {
+      "t": "p",
+      "text": "Si le Sauveur a pris le temps de prier, nous le pouvons aussi."
+     }
+    ],
+    "show": "Marc 1:35"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, réglez votre réveil dix minutes plus tôt demain."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, utilisez ces dix minutes pour une prière et quelques versets des Écritures."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si votre emploi du temps vous semble trop plein pour trouver même dix minutes, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur nous aide à façonner nos journées. Je sais que la prière du matin apporte la paix. J’ai senti qu’Il guidait mes heures quand je Le demandais. Je sais que Jésus-Christ a pris du temps pour son Père, et qu’Il nous invite à faire de même. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une rivière qui coule",
+   "invitations": [
+    "Je vous invite à régler votre réveil dix minutes plus tôt demain.",
+    "Je vous invite à utiliser ces dix minutes pour une prière et quelques versets des Écritures.",
+    "Je vous invite à parler à votre évêque ou président de branche si votre emploi du temps vous semble trop plein."
+   ],
+   "blessings": [
+    "Vous commencerez la journée avec l’Esprit.",
+    "Vous vous sentirez plus posé.",
+    "Vous trouverez du temps pour les meilleures choses."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 4:26",
+    "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;",
+    "show": "Proverbes 4:26"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un fermier est debout avant le soleil. Les vaches doivent être traites. Les champs doivent être inspectés. S’il attend midi, la meilleure partie de la journée est déjà passée. Il fait d’abord ce qui compte le plus, et le reste de la journée se passe plus facilement."
+    },
+    {
+     "t": "p",
+     "text": "Il y a de la sagesse là-dedans. La façon dont nous commençons la journée façonne son déroulement."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Une bonne journée commence par un bon début. Nous utilisons le mieux notre temps quand nous savons ce qui compte le plus, commençons avec le Seigneur, puis faisons le travail qui est devant nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le matin est un don.** Le fermier ne fait pas le lever du soleil. Il le reçoit. Chaque jour nous est donné par Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ce jour est un don précieux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le matin est donné."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La récolte est comptée.** À la fin de la saison, le fermier compte ce qu’il a rentré. Nous rendrons nous aussi compte de la façon dont nous avons utilisé nos jours."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:21",
+       "show": "Matthieu 25:21",
+       "text": "Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Dieu qui nous donne chaque jour comme un trésor exigera que nous Lui rendions compte."
+      },
+      {
+       "t": "p",
+       "text": "La récolte est comptée."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**D’abord les vaches, puis le reste.** Un fermier sait ce qui ne peut pas attendre. Nos priorités nous disent ce qui vient en premier. Elles décident de ce que nous recherchons dans la vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités déterminent ce que nous recherchons dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "Les priorités disent ce qui vient en premier."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**On ne peut pas semer la saison dernière.** Une fois la saison passée, elle est passée. Nous ne pouvons pas revenir semer à nouveau. Le temps ne peut être ni économisé ni recyclé."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 5:15–16",
+       "show": "Éphésiens 5:15–16",
+       "text": "Prenez donc garde de vous conduire avec circonspection, non comme des insensés, mais comme des sages; rachetez le temps, car les jours sont mauvais."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous ne pouvons ni recycler ni économiser le temps qui nous est alloué chaque jour."
+      },
+      {
+       "t": "p",
+       "text": "La saison ne revient pas."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les champs racontent l’histoire.** On peut savoir ce qui importe à un fermier en regardant ses champs. Un calendrier raconte la même histoire sur nous. Nos priorités se voient dans la façon dont nous utilisons notre temps."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:21",
+       "show": "Matthieu 6:21",
+       "text": "Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités sont plus visibles dans la façon dont nous utilisons notre temps."
+      },
+      {
+       "t": "p",
+       "text": "Les champs racontent l’histoire."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Avant la première corvée.** Un fermier avisé commence par regarder le ciel. Un disciple avisé commence par la prière et les Écritures. Elles nous aident à savoir ce que le Seigneur veut qu’on fasse aujourd’hui."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une prière du matin et une recherche matinale dans les Écritures pour savoir ce que nous devons faire pour le Seigneur peuvent fixer le cap d’une journée."
+      },
+      {
+       "t": "p",
+       "text": "Nous regardons d’abord le ciel."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a mis les choses importantes en premier et où cela a fait une différence. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi reçoit l’ordre de construire un navire",
+    "ref": "1 Nephi 17:8",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi a reçu une grande tâche. Il ne savait pas comment construire un navire. Mais il s’est mis au travail, une étape à la fois, comme le Seigneur le lui montrait."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que le Seigneur me parla, disant: Tu construiras un bateau de la manière que je vais te montrer, afin que je puisse transporter ton peuple de l’autre côté de ces eaux."
+     },
+     {
+      "t": "p",
+      "text": "Néphi a consacré ses jours à ce que le Seigneur demandait, et le navire a été construit."
+     }
+    ],
+    "show": "1 Néphi 17:8"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez en prière : « Que dois-je faire en premier aujourd’hui ? »"
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, faites cette chose avant toute autre."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si ce que vous avez à faire vous accable, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur sait ce dont nos journées ont besoin. Je sais qu’Il guide ceux qui Le demandent. J’ai senti qu’Il dirigeait mes pas, un à la fois. Je sais que Jésus-Christ est le Seigneur de toute bonne œuvre. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Le petit matin d’un fermier",
+   "invitations": [
+    "Je vous invite à demander en prière : « Que dois-je faire en premier aujourd’hui ? »",
+    "Je vous invite à faire cette chose avant toute autre.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous vous sentez accablé."
+   ],
+   "blessings": [
+    "Vous serez guidé.",
+    "Vous utiliserez bien votre journée.",
+    "Vous ressentirez la paix."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un train n’attend pas les retardataires. Il part à l’heure. Si vous courez vers le quai et que les portes sont fermées, vous attendez le suivant. Mais si vous connaissez l’horaire et que vous planifiez en conséquence, vous êtes à bord avec du temps de reste."
+    },
+    {
+     "t": "p",
+     "text": "Nos journées suivent elles aussi une sorte d’horaire. Elles continuent d’avancer. Les sages planifient à l’avance."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous recevons une journée à la fois, et chacune compte. Savoir ce qui compte le plus nous aide à bien planifier. Commencer la journée avec le Seigneur nous aide à rester sur la bonne ligne."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un billet que nous n’avons pas acheté.** Cette journée nous a été remise. C’est un don, et un don précieux."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ce jour est un don précieux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le billet est un don."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le contrôleur demandera des comptes.** À la fin du voyage, il y a un bilan. Dieu demandera comment nous avons utilisé les jours qu’Il nous a donnés."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:21",
+       "show": "Matthieu 25:21",
+       "text": "Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Dieu qui nous donne chaque jour comme un trésor exigera que nous Lui rendions compte."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendrons compte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Connaissez votre destination.** On ne peut pas planifier un voyage sans savoir où l’on va. Nos priorités décident de ce que nous recherchons dans la vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités déterminent ce que nous recherchons dans la vie."
+      },
+      {
+       "t": "p",
+       "text": "La destination fixe l’itinéraire."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le train ne reviendra pas.** Si vous le ratez, il est parti. Les heures dont nous disposons aujourd’hui ne peuvent être ni économisées ni recyclées. Nous les utilisons ou nous les perdons."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 5:15–16",
+       "show": "Éphésiens 5:15–16",
+       "text": "Prenez donc garde de vous conduire avec circonspection, non comme des insensés, mais comme des sages; rachetez le temps, car les jours sont mauvais."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous ne pouvons ni recycler ni économiser le temps qui nous est alloué chaque jour."
+      },
+      {
+       "t": "p",
+       "text": "Les heures ne reviennent pas."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’horaire montre ce qui nous importe.** Si vous voulez savoir où va quelqu’un, regardez son horaire. Notre temps montre ce que nous valorisons vraiment."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:21",
+       "show": "Matthieu 6:21",
+       "text": "Car là où est ton trésor, là aussi sera ton cœur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Focus and Priorities » (titre original anglais) à la conférence générale d’avril 2001 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nos priorités sont plus visibles dans la façon dont nous utilisons notre temps."
+      },
+      {
+       "t": "p",
+       "text": "Notre temps montre nos priorités."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Regardez d’abord le tableau.** Un bon voyageur regarde d’abord le tableau des départs. Un disciple fidèle consulte d’abord le Seigneur. Une prière du matin et un moment dans les Écritures fixent le cap."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « This Day » (titre original anglais) à la conférence générale d’avril 2007 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une prière du matin et une recherche matinale dans les Écritures pour savoir ce que nous devons faire pour le Seigneur peuvent fixer le cap d’une journée."
+      },
+      {
+       "t": "p",
+       "text": "Nous consultons d’abord le Seigneur."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a donné ce qu’il avait, même si c’était peu, et où cela a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La veuve donne tout ce qu’elle a",
+    "ref": "Mark 12:43–44",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une pauvre veuve a mis deux petites pièces dans le trésor. Ce n’était pas beaucoup. Mais Jésus l’a vu autrement."
+     },
+     {
+      "t": "quote",
+      "text": "Alors Jésus, ayant appelé ses disciples, leur dit: Je vous le dis en vérité, cette pauvre veuve a donné plus qu'aucun de ceux qui ont mis dans le tronc; car tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu'elle possédait, tout ce qu'elle avait pour vivre."
+     },
+     {
+      "t": "p",
+      "text": "Ce que nous donnons compte plus que la quantité. Même un petit peu de temps, donné avec amour, est grand aux yeux du Seigneur."
+     }
+    ],
+    "show": "Marc 12:43–44"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une personne à qui vous voulez donner du temps cette semaine. Fixez une heure précise et notez-la dans votre agenda."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, tenez ce rendez-vous, même s’il est court."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous vous sentez tiraillé dans trop de directions, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que chaque jour est un don de Dieu. Je sais qu’Il voit comment nous utilisons même les petits moments. J’ai ressenti de la joie en donnant mon temps à ce qui comptait. Je sais que Jésus-Christ a donné toute sa vie pour nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un horaire de train",
+   "invitations": [
+    "Je vous invite à choisir une personne à qui donner du temps cette semaine et à le noter dans votre agenda.",
+    "Je vous invite à tenir ce rendez-vous, même s’il est court.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous vous sentez tiraillé dans trop de directions."
+   ],
+   "blessings": [
+    "Quelqu’un se sentira valorisé.",
+    "Vous ressentirez un but.",
+    "Vous trouverez l’équilibre."
+   ],
+   "closingVerse": {
+    "ref": "Mosiah 2:17",
+    "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu.",
+    "show": "Mosiah 2:17"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Henry B. Eyring, du Collège des douze apôtres",
+    "Talk": "« This Day » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2007, session du dimanche après-midi"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Henry B. Eyring, du Collège des douze apôtres",
+    "Talk": "« This Day » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2007, session du dimanche après-midi"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Dallin H. Oaks, du Collège des douze apôtres",
+    "Talk": "« Focus and Priorities » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2001, session du dimanche après-midi"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Dallin H. Oaks, du Collège des douze apôtres",
+    "Talk": "« Focus and Priorities » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2001, session du dimanche après-midi"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Dallin H. Oaks, du Collège des douze apôtres",
+    "Talk": "« Focus and Priorities » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2001, session du dimanche après-midi"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Henry B. Eyring, du Collège des douze apôtres",
+    "Talk": "« This Day » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2007, session du dimanche après-midi"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une enveloppe d’argent quotidienne",
+    "Story": "Néhémie et la muraille",
+    "Reference": "Néhémie 4:6"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un sac à dos rempli",
+    "Story": "Jésus s’occupe des affaires de son Père",
+    "Reference": "Luc 2:49"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une rivière qui coule",
+    "Story": "Jésus prie tôt",
+    "Reference": "Marc 1:35"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Le petit matin d’un fermier",
+    "Story": "Néphi reçoit l’ordre de construire un navire",
+    "Reference": "1 Néphi 17:8"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un horaire de train",
+    "Story": "La veuve donne tout ce qu’elle a",
+    "Reference": "Marc 12:43–44"
+   }
+  ],
+  "verses": "Alma 34:32; Matthieu 25:21; Matthieu 6:33; Éphésiens 5:15–16; Matthieu 6:21; Alma 37:37. Versets des récits : Néhémie 4:6; Luc 2:49; Marc 1:35; 1 Néphi 17:8; Marc 12:43–44."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
