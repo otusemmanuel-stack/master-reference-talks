@@ -149,6 +149,7 @@
   }
  ],
  "testimony": "Testify that the Lord will magnify those who prepare and serve with all their heart. Invite learners to share one thing they will start this week.",
+ "testimonyEx": "Try saying: “I testify that the Lord will magnify those who prepare and serve with all their heart. What is one thing you will start this week?”",
  "tips": [
   {
    "text": "Work in small groups with a leader so every learner takes part.",
@@ -297,7 +298,8 @@
     },
     {
      "t": "say",
-     "text": "His counsel is for young women too."
+     "text": "His counsel is for young women too.",
+     "ex": "Try saying: “This counsel is for young women too, and for every missionary.”"
     },
     {
      "t": "ask",
@@ -344,7 +346,8 @@
     },
     {
      "t": "say",
-     "text": "Help learners see that the Lord asks His servants to be clean."
+     "text": "Help learners see that the Lord asks His servants to be clean.",
+     "ex": "Try saying: “The Lord asks His servants to be clean. Why does that matter in His work?”"
     },
     {
      "t": "read",
@@ -383,7 +386,8 @@
     },
     {
      "t": "say",
-     "text": "A mission asks for a healthy body and a steady mind. Missionaries live a scheduled life: they are in bed by 10:30 in the evening and up by 6:30 in the morning."
+     "text": "A mission asks for a healthy body and a steady mind. Missionaries live a scheduled life: they are in bed by 10:30 in the evening and up by 6:30 in the morning.",
+     "ex": "Try saying: “A mission asks for a healthy body and a steady mind. Missionaries are in bed by 10:30 in the evening and up by 6:30 in the morning. Let’s start living that rhythm now.”"
     },
     {
      "t": "ask",
@@ -426,7 +430,8 @@
     },
     {
      "t": "say",
-     "text": "Nephi felt sorrow over his weakness and then remembered the Lord’s goodness and trusted Him."
+     "text": "Nephi felt sorrow over his weakness and then remembered the Lord’s goodness and trusted Him.",
+     "ex": "Try saying: “Nephi felt sorrow over his weakness. Then he remembered the Lord’s goodness and trusted Him. We can do the same.”"
     },
     {
      "t": "ask",

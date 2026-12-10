@@ -148,6 +148,7 @@
   }
  ],
  "testimony": "Testify that baptism and the gift of the Holy Ghost open the way to eternal life. Invite learners to share what they feel about their own baptism.",
+ "testimonyEx": "Try saying: “I testify that baptism and the gift of the Holy Ghost open the way to eternal life. What do you feel about your own baptism?”",
  "tips": [
   {
    "text": "Let learners write in a journal and reflect on what they studied.",
@@ -300,7 +301,8 @@
     },
     {
      "t": "say",
-     "text": "Half the class studies the section on baptism for how to explain an ordinance, and half for a covenant."
+     "text": "Half the class studies the section on baptism for how to explain an ordinance, and half for a covenant.",
+     "ex": "Try saying: “Half of you study the section on baptism to see how to explain an ordinance. The other half, how to explain a covenant.”"
     },
     {
      "t": "ask",
@@ -394,7 +396,8 @@
     },
     {
      "t": "say",
-     "text": "**Share the Prophet Joseph Smith’s teaching that baptism without the gift of the Holy Ghost is only half a baptism.**"
+     "text": "**Share the Prophet Joseph Smith’s teaching that baptism without the gift of the Holy Ghost is only half a baptism.**",
+     "ex": "Try saying: “The Prophet Joseph Smith taught that baptism without the gift of the Holy Ghost is only half a baptism.”"
     },
     {
      "t": "ask",
@@ -402,7 +405,8 @@
     },
     {
      "t": "say",
-     "text": "Tell about Nicodemus coming to Jesus by night and read John 3:3–6."
+     "text": "Tell about Nicodemus coming to Jesus by night and read John 3:3–6.",
+     "ex": "Try saying: “Nicodemus came to Jesus by night. Let’s read John 3:3–6 and see what the Savior told him.”"
     },
     {
      "t": "ask",
@@ -414,7 +418,8 @@
     },
     {
      "t": "say",
-     "text": "Born of water. Born of the Spirit."
+     "text": "Born of water. Born of the Spirit.",
+     "ex": "Try saying: “Born of water. Born of the Spirit. Say it with me.”"
     },
     {
      "t": "ask",

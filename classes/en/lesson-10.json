@@ -154,6 +154,7 @@
   }
  ],
  "testimony": "Testify that God knows each person and that His plan brings joy. Invite learners to share what the plan means to them.",
+ "testimonyEx": "Try saying: “I testify that God knows each one of us and that His plan brings joy. What does the plan mean to you?”",
  "tips": [
   {
    "text": "Help learners memorize one key verse. Expect different abilities and be kind about it.",
@@ -360,7 +361,8 @@
     },
     {
      "t": "say",
-     "text": "In the garden, Adam and Eve could not have children or know joy and sorrow. After the Fall, they could choose, grow and become parents."
+     "text": "In the garden, Adam and Eve could not have children or know joy and sorrow. After the Fall, they could choose, grow and become parents.",
+     "ex": "Try saying: “In the garden, Adam and Eve could not have children or know joy and sorrow. After the Fall, they could choose, grow and become parents.”"
     },
     {
      "t": "ask",
@@ -399,7 +401,8 @@
     },
     {
      "t": "say",
-     "text": "Act 1 is before earth, act 2 is mortality and act 3 is after death. **We are on stage in the middle of act 2 without remembering act 1.**"
+     "text": "Act 1 is before earth, act 2 is mortality and act 3 is after death. **We are on stage in the middle of act 2 without remembering act 1.**",
+     "ex": "Try saying: “Think of a play in three acts. Act 1 is before earth. Act 2 is mortality. Act 3 is after death. We are on stage in act 2, and we do not remember act 1.”"
     },
     {
      "t": "ask",
@@ -438,7 +441,8 @@
     },
     {
      "t": "say",
-     "text": "Explain that this life is a time to prepare to meet God (see Alma 12:32–34)."
+     "text": "Explain that this life is a time to prepare to meet God (see Alma 12:32–34).",
+     "ex": "Try saying: “This life is a time to prepare to meet God. Alma 12:32–34 teaches it.”"
     },
     {
      "t": "board",

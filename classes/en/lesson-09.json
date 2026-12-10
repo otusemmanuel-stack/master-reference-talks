@@ -148,6 +148,7 @@
   }
  ],
  "testimony": "Share how a Christlike person has blessed your life. Testify that the Savior helps us become more like Him as we try.",
+ "testimonyEx": "Try saying: “Someone who lives like the Savior has blessed my life. I know He helps us become more like Him as we try.”",
  "tips": [
   {
    "text": "Give learners quiet time to think before you ask for answers. Thoughtful answers take a moment.",
@@ -301,7 +302,8 @@
     },
     {
      "t": "say",
-     "text": "Two names stand out: the missionary’s own and the Savior’s."
+     "text": "Two names stand out: the missionary’s own and the Savior’s.",
+     "ex": "Try saying: “Look at your name tag. Two names stand out: yours and the Savior’s.”"
     },
     {
      "t": "ask",
@@ -348,7 +350,8 @@
     },
     {
      "t": "say",
-     "text": "Then ask which attributes they link with Him and where they saw them in His life."
+     "text": "Then ask which attributes they link with Him and where they saw them in His life.",
+     "ex": "Try saying: “Which attributes do you link with the Savior? Where did you see them in His life?”"
     },
     {
      "t": "read",
@@ -364,7 +367,8 @@
     },
     {
      "t": "say",
-     "text": "Say it plainly: Christlike attributes are gifts from God. We seek them through prayer, repentance, faith in the Atonement and daily choices."
+     "text": "Say it plainly: Christlike attributes are gifts from God. We seek them through prayer, repentance, faith in the Atonement and daily choices.",
+     "ex": "Try saying: “Christlike attributes are gifts from God. We seek them through prayer, repentance, faith in the Atonement and daily choices.”"
     },
     {
      "t": "do",
@@ -407,7 +411,8 @@
     },
     {
      "t": "say",
-     "text": "Let learners list the attributes that investigators notice most."
+     "text": "Let learners list the attributes that investigators notice most.",
+     "ex": "Try saying: “Make a list of the attributes you think people notice most in a missionary.”"
     },
     {
      "t": "read",

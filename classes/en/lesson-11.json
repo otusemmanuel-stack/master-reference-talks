@@ -147,6 +147,7 @@
   }
  ],
  "testimony": "Testify of the Savior’s love and of the peace the Atonement brings. Invite learners to share what the Atonement means to them.",
+ "testimonyEx": "Try saying: “I testify of the Savior’s love and of the peace His Atonement brings. What does the Atonement mean to you?”",
  "tips": [
   {
    "text": "Let learners study different passages, then share what they found.",
@@ -276,7 +277,8 @@
     },
     {
      "t": "say",
-     "text": "Let a few share."
+     "text": "Let a few share.",
+     "ex": "Try saying: “Who would like to share? Take a moment, then tell us in your own words.”"
     },
     {
      "t": "ask",
@@ -284,7 +286,8 @@
     },
     {
      "t": "say",
-     "text": "Name the effects of the Fall that touch everyone: physical death, sin and spiritual death, and suffering and sorrow."
+     "text": "Name the effects of the Fall that touch everyone: physical death, sin and spiritual death, and suffering and sorrow.",
+     "ex": "Try saying: “The Fall touches everyone: physical death, sin and spiritual death, and suffering and sorrow.”"
     },
     {
      "t": "board",
@@ -327,7 +330,8 @@
     },
     {
      "t": "say",
-     "text": "Then ask what moved them, and how that love could shape the way they serve. Invite the Spirit by sharing your testimony."
+     "text": "Then ask what moved them, and how that love could shape the way they serve. Invite the Spirit by sharing your testimony.",
+     "ex": "Try saying: “What moved you most? How could that love change the way you serve? I will share my own testimony too.”"
     },
     {
      "t": "ask",
@@ -401,7 +405,8 @@
     },
     {
      "t": "say",
-     "text": "Explain that families are part of God’s plan and continue beyond death, which is one of the great doctrines of the Restoration."
+     "text": "Explain that families are part of God’s plan and continue beyond death, which is one of the great doctrines of the Restoration.",
+     "ex": "Try saying: “Families are part of God’s plan and continue beyond death. That is one of the great doctrines of the Restoration.”"
     },
     {
      "t": "do",

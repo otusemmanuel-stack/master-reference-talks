@@ -151,6 +151,7 @@
   }
  ],
  "testimony": "Invitez les participants à dire ce qu’ils ressentent pour le Sauveur et son expiation. Rendez votre propre témoignage qu’il vit et que son don est pour tous.",
+ "testimonyEx": "Essayez de dire : « Que ressentez-vous pour le Sauveur et son expiation ? Je sais qu’il vit et que son don est pour tous. »",
  "tips": [
   {
    "text": "Créez une atmosphère chaleureuse. Accueillez chaque participant et montrez-lui qu’il compte.",
@@ -335,7 +336,8 @@
     },
     {
      "t": "say",
-     "text": "Expliquez qu’Adam et Ève ont mangé du fruit et ont été chassés de la présence de Dieu. C’était la mort spirituelle. Ils sont aussi devenus mortels et soumis à la mort physique. En tant que leurs enfants, nous héritons de cette condition : nous sommes loin de la présence de Dieu, nous faisons face à la mort physique et nous sommes mis à l’épreuve par les difficultés et la tentation (voir Alma 42:5–9, 2 Néphi 2:11–14)."
+     "text": "Expliquez qu’Adam et Ève ont mangé du fruit et ont été chassés de la présence de Dieu. C’était la mort spirituelle. Ils sont aussi devenus mortels et soumis à la mort physique. En tant que leurs enfants, nous héritons de cette condition : nous sommes loin de la présence de Dieu, nous faisons face à la mort physique et nous sommes mis à l’épreuve par les difficultés et la tentation (voir Alma 42:5–9, 2 Néphi 2:11–14).",
+     "ex": "Essayez de dire : « Adam et Ève ont mangé du fruit et ont quitté la présence de Dieu. C’était la mort spirituelle. Ils sont aussi devenus mortels. Nous héritons de cela, et c’est pourquoi nous avons besoin d’un Sauveur. »"
     },
     {
      "t": "read",
@@ -378,7 +380,8 @@
     },
     {
      "t": "say",
-     "text": "Beaucoup de jeunes pensent que l’expiation ne concerne que le pardon."
+     "text": "Beaucoup de jeunes pensent que l’expiation ne concerne que le pardon.",
+     "ex": "Essayez de dire : « Beaucoup de jeunes pensent que l’expiation ne concerne que le pardon. Qu’est-ce que l’expiation nous donne d’autre ? »"
     },
     {
      "t": "do",
@@ -433,7 +436,8 @@
     },
     {
      "t": "say",
-     "text": "L’élder Jeffrey R. Holland a enseigné que les missionnaires disent souvent vouloir que les gens soient baptisés, mais oublient ce qui doit venir d’abord : la foi au Seigneur Jésus-Christ et le repentir (« Missionary Work and the Atonement », Ensign, mars 2001)."
+     "text": "L’élder Jeffrey R. Holland a enseigné que les missionnaires disent souvent vouloir que les gens soient baptisés, mais oublient ce qui doit venir d’abord : la foi au Seigneur Jésus-Christ et le repentir (« Missionary Work and the Atonement », Ensign, mars 2001).",
+     "ex": "Essayez de dire : « L’élder Holland a rappelé aux missionnaires ce qui vient avant le baptême : la foi au Seigneur Jésus-Christ et le repentir. »"
     },
     {
      "t": "read",
@@ -472,7 +476,8 @@
     },
     {
      "t": "say",
-     "text": "Enseignez un schéma simple que tout missionnaire peut utiliser. D’abord, expliquez une doctrine avec vos propres mots."
+     "text": "Enseignez un schéma simple que tout missionnaire peut utiliser. D’abord, expliquez une doctrine avec vos propres mots.",
+     "ex": "Essayez de dire : « Voici un schéma simple. D’abord, expliquez une doctrine avec vos propres mots. »"
     },
     {
      "t": "do",
@@ -480,7 +485,8 @@
     },
     {
      "t": "say",
-     "text": "Enfin, rendez témoignage de ce que vous ressentez et de l’importance de cette doctrine. Enseignez ensuite à utiliser les Écritures en trois étapes : présenter le passage, le lire et l’appliquer."
+     "text": "Enfin, rendez témoignage de ce que vous ressentez et de l’importance de cette doctrine. Enseignez ensuite à utiliser les Écritures en trois étapes : présenter le passage, le lire et l’appliquer.",
+     "ex": "Essayez de dire : « Enfin, rendez témoignage de ce que vous ressentez. Pour une Écriture : présentez le passage, lisez-le, puis appliquez-le. »"
     },
     {
      "t": "board",

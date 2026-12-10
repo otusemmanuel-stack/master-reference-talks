@@ -154,6 +154,7 @@
   }
  ],
  "testimony": "Témoignez que Dieu connaît chaque personne et que son plan apporte la joie. Invitez les participants à dire ce que le plan signifie pour eux.",
+ "testimonyEx": "Essayez de dire : « Je témoigne que Dieu connaît chaque personne et que son plan apporte la joie. Que signifie ce plan pour vous ? »",
  "tips": [
   {
    "text": "Aidez les participants à apprendre un verset clé par cœur. Soyez bienveillant avec les différences de capacité.",
@@ -352,7 +353,8 @@
     },
     {
      "t": "say",
-     "text": "Tracez deux colonnes, l’une avant la chute et l’autre après."
+     "text": "Tracez deux colonnes, l’une avant la chute et l’autre après.",
+     "ex": "Essayez de dire : « Traçons deux colonnes : avant la chute et après la chute. »"
     },
     {
      "t": "read",
@@ -360,7 +362,8 @@
     },
     {
      "t": "say",
-     "text": "Dans le jardin, Adam et Ève ne pouvaient pas avoir d’enfants ni connaître la joie et la tristesse. Après la chute, ils pouvaient choisir, progresser et devenir parents."
+     "text": "Dans le jardin, Adam et Ève ne pouvaient pas avoir d’enfants ni connaître la joie et la tristesse. Après la chute, ils pouvaient choisir, progresser et devenir parents.",
+     "ex": "Essayez de dire : « Dans le jardin, Adam et Ève ne pouvaient pas avoir d’enfants ni connaître la joie et la tristesse. Après la chute, ils pouvaient choisir, progresser et devenir parents. »"
     },
     {
      "t": "ask",
@@ -395,7 +398,8 @@
     },
     {
      "t": "say",
-     "text": "L’acte 1 est avant la terre, l’acte 2 la vie mortelle et l’acte 3 l’après-vie. **Nous sommes sur scène au milieu de l’acte 2 sans nous souvenir de l’acte 1.**"
+     "text": "L’acte 1 est avant la terre, l’acte 2 la vie mortelle et l’acte 3 l’après-vie. **Nous sommes sur scène au milieu de l’acte 2 sans nous souvenir de l’acte 1.**",
+     "ex": "Essayez de dire : « Pensez à une pièce en trois actes. L’acte 1 est avant la terre, l’acte 2 la vie mortelle, l’acte 3 l’après-vie. Nous sommes dans l’acte 2 et nous ne nous souvenons pas de l’acte 1. »"
     },
     {
      "t": "ask",
@@ -434,7 +438,8 @@
     },
     {
      "t": "say",
-     "text": "Expliquez que cette vie est le temps de se préparer à rencontrer Dieu (voir Alma 12:32–34)."
+     "text": "Expliquez que cette vie est le temps de se préparer à rencontrer Dieu (voir Alma 12:32–34).",
+     "ex": "Essayez de dire : « Cette vie est le temps de se préparer à rencontrer Dieu. Alma 12:32–34 l’enseigne. »"
     },
     {
      "t": "board",
@@ -446,7 +451,8 @@
     },
     {
      "t": "say",
-     "text": "Dégagez la vérité : le péché nous sépare de Dieu, et l’Évangile de Jésus-Christ nous permet d’être pardonnés et de revenir."
+     "text": "Dégagez la vérité : le péché nous sépare de Dieu, et l’Évangile de Jésus-Christ nous permet d’être pardonnés et de revenir.",
+     "ex": "Essayez de dire : « Le péché nous sépare de Dieu. L’Évangile de Jésus-Christ nous permet d’être pardonnés et de revenir. »"
     },
     {
      "t": "ask",

@@ -154,6 +154,7 @@
   }
  ],
  "testimony": "Témoignez que les familles peuvent être ensemble pour toujours grâce aux ordonnances du temple. Partagez ce que vous avez ressenti au sujet de l’histoire de votre propre famille.",
+ "testimonyEx": "Essayez de dire : « Je sais que les familles peuvent être ensemble pour toujours grâce aux ordonnances du temple. L’histoire de ma propre famille m’a fait ressentir quelque chose de précieux. »",
  "tips": [
   {
    "text": "Affichez les citations en plus de les lire à voix haute. On s’en souvient mieux.",
@@ -278,7 +279,8 @@
     },
     {
      "t": "say",
-     "text": "Partagez ce que le président Howard W. Hunter a enseigné sur le temple comme un moment fort dans la vie d’un membre."
+     "text": "Partagez ce que le président Howard W. Hunter a enseigné sur le temple comme un moment fort dans la vie d’un membre.",
+     "ex": "Essayez de dire : « Le président Howard W. Hunter a enseigné que le temple est un moment fort dans la vie d’un membre. »"
     },
     {
      "t": "ask",
@@ -294,7 +296,8 @@
     },
     {
      "t": "say",
-     "text": "Dégagez la vérité : recevoir les bénédictions du temple donne de la puissance aux missionnaires dignes."
+     "text": "Dégagez la vérité : recevoir les bénédictions du temple donne de la puissance aux missionnaires dignes.",
+     "ex": "Essayez de dire : « Recevoir les bénédictions du temple donne de la puissance aux missionnaires dignes. »"
     },
     {
      "t": "ask",
@@ -360,7 +363,8 @@
     },
     {
      "t": "say",
-     "text": "Expliquez qu’Élie était un prophète de l’Ancien Testament. Malachie a annoncé son retour (voir Malachie 4:5–6)."
+     "text": "Expliquez qu’Élie était un prophète de l’Ancien Testament. Malachie a annoncé son retour (voir Malachie 4:5–6).",
+     "ex": "Essayez de dire : « Élie était un prophète de l’Ancien Testament. Malachie a annoncé son retour. Lisons Malachie 4:5–6. »"
     },
     {
      "t": "read",
@@ -368,7 +372,8 @@
     },
     {
      "t": "say",
-     "text": "Expliquez que le cœur des enfants se tourne vers leurs pères quand nous accomplissons des ordonnances pour eux."
+     "text": "Expliquez que le cœur des enfants se tourne vers leurs pères quand nous accomplissons des ordonnances pour eux.",
+     "ex": "Essayez de dire : « Le cœur des enfants se tourne vers leurs pères quand nous accomplissons des ordonnances pour eux. »"
     },
     {
      "t": "read",
@@ -419,7 +424,8 @@
     },
     {
      "t": "say",
-     "text": "Invitez ceux qui le souhaitent à partager une expérience avec le site d’histoire familiale. Dites que recueillir les récits de famille fait aussi partie de l’histoire familiale."
+     "text": "Invitez ceux qui le souhaitent à partager une expérience avec le site d’histoire familiale. Dites que recueillir les récits de famille fait aussi partie de l’histoire familiale.",
+     "ex": "Essayez de dire : « Quelqu’un a-t-il utilisé le site d’histoire familiale ? Dites-nous ce que vous avez trouvé. Recueillir les récits de famille fait aussi partie de l’histoire familiale. »"
     },
     {
      "t": "ask",
@@ -458,7 +464,8 @@
     },
     {
      "t": "say",
-     "text": "Partagez ce que le président Gordon B. Hinckley a dit de l’intérêt croissant pour l’histoire familiale dans le monde."
+     "text": "Partagez ce que le président Gordon B. Hinckley a dit de l’intérêt croissant pour l’histoire familiale dans le monde.",
+     "ex": "Essayez de dire : « Le président Gordon B. Hinckley a remarqué l’intérêt croissant pour l’histoire familiale dans le monde. »"
     },
     {
      "t": "ask",

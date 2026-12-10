@@ -156,6 +156,7 @@
   }
  ],
  "testimony": "Invitez les participants à dire comment le Seigneur les a bénis par son Esprit. Témoignez que, s’ils le cherchent, leur capacité d’enseigner par l’Esprit grandira.",
+ "testimonyEx": "Essayez de dire : « Comment le Seigneur vous a-t-il bénis par son Esprit ? Je témoigne que, si vous le cherchez, votre capacité d’enseigner par l’Esprit grandira. »",
  "tips": [
   {
    "text": "Donnez quelque chose à chercher avant une vidéo, une citation ou un passage.",
@@ -308,7 +309,8 @@
     },
     {
      "t": "say",
-     "text": "Racontez la conversion du président Brigham Young, lorsque le simple témoignage d’un homme humble a touché son cœur."
+     "text": "Racontez la conversion du président Brigham Young, lorsque le simple témoignage d’un homme humble a touché son cœur.",
+     "ex": "Essayez de dire : « Brigham Young a été touché par le simple témoignage d’un homme humble. C’est ainsi que sa conversion a commencé. »"
     },
     {
      "t": "ask",
@@ -316,7 +318,8 @@
     },
     {
      "t": "say",
-     "text": "Aidez les participants à voir que nous devons être sincères, parler avec le cœur et être humbles (voir Doctrine et Alliances 136:33)."
+     "text": "Aidez les participants à voir que nous devons être sincères, parler avec le cœur et être humbles (voir Doctrine et Alliances 136:33).",
+     "ex": "Essayez de dire : « Pour enseigner par l’Esprit, soyez sincères, parlez avec le cœur et soyez humbles. »"
     },
     {
      "t": "read",
@@ -324,7 +327,8 @@
     },
     {
      "t": "say",
-     "text": "Le Seigneur a commandé que l’Évangile soit enseigné par l’Esprit."
+     "text": "Le Seigneur a commandé que l’Évangile soit enseigné par l’Esprit.",
+     "ex": "Essayez de dire : « Le Seigneur a commandé que l’Évangile soit enseigné par l’Esprit. »"
     },
     {
      "t": "ask",
@@ -390,7 +394,8 @@
     },
     {
      "t": "say",
-     "text": "Quatre compétences aident : commencer une leçon de manière à inviter l’Esprit, adapter son enseignement aux besoins de la personne, enseigner pour faire comprendre, et écouter. Laissez quatre groupes prendre chacun une compétence et dire comment elle invite l’Esprit."
+     "text": "Quatre compétences aident : commencer une leçon de manière à inviter l’Esprit, adapter son enseignement aux besoins de la personne, enseigner pour faire comprendre, et écouter. Laissez quatre groupes prendre chacun une compétence et dire comment elle invite l’Esprit.",
+     "ex": "Essayez de dire : « Quatre compétences invitent l’Esprit : bien commencer, s’adapter à la personne, enseigner pour faire comprendre et écouter. Chaque groupe prend une compétence et nous dit comment elle invite l’Esprit. »"
     },
     {
      "t": "ask",
@@ -425,7 +430,8 @@
     },
     {
      "t": "say",
-     "text": "La conversion demande que la personne ressente l’Esprit à l’œuvre en elle."
+     "text": "La conversion demande que la personne ressente l’Esprit à l’œuvre en elle.",
+     "ex": "Essayez de dire : « Vous pouvez bien enseigner, mais la conversion vient quand la personne sent l’Esprit à l’œuvre en elle. »"
     },
     {
      "t": "ask",

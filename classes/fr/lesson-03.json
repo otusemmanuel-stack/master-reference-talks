@@ -153,6 +153,7 @@
   }
  ],
  "testimony": "Rendez témoignage des doctrines et des principes de cette leçon. Invitez les participants à dire comment le Saint-Esprit les a instruits dans leur étude.",
+ "testimonyEx": "Essayez de dire : « Je sais que le Saint-Esprit nous instruit quand nous étudions. Qui veut dire comment il vous a instruits ? »",
  "tips": [
   {
    "text": "Posez des questions de suivi qui aident à réfléchir plus profondément, comme « Pouvez-vous donner un exemple ? »",
@@ -285,7 +286,8 @@
     },
     {
      "t": "say",
-     "text": "Pendant que Joseph traduisait le Livre de Mormon, Hyrum voulait partager le message et a demandé à Joseph de chercher la volonté du Seigneur pour lui. La réponse est Doctrine et Alliances 11. Hyrum était là où vos participants se trouvent aujourd’hui."
+     "text": "Pendant que Joseph traduisait le Livre de Mormon, Hyrum voulait partager le message et a demandé à Joseph de chercher la volonté du Seigneur pour lui. La réponse est Doctrine et Alliances 11. Hyrum était là où vos participants se trouvent aujourd’hui.",
+     "ex": "Essayez de dire : « Hyrum voulait partager le message. Il a demandé à Joseph de chercher la volonté du Seigneur pour lui. La réponse est Doctrine et Alliances 11. Hyrum était là où vous êtes aujourd’hui. »"
     },
     {
      "t": "read",
@@ -324,7 +326,8 @@
     },
     {
      "t": "say",
-     "text": "Un journal d’étude peut être un carnet, un cahier, des feuilles dans un classeur ou une application de notes."
+     "text": "Un journal d’étude peut être un carnet, un cahier, des feuilles dans un classeur ou une application de notes.",
+     "ex": "Essayez de dire : « Votre journal d’étude peut être un carnet, un cahier, des feuilles dans un classeur ou une application de notes. Choisissez ce que vous utiliserez vraiment. »"
     },
     {
      "t": "ask",
@@ -332,7 +335,8 @@
     },
     {
      "t": "say",
-     "text": "Invitez ceux qui tiennent un journal à dire en quoi il les a aidés."
+     "text": "Invitez ceux qui tiennent un journal à dire en quoi il les a aidés.",
+     "ex": "Essayez de dire : « Qui tient un journal d’étude ? En quoi vous a-t-il aidé ? »"
     },
     {
      "t": "ask",
@@ -371,7 +375,8 @@
     },
     {
      "t": "say",
-     "text": "Il décrit quelqu’un qui lit quelques versets, s’arrête pour méditer, prie pour comprendre et note ses impressions, de sorte que « vous ferez place dans votre cœur à la parole de Dieu, et il vous parlera »."
+     "text": "Il décrit quelqu’un qui lit quelques versets, s’arrête pour méditer, prie pour comprendre et note ses impressions, de sorte que « vous ferez place dans votre cœur à la parole de Dieu, et il vous parlera ».",
+     "ex": "Essayez de dire : « Imaginez quelqu’un qui lit quelques versets, s’arrête pour méditer, prie pour comprendre et note ses impressions. Le Seigneur lui parlera. »"
     },
     {
      "t": "ask",
@@ -449,7 +454,8 @@
     },
     {
      "t": "say",
-     "text": "Expliquez que l’assistance à l’église aide une personne à sentir l’Esprit, à se rapprocher de Dieu et à se préparer au baptême."
+     "text": "Expliquez que l’assistance à l’église aide une personne à sentir l’Esprit, à se rapprocher de Dieu et à se préparer au baptême.",
+     "ex": "Essayez de dire : « Aller à l’église aide à sentir l’Esprit et à se rapprocher de Dieu. Cela prépare aussi au baptême. »"
     },
     {
      "t": "board",

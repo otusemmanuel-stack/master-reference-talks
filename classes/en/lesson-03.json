@@ -153,6 +153,7 @@
   }
  ],
  "testimony": "Testify of the doctrines and principles of this lesson. Invite learners to share how the Holy Ghost has taught them as they study.",
+ "testimonyEx": "Try saying: “I know the Holy Ghost teaches us as we study. Who would like to share a time He taught you?”",
  "tips": [
   {
    "text": "Ask follow-up questions that help learners think deeper, such as “Can you give an example?”",
@@ -285,7 +286,8 @@
     },
     {
      "t": "say",
-     "text": "While Joseph was translating the Book of Mormon, Hyrum wanted to share the message and asked Joseph to seek the Lord’s will for him. The answer is Doctrine and Covenants 11. Hyrum stood where your learners stand today."
+     "text": "While Joseph was translating the Book of Mormon, Hyrum wanted to share the message and asked Joseph to seek the Lord’s will for him. The answer is Doctrine and Covenants 11. Hyrum stood where your learners stand today.",
+     "ex": "Try saying: “Hyrum wanted to share the message, so he asked Joseph to seek the Lord’s will for him. The answer is Doctrine and Covenants 11. Hyrum stood where you stand today.”"
     },
     {
      "t": "read",
@@ -293,7 +295,8 @@
     },
     {
      "t": "say",
-     "text": "Then read Doctrine and Covenants 11:21–22 and Doctrine and Covenants 11:26."
+     "text": "Then read Doctrine and Covenants 11:21–22 and Doctrine and Covenants 11:26.",
+     "ex": "Try saying: “Please read Doctrine and Covenants 11:21–22 with me, then verse 26. Listen for what the Lord tells Hyrum to do first.”"
     },
     {
      "t": "ask",
@@ -328,7 +331,8 @@
     },
     {
      "t": "say",
-     "text": "A study journal can be a bound book, a notebook, pages in a binder or a notes app."
+     "text": "A study journal can be a bound book, a notebook, pages in a binder or a notes app.",
+     "ex": "Try saying: “Your study journal can be a bound book, a notebook, pages in a binder or a notes app. Choose what you will really use.”"
     },
     {
      "t": "ask",
@@ -375,7 +379,8 @@
     },
     {
      "t": "say",
-     "text": "He pictures a person reading a few verses, stopping to ponder, praying for understanding and writing down impressions, so that “you will be giving place in your heart for the word of God, and He will be speaking to you.”"
+     "text": "He pictures a person reading a few verses, stopping to ponder, praying for understanding and writing down impressions, so that “you will be giving place in your heart for the word of God, and He will be speaking to you.”",
+     "ex": "Try saying: “Picture a person who reads a few verses, stops to ponder, prays for understanding and writes down impressions. The Lord will speak to that person.”"
     },
     {
      "t": "ask",
@@ -453,7 +458,8 @@
     },
     {
      "t": "say",
-     "text": "Explain that attending church helps a person feel the Spirit, grow closer to God and prepare for baptism."
+     "text": "Explain that attending church helps a person feel the Spirit, grow closer to God and prepare for baptism.",
+     "ex": "Try saying: “Going to church helps a person feel the Spirit and grow closer to God. It also prepares them for baptism.”"
     },
     {
      "t": "board",

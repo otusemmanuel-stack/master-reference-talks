@@ -154,6 +154,7 @@
   }
  ],
  "testimony": "Testify that families can be together forever through temple ordinances. Share a feeling you have had about your own family’s history.",
+ "testimonyEx": "Try saying: “I know that families can be together forever through temple ordinances. Thinking about my own family’s history has given me a good feeling.”",
  "tips": [
   {
    "text": "Display quotations as well as reading them aloud. People remember more.",
@@ -278,7 +279,8 @@
     },
     {
      "t": "say",
-     "text": "Share what President Howard W. Hunter taught about the temple as a highlight in the life of a member."
+     "text": "Share what President Howard W. Hunter taught about the temple as a highlight in the life of a member.",
+     "ex": "Try saying: “President Howard W. Hunter taught that the temple is a highlight in the life of a member.”"
     },
     {
      "t": "ask",
@@ -364,7 +366,8 @@
     },
     {
      "t": "say",
-     "text": "Explain that Elijah was an Old Testament prophet. Malachi foretold his return (see Malachi 4:5–6)."
+     "text": "Explain that Elijah was an Old Testament prophet. Malachi foretold his return (see Malachi 4:5–6).",
+     "ex": "Try saying: “Elijah was an Old Testament prophet. Malachi foretold that he would return. Let’s read Malachi 4:5–6.”"
     },
     {
      "t": "read",
@@ -372,7 +375,8 @@
     },
     {
      "t": "say",
-     "text": "Explain that the hearts of the children turn to their fathers as we do ordinances for them."
+     "text": "Explain that the hearts of the children turn to their fathers as we do ordinances for them.",
+     "ex": "Try saying: “The hearts of the children turn to their fathers when we do ordinances for them.”"
     },
     {
      "t": "read",
@@ -423,7 +427,8 @@
     },
     {
      "t": "say",
-     "text": "Invite anyone to share an experience using the family history website. Say that gathering family stories is also family history."
+     "text": "Invite anyone to share an experience using the family history website. Say that gathering family stories is also family history.",
+     "ex": "Try saying: “Has anyone used the family history website? Tell us what you found. Gathering family stories is family history too.”"
     },
     {
      "t": "ask",
@@ -462,7 +467,8 @@
     },
     {
      "t": "say",
-     "text": "Share what President Gordon B. Hinckley said about the growing interest in family history in the world."
+     "text": "Share what President Gordon B. Hinckley said about the growing interest in family history in the world.",
+     "ex": "Try saying: “President Gordon B. Hinckley noticed the growing interest in family history in the world.”"
     },
     {
      "t": "ask",

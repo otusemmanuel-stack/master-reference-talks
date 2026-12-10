@@ -148,6 +148,7 @@
   }
  ],
  "testimony": "Dites comment une personne semblable au Christ a béni votre vie. Témoignez que le Sauveur nous aide à lui ressembler davantage quand nous faisons de notre mieux.",
+ "testimonyEx": "Essayez de dire : « Une personne qui vit comme le Sauveur a béni ma vie. Je sais qu’il nous aide à lui ressembler davantage quand nous faisons de notre mieux. »",
  "tips": [
   {
    "text": "Laissez un moment de réflexion avant de demander des réponses. Les réponses sont plus réfléchies.",
@@ -301,7 +302,8 @@
     },
     {
      "t": "say",
-     "text": "Deux noms ressortent : celui du missionnaire et celui du Sauveur."
+     "text": "Deux noms ressortent : celui du missionnaire et celui du Sauveur.",
+     "ex": "Essayez de dire : « Regardez votre badge. Deux noms ressortent : le vôtre et celui du Sauveur. »"
     },
     {
      "t": "ask",
@@ -344,7 +346,8 @@
     },
     {
      "t": "say",
-     "text": "**Laissez chaque participant choisir un verset sur la façon de suivre le Sauveur et dire ce qu’il enseigne.**"
+     "text": "**Laissez chaque participant choisir un verset sur la façon de suivre le Sauveur et dire ce qu’il enseigne.**",
+     "ex": "Essayez de dire : « Choisissez un verset sur la façon de suivre le Sauveur. Dites-nous ce qu’il enseigne. »"
     },
     {
      "t": "ask",
@@ -364,7 +367,8 @@
     },
     {
      "t": "say",
-     "text": "Dites-le simplement : les attributs christiques sont des dons de Dieu. Nous les cherchons par la prière, le repentir, la foi en l’expiation et des choix quotidiens."
+     "text": "Dites-le simplement : les attributs christiques sont des dons de Dieu. Nous les cherchons par la prière, le repentir, la foi en l’expiation et des choix quotidiens.",
+     "ex": "Essayez de dire : « Les attributs christiques sont des dons de Dieu. Nous les cherchons par la prière, le repentir, la foi en l’expiation et des choix quotidiens. »"
     },
     {
      "t": "do",
@@ -407,7 +411,8 @@
     },
     {
      "t": "say",
-     "text": "Laissez les participants lister les attributs que les personnes qui s’informent remarquent le plus."
+     "text": "Laissez les participants lister les attributs que les personnes qui s’informent remarquent le plus.",
+     "ex": "Essayez de dire : « Listez les attributs que les personnes remarquent le plus chez un missionnaire. »"
     },
     {
      "t": "read",

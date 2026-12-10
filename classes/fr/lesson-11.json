@@ -147,6 +147,7 @@
   }
  ],
  "testimony": "Témoignez de l’amour du Sauveur et de la paix que l’expiation apporte. Invitez les participants à dire ce que l’expiation signifie pour eux.",
+ "testimonyEx": "Essayez de dire : « Je témoigne de l’amour du Sauveur et de la paix que l’expiation apporte. Que signifie l’expiation pour vous ? »",
  "tips": [
   {
    "text": "Laissez les participants étudier des passages différents, puis partager ce qu’ils ont trouvé.",
@@ -276,7 +277,8 @@
     },
     {
      "t": "say",
-     "text": "Laissez quelques-uns partager."
+     "text": "Laissez quelques-uns partager.",
+     "ex": "Essayez de dire : « Qui veut partager ? Prenez un moment, puis dites-le avec vos propres mots. »"
     },
     {
      "t": "ask",
@@ -284,7 +286,8 @@
     },
     {
      "t": "say",
-     "text": "Nommez les effets de la chute qui touchent tout le monde : la mort physique, le péché et la mort spirituelle, et la souffrance et le chagrin."
+     "text": "Nommez les effets de la chute qui touchent tout le monde : la mort physique, le péché et la mort spirituelle, et la souffrance et le chagrin.",
+     "ex": "Essayez de dire : « La chute touche tout le monde : la mort physique, le péché et la mort spirituelle, la souffrance et le chagrin. »"
     },
     {
      "t": "board",
@@ -331,7 +334,8 @@
     },
     {
      "t": "say",
-     "text": "Invitez l’Esprit en rendant votre témoignage."
+     "text": "Invitez l’Esprit en rendant votre témoignage.",
+     "ex": "Essayez de dire : « Je veux vous rendre mon témoignage, simplement et avec sincérité. Je sais que Dieu nous aime. »"
     },
     {
      "t": "ask",
@@ -405,7 +409,8 @@
     },
     {
      "t": "say",
-     "text": "Expliquez que les familles font partie du plan de Dieu et continuent au-delà de la mort, ce qui est l’une des grandes doctrines du Rétablissement."
+     "text": "Expliquez que les familles font partie du plan de Dieu et continuent au-delà de la mort, ce qui est l’une des grandes doctrines du Rétablissement.",
+     "ex": "Essayez de dire : « Les familles font partie du plan de Dieu et continuent au-delà de la mort. C’est l’une des grandes doctrines du Rétablissement. »"
     },
     {
      "t": "do",

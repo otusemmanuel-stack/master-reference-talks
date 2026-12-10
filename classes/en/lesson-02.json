@@ -151,6 +151,7 @@
   }
  ],
  "testimony": "Invite learners to say how they feel about the Savior and His Atonement. Share your own testimony that He lives and that His gift is for everyone.",
+ "testimonyEx": "Try saying: “How do you feel about the Savior and His Atonement? I know that He lives and that His gift is for everyone.”",
  "tips": [
   {
    "text": "Create a warm atmosphere. Greet each learner and show that you value them.",
@@ -331,7 +332,8 @@
     },
     {
      "t": "say",
-     "text": "Then ask what we mean by the Fall of Adam. Explain that Adam and Eve partook of the fruit and were cast out of God’s presence. That was spiritual death. They also became mortal and subject to physical death. As their children we inherit this condition: we are apart from God’s presence, we face physical death, and we are tested by hard things and by temptation (see Alma 42:5–9, 2 Nephi 2:11–14)."
+     "text": "Then ask what we mean by the Fall of Adam. Explain that Adam and Eve partook of the fruit and were cast out of God’s presence. That was spiritual death. They also became mortal and subject to physical death. As their children we inherit this condition: we are apart from God’s presence, we face physical death, and we are tested by hard things and by temptation (see Alma 42:5–9, 2 Nephi 2:11–14).",
+     "ex": "Try saying: “Adam and Eve ate the fruit and left God’s presence. That was spiritual death. They also became mortal. We inherit both, and that is why we need a Savior.”"
     },
     {
      "t": "read",
@@ -378,7 +380,8 @@
     },
     {
      "t": "say",
-     "text": "**Many young people think the Atonement is only about forgiveness.**"
+     "text": "**Many young people think the Atonement is only about forgiveness.**",
+     "ex": "Try saying: “Many young people think the Atonement is only about forgiveness. What else do you think it gives us?”"
     },
     {
      "t": "do",
@@ -433,7 +436,8 @@
     },
     {
      "t": "say",
-     "text": "Elder Jeffrey R. **Holland taught that missionaries often say they want people to be baptized, but forget what must come first: faith in the Lord Jesus Christ and repentance (“Missionary Work and the Atonement,” Ensign, March 2001).**"
+     "text": "Elder Jeffrey R. **Holland taught that missionaries often say they want people to be baptized, but forget what must come first: faith in the Lord Jesus Christ and repentance (“Missionary Work and the Atonement,” Ensign, March 2001).**",
+     "ex": "Try saying: “Elder Holland reminded missionaries what comes before baptism: faith in the Lord Jesus Christ and repentance.”"
     },
     {
      "t": "read",
@@ -472,7 +476,8 @@
     },
     {
      "t": "say",
-     "text": "**Teach a simple pattern every missionary can use.** First, explain a doctrine in your own words. Second, share a scripture or a personal experience that helps explain it. Third, bear testimony of how you feel about it and why it matters. Then teach how to use scripture in three steps: introduce the passage, read it, and apply it."
+     "text": "**Teach a simple pattern every missionary can use.** First, explain a doctrine in your own words. Second, share a scripture or a personal experience that helps explain it. Third, bear testimony of how you feel about it and why it matters. Then teach how to use scripture in three steps: introduce the passage, read it, and apply it.",
+     "ex": "Try saying: “Here is a simple pattern. First, explain the doctrine in your own words. Second, share a scripture or an experience. Third, bear your testimony.”"
     },
     {
      "t": "board",

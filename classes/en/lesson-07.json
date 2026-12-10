@@ -115,6 +115,7 @@
   }
  ],
  "testimony": "Invite learners to share their testimony that God restored His gospel through a prophet.",
+ "testimonyEx": "Try saying: “I know that God restored His gospel through a prophet. Who would like to share their testimony?”",
  "tips": [
   {
    "text": "Open with prayer and a short thought from scripture to invite the Holy Ghost.",
@@ -376,7 +377,8 @@
     },
     {
      "t": "say",
-     "text": "Explain that calling prophets is one way God shows His love."
+     "text": "Explain that calling prophets is one way God shows His love.",
+     "ex": "Try saying: “God calls prophets because He loves His children. He does not leave us without guidance.”"
     },
     {
      "t": "read",
@@ -450,7 +452,8 @@
     },
     {
      "t": "say",
-     "text": "After the deaths of Jesus Christ and His Apostles, changes that no one had authority to make crept into doctrine and practice. In time, priesthood keys and authority were taken from the earth."
+     "text": "After the deaths of Jesus Christ and His Apostles, changes that no one had authority to make crept into doctrine and practice. In time, priesthood keys and authority were taken from the earth.",
+     "ex": "Try saying: “After Jesus Christ and His Apostles died, people made changes to doctrine and practice without authority. In time, priesthood keys and authority were taken from the earth.”"
     },
     {
      "t": "read",

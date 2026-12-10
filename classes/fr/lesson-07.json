@@ -115,6 +115,7 @@
   }
  ],
  "testimony": "Invitez les participants à témoigner que Dieu a rétabli son Évangile par un prophète.",
+ "testimonyEx": "Essayez de dire : « Je sais que Dieu a rétabli son Évangile par un prophète. Qui veut rendre son témoignage ? »",
  "tips": [
   {
    "text": "Commencez par une prière et une courte pensée tirée des Écritures pour inviter le Saint-Esprit.",
@@ -376,7 +377,8 @@
     },
     {
      "t": "say",
-     "text": "Expliquez que l’appel de prophètes est une façon dont Dieu montre son amour."
+     "text": "Expliquez que l’appel de prophètes est une façon dont Dieu montre son amour.",
+     "ex": "Essayez de dire : « Dieu appelle des prophètes parce qu’il aime ses enfants. Il ne nous laisse pas sans conseils. »"
     },
     {
      "t": "read",
@@ -450,7 +452,8 @@
     },
     {
      "t": "say",
-     "text": "Après la mort de Jésus-Christ et de ses apôtres, des changements que personne n’avait l’autorité de faire se sont glissés dans la doctrine et les pratiques. Avec le temps, les clés et l’autorité de la prêtrise ont été retirées de la terre."
+     "text": "Après la mort de Jésus-Christ et de ses apôtres, des changements que personne n’avait l’autorité de faire se sont glissés dans la doctrine et les pratiques. Avec le temps, les clés et l’autorité de la prêtrise ont été retirées de la terre.",
+     "ex": "Essayez de dire : « Après la mort de Jésus-Christ et de ses apôtres, des changements ont été faits dans la doctrine et les pratiques sans autorité. Avec le temps, les clés et l’autorité de la prêtrise ont été retirées de la terre. »"
     },
     {
      "t": "read",

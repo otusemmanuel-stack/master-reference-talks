@@ -153,6 +153,7 @@
   }
  ],
  "testimony": "Invite learners to share their testimony of the First Vision. Share your own and say that those who invite others to read the Book of Mormon will find joy.",
+ "testimonyEx": "Try saying: “I know the First Vision happened. Who would like to share their own testimony? I also know that those who invite others to read the Book of Mormon will find joy.”",
  "tips": [
   {
    "text": "Help learners with hard questions calmly and faithfully, using official Church resources.",
@@ -384,7 +385,8 @@
     },
     {
      "t": "say",
-     "text": "Then ask what doctrines the vision teaches: the Father and the Son are two separate, glorified Beings, God hears and answers prayer, and the true Church was not on the earth."
+     "text": "Then ask what doctrines the vision teaches: the Father and the Son are two separate, glorified Beings, God hears and answers prayer, and the true Church was not on the earth.",
+     "ex": "Try saying: “What doctrines does the vision teach? Think about the Father and the Son, about prayer and about the Church on the earth.”"
     },
     {
      "t": "ask",

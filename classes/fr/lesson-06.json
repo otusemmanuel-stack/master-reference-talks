@@ -149,6 +149,7 @@
   }
  ],
  "testimony": "Témoignez que le Seigneur magnifiera ceux qui se préparent et servent de tout leur cœur. Invitez les participants à dire une chose qu’ils commenceront cette semaine.",
+ "testimonyEx": "Essayez de dire : « Je témoigne que le Seigneur magnifiera ceux qui se préparent et servent de tout leur cœur. Quelle chose allez-vous commencer cette semaine ? »",
  "tips": [
   {
    "text": "Travaillez en petits groupes avec un responsable pour que chacun participe.",
@@ -297,7 +298,8 @@
     },
     {
      "t": "say",
-     "text": "Son conseil vaut aussi pour les jeunes filles."
+     "text": "Son conseil vaut aussi pour les jeunes filles.",
+     "ex": "Essayez de dire : « Ce conseil vaut aussi pour les jeunes filles, et pour tout missionnaire. »"
     },
     {
      "t": "ask",
@@ -344,7 +346,8 @@
     },
     {
      "t": "say",
-     "text": "Aidez les participants à voir que le Seigneur demande à ses serviteurs d’être purs."
+     "text": "Aidez les participants à voir que le Seigneur demande à ses serviteurs d’être purs.",
+     "ex": "Essayez de dire : « Le Seigneur demande à ses serviteurs d’être purs. Pourquoi est-ce important dans son œuvre ? »"
     },
     {
      "t": "read",
@@ -383,7 +386,8 @@
     },
     {
      "t": "say",
-     "text": "Une mission demande un corps en bonne santé et un esprit stable. Les missionnaires vivent une vie planifiée : ils sont couchés à 22 h 30 et levés à 6 h 30."
+     "text": "Une mission demande un corps en bonne santé et un esprit stable. Les missionnaires vivent une vie planifiée : ils sont couchés à 22 h 30 et levés à 6 h 30.",
+     "ex": "Essayez de dire : « Une mission demande un corps en bonne santé et un esprit stable. Les missionnaires sont couchés à 22 h 30 et levés à 6 h 30. Commençons dès maintenant à vivre ce rythme. »"
     },
     {
      "t": "ask",
@@ -426,7 +430,8 @@
     },
     {
      "t": "say",
-     "text": "Néphi a ressenti du chagrin à cause de sa faiblesse, puis s’est souvenu de la bonté du Seigneur et lui a fait confiance."
+     "text": "Néphi a ressenti du chagrin à cause de sa faiblesse, puis s’est souvenu de la bonté du Seigneur et lui a fait confiance.",
+     "ex": "Essayez de dire : « Néphi a ressenti du chagrin à cause de sa faiblesse. Puis il s’est souvenu de la bonté du Seigneur et lui a fait confiance. Nous pouvons faire de même. »"
     },
     {
      "t": "ask",

@@ -156,6 +156,7 @@
   }
  ],
  "testimony": "Invite learners to share how the Lord has blessed them through His Spirit. Testify that as they seek Him, their ability to teach by the Spirit will grow.",
+ "testimonyEx": "Try saying: “How has the Lord blessed you through His Spirit? I testify that as you seek Him, you will teach by the Spirit more and more.”",
  "tips": [
   {
    "text": "Give learners something to look for before a video, a quote or a passage.",
@@ -308,7 +309,8 @@
     },
     {
      "t": "say",
-     "text": "Tell of President Brigham Young’s conversion, when the simple testimony of a humble man reached his heart."
+     "text": "Tell of President Brigham Young’s conversion, when the simple testimony of a humble man reached his heart.",
+     "ex": "Try saying: “Brigham Young was touched by the simple testimony of a humble man. That is how his conversion began.”"
     },
     {
      "t": "ask",
@@ -316,7 +318,8 @@
     },
     {
      "t": "say",
-     "text": "**Help learners see that we must be sincere, speak from the heart and be humble (see Doctrine and Covenants 136:33).**"
+     "text": "**Help learners see that we must be sincere, speak from the heart and be humble (see Doctrine and Covenants 136:33).**",
+     "ex": "Try saying: “To teach by the Spirit, be sincere, speak from the heart and be humble.”"
     },
     {
      "t": "read",
@@ -324,7 +327,8 @@
     },
     {
      "t": "say",
-     "text": "The Lord has commanded that the gospel be taught by the Spirit."
+     "text": "The Lord has commanded that the gospel be taught by the Spirit.",
+     "ex": "Try saying: “The Lord has commanded that the gospel be taught by the Spirit.”"
     },
     {
      "t": "ask",
@@ -390,7 +394,8 @@
     },
     {
      "t": "say",
-     "text": "Four skills help: begin a lesson in a way that invites the Spirit, adjust your teaching to the needs of the person, teach for understanding, and listen. Let four groups each take one skill and say how it invites the Spirit."
+     "text": "Four skills help: begin a lesson in a way that invites the Spirit, adjust your teaching to the needs of the person, teach for understanding, and listen. Let four groups each take one skill and say how it invites the Spirit.",
+     "ex": "Try saying: “Four skills invite the Spirit: begin well, adjust to the person, teach for understanding and listen. Each group takes one skill and tells us how it invites the Spirit.”"
     },
     {
      "t": "ask",
@@ -425,7 +430,8 @@
     },
     {
      "t": "say",
-     "text": "Conversion needs the investigator to feel the Spirit work within him or her."
+     "text": "Conversion needs the investigator to feel the Spirit work within him or her.",
+     "ex": "Try saying: “You can teach well, but conversion comes when the person feels the Spirit work within them.”"
     },
     {
      "t": "ask",

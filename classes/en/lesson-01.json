@@ -149,6 +149,7 @@
   }
  ],
  "testimony": "Invite learners to share what they feel about missionary work. Then give your own testimony that learning and living the doctrine of Christ makes a missionary more able to bless others.",
+ "testimonyEx": "Try saying: “What do you feel about missionary work? I know that when we learn and live the doctrine of Christ, we can bless others more.”",
  "tips": [
   {
    "text": "Open with a short learner-led devotional: a prayer, a hymn and a thought from scripture.",
@@ -320,7 +321,8 @@
     },
     {
      "t": "say",
-     "text": "One studies 2 Nephi 31:10–21, one studies 3 Nephi 11:31–41 and one studies 3 Nephi 27:13–21. Each group lists what a follower of Christ is asked to do, and then adds its list to the board under the reference."
+     "text": "One studies 2 Nephi 31:10–21, one studies 3 Nephi 11:31–41 and one studies 3 Nephi 27:13–21. Each group lists what a follower of Christ is asked to do, and then adds its list to the board under the reference.",
+     "ex": "Try saying: “Open your scriptures. Group one, read 2 Nephi 31:10–21. Group two, 3 Nephi 11:31–41. Group three, 3 Nephi 27:13–21. List what a follower of Christ is asked to do, then add it to the board.”"
     },
     {
      "t": "board",
@@ -328,7 +330,8 @@
     },
     {
      "t": "say",
-     "text": "First, what Christ does to draw us to the Father (see Alma 33:22 and Doctrine and Covenants 76:40–42). Second, what we do to receive His blessings: have faith, repent, be baptized, receive the gift of the Holy Ghost and endure to the end (see 3 Nephi 27:16–21). The Lord also said the Book of Mormon would bring to light the true points of His doctrine (Doctrine and Covenants 10:62)."
+     "text": "First, what Christ does to draw us to the Father (see Alma 33:22 and Doctrine and Covenants 76:40–42). Second, what we do to receive His blessings: have faith, repent, be baptized, receive the gift of the Holy Ghost and endure to the end (see 3 Nephi 27:16–21). The Lord also said the Book of Mormon would bring to light the true points of His doctrine (Doctrine and Covenants 10:62).",
+     "ex": "Try saying: “Christ draws us to the Father. We answer with faith, repentance, baptism, the gift of the Holy Ghost and enduring to the end. That is His doctrine.”"
     },
     {
      "t": "ask",
@@ -363,7 +366,8 @@
     },
     {
      "t": "say",
-     "text": "What a missionary says matters, but what a person does with it matters more."
+     "text": "What a missionary says matters, but what a person does with it matters more.",
+     "ex": "Try saying: “What you say matters. But what the person does with it matters more. Our work is to invite.”"
     },
     {
      "t": "ask",

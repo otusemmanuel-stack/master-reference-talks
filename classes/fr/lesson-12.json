@@ -154,6 +154,7 @@
   }
  ],
  "testimony": "Témoignez que le Seigneur prépare des personnes et nous demande d’aider à les trouver. Invitez les participants à raconter un moment où ils se sont sentis poussés à tendre la main.",
+ "testimonyEx": "Essayez de dire : « Je témoigne que le Seigneur prépare des personnes et nous demande d’aider à les trouver. Racontez un moment où vous vous êtes sentis poussés à tendre la main. »",
  "tips": [
   {
    "text": "Demandez à chacun de lire une Écriture et de dire ce qu’elle promet.",
@@ -267,7 +268,8 @@
     },
     {
      "t": "say",
-     "text": "Racontez l’histoire de Wilford Woodruff en Angleterre peu après son ordination comme apôtre. Il a prié pour savoir où aller. Il s’est senti conduit dans le sud de l’Angleterre, à la ferme de John Benbow, où de nombreuses personnes se préparaient déjà. Beaucoup ont été baptisées."
+     "text": "Racontez l’histoire de Wilford Woodruff en Angleterre peu après son ordination comme apôtre. Il a prié pour savoir où aller. Il s’est senti conduit dans le sud de l’Angleterre, à la ferme de John Benbow, où de nombreuses personnes se préparaient déjà. Beaucoup ont été baptisées.",
+     "ex": "Essayez de dire : « Wilford Woodruff a prié pour savoir où aller. Il s’est senti conduit à la ferme de John Benbow, dans le sud de l’Angleterre, où beaucoup se préparaient déjà. Beaucoup ont été baptisés. »"
     },
     {
      "t": "ask",
@@ -353,7 +355,8 @@
     },
     {
      "t": "say",
-     "text": "Partagez comment le président Thomas S. Monson a demandé aux membres et aux missionnaires de travailler ensemble."
+     "text": "Partagez comment le président Thomas S. Monson a demandé aux membres et aux missionnaires de travailler ensemble.",
+     "ex": "Essayez de dire : « Le président Thomas S. Monson a demandé aux membres et aux missionnaires de travailler ensemble. Comment pouvons-nous le faire dans notre paroisse ou notre branche ? »"
     },
     {
      "t": "read",
@@ -443,7 +446,8 @@
     },
     {
      "t": "say",
-     "text": "Partagez le conseil de l’élder L. Tom Perry : la façon de trouver des personnes change, car le Seigneur a ouvert internet à l’œuvre missionnaire."
+     "text": "Partagez le conseil de l’élder L. Tom Perry : la façon de trouver des personnes change, car le Seigneur a ouvert internet à l’œuvre missionnaire.",
+     "ex": "Essayez de dire : « L’élder L. Tom Perry a dit que la façon de trouver des personnes change, car le Seigneur a ouvert internet à l’œuvre missionnaire. »"
     },
     {
      "t": "ask",

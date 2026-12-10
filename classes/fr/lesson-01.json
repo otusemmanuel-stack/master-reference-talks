@@ -149,6 +149,7 @@
   }
  ],
  "testimony": "Invitez les participants à dire ce qu’ils ressentent au sujet de l’œuvre missionnaire. Rendez ensuite votre propre témoignage qu’apprendre et vivre la doctrine du Christ rend un missionnaire plus capable de bénir les autres.",
+ "testimonyEx": "Essayez de dire : « Que ressentez-vous au sujet de l’œuvre missionnaire ? Je sais qu’en apprenant et en vivant la doctrine du Christ, nous pouvons mieux bénir les autres. »",
  "tips": [
   {
    "text": "Commencez par une courte réflexion spirituelle préparée par un participant : une prière, un cantique et une pensée tirée des Écritures.",
@@ -316,15 +317,18 @@
     },
     {
      "t": "say",
-     "text": "L’un étudie 2 Néphi 31:10–21, un autre 3 Néphi 11:31–41 et le troisième 3 Néphi 27:13–21. **Chaque groupe note ce qui est demandé à un disciple du Christ, puis l’ajoute au tableau sous la référence.** Faites ressortir deux parties. D’abord, ce que le Christ fait pour nous attirer au Père (voir Alma 33:22 et Doctrine et Alliances 76:40–42)."
+     "text": "L’un étudie 2 Néphi 31:10–21, un autre 3 Néphi 11:31–41 et le troisième 3 Néphi 27:13–21. **Chaque groupe note ce qui est demandé à un disciple du Christ, puis l’ajoute au tableau sous la référence.** Faites ressortir deux parties. D’abord, ce que le Christ fait pour nous attirer au Père (voir Alma 33:22 et Doctrine et Alliances 76:40–42).",
+     "ex": "Essayez de dire : « Chaque groupe lit son passage et note ce qui est demandé à un disciple du Christ. Ensuite, ajoutez votre liste au tableau, sous la référence. »"
     },
     {
      "t": "say",
-     "text": "Ensuite, ce que nous faisons pour recevoir ses bénédictions : avoir la foi, nous repentir, être baptisés, recevoir le don du Saint-Esprit et persévérer jusqu’à la fin (voir 3 Néphi 27:16–21)."
+     "text": "Ensuite, ce que nous faisons pour recevoir ses bénédictions : avoir la foi, nous repentir, être baptisés, recevoir le don du Saint-Esprit et persévérer jusqu’à la fin (voir 3 Néphi 27:16–21).",
+     "ex": "Essayez de dire : « Voici ce que nous faisons pour recevoir ses bénédictions : avoir la foi, nous repentir, être baptisés, recevoir le don du Saint-Esprit et persévérer jusqu’à la fin. »"
     },
     {
      "t": "say",
-     "text": "Le Seigneur a aussi dit que le Livre de Mormon ferait connaître les vrais points de sa doctrine (Doctrine et Alliances 10:62)."
+     "text": "Le Seigneur a aussi dit que le Livre de Mormon ferait connaître les vrais points de sa doctrine (Doctrine et Alliances 10:62).",
+     "ex": "Essayez de dire : « Le Seigneur a dit que le Livre de Mormon ferait connaître les vrais points de sa doctrine. Lisons Doctrine et Alliances 10:62. »"
     },
     {
      "t": "ask",
@@ -359,7 +363,8 @@
     },
     {
      "t": "say",
-     "text": "Ce que dit un missionnaire compte, mais ce que la personne en fait compte davantage."
+     "text": "Ce que dit un missionnaire compte, mais ce que la personne en fait compte davantage.",
+     "ex": "Essayez de dire : « Ce que vous dites compte. Mais ce que la personne en fait compte davantage. »"
     },
     {
      "t": "ask",

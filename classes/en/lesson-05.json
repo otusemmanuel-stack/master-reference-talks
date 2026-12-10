@@ -154,6 +154,7 @@
   }
  ],
  "testimony": "Testify that the Book of Mormon is the word of God. Invite learners to share what it has done for them.",
+ "testimonyEx": "Try saying: “I testify that the Book of Mormon is the word of God. What has it done for you?”",
  "tips": [
   {
    "text": "Give learners a question to look for before a reading, a video or a quote.",
@@ -274,7 +275,8 @@
     },
     {
      "t": "say",
-     "text": "Hold up the Book of Mormon."
+     "text": "Hold up the Book of Mormon.",
+     "ex": "Try saying: “This is the Book of Mormon, another testament of Jesus Christ. Let’s see what it says about itself.”"
     },
     {
      "t": "ask",
@@ -282,7 +284,8 @@
     },
     {
      "t": "say",
-     "text": "Then read the title page together and ask what its writers wanted to convince the world of."
+     "text": "Then read the title page together and ask what its writers wanted to convince the world of.",
+     "ex": "Try saying: “Read the title page with me. What did its writers want to convince the world of?”"
     },
     {
      "t": "ask",
@@ -364,7 +367,8 @@
     },
     {
      "t": "say",
-     "text": "They look for how God’s children are gathered."
+     "text": "They look for how God’s children are gathered.",
+     "ex": "Try saying: “As you read, look for how God gathers His children. Tell me what you find.”"
     },
     {
      "t": "board",

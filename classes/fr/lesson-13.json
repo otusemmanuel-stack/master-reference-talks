@@ -148,6 +148,7 @@
   }
  ],
  "testimony": "Témoignez que le Sauveur pardonne et que le repentir apporte la joie. Partagez un moment où vous avez senti sa miséricorde.",
+ "testimonyEx": "Essayez de dire : « Je témoigne que le Sauveur pardonne et que le repentir apporte la joie. J’ai senti sa miséricorde dans ma vie. »",
  "tips": [
   {
    "text": "Quand une réponse n’est pas tout à fait juste, remerciez la personne et reformulez la question.",
@@ -269,7 +270,8 @@
     },
     {
      "t": "say",
-     "text": "Laissez les participants répondre en arrivant."
+     "text": "Laissez les participants répondre en arrivant.",
+     "ex": "Essayez de dire : « Répondez en arrivant. Une réponse courte suffit. »"
     },
     {
      "t": "ask",
@@ -281,7 +283,8 @@
     },
     {
      "t": "say",
-     "text": "Ce n’est que par la grâce et la miséricorde du Sauveur que nous pouvons être purs. Rien d’impur ne peut vivre en la présence de Dieu. Le Christ s’est placé à notre place et a souffert pour nos péchés. Il nous pardonne quand nous l’acceptons, nous repentons et obéissons."
+     "text": "Ce n’est que par la grâce et la miséricorde du Sauveur que nous pouvons être purs. Rien d’impur ne peut vivre en la présence de Dieu. Le Christ s’est placé à notre place et a souffert pour nos péchés. Il nous pardonne quand nous l’acceptons, nous repentons et obéissons.",
+     "ex": "Essayez de dire : « Seules la grâce et la miséricorde du Sauveur peuvent nous rendre purs. Il s’est placé à notre place et a souffert pour nos péchés. Il nous pardonne quand nous l’acceptons, nous repentons et obéissons. »"
     },
     {
      "t": "do",
@@ -359,7 +362,8 @@
     },
     {
      "t": "say",
-     "text": "Racontez comment Alma s’est souvenu des paroles de son père sur Jésus-Christ, l’a invoqué et a été changé (voir Alma 36:6–24)."
+     "text": "Racontez comment Alma s’est souvenu des paroles de son père sur Jésus-Christ, l’a invoqué et a été changé (voir Alma 36:6–24).",
+     "ex": "Essayez de dire : « Alma s’est souvenu des paroles de son père sur Jésus-Christ. Il l’a invoqué et il a été changé. »"
     },
     {
      "t": "read",
@@ -383,7 +387,8 @@
     },
     {
      "t": "say",
-     "text": "Laissez plusieurs la lire. Partagez l’idée de l’élder Neil L. Andersen : le repentir est un retour vers Dieu."
+     "text": "Laissez plusieurs la lire. Partagez l’idée de l’élder Neil L. Andersen : le repentir est un retour vers Dieu.",
+     "ex": "Essayez de dire : « Lisez la vôtre à voix haute. L’élder Neil L. Andersen a enseigné que le repentir est un retour vers Dieu. »"
     },
     {
      "t": "board",
@@ -399,7 +404,8 @@
     },
     {
      "t": "say",
-     "text": "Exemples : reconnaître ses péchés, confesser et abandonner ; un regard nouveau sur soi et sur Dieu, un désir grandissant de le suivre ; paix, pardon, joie."
+     "text": "Exemples : reconnaître ses péchés, confesser et abandonner ; un regard nouveau sur soi et sur Dieu, un désir grandissant de le suivre ; paix, pardon, joie.",
+     "ex": "Essayez de dire : « Cherchez ceci : reconnaître ses péchés, confesser et abandonner ; un regard nouveau sur soi et sur Dieu ; paix, pardon et joie. »"
     },
     {
      "t": "ask",
@@ -438,7 +444,8 @@
     },
     {
      "t": "say",
-     "text": "Présentez la situation : deux colocataires. L’un est accablé par une erreur et pense ne pas pouvoir changer."
+     "text": "Présentez la situation : deux colocataires. L’un est accablé par une erreur et pense ne pas pouvoir changer.",
+     "ex": "Essayez de dire : « Deux colocataires. L’un est accablé par une erreur et pense ne pas pouvoir changer. Que lui diriez-vous ? »"
     },
     {
      "t": "do",
@@ -446,7 +453,8 @@
     },
     {
      "t": "say",
-     "text": "Les enseignants utilisent leurs propres mots, simples et clairs, et l’invitent avec bonté à agir. Le partenaire joue le colocataire et réagit de façon réelle."
+     "text": "Les enseignants utilisent leurs propres mots, simples et clairs, et l’invitent avec bonté à agir. Le partenaire joue le colocataire et réagit de façon réelle.",
+     "ex": "Essayez de dire : « Enseignant, utilisez vos propres mots, simples et clairs, et invitez-le avec bonté à agir. Partenaire, jouez le colocataire et réagissez de façon réelle. »"
     },
     {
      "t": "say",

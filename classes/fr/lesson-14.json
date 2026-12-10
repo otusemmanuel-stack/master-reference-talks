@@ -148,6 +148,7 @@
   }
  ],
  "testimony": "Témoignez que le baptême et le don du Saint-Esprit ouvrent la voie à la vie éternelle. Invitez les participants à dire ce qu’ils ressentent au sujet de leur propre baptême.",
+ "testimonyEx": "Essayez de dire : « Je témoigne que le baptême et le don du Saint-Esprit ouvrent la voie à la vie éternelle. Que ressentez-vous au sujet de votre propre baptême ? »",
  "tips": [
   {
    "text": "Laissez les participants écrire dans un journal et réfléchir à ce qu’ils ont étudié.",
@@ -300,7 +301,8 @@
     },
     {
      "t": "say",
-     "text": "La moitié de la classe étudie la section sur le baptême pour savoir comment expliquer une ordonnance, l’autre moitié pour une alliance."
+     "text": "La moitié de la classe étudie la section sur le baptême pour savoir comment expliquer une ordonnance, l’autre moitié pour une alliance.",
+     "ex": "Essayez de dire : « La moitié de la classe étudie la section sur le baptême pour voir comment expliquer une ordonnance. L’autre moitié, comment expliquer une alliance. »"
     },
     {
      "t": "ask",
@@ -308,7 +310,8 @@
     },
     {
      "t": "say",
-     "text": "Dégagez la vérité : le baptême est une ordonnance que nous recevons par autorité et une alliance que nous faisons avec Dieu."
+     "text": "Dégagez la vérité : le baptême est une ordonnance que nous recevons par autorité et une alliance que nous faisons avec Dieu.",
+     "ex": "Essayez de dire : « Le baptême est une ordonnance que nous recevons par autorité et une alliance que nous faisons avec Dieu. »"
     },
     {
      "t": "ask",
@@ -398,7 +401,8 @@
     },
     {
      "t": "say",
-     "text": "**Partagez l’enseignement du prophète Joseph Smith : un baptême sans le don du Saint-Esprit n’est qu’un demi-baptême.**"
+     "text": "**Partagez l’enseignement du prophète Joseph Smith : un baptême sans le don du Saint-Esprit n’est qu’un demi-baptême.**",
+     "ex": "Essayez de dire : « Le prophète Joseph Smith a enseigné qu’un baptême sans le don du Saint-Esprit n’est qu’un demi-baptême. »"
     },
     {
      "t": "ask",
@@ -406,7 +410,8 @@
     },
     {
      "t": "say",
-     "text": "Racontez comment Nicodème est venu de nuit auprès de Jésus et lisez Jean 3:3–6."
+     "text": "Racontez comment Nicodème est venu de nuit auprès de Jésus et lisez Jean 3:3–6.",
+     "ex": "Essayez de dire : « Nicodème est venu de nuit auprès de Jésus. Lisons Jean 3:3–6 et voyons ce que le Sauveur lui a dit. »"
     },
     {
      "t": "ask",
@@ -418,7 +423,8 @@
     },
     {
      "t": "say",
-     "text": "Naître d’eau. Naître de l’Esprit."
+     "text": "Naître d’eau. Naître de l’Esprit.",
+     "ex": "Essayez de dire : « Naître d’eau. Naître de l’Esprit. Dites-le avec moi. »"
     },
     {
      "t": "ask",
@@ -430,7 +436,8 @@
     },
     {
      "t": "say",
-     "text": "Laissez un moment de réflexion avant de répondre."
+     "text": "Laissez un moment de réflexion avant de répondre.",
+     "ex": "Essayez de dire : « Prenez un moment pour réfléchir avant de répondre. »"
     },
     {
      "t": "do",

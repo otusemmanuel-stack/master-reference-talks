@@ -154,6 +154,7 @@
   }
  ],
  "testimony": "Testify that the Lord prepares people and asks us to help find them. Invite learners to share a time they felt prompted to reach out.",
+ "testimonyEx": "Try saying: “I testify that the Lord prepares people and asks us to help find them. Tell us about a time you felt prompted to reach out.”",
  "tips": [
   {
    "text": "Ask learners to read one scripture each and share what it promises.",
@@ -267,7 +268,8 @@
     },
     {
      "t": "say",
-     "text": "Tell the story of Wilford Woodruff in England soon after he became an Apostle. He prayed to know where to go. He felt led to the south of England and to the farm of John Benbow, where many people had already been preparing. Many were baptized."
+     "text": "Tell the story of Wilford Woodruff in England soon after he became an Apostle. He prayed to know where to go. He felt led to the south of England and to the farm of John Benbow, where many people had already been preparing. Many were baptized.",
+     "ex": "Try saying: “Wilford Woodruff prayed to know where to go. He felt led to John Benbow’s farm in the south of England, where many were already ready. Many were baptized.”"
     },
     {
      "t": "ask",
@@ -353,7 +355,8 @@
     },
     {
      "t": "say",
-     "text": "Share how President Thomas S. Monson called on members and missionaries to work together."
+     "text": "Share how President Thomas S. Monson called on members and missionaries to work together.",
+     "ex": "Try saying: “President Thomas S. Monson asked members and missionaries to work together. How can we do that in our ward or branch?”"
     },
     {
      "t": "read",
@@ -447,7 +450,8 @@
     },
     {
      "t": "say",
-     "text": "Share Elder L. Tom Perry’s counsel that the way we find people is changing, because the Lord has opened the internet to missionary work."
+     "text": "Share Elder L. Tom Perry’s counsel that the way we find people is changing, because the Lord has opened the internet to missionary work.",
+     "ex": "Try saying: “Elder L. Tom Perry said the way we find people is changing, because the Lord has opened the internet to missionary work.”"
     },
     {
      "t": "ask",

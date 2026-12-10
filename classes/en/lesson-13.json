@@ -148,6 +148,7 @@
   }
  ],
  "testimony": "Testify that the Savior forgives and that repentance brings joy. Share a time you felt His mercy.",
+ "testimonyEx": "Try saying: “I testify that the Savior forgives and that repentance brings joy. I have felt His mercy in my own life.”",
  "tips": [
   {
    "text": "When a student gives an answer that is not quite right, thank them and ask the question another way.",
@@ -269,7 +270,8 @@
     },
     {
      "t": "say",
-     "text": "Let learners answer as they come in."
+     "text": "Let learners answer as they come in.",
+     "ex": "Try saying: “Please answer as you come in. A short answer is fine.”"
     },
     {
      "t": "ask",
@@ -359,7 +361,8 @@
     },
     {
      "t": "say",
-     "text": "Tell how Alma remembered his father’s words about Jesus Christ, called on Him and was changed (see Alma 36:6–24)."
+     "text": "Tell how Alma remembered his father’s words about Jesus Christ, called on Him and was changed (see Alma 36:6–24).",
+     "ex": "Try saying: “Alma remembered his father’s words about Jesus Christ. He called on Him and was changed.”"
     },
     {
      "t": "read",
@@ -383,7 +386,8 @@
     },
     {
      "t": "say",
-     "text": "Let several read theirs. Share the idea from Elder Neil L. Andersen that repentance is a turning toward God."
+     "text": "Let several read theirs. Share the idea from Elder Neil L. Andersen that repentance is a turning toward God.",
+     "ex": "Try saying: “Please read yours aloud. Elder Neil L. Andersen taught that repentance is a turning toward God.”"
     },
     {
      "t": "board",
@@ -399,7 +403,8 @@
     },
     {
      "t": "say",
-     "text": "Examples: recognize sins, confess and turn away; fresh view of self and God, a growing wish to follow Him; peace, forgiveness, joy."
+     "text": "Examples: recognize sins, confess and turn away; fresh view of self and God, a growing wish to follow Him; peace, forgiveness, joy.",
+     "ex": "Try saying: “Look for these: recognizing sins, confessing and turning away; a fresh view of self and God; peace, forgiveness and joy.”"
     },
     {
      "t": "ask",
@@ -438,7 +443,8 @@
     },
     {
      "t": "say",
-     "text": "Set the scenario: two roommates. **One feels weighed down by a mistake and thinks he cannot change.**"
+     "text": "Set the scenario: two roommates. **One feels weighed down by a mistake and thinks he cannot change.**",
+     "ex": "Try saying: “Two roommates. One feels weighed down by a mistake and thinks he cannot change. What would you say to him?”"
     },
     {
      "t": "do",
