@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 10,
- "count": 30,
+ "indexVersion": 11,
+ "count": 32,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -243,6 +243,22 @@
    "order": 3,
    "file": "fr/the-temple.json",
    "bytes": 53622
+  },
+  {
+   "id": "family-history",
+   "title": "L’histoire familiale",
+   "phase": 6,
+   "order": 4,
+   "file": "fr/family-history.json",
+   "bytes": 56186
+  },
+  {
+   "id": "eternal-families",
+   "title": "Les familles éternelles",
+   "phase": 6,
+   "order": 6,
+   "file": "fr/eternal-families.json",
+   "bytes": 53278
   }
  ]
 }

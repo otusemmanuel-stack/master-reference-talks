@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "eternal-families",
+ "title": "Les familles éternelles",
+ "phase": 6,
+ "order": 6,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez un grand repas de famille. Tout le monde est serré autour de la table. Il y a du bruit et des rires. Mais une chaise est vide. Peut-être que quelqu’un est loin. Peut-être que quelqu’un est décédé. Vous remarquez cette chaise plus que toutes les autres. Dieu voit aussi nos tables de famille. Il veut que chaque chaise soit occupée, maintenant et pour toujours."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu nous a faits pour des familles. Grâce au pouvoir de scellement, nos familles peuvent être ensemble pour toujours."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**C’est son œuvre** La grande œuvre de Dieu est de nous ramener à Lui. Et Il veut que nous venions en famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le salut est une affaire individuelle, mais que l’exaltation est une affaire de famille."
+      },
+      {
+       "t": "p",
+       "text": "Son œuvre concerne chacun de nous, et nous tous ensemble."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les cœurs se tournent vers la maison** Malachie a enseigné que le cœur des enfants et celui des parents se tourneraient les uns vers les autres. C’est une promesse pour notre époque."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Avec l’accès au pouvoir de scellement, notre cœur se tourne naturellement vers ceux qui nous ont précédés."
+      },
+      {
+       "t": "p",
+       "text": "L’amour du passé est un don."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Aucune chaise vide** Le Seigneur nous demande d’aider les membres de notre famille décédés à être avec nous dans notre demeure éternelle."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Eternal Families » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur demande aussi que nous fassions tout ce que nous pouvons pour aider ceux de nos parents décédés à être avec nous dans notre demeure éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Chaque chaise compte."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La guérison à table** Certaines tables portent de la peine. Ésaïe a dit que le Seigneur guérit ceux qui ont le cœur brisé. Les bénédictions du temple peuvent apporter cette guérison."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 61:1",
+       "show": "Ésaïe 61:1",
+       "text": "L'esprit du Seigneur, l'Éternel, est sur moi, Car l'Éternel m'a oint pour porter de bonnes nouvelles aux malheureux; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la liberté, Et aux prisonniers la délivrance;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les bénédictions du temple peuvent guérir les cœurs, les vies et les familles."
+      },
+      {
+       "t": "p",
+       "text": "Il guérit ce qui fait mal."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rien ne peut nous séparer de son amour** Paul a dit que rien ne peut nous séparer de l’amour de Dieu. Cela inclut les choses difficiles qui arrivent à nos familles."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu, dans sa capacité infinie, scelle et guérit les personnes et les familles malgré la tragédie, la perte et les épreuves."
+      },
+      {
+       "t": "p",
+       "text": "Son amour est plus fort que la perte."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Réparez ce qui est brisé** Ésaïe a appelé « réparateurs des brèches » ceux qui aident à réparer. Nous pouvons aider à réparer ce qui est brisé dans nos familles."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:12",
+       "show": "Ésaïe 58:12",
+       "text": "Les tiens rebâtiront sur d'anciennes ruines, Tu relèveras des fondements antiques; On t'appellera réparateur des brèches, Celui qui restaure les chemins, qui rend le pays habitable."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez ajouter de la force à votre chaîne et peut-être même aider à rétablir les maillons brisés."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez aider à réparer."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa famille s’est rapprochée. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph se fait connaître à ses frères",
+    "ref": "Genesis 45:3–5",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les frères de Joseph l’avaient autrefois vendu. Des années plus tard, il leur a dit qui il était. Puis il a fait quelque chose de surprenant."
+     },
+     {
+      "t": "quote",
+      "text": "Joseph dit à ses frères: Je suis Joseph! Mon père vit-il encore? Mais ses frères ne purent lui répondre, car ils étaient troublés en sa présence. Joseph dit à ses frères: Approchez-vous de moi. Et ils s'approchèrent. Il dit: Je suis Joseph, votre frère, que vous avez vendu pour être mené en Égypte. Maintenant, ne vous affligez pas, et ne soyez pas fâchés de m'avoir vendu pour être conduit ici, car c'est pour vous sauver la vie que Dieu m'a envoyé devant vous."
+     },
+     {
+      "t": "p",
+      "text": "Joseph a choisi de réunir sa famille. La miséricorde a ouvert une voie."
+     }
+    ],
+    "show": "Genèse 45:3–5"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un membre de votre famille dont vous voulez vous rapprocher. Deuxièmement, contactez-le cette semaine par un appel ou un mot. Troisièmement, dites quelque chose de bon et de vrai."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les familles peuvent être ensemble pour toujours. Je sais que le Seigneur guérit les blessures de famille. Je sais que Jésus-Christ rend tout cela possible. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une chaise vide à la table de famille",
+   "invitations": [
+    "Je vous invite à penser à un membre de votre famille dont vous voulez vous rapprocher.",
+    "Je vous invite à le contacter cette semaine par un appel ou un mot.",
+    "Je vous invite à dire quelque chose de bon et de vrai."
+   ],
+   "blessings": [
+    "Il se sentira pensé.",
+    "Votre relation commencera à guérir.",
+    "L’amour grandira entre vous."
+   ],
+   "closingVerse": {
+    "ref": "John 14:18",
+    "text": "Je ne vous laisserai pas orphelins, je viendrai à vous.",
+    "show": "Jean 14:18"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Deux bateaux sont sur un lac. Une tempête arrive. Les gens dans les bateaux ont peur de dériver chacun de leur côté. Alors quelqu’un lance une corde d’un bateau à l’autre et la noue fermement. Maintenant les bateaux restent ensemble. Le pouvoir de scellement est cette corde. Il garde les familles ensemble quand les eaux deviennent agitées."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le pouvoir de scellement lie les familles ensemble, dans cette vie et au-delà. Aucune tempête ne peut le défaire quand nous tenons nos alliances."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La corde était l’idée de Dieu** L’œuvre et la gloire de Dieu consistent à nous ramener à la maison, et Il veut nous ramener ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le salut est une affaire individuelle, mais que l’exaltation est une affaire de famille."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a conçue pour les familles."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La corde remonte dans le temps** La corde atteint ceux qui sont venus avant nous. Leur cœur se tourne vers nous, et le nôtre vers eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Avec l’accès au pouvoir de scellement, notre cœur se tourne naturellement vers ceux qui nous ont précédés."
+      },
+      {
+       "t": "p",
+       "text": "Les cœurs se retournent, et la corde les lie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Liés à ceux qui sont partis** Certains membres de notre famille sont de l’autre côté. Le Seigneur nous demande de les aider à nous rejoindre dans notre demeure éternelle."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Eternal Families » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur demande aussi que nous fassions tout ce que nous pouvons pour aider ceux de nos parents décédés à être avec nous dans notre demeure éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Nous attachons la corde pour eux."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Guérir les brins effilochés** Les cordes s’effilochent. Les familles aussi. Ésaïe a dit que le Seigneur guérit ceux qui ont le cœur brisé."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 61:1",
+       "show": "Ésaïe 61:1",
+       "text": "L'esprit du Seigneur, l'Éternel, est sur moi, Car l'Éternel m'a oint pour porter de bonnes nouvelles aux malheureux; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la liberté, Et aux prisonniers la délivrance;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les bénédictions du temple peuvent guérir les cœurs, les vies et les familles."
+      },
+      {
+       "t": "p",
+       "text": "Il raccommode les brins effilochés."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une corde qu’aucune tempête ne peut couper** Paul a dit que rien ne peut nous séparer de l’amour de Dieu. Cet amour retient nos familles, même dans les moments difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu, dans sa capacité infinie, scelle et guérit les personnes et les familles malgré la tragédie, la perte et les épreuves."
+      },
+      {
+       "t": "p",
+       "text": "La tempête ne peut pas la couper."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ajoutez vos mains à la corde** Nous pouvons aider à tenir et à raccommoder la corde. Nos propres choix fidèles aident nos familles."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:12",
+       "show": "Ésaïe 58:12",
+       "text": "Les tiens rebâtiront sur d'anciennes ruines, Tu relèveras des fondements antiques; On t'appellera réparateur des brèches, Celui qui restaure les chemins, qui rend le pays habitable."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez ajouter de la force à votre chaîne et peut-être même aider à rétablir les maillons brisés."
+      },
+      {
+       "t": "p",
+       "text": "Vos mains rendent la corde plus forte."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est senti proche d’un membre de sa famille malgré la distance. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph et Jacob se retrouvent",
+    "ref": "Genesis 46:29–30",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph et son père avaient été séparés pendant de nombreuses années. Quand ils se sont enfin retrouvés, il y a eu peu de mots."
+     },
+     {
+      "t": "quote",
+      "text": "Joseph attela son char et y monta, pour aller en Gosen, à la rencontre d'Israël, son père. Dès qu'il le vit, il se jeta à son cou, et pleura longtemps sur son cou. Israël dit à Joseph: Que je meure maintenant, puisque j'ai vu ton visage et que tu vis encore!"
+     },
+     {
+      "t": "p",
+      "text": "Ils se sont serrés l’un contre l’autre et ont pleuré. Leur amour avait tenu à travers les années. L’amour familial peut faire cela."
+     }
+    ],
+    "show": "Genèse 46:29–30"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un de votre famille qui vous manque. Deuxièmement, envoyez-lui un message aujourd’hui. Troisièmement, demandez comment vous pouvez l’aider ce mois-ci."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le pouvoir de scellement lie les familles ensemble. Je sais que l’amour est plus fort que la perte. Je sais que Jésus-Christ tient la corde. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une corde entre deux bateaux",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un de votre famille qui vous manque.",
+    "Je vous invite à lui envoyer un message aujourd’hui.",
+    "Je vous invite à demander comment vous pouvez l’aider ce mois-ci."
+   ],
+   "blessings": [
+    "Il se sentira aimé.",
+    "La distance semblera plus petite.",
+    "Votre famille sera rapprochée."
+   ],
+   "closingVerse": {
+    "ref": "John 17:21",
+    "text": "afin que tous soient un, comme toi, Père, tu es en moi, et comme je suis en toi, afin qu'eux aussi soient un en nous, pour que le monde croie que tu m'as envoyé.",
+    "show": "Jean 17:21"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Certains parents laissent une lumière de porche allumée pour un enfant qui rentre tard. C’est une petite chose. Mais elle dit : « On t’attend. On te désire. Reviens à la maison. » Dieu laisse une lumière allumée pour chaque famille. Le pouvoir de scellement est la façon dont Il la garde allumée."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu garde la lumière allumée pour nos familles. Par des alliances sacrées, la maison peut durer pour toujours."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière est allumée parce qu’Il nous veut à la maison** L’œuvre de Dieu est de ramener ses enfants à la maison. Il veut y voir des familles entières."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le salut est une affaire individuelle, mais que l’exaltation est une affaire de famille."
+      },
+      {
+       "t": "p",
+       "text": "Il nous veut à la maison ensemble."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Regarder la route** Un parent avec une lumière de porche surveille la route. De la même façon, notre cœur se tourne vers ceux qui sont venus avant nous, et eux se tournent vers nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Avec l’accès au pouvoir de scellement, notre cœur se tourne naturellement vers ceux qui nous ont précédés."
+      },
+      {
+       "t": "p",
+       "text": "Nous veillons ensemble."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Éclairer le chemin pour les autres** Beaucoup des nôtres n’ont jamais eu la chance de recevoir ces ordonnances. Le Seigneur nous demande de les aider."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Eternal Families » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur demande aussi que nous fassions tout ce que nous pouvons pour aider ceux de nos parents décédés à être avec nous dans notre demeure éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons éclairer le chemin pour eux."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la chaleur pour les lieux froids** Certaines maisons sont froides depuis longtemps. Ésaïe a dit que le Seigneur est venu guérir ceux qui ont le cœur brisé. Les bénédictions du temple apportent cette chaleur."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 61:1",
+       "show": "Ésaïe 61:1",
+       "text": "L'esprit du Seigneur, l'Éternel, est sur moi, Car l'Éternel m'a oint pour porter de bonnes nouvelles aux malheureux; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la liberté, Et aux prisonniers la délivrance;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les bénédictions du temple peuvent guérir les cœurs, les vies et les familles."
+      },
+      {
+       "t": "p",
+       "text": "La guérison commence par sa lumière."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière ne s’éteint jamais** Paul a dit que rien ne peut nous séparer de l’amour de Dieu. Ni la mort. Ni la distance. Ni les temps difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu, dans sa capacité infinie, scelle et guérit les personnes et les familles malgré la tragédie, la perte et les épreuves."
+      },
+      {
+       "t": "p",
+       "text": "Sa lumière reste allumée."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soyez quelqu’un qui répare** Ésaïe a décrit un peuple qui répare ce qui est tombé. Nous pouvons être ce genre de personne dans nos familles."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:12",
+       "show": "Ésaïe 58:12",
+       "text": "Les tiens rebâtiront sur d'anciennes ruines, Tu relèveras des fondements antiques; On t'appellera réparateur des brèches, Celui qui restaure les chemins, qui rend le pays habitable."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez ajouter de la force à votre chaîne et peut-être même aider à rétablir les maillons brisés."
+      },
+      {
+       "t": "p",
+       "text": "Commencez là où vous êtes."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un l’a accueilli à la maison. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le père court vers son fils",
+    "ref": "Luke 15:20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un jeune homme a quitté la maison et a gaspillé ce qu’il avait. À son retour, il s’attendait à de la colère. Il a trouvé autre chose."
+     },
+     {
+      "t": "quote",
+      "text": "Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa."
+     },
+     {
+      "t": "p",
+      "text": "Le père surveillait la route. C’est ce que Dieu ressent pour nos familles. Il guette, et Il est prêt à courir."
+     }
+    ],
+    "show": "Luc 15:20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un membre de votre famille qui semble loin. Deuxièmement, assurez-vous qu’il sait que la porte est ouverte. Troisièmement, priez pour trouver une façon de lui montrer de l’amour cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu garde la lumière allumée pour chaque famille. Je sais qu’Il guérit et nous accueille à la maison. Je sais que Jésus-Christ le rend possible. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lumière de porche laissée allumée",
+   "invitations": [
+    "Je vous invite à penser à un membre de votre famille qui semble loin.",
+    "Je vous invite à vous assurer qu’il sait que la porte est ouverte.",
+    "Je vous invite à prier pour trouver une façon de lui montrer de l’amour cette semaine."
+   ],
+   "blessings": [
+    "Il se sentira accueilli.",
+    "Vos prières vous guideront.",
+    "L’amour trouvera un chemin."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 54:10",
+    "text": "Quand les montagnes s'éloigneraient, Quand les collines chancelleraient, Mon amour ne s'éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l'Éternel, qui a compassion de toi.",
+    "show": "Ésaïe 54:10"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un berger compte ses brebis le soir. S’il en manque une, il part la chercher. Il ne s’arrête pas avant que tout le troupeau soit rentré. Dieu est ainsi avec nos familles. Il nous veut tous, ensemble, dans sa bergerie."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu rassemble les familles comme un berger rassemble un troupeau. Le pouvoir de scellement nous ramène à la maison ensemble."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il veut tout le troupeau** L’œuvre de Dieu est d’amener ses enfants à la vie éternelle. Il veut que nous venions ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le salut est une affaire individuelle, mais que l’exaltation est une affaire de famille."
+      },
+      {
+       "t": "p",
+       "text": "Personne n’est laissé derrière."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les têtes se retournent** Les brebis qui se sont égarées se tournent pour entendre la voix du berger. Les cœurs se tournent aussi, vers ceux qui sont venus avant et ceux qui viendront après."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Avec l’accès au pouvoir de scellement, notre cœur se tourne naturellement vers ceux qui nous ont précédés."
+      },
+      {
+       "t": "p",
+       "text": "Les cœurs connaissent le chemin de la maison."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ramener ceux qui sont loin** Certains de nos proches sont de l’autre côté du voile. Le Seigneur nous demande de les aider à entrer avec nous dans la bergerie."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Eternal Families » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur demande aussi que nous fassions tout ce que nous pouvons pour aider ceux de nos parents décédés à être avec nous dans notre demeure éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Nous partons les chercher."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Panser les blessés** Un bon berger soigne les brebis blessées. Ésaïe a dit que le Seigneur guérit ceux qui ont le cœur brisé. Ses bénédictions du temple peuvent aider."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 61:1",
+       "show": "Ésaïe 61:1",
+       "text": "L'esprit du Seigneur, l'Éternel, est sur moi, Car l'Éternel m'a oint pour porter de bonnes nouvelles aux malheureux; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la liberté, Et aux prisonniers la délivrance;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les bénédictions du temple peuvent guérir les cœurs, les vies et les familles."
+      },
+      {
+       "t": "p",
+       "text": "Il soigne chaque blessure."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas de loup, pas de tempête, pas de distance** Paul a dit que rien ne peut nous séparer de l’amour de Dieu. Aucune perte ni aucune épreuve ne peut arracher le troupeau de ses mains."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu, dans sa capacité infinie, scelle et guérit les personnes et les familles malgré la tragédie, la perte et les épreuves."
+      },
+      {
+       "t": "p",
+       "text": "Il nous tient fermement."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Aidez le berger** Nous pouvons aider à rassembler et à réparer. Ésaïe a appelé ces personnes « réparateurs des brèches »."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:12",
+       "show": "Ésaïe 58:12",
+       "text": "Les tiens rebâtiront sur d'anciennes ruines, Tu relèveras des fondements antiques; On t'appellera réparateur des brèches, Celui qui restaure les chemins, qui rend le pays habitable."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez ajouter de la force à votre chaîne et peut-être même aider à rétablir les maillons brisés."
+      },
+      {
+       "t": "p",
+       "text": "Il y a une place pour vos mains."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a voulu qu’une personne qu’il aime partage quelque chose de bon. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Léhi veut que sa famille goûte au fruit",
+    "ref": "1 Nephi 8:12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Léhi a goûté le fruit de l’arbre de vie. Il était doux au-delà de tout ce qu’il connaissait. Sa première pensée n’a pas été pour lui-même."
+     },
+     {
+      "t": "quote",
+      "text": "Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+     },
+     {
+      "t": "p",
+      "text": "Quand nous trouvons quelque chose de bon, nous voulons que notre famille l’ait aussi. Ce désir fait partie de l’Évangile."
+     }
+    ],
+    "show": "1 Néphi 8:12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une bonne chose que l’Évangile vous a donnée. Deuxièmement, partagez-la simplement avec un membre de votre famille. Troisièmement, invitez-le sans pression."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu rassemble ses enfants. Je sais qu’aucune famille n’est trop loin de son amour. Je sais que Jésus-Christ est le Bon Berger. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un troupeau qui rentre à la maison",
+   "invitations": [
+    "Je vous invite à penser à une bonne chose que l’Évangile vous a donnée.",
+    "Je vous invite à la partager simplement avec un membre de votre famille.",
+    "Je vous invite à l’inviter sans pression."
+   ],
+   "blessings": [
+    "Votre parent sentira votre amour.",
+    "L’Esprit touchera son cœur.",
+    "Vous ressentirez de la joie à partager."
+   ],
+   "closingVerse": {
+    "ref": "Luke 15:4-5",
+    "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,",
+    "show": "Luc 15:4–5"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une tasse tombe et se casse. Vous pourriez la jeter. Ou vous pourriez la recoller, morceau par morceau. Quand vous avez fini, elle retient de nouveau l’eau. On voit encore les lignes. Mais elle fonctionne, et elle est plus précieuse maintenant qu’avant. Les familles peuvent être comme cette tasse. Brisées parfois, et rendues entières par Dieu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu peut réparer ce qui est brisé dans nos familles. Le pouvoir de scellement nous rend entiers et nous garde ensemble."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il nous a faits pour être entiers** L’œuvre de Dieu est de nous amener à la vie éternelle. Il veut que nous y arrivions en famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le salut est une affaire individuelle, mais que l’exaltation est une affaire de famille."
+      },
+      {
+       "t": "p",
+       "text": "Il veut la tasse entière."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des morceaux qui vont ensemble** Les morceaux d’une tasse brisée ne s’ajustent qu’entre eux. Le cœur des parents et celui des enfants s’ajustent de la même façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Avec l’accès au pouvoir de scellement, notre cœur se tourne naturellement vers ceux qui nous ont précédés."
+      },
+      {
+       "t": "p",
+       "text": "Les morceaux se retrouvent."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Retrouver les morceaux manquants** Certains morceaux de notre famille sont de l’autre côté. Le Seigneur nous demande de les aider à venir à nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Eternal Families » (titre original anglais) à la conférence générale d’avril 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur demande aussi que nous fassions tout ce que nous pouvons pour aider ceux de nos parents décédés à être avec nous dans notre demeure éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Nous cherchons chaque morceau."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La colle, c’est sa guérison** Ésaïe a dit que le Seigneur guérit ceux qui ont le cœur brisé. C’est cela, la colle. Les bénédictions du temple la portent dans nos foyers."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 61:1",
+       "show": "Ésaïe 61:1",
+       "text": "L'esprit du Seigneur, l'Éternel, est sur moi, Car l'Éternel m'a oint pour porter de bonnes nouvelles aux malheureux; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la liberté, Et aux prisonniers la délivrance;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les bénédictions du temple peuvent guérir les cœurs, les vies et les familles."
+      },
+      {
+       "t": "p",
+       "text": "Il nous rend entiers."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Retenir de nouveau l’eau** Une tasse réparée retient l’eau. Une famille guérie retient l’amour. Paul a dit que rien ne peut nous séparer de l’amour de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Family History and Temple Work: Sealing and Healing » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Dieu, dans sa capacité infinie, scelle et guérit les personnes et les familles malgré la tragédie, la perte et les épreuves."
+      },
+      {
+       "t": "p",
+       "text": "Les familles guéries peuvent retenir l’amour."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ramassez un morceau** Vous n’avez pas à réparer toute la tasse seul. Ésaïe a appelé ceux qui aident « réparateurs des brèches ». Commencez par un morceau."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:12",
+       "show": "Ésaïe 58:12",
+       "text": "Les tiens rebâtiront sur d'anciennes ruines, Tu relèveras des fondements antiques; On t'appellera réparateur des brèches, Celui qui restaure les chemins, qui rend le pays habitable."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sealing Power » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez ajouter de la force à votre chaîne et peut-être même aider à rétablir les maillons brisés."
+      },
+      {
+       "t": "p",
+       "text": "Un morceau à la fois."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a pardonné ou été pardonné dans sa famille. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph console ses frères",
+    "ref": "Genesis 50:20–21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le père de Joseph était mort. Ses frères craignaient maintenant qu’il les punisse. Joseph a choisi une autre voie."
+     },
+     {
+      "t": "quote",
+      "text": "Vous aviez médité de me faire du mal: Dieu l'a changé en bien, pour accomplir ce qui arrive aujourd'hui, pour sauver la vie à un peuple nombreux. Soyez donc sans crainte; je vous entretiendrai, vous et vos enfants. Et il les consola, en parlant à leur cœur."
+     },
+     {
+      "t": "p",
+      "text": "Joseph aurait pu garder rancune. Au lieu de cela, il leur a parlé avec bonté. C’est ainsi qu’une famille se répare."
+     }
+    ],
+    "show": "Genèse 50:20–21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une blessure dans votre famille qui persiste encore. Deuxièmement, décidez quel petit pas vers la paix vous pouvez faire. Troisièmement, faites-le cette semaine et laissez le reste à Dieu."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu peut réparer ce qui est brisé. Je sais que les familles peuvent guérir et être scellées pour toujours. Je sais que Jésus-Christ est le Guérisseur. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une tasse réparée",
+   "invitations": [
+    "Je vous invite à penser à une blessure dans votre famille qui persiste encore.",
+    "Je vous invite à décider quel petit pas vers la paix vous pouvez faire.",
+    "Je vous invite à le faire cette semaine et à laisser le reste à Dieu."
+   ],
+   "blessings": [
+    "La paix commencera à grandir.",
+    "Votre cœur s’adoucira.",
+    "Dieu fera ce que vous ne pouvez pas faire."
+   ],
+   "closingVerse": {
+    "ref": "Colossians 3:13",
+    "text": "Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi.",
+    "show": "Colossiens 3:13"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« The Sealing Power » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2023"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« The Sealing Power » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2023"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence",
+    "Talk": "« Eternal Families » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Dale G. Renlund, du Collège des douze apôtres",
+    "Talk": "« Family History and Temple Work: Sealing and Healing » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Dale G. Renlund, du Collège des douze apôtres",
+    "Talk": "« Family History and Temple Work: Sealing and Healing » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« The Sealing Power » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2023"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une chaise vide à la table de famille",
+    "Story": "Joseph se fait connaître à ses frères",
+    "Reference": "Genèse 45:3–5"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une corde entre deux bateaux",
+    "Story": "Joseph et Jacob se retrouvent",
+    "Reference": "Genèse 46:29–30"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une lumière de porche laissée allumée",
+    "Story": "Le père court vers son fils",
+    "Reference": "Luc 15:20"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un troupeau qui rentre à la maison",
+    "Story": "Léhi veut que sa famille goûte au fruit",
+    "Reference": "1 Néphi 8:12"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une tasse réparée",
+    "Story": "Joseph console ses frères",
+    "Reference": "Genèse 50:20–21"
+   }
+  ],
+  "verses": "Moïse 1:39. Malachie 4:5–6. Doctrine et Alliances 128:15. Ésaïe 61:1. Romains 8:38–39. Ésaïe 58:12. Genèse 45:3–5. Genèse 46:29–30. Luc 15:20. 1 Néphi 8:12. Genèse 50:20–21."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

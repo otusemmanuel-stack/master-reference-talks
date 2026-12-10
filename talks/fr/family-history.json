@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "family-history",
+ "title": "L’histoire familiale",
+ "phase": 6,
+ "order": 4,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "La plupart des familles ont une boîte. Cela peut être une boîte à chaussures, un tiroir ou un dossier dans un téléphone. À l’intérieur, il y a de vieilles photos de personnes que nous n’avons jamais connues. Certains visages ressemblent un peu aux nôtres. Chacun a vécu toute une vie. L’histoire familiale, c’est ouvrir cette boîte et demander : « Qui étiez-vous ? »"
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’histoire familiale concerne des personnes. Chacune a une histoire, et nous pouvons aider à ce qu’elle soit conservée."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque vie a une histoire** Le Seigneur tient un registre de ceux qui pensent à Lui. Chaque vie est écrite quelque part dans le ciel."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:16",
+       "show": "Malachie 3:16",
+       "text": "Alors ceux qui craignent l'Éternel se parlèrent l'un à l'autre; L'Éternel fut attentif, et il écouta; Et un livre de souvenir fut écrit devant lui Pour ceux qui craignent l'Éternel Et qui honorent son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons tous une histoire."
+      },
+      {
+       "t": "p",
+       "text": "Votre histoire compte, et la leur aussi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dites les noms** Hélaman a donné à ses fils les noms de leurs ancêtres. Il savait que se souvenir d’un nom aide à se souvenir d’une vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:6–7",
+       "show": "Hélaman 5:6–7",
+       "text": "Voici, mes fils, je désire que vous vous souveniez de garder les commandements de Dieu; et je voudrais que vous annonciez ces paroles au peuple. Voici, je vous ai donné le nom de nos premiers parents qui sortirent du pays de Jérusalem; et cela, je l’ai fait afin que, lorsque vous vous souvenez de vos noms, vous vous souveniez d’eux; et que lorsque vous vous souvenez d’eux, vous vous souveniez de leurs œuvres; et lorsque vous vous souvenez de leurs œuvres, vous sachiez qu’il est dit, et aussi écrit, qu’elles étaient bonnes. C’est pourquoi, mes fils, je voudrais que vous fassiez ce qui est bien, afin que l’on puisse dire de vous, et aussi écrire, ce qui a été dit et écrit à leur sujet."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nos ancêtres, toujours bien vivants, méritent d’être rappelés à notre mémoire."
+      },
+      {
+       "t": "p",
+       "text": "Un nom que l’on rappelle honore une vie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Deux portes, une seule maison** L’histoire familiale et l’œuvre du temple peuvent sembler différentes. C’est une seule et même œuvre. Nous trouvons les noms, et le temple leur donne des bénédictions."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, assurément, l’œuvre du temple et l’histoire familiale sont une seule et même œuvre dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "La boîte et le temple vont ensemble."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Vous n’êtes pas seul dans cette œuvre** Certains pensent ne pas être doués pour cela. Le Seigneur dit qu’Il aidera."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Pour ceux qui ne se sentent pas capables de faire cette œuvre : vous n’êtes pas seuls."
+      },
+      {
+       "t": "p",
+       "text": "L’aide est plus proche que vous ne le pensez."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rentrer chez soi en famille** Le but est une famille réunie. Dieu veut que ses enfants rentrent à la maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:22",
+       "show": "Doctrine et Alliances 128:22",
+       "text": "Frères, ne persévérerons-nous pas dans une si grande cause? Allez de l’avant et pas en arrière. Courage, frères; et en avant, en avant, vers la victoire! Que votre cœur se réjouisse et soit dans l’allégresse! Que la terre éclate en chants. Que les morts chantent des hymnes de louanges éternelles au roi Emmanuel, qui a ordonné, avant que le monde fût, ce qui nous permettrait de les racheter de leur prison, car les prisonniers seront libérés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gathering the Family of God » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu le Père veut que ses enfants rentrent à la maison, en famille et dans la gloire."
+      },
+      {
+       "t": "p",
+       "text": "Le but, c’est que tous rentrent à la maison."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Interrogez les anciens** Moïse a dit à Israël d’interroger leurs pères et leurs anciens sur les jours d’autrefois. Les parents plus âgés détiennent des histoires que nous pouvons encore recueillir."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 32:7",
+       "show": "Deutéronome 32:7",
+       "text": "Rappelle à ton souvenir les anciens jours, Passe en revue les années, génération par génération, Interroge ton père, et il te l'apprendra, Tes vieillards, et ils te le diront."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Venez trouver votre famille, toutes vos générations, et ramenez-les à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Demandez tant que vous le pouvez encore."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a appris quelque chose sur un ancêtre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Des pierres de souvenir",
+    "ref": "Joshua 4:6–7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quand Israël a traversé le Jourdain, Josué leur a fait dresser des pierres. Les pierres étaient là pour que les enfants posent des questions."
+     },
+     {
+      "t": "quote",
+      "text": "afin que cela soit un signe au milieu de vous. Lorsque vos enfants demanderont un jour: Que signifient pour vous ces pierres? vous leur direz: Les eaux du Jourdain ont été coupées devant l'arche de l'alliance de l'Éternel; lorsqu'elle passa le Jourdain, les eaux du Jourdain ont été coupées, et ces pierres seront à jamais un souvenir pour les enfants d'Israël."
+     },
+     {
+      "t": "p",
+      "text": "Les histoires ont besoin de quelqu’un pour demander et de quelqu’un pour répondre. L’histoire familiale fonctionne de la même façon."
+     }
+    ],
+    "show": "Josué 4:6–7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un parent plus âgé. Deuxièmement, posez-lui une question sur sa vie. Troisièmement, écrivez ce qu’il dit."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les familles sont faites pour être ensemble. Je sais que nos ancêtres ne sont pas oubliés de Dieu. Je sais que Jésus-Christ rend possible que les familles soient unies pour toujours. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une boîte de vieilles photographies",
+   "invitations": [
+    "Je vous invite à choisir un parent plus âgé.",
+    "Je vous invite à lui poser une question sur sa vie.",
+    "Je vous invite à écrire ce qu’il dit."
+   ],
+   "blessings": [
+    "Vous apprendrez quelque chose que vous ne saviez pas.",
+    "Votre parent se sentira honoré.",
+    "L’histoire de votre famille sera conservée."
+   ],
+   "closingVerse": {
+    "ref": "Malachi 4:6",
+    "text": "Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit.",
+    "show": "Malachie 4:6"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Regardez un vieil arbre. Ce que vous voyez, c’est le tronc et les branches. Mais la plus grande partie de l’arbre est sous terre. Les racines vont profond. Elles le soutiennent et le nourrissent. Nous sommes comme cet arbre. Nos ancêtres sont nos racines. Ils sont hors de vue, mais ils nous soutiennent."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’histoire familiale consiste à connaître nos racines. Quand nous le faisons, nous nous tenons plus droit et nous nous sentons plus chez nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque racine a une histoire** Le Seigneur tient un livre de souvenir. Chaque personne de notre arbre généalogique y est inscrite."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:16",
+       "show": "Malachie 3:16",
+       "text": "Alors ceux qui craignent l'Éternel se parlèrent l'un à l'autre; L'Éternel fut attentif, et il écouta; Et un livre de souvenir fut écrit devant lui Pour ceux qui craignent l'Éternel Et qui honorent son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons tous une histoire."
+      },
+      {
+       "t": "p",
+       "text": "Chaque racine a une histoire."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Connaître vos racines par leur nom** Hélaman a donné à ses fils les noms de leurs ancêtres afin qu’ils se souviennent de leur bonté."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:6–7",
+       "show": "Hélaman 5:6–7",
+       "text": "Voici, mes fils, je désire que vous vous souveniez de garder les commandements de Dieu; et je voudrais que vous annonciez ces paroles au peuple. Voici, je vous ai donné le nom de nos premiers parents qui sortirent du pays de Jérusalem; et cela, je l’ai fait afin que, lorsque vous vous souvenez de vos noms, vous vous souveniez d’eux; et que lorsque vous vous souvenez d’eux, vous vous souveniez de leurs œuvres; et lorsque vous vous souvenez de leurs œuvres, vous sachiez qu’il est dit, et aussi écrit, qu’elles étaient bonnes. C’est pourquoi, mes fils, je voudrais que vous fassiez ce qui est bien, afin que l’on puisse dire de vous, et aussi écrire, ce qui a été dit et écrit à leur sujet."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nos ancêtres, toujours bien vivants, méritent d’être rappelés à notre mémoire."
+      },
+      {
+       "t": "p",
+       "text": "Les racines sont toujours vivantes."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les racines et les branches grandissent ensemble** Un arbre ne peut pas vivre avec seulement des racines ou seulement des branches. Nous avons besoin de nos ancêtres, et ils ont besoin de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, assurément, l’œuvre du temple et l’histoire familiale sont une seule et même œuvre dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "L’arbre et les racines ne font qu’un être vivant."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’eau et le soleil** Un arbre a besoin d’aide pour grandir. Le Seigneur promet de nous aider dans cette œuvre. Nous ne serons pas laissés à nous-mêmes."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Pour ceux qui ne se sentent pas capables de faire cette œuvre : vous n’êtes pas seuls."
+      },
+      {
+       "t": "p",
+       "text": "La croissance vient avec l’aide."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un arbre pour toute la famille** Un arbre généalogique est une famille réunie. Dieu veut que ses enfants rentrent à la maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:22",
+       "show": "Doctrine et Alliances 128:22",
+       "text": "Frères, ne persévérerons-nous pas dans une si grande cause? Allez de l’avant et pas en arrière. Courage, frères; et en avant, en avant, vers la victoire! Que votre cœur se réjouisse et soit dans l’allégresse! Que la terre éclate en chants. Que les morts chantent des hymnes de louanges éternelles au roi Emmanuel, qui a ordonné, avant que le monde fût, ce qui nous permettrait de les racheter de leur prison, car les prisonniers seront libérés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gathering the Family of God » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu le Père veut que ses enfants rentrent à la maison, en famille et dans la gloire."
+      },
+      {
+       "t": "p",
+       "text": "L’arbre tout entier est fait pour être ensemble."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Creusez un peu** Pour voir les racines, il faut creuser. Nous pouvons interroger nos anciens et chercher dans les registres."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 32:7",
+       "show": "Deutéronome 32:7",
+       "text": "Rappelle à ton souvenir les anciens jours, Passe en revue les années, génération par génération, Interroge ton père, et il te l'apprendra, Tes vieillards, et ils te le diront."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Venez trouver votre famille, toutes vos générations, et ramenez-les à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Commencez à creuser doucement."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où apprendre des choses sur sa famille lui a donné le sentiment d’être mieux enraciné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Dites-le à vos enfants",
+    "ref": "Exodus 12:26–27",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dieu a dit à Israël d’enseigner à leurs enfants ce qu’Il avait fait. Les enfants demanderaient, et les parents répondraient."
+     },
+     {
+      "t": "quote",
+      "text": "Et lorsque vos enfants vous diront: Que signifie pour vous cet usage? vous répondrez: C'est le sacrifice de Pâque en l'honneur de l'Éternel, qui a passé par-dessus les maisons des enfants d'Israël en Égypte, lorsqu'il frappa l'Égypte et qu'il sauva nos maisons. Le peuple s'inclina et se prosterna."
+     },
+     {
+      "t": "p",
+      "text": "Les racines se transmettent en racontant. Chaque génération passe l’histoire à la suivante."
+     }
+    ],
+    "show": "Exode 12:26–27"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, dessinez un arbre simple avec votre nom en bas. Deuxièmement, ajoutez vos parents et vos grands-parents. Troisièmement, marquez un nom sur lequel vous voulez en savoir plus."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour ceux qui sont venus avant moi. Je sais qu’ils font partie de mon histoire. Je sais que Dieu garde l’arbre généalogique uni. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un arbre aux racines profondes",
+   "invitations": [
+    "Je vous invite à dessiner un arbre simple avec votre nom en bas.",
+    "Je vous invite à ajouter vos parents et vos grands-parents.",
+    "Je vous invite à marquer un nom sur lequel vous voulez en savoir plus."
+   ],
+   "blessings": [
+    "Vous verrez comment vous êtes relié.",
+    "Votre famille deviendra vivante pour vous.",
+    "Vous aurez un nom à rechercher."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 58:12",
+    "text": "Les tiens rebâtiront sur d'anciennes ruines, Tu relèveras des fondements antiques; On t'appellera réparateur des brèches, Celui qui restaure les chemins, qui rend le pays habitable.",
+    "show": "Ésaïe 58:12"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Vous avez déjà commencé un puzzle et découvert qu’une pièce manquait ? Vous regardez sous la table. Vous vérifiez la boîte. L’image est presque terminée, mais un vide vous dérange. Nos familles ont des vides de ce genre. Un nom que nous ne connaissons pas. Une histoire qui n’a jamais été racontée. L’histoire familiale consiste à retrouver les pièces manquantes."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Chaque famille a des pièces manquantes. Quand nous les trouvons, l’image est plus complète et plus belle."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque pièce porte une image** Chaque pièce fait partie de l’image plus grande. Chaque personne de notre famille a une histoire qui a sa place."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:16",
+       "show": "Malachie 3:16",
+       "text": "Alors ceux qui craignent l'Éternel se parlèrent l'un à l'autre; L'Éternel fut attentif, et il écouta; Et un livre de souvenir fut écrit devant lui Pour ceux qui craignent l'Éternel Et qui honorent son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons tous une histoire."
+      },
+      {
+       "t": "p",
+       "text": "Chaque pièce a sa place."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nommer les pièces** Hélaman voulait que ses fils connaissent leurs ancêtres par leur nom. Un nom est une pièce que nous pouvons tenir dans la main."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:6–7",
+       "show": "Hélaman 5:6–7",
+       "text": "Voici, mes fils, je désire que vous vous souveniez de garder les commandements de Dieu; et je voudrais que vous annonciez ces paroles au peuple. Voici, je vous ai donné le nom de nos premiers parents qui sortirent du pays de Jérusalem; et cela, je l’ai fait afin que, lorsque vous vous souvenez de vos noms, vous vous souveniez d’eux; et que lorsque vous vous souvenez d’eux, vous vous souveniez de leurs œuvres; et lorsque vous vous souvenez de leurs œuvres, vous sachiez qu’il est dit, et aussi écrit, qu’elles étaient bonnes. C’est pourquoi, mes fils, je voudrais que vous fassiez ce qui est bien, afin que l’on puisse dire de vous, et aussi écrire, ce qui a été dit et écrit à leur sujet."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nos ancêtres, toujours bien vivants, méritent d’être rappelés à notre mémoire."
+      },
+      {
+       "t": "p",
+       "text": "Aucune pièce ne devrait être perdue."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’image est sur la table du temple** Nous trouvons les pièces dans l’histoire familiale. Nous les mettons en place dans le temple. C’est une seule œuvre."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, assurément, l’œuvre du temple et l’histoire familiale sont une seule et même œuvre dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Trouver et placer vont ensemble."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quelqu’un pour aider avec les plus difficiles** Certaines pièces sont difficiles à trouver. Nous n’avons pas à le faire seuls. Le Seigneur aide, et d’autres aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Pour ceux qui ne se sentent pas capables de faire cette œuvre : vous n’êtes pas seuls."
+      },
+      {
+       "t": "p",
+       "text": "Demandez un coup de main."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’image terminée** L’image terminée est une famille réunie. Dieu veut que ses enfants rentrent à la maison, en famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:22",
+       "show": "Doctrine et Alliances 128:22",
+       "text": "Frères, ne persévérerons-nous pas dans une si grande cause? Allez de l’avant et pas en arrière. Courage, frères; et en avant, en avant, vers la victoire! Que votre cœur se réjouisse et soit dans l’allégresse! Que la terre éclate en chants. Que les morts chantent des hymnes de louanges éternelles au roi Emmanuel, qui a ordonné, avant que le monde fût, ce qui nous permettrait de les racheter de leur prison, car les prisonniers seront libérés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gathering the Family of God » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu le Père veut que ses enfants rentrent à la maison, en famille et dans la gloire."
+      },
+      {
+       "t": "p",
+       "text": "L’image, c’est une famille entière."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Demandez qui a une pièce** Parfois la pièce manquante est dans le tiroir de quelqu’un d’autre. Interrogez des parents plus âgés. Ils détiennent peut-être ce dont vous avez besoin."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 32:7",
+       "show": "Deutéronome 32:7",
+       "text": "Rappelle à ton souvenir les anciens jours, Passe en revue les années, génération par génération, Interroge ton père, et il te l'apprendra, Tes vieillards, et ils te le diront."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Venez trouver votre famille, toutes vos générations, et ramenez-les à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Allez demander."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un membre de sa famille a partagé une histoire qui a complété une pièce de l’image familiale. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Tu les inculqueras à tes enfants",
+    "ref": "Deuteronomy 6:6–7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Moïse a dit à Israël de mettre les paroles de Dieu dans leur cœur. Ensuite, ils devaient les enseigner à leurs enfants, jour après jour."
+     },
+     {
+      "t": "quote",
+      "text": "Et ces commandements, que je te donne aujourd'hui, seront dans ton cœur. Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras."
+     },
+     {
+      "t": "p",
+      "text": "Les pièces se transmettent dans les conversations de tous les jours. Les moments ordinaires portent les histoires de famille."
+     }
+    ],
+    "show": "Deutéronome 6:6–7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez une chose que vous ne savez pas sur le passé de votre famille. Deuxièmement, demandez à quelqu’un qui pourrait le savoir. Troisièmement, notez la réponse dans un carnet ou sur votre téléphone."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu connaît chaque nom de ma famille. Je sais qu’Il veut que nous soyons ensemble. Je sais que Jésus-Christ le rend possible. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un puzzle avec des pièces manquantes",
+   "invitations": [
+    "Je vous invite à trouver une chose que vous ne savez pas sur le passé de votre famille.",
+    "Je vous invite à demander à quelqu’un qui pourrait le savoir.",
+    "Je vous invite à noter la réponse dans un carnet ou sur votre téléphone."
+   ],
+   "blessings": [
+    "Vous remplirez une pièce manquante.",
+    "Vous vous sentirez plus proche de votre famille.",
+    "La réponse sera là pour la génération suivante."
+   ],
+   "closingVerse": {
+    "ref": "Malachi 4:5-6",
+    "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit.",
+    "show": "Malachie 4:5–6"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Le soir, on allume une lanterne. Une personne l’allume et la passe à la suivante. Celle-ci la porte un moment et la passe à son tour. La lumière ne s’éteint jamais parce que beaucoup de mains l’ont portée. Nos familles sont ainsi. Chaque génération porte la lumière un peu plus loin."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous sommes un maillon dans une longue chaîne de mains. L’histoire familiale est la façon de remercier ceux qui ont porté la lumière avant nous et de nous préparer à la transmettre."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière a une histoire** Chaque main qui a tenu la lanterne a une histoire. Chacun de nos ancêtres a vécu, travaillé et espéré."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:16",
+       "show": "Malachie 3:16",
+       "text": "Alors ceux qui craignent l'Éternel se parlèrent l'un à l'autre; L'Éternel fut attentif, et il écouta; Et un livre de souvenir fut écrit devant lui Pour ceux qui craignent l'Éternel Et qui honorent son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons tous une histoire."
+      },
+      {
+       "t": "p",
+       "text": "Chaque main a compté."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Souvenez-vous de ceux qui l’ont portée** Hélaman a donné à ses fils les noms de leurs ancêtres. Nous pouvons remercier ceux qui ont porté la lumière avant nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:6–7",
+       "show": "Hélaman 5:6–7",
+       "text": "Voici, mes fils, je désire que vous vous souveniez de garder les commandements de Dieu; et je voudrais que vous annonciez ces paroles au peuple. Voici, je vous ai donné le nom de nos premiers parents qui sortirent du pays de Jérusalem; et cela, je l’ai fait afin que, lorsque vous vous souvenez de vos noms, vous vous souveniez d’eux; et que lorsque vous vous souvenez d’eux, vous vous souveniez de leurs œuvres; et lorsque vous vous souvenez de leurs œuvres, vous sachiez qu’il est dit, et aussi écrit, qu’elles étaient bonnes. C’est pourquoi, mes fils, je voudrais que vous fassiez ce qui est bien, afin que l’on puisse dire de vous, et aussi écrire, ce qui a été dit et écrit à leur sujet."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nos ancêtres, toujours bien vivants, méritent d’être rappelés à notre mémoire."
+      },
+      {
+       "t": "p",
+       "text": "Remerciez-les par leur nom."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière a besoin de nous tous** Ceux qui nous ont précédés ne peuvent pas achever l’œuvre sans nous. Et nous ne pouvons pas l’achever sans eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, assurément, l’œuvre du temple et l’histoire familiale sont une seule et même œuvre dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont besoin de nous, et nous avons besoin d’eux."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des mains fermes** Si vous n’avez jamais fait cela, vos mains peuvent sembler peu sûres. Le Seigneur promet de vous soutenir."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Pour ceux qui ne se sentent pas capables de faire cette œuvre : vous n’êtes pas seuls."
+      },
+      {
+       "t": "p",
+       "text": "Il soutient celui qui porte."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière montre le chemin de la maison** La lanterne éclaire la route du retour. Dieu veut que ses enfants rentrent à la maison, ensemble, en famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:22",
+       "show": "Doctrine et Alliances 128:22",
+       "text": "Frères, ne persévérerons-nous pas dans une si grande cause? Allez de l’avant et pas en arrière. Courage, frères; et en avant, en avant, vers la victoire! Que votre cœur se réjouisse et soit dans l’allégresse! Que la terre éclate en chants. Que les morts chantent des hymnes de louanges éternelles au roi Emmanuel, qui a ordonné, avant que le monde fût, ce qui nous permettrait de les racheter de leur prison, car les prisonniers seront libérés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gathering the Family of God » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu le Père veut que ses enfants rentrent à la maison, en famille et dans la gloire."
+      },
+      {
+       "t": "p",
+       "text": "La lumière conduit chacun à la maison."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Recevez-la des anciens** La lanterne passe de main en main. Demandez à des parents plus âgés de partager ce dont ils se souviennent, tant qu’ils le peuvent."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 32:7",
+       "show": "Deutéronome 32:7",
+       "text": "Rappelle à ton souvenir les anciens jours, Passe en revue les années, génération par génération, Interroge ton père, et il te l'apprendra, Tes vieillards, et ils te le diront."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Venez trouver votre famille, toutes vos générations, et ramenez-les à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Tendez la main vers la lumière tant qu’elle peut être transmise."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un lui a transmis quelque chose de précieux, comme une histoire, un livre ou un savoir-faire. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Pourquoi les annales ont été conservées",
+    "ref": "Alma 37:8",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a dit à son fils Hélaman pourquoi les anciennes annales avaient été conservées. Elles l’avaient été pour aider les gens à se souvenir."
+     },
+     {
+      "t": "quote",
+      "text": "Et maintenant, il a jusqu’à présent été de la sagesse de Dieu que ces choses-là soient préservées; car voici, elles ont accru la mémoire de ce peuple, oui, et en ont convaincu beaucoup de l’erreur de leurs voies et les ont fait parvenir à la connaissance de leur Dieu, pour le salut de leur âme."
+     },
+     {
+      "t": "p",
+      "text": "Les annales portent la lumière à travers les années. Ce qui est écrit peut atteindre ceux qui viennent après."
+     }
+    ],
+    "show": "Alma 37:8"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à qui vous a transmis la lumière dans votre famille. Deuxièmement, écrivez-lui un court mot de remerciement, ou écrivez-en un dans votre journal. Troisièmement, prévoyez une histoire que vous transmettrez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour ceux qui ont porté la lumière avant moi. Je sais qu’elle ne s’éteindra pas. Je sais que Jésus-Christ est la Lumière du monde. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lanterne passée de main en main",
+   "invitations": [
+    "Je vous invite à penser à qui vous a transmis la lumière dans votre famille.",
+    "Je vous invite à lui écrire un court mot de remerciement, ou à en écrire un dans votre journal.",
+    "Je vous invite à prévoir une histoire que vous transmettrez."
+   ],
+   "blessings": [
+    "Vous ressentirez de la reconnaissance pour ceux qui sont partis avant vous.",
+    "La lumière passera à la génération suivante.",
+    "Votre famille sera unie par les histoires que vous partagez."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 6:7",
+    "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
+    "show": "Deutéronome 6:7"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez que vous trouviez une vieille clé au fond d’un tiroir. Vous ne savez pas ce qu’elle ouvre. Mais vous savez qu’elle a été gardée pour une raison. Quelqu’un l’a conservée. L’histoire familiale est comme cette clé. Elle ouvre des portes dont nous ignorions l’existence."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’histoire familiale est une clé. Elle ouvre la voie pour connaître nos ancêtres, les bénir et ressentir l’amour du Seigneur pour toute notre famille."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une clé qui mérite d’être gardée** Le Seigneur tient un registre de ceux qui L’honorent. Chacun d’eux mérite d’être rappelé à notre mémoire."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 3:16",
+       "show": "Malachie 3:16",
+       "text": "Alors ceux qui craignent l'Éternel se parlèrent l'un à l'autre; L'Éternel fut attentif, et il écouta; Et un livre de souvenir fut écrit devant lui Pour ceux qui craignent l'Éternel Et qui honorent son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons tous une histoire."
+      },
+      {
+       "t": "p",
+       "text": "Gardez la clé. Elle compte."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La clé porte un nom** Hélaman a donné à ses fils des noms à retenir. Un nom ouvre la porte vers une personne."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:6–7",
+       "show": "Hélaman 5:6–7",
+       "text": "Voici, mes fils, je désire que vous vous souveniez de garder les commandements de Dieu; et je voudrais que vous annonciez ces paroles au peuple. Voici, je vous ai donné le nom de nos premiers parents qui sortirent du pays de Jérusalem; et cela, je l’ai fait afin que, lorsque vous vous souvenez de vos noms, vous vous souveniez d’eux; et que lorsque vous vous souvenez d’eux, vous vous souveniez de leurs œuvres; et lorsque vous vous souvenez de leurs œuvres, vous sachiez qu’il est dit, et aussi écrit, qu’elles étaient bonnes. C’est pourquoi, mes fils, je voudrais que vous fassiez ce qui est bien, afin que l’on puisse dire de vous, et aussi écrire, ce qui a été dit et écrit à leur sujet."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nos ancêtres, toujours bien vivants, méritent d’être rappelés à notre mémoire."
+      },
+      {
+       "t": "p",
+       "text": "Un nom ouvre une vie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La clé ouvre la porte du temple** Ce que nous trouvons dans l’histoire familiale ouvre la voie à l’œuvre du temple. C’est une seule œuvre, et la clé convient aux deux."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:15",
+       "show": "Doctrine et Alliances 128:15",
+       "text": "Et maintenant, mes frères et sœurs tendrement aimés, laissez-moi vous assurer que ce sont là des principes relatifs aux morts et aux vivants sur lesquels on ne peut pas passer à la légère, car ils ont trait à notre salut. Car leur salut est nécessaire et essentiel à notre salut, comme le dit Paul concernant les pères — que sans nous ils ne peuvent parvenir à la perfection — et sans nos morts, nous ne pouvons pas non plus parvenir à la perfection."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, assurément, l’œuvre du temple et l’histoire familiale sont une seule et même œuvre dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Une clé, une œuvre."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Vous n’avez pas à la tourner seul** Si la serrure est dure, ne renoncez pas. Le Seigneur dit qu’Il vous fortifiera et vous aidera."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Elder Benjamín De Hoyos, des soixante-dix, a donné cet enseignement dans son discours « The Work of the Temple and Family History: One and the Same Work » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Pour ceux qui ne se sentent pas capables de faire cette œuvre : vous n’êtes pas seuls."
+      },
+      {
+       "t": "p",
+       "text": "L’aide est là."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qu’il y a derrière la porte** Derrière la porte, il y a une famille, entière et réunie. Dieu veut que ses enfants rentrent à la maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 128:22",
+       "show": "Doctrine et Alliances 128:22",
+       "text": "Frères, ne persévérerons-nous pas dans une si grande cause? Allez de l’avant et pas en arrière. Courage, frères; et en avant, en avant, vers la victoire! Que votre cœur se réjouisse et soit dans l’allégresse! Que la terre éclate en chants. Que les morts chantent des hymnes de louanges éternelles au roi Emmanuel, qui a ordonné, avant que le monde fût, ce qui nous permettrait de les racheter de leur prison, car les prisonniers seront libérés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gathering the Family of God » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu le Père veut que ses enfants rentrent à la maison, en famille et dans la gloire."
+      },
+      {
+       "t": "p",
+       "text": "Une famille attend de l’autre côté."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Demandez qui a l’autre clé** Parfois un ancien de la famille détient l’autre clé. Demandez, et il vous dira peut-être."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 32:7",
+       "show": "Deutéronome 32:7",
+       "text": "Rappelle à ton souvenir les anciens jours, Passe en revue les années, génération par génération, Interroge ton père, et il te l'apprendra, Tes vieillards, et ils te le diront."
+      },
+      {
+       "t": "p",
+       "text": "Elder Gerrit W. Gong, du Collège des douze apôtres, a donné cet enseignement dans son discours « We Each Have a Story » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Venez trouver votre famille, toutes vos générations, et ramenez-les à la maison."
+      },
+      {
+       "t": "p",
+       "text": "Demandez, et soyez prêt à ouvrir la porte."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a trouvé un document ou une histoire sur un ancêtre qui l’a surpris. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La famille de Néphi obtient les annales",
+    "ref": "1 Nephi 5:21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi et ses frères ont rapporté les annales de Jérusalem. Ils les ont étudiées et les ont trouvées précieuses."
+     },
+     {
+      "t": "quote",
+      "text": "Et nous avions obtenu les annales comme le Seigneur nous l’avait commandé et les avions sondées et avions découvert qu’elles étaient désirables, oui, d’une grande valeur pour nous, étant donné que nous pouvions préserver les commandements du Seigneur pour nos enfants."
+     },
+     {
+      "t": "p",
+      "text": "Les annales valaient la peine. Elles ont aidé une famille à se souvenir de qui elle était. Les annales font encore cela pour nous."
+     }
+    ],
+    "show": "1 Néphi 5:21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez un document sur un ancêtre, comme une photo, une lettre ou un certificat. Deuxièmement, apprenez sur lui un fait que vous ne connaissiez pas. Troisièmement, partagez-le avec quelqu’un de votre famille."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur ouvre des portes à ceux qui cherchent. Je sais que les familles sont faites pour être ensemble. Je sais que Jésus-Christ détient les clés de la vie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une vieille clé dans un tiroir",
+   "invitations": [
+    "Je vous invite à trouver un document sur un ancêtre, comme une photo, une lettre ou un certificat.",
+    "Je vous invite à apprendre sur lui un fait que vous ne connaissiez pas.",
+    "Je vous invite à le partager avec quelqu’un de votre famille."
+   ],
+   "blessings": [
+    "Vous vous sentirez plus proche de votre ancêtre.",
+    "Son histoire continuera de vivre.",
+    "Votre famille sera rapprochée."
+   ],
+   "closingVerse": {
+    "ref": "Hebrews 11:13",
+    "text": "C'est dans la foi qu'ils sont tous morts, sans avoir obtenu les choses promises; mais ils les ont vues et saluées de loin, reconnaissant qu'ils étaient étrangers et voyageurs sur la terre.",
+    "show": "Hébreux 11:13"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Gerrit W. Gong, du Collège des douze apôtres",
+    "Talk": "« We Each Have a Story » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2022"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Gerrit W. Gong",
+    "Talk": "« We Each Have a Story » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2022"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Benjamín De Hoyos, des soixante-dix",
+    "Talk": "« The Work of the Temple and Family History: One and the Same Work » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Benjamín De Hoyos",
+    "Talk": "« The Work of the Temple and Family History: One and the Same Work » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence",
+    "Talk": "« Gathering the Family of God » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2017"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Gerrit W. Gong",
+    "Talk": "« We Each Have a Story » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2022"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une boîte de vieilles photographies",
+    "Story": "Des pierres de souvenir",
+    "Reference": "Josué 4:6–7"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un arbre aux racines profondes",
+    "Story": "Dites-le à vos enfants",
+    "Reference": "Exode 12:26–27"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un puzzle avec des pièces manquantes",
+    "Story": "Tu les inculqueras à tes enfants",
+    "Reference": "Deutéronome 6:6–7"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une lanterne passée de main en main",
+    "Story": "Pourquoi les annales ont été conservées",
+    "Reference": "Alma 37:8"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une vieille clé dans un tiroir",
+    "Story": "La famille de Néphi obtient les annales",
+    "Reference": "1 Néphi 5:21"
+   }
+  ],
+  "verses": "Malachie 3:16; Hélaman 5:6–7; Doctrine et Alliances 128:15; Ésaïe 41:10; Doctrine et Alliances 128:22; Deutéronome 32:7; Josué 4:6–7; Exode 12:26–27; Deutéronome 6:6–7; Alma 37:8; 1 Néphi 5:21."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
