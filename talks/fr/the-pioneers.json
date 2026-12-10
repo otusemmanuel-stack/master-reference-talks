@@ -1,0 +1,1275 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-pioneers",
+ "title": "Les pionniers",
+ "phase": 5,
+ "order": 8,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez que vous emballiez dans une charrette ce que vous pouvez porter. Vous quittez votre maison, votre ferme et les tombes de personnes que vous aimez. Vous marchez vers un endroit que vous n’avez jamais vu. Des milliers de saints des derniers jours ont fait cela. On les appelle les pionniers. C’étaient des familles ordinaires qui ont confié à Dieu une route extraordinaire."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les pionniers montrent à quoi ressemble la foi quand elle se met en marche. Leur exemple nous aide à parcourir nos propres routes difficiles."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ils sont partis sans savoir où ils allaient** Abraham a quitté sa maison sans savoir où il allait. Les pionniers ont parcouru le même genre de route."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 11:8–10",
+       "show": "Hébreux 11:8–10",
+       "text": "C'est par la foi qu'Abraham, lors de sa vocation, obéit et partit pour un lieu qu'il devait recevoir en héritage, et qu'il partit sans savoir où il allait. C'est par la foi qu'il vint s'établir dans la terre promise comme dans une terre étrangère, habitant sous des tentes, ainsi qu'Isaac et Jacob, les cohéritiers de la même promesse. Car il attendait la cité qui a de solides fondements, celle dont Dieu est l'architecte et le constructeur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la première qualité de nos pionniers était la foi."
+      },
+      {
+       "t": "p",
+       "text": "Leurs pieds avançaient parce que leur foi avançait."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Éprouvés en toutes choses** Le voyage était dur. Le Seigneur a dit aux saints que les épreuves les prépareraient."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:31",
+       "show": "Doctrine et Alliances 136:31",
+       "text": "Mon peuple doit être mis à l’épreuve en tout, pour qu’il soit préparé à recevoir la gloire que j’ai pour lui, c’est-à-dire la gloire de Sion; et celui qui ne supporte pas le châtiment n’est pas digne de mon royaume."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:6",
+       "show": "Éther 12:6",
+       "text": "Et maintenant, moi, Moroni, je voudrais parler quelque peu de ces choses; je voudrais montrer au monde que la foi, ce sont les choses qu’on espère et qu’on ne voit pas; c’est pourquoi, ne contestez pas parce que vous ne voyez pas, car vous ne recevez de témoignage qu’après la mise à l’épreuve de votre foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que ses arrière-grands-parents ont suivi Jésus-Christ à pas de foi tout au long de leurs épreuves."
+      },
+      {
+       "t": "p",
+       "text": "Les épreuves ne les ont pas fait reculer."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chanter sur la route** Le Seigneur a dit aux pionniers d’être joyeux et de prier quand ils étaient tristes. Beaucoup chantaient en marchant."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:28–29",
+       "show": "Doctrine et Alliances 136:28–29",
+       "text": "Si tu es joyeux, loue le Seigneur par le chant, par la musique, par la danse et par une prière de louanges et d’actions de grâces. Si tu es triste, invoque le Seigneur, ton Dieu, en supplications afin que ton âme soit dans la joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nous leur sommes reconnaissants de n’avoir jamais abandonné."
+      },
+      {
+       "t": "p",
+       "text": "Un chant peut vous porter très loin."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Se porter les uns les autres** Les pionniers n’ont pas traversé seuls. Ils portaient les fardeaux les uns des autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « More Than a Hero » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’Ephraïm Hanks sera à jamais un héros pour ces pionniers des charrettes à bras."
+      },
+      {
+       "t": "p",
+       "text": "C’était un sauveteur. Les sauveteurs sont des héros."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la force pour le prochain kilomètre** Le Seigneur leur a donné la force de continuer. Il le fait encore."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 40:31",
+       "show": "Ésaïe 40:31",
+       "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a fait pour les premiers pionniers, et Il le fera maintenant pour chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "L’aide qu’Il leur a donnée est celle qu’Il nous donne."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**À notre tour de marcher** Nous ne tirons plus de charrettes à bras aujourd’hui. Mais chacun de nous a une route à parcourir avec foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 12:1",
+       "show": "Hébreux 12:1",
+       "text": "Nous donc aussi, puisque nous sommes environnés d'une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il ne suffit pas d’étudier ou de reconstituer les réalisations de nos pionniers."
+      },
+      {
+       "t": "p",
+       "text": "Nous les honorons en vivant avec la même foi."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai concernant un pionnier de sa propre famille ou de sa propre vie. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi dit oui",
+    "ref": "1 Nephi 3:7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "On a demandé à Néphi de faire une chose difficile. Il ne s’est pas plaint. Il a dit oui."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que moi, Néphi, je dis à mon père: J’irai et je ferai la chose que le Seigneur a commandée, car je sais que le Seigneur ne donne pas de commandements aux enfants des hommes sans leur préparer la voie pour qu’ils puissent accomplir ce qu’il leur commande."
+     },
+     {
+      "t": "p",
+      "text": "Néphi croyait que le Seigneur préparerait la voie. Les pionniers le croyaient aussi. Nous le pouvons nous aussi."
+     }
+    ],
+    "show": "1 Néphi 3:7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez une histoire d’un ancêtre pionnier ou de quelqu’un qui a fait un sacrifice pour votre foi. Deuxièmement, partagez-la avec votre famille. Troisièmement, nommez une chose difficile que le Seigneur vous demande et faites le premier pas."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour les pionniers. Je sais que Dieu les a soutenus. Je sais qu’Il nous soutient. Je sais que l’Évangile vaut tous les sacrifices. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Emballer une charrette et quitter sa maison",
+   "invitations": [
+    "Je vous invite à trouver une histoire d’un ancêtre pionnier ou de quelqu’un qui a fait un sacrifice pour votre foi.",
+    "Je vous invite à la partager avec votre famille.",
+    "Je vous invite à nommer une chose difficile que le Seigneur vous demande et à faire le premier pas."
+   ],
+   "blessings": [
+    "Vous verrez comment la foi les a portés.",
+    "Votre famille sera fortifiée.",
+    "Vous trouverez du courage en avançant."
+   ],
+   "closingVerse": {
+    "ref": "Hebrews 11:13",
+    "text": "C'est dans la foi qu'ils sont tous morts, sans avoir obtenu les choses promises; mais ils les ont vues et saluées de loin, reconnaissant qu'ils étaient étrangers et voyageurs sur la terre.",
+    "show": "Hébreux 11:13"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Cent cinquante ans plus tard, nous racontons encore leurs histoires. Nous chantons leurs chants. Pourquoi ? Parce que les pionniers ont fait une chose difficile pour quelque chose qui comptait. Ils croyaient que Dieu les conduisait, et ils ont continué. Ce genre de foi ne se démode pas."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les pionniers nous apprennent à faire confiance à Dieu, à nous entraider et à continuer d’avancer, même quand la route est longue."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quitter le familier** La foi signifie parfois quitter ce qui est confortable. Abraham l’a fait. Les pionniers aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 11:8–10",
+       "show": "Hébreux 11:8–10",
+       "text": "C'est par la foi qu'Abraham, lors de sa vocation, obéit et partit pour un lieu qu'il devait recevoir en héritage, et qu'il partit sans savoir où il allait. C'est par la foi qu'il vint s'établir dans la terre promise comme dans une terre étrangère, habitant sous des tentes, ainsi qu'Isaac et Jacob, les cohéritiers de la même promesse. Car il attendait la cité qui a de solides fondements, celle dont Dieu est l'architecte et le constructeur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la première qualité de nos pionniers était la foi."
+      },
+      {
+       "t": "p",
+       "text": "Ce qui les a rendus courageux, c’est ce qu’ils croyaient."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La route du fondeur** Le Seigneur n’a pas promis une route facile. Il a promis de préparer son peuple par elle."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:31",
+       "show": "Doctrine et Alliances 136:31",
+       "text": "Mon peuple doit être mis à l’épreuve en tout, pour qu’il soit préparé à recevoir la gloire que j’ai pour lui, c’est-à-dire la gloire de Sion; et celui qui ne supporte pas le châtiment n’est pas digne de mon royaume."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:6",
+       "show": "Éther 12:6",
+       "text": "Et maintenant, moi, Moroni, je voudrais parler quelque peu de ces choses; je voudrais montrer au monde que la foi, ce sont les choses qu’on espère et qu’on ne voit pas; c’est pourquoi, ne contestez pas parce que vous ne voyez pas, car vous ne recevez de témoignage qu’après la mise à l’épreuve de votre foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que ses arrière-grands-parents ont suivi Jésus-Christ à pas de foi tout au long de leurs épreuves."
+      },
+      {
+       "t": "p",
+       "text": "Ils ont continué à suivre, même quand cela faisait mal."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une joie qui n’attendait pas** Les pionniers n’ont pas attendu la fin de la piste pour être joyeux. Le Seigneur leur a dit de chanter et de prier en chemin."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:28–29",
+       "show": "Doctrine et Alliances 136:28–29",
+       "text": "Si tu es joyeux, loue le Seigneur par le chant, par la musique, par la danse et par une prière de louanges et d’actions de grâces. Si tu es triste, invoque le Seigneur, ton Dieu, en supplications afin que ton âme soit dans la joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nous leur sommes reconnaissants de n’avoir jamais abandonné."
+      },
+      {
+       "t": "p",
+       "text": "La joie et la ténacité peuvent marcher ensemble."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des héros qui se sont présentés** Quand une compagnie était bloquée, des sauveteurs sont partis dans la neige. Ephraïm Hanks était l’un d’eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « More Than a Hero » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’Ephraïm Hanks sera à jamais un héros pour ces pionniers des charrettes à bras."
+      },
+      {
+       "t": "p",
+       "text": "Qui est bloqué près de vous en ce moment ?"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une force renouvelée** Les pionniers étaient fatigués. Le Seigneur les a renouvelés. Il nous renouvelle aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 40:31",
+       "show": "Ésaïe 40:31",
+       "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a fait pour les premiers pionniers, et Il le fera maintenant pour chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "Le même Seigneur est toujours à l’œuvre."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous courons notre propre course** Les pionniers font partie de la nuée de témoins. Ils nous encouragent."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 12:1",
+       "show": "Hébreux 12:1",
+       "text": "Nous donc aussi, puisque nous sommes environnés d'une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il ne suffit pas d’étudier ou de reconstituer les réalisations de nos pionniers."
+      },
+      {
+       "t": "p",
+       "text": "Soyez le genre de personne qu’ils seraient fiers d’encourager."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a parcouru avec foi un tronçon difficile de route. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "À travers la mer à pied sec",
+    "ref": "Exodus 14:21–22",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Israël se tenait avec la mer devant lui. Puis le Seigneur a ouvert un passage."
+     },
+     {
+      "t": "quote",
+      "text": "Moïse étendit sa main sur la mer. Et l'Éternel refoula la mer par un vent d'orient, qui souffla avec impétuosité toute la nuit; il mit la mer à sec, et les eaux se fendirent. Les enfants d'Israël entrèrent au milieu de la mer à sec, et les eaux formaient comme une muraille à leur droite et à leur gauche."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont dû faire le premier pas avant que la voie soit claire. De nombreux pionniers ont fait de même."
+     }
+    ],
+    "show": "Exode 14:21–22"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un endroit où vous vous sentez bloqué. Deuxièmement, demandez au Seigneur quelle est la prochaine étape. Troisièmement, faites-la, même si toute la route n’est pas encore claire."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu conduit son peuple. Je sais qu’Il l’a fait pour les pionniers. Je sais qu’Il le fait pour nous. Je suis reconnaissant pour la foi de ceux qui ont marché avant nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des histoires que nous racontons encore et des chants que nous chantons",
+   "invitations": [
+    "Je vous invite à penser à un endroit où vous vous sentez bloqué.",
+    "Je vous invite à demander au Seigneur quelle est la prochaine étape.",
+    "Je vous invite à la faire, même si toute la route n’est pas encore claire."
+   ],
+   "blessings": [
+    "Le Seigneur vous montrera le chemin.",
+    "Vous aurez le courage d’avancer.",
+    "Vous verrez davantage de la route en marchant."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 119:105",
+    "text": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+    "show": "Psaumes 119:105"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans une course de relais, aucun coureur ne termine seul. Chacun porte le témoin sur un tronçon, puis le passe. Les pionniers ont couru leur tronçon. Ils ont porté l’Évangile à travers des océans et des plaines. Maintenant, ils nous l’ont passé. La question est ce que nous en faisons."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les pionniers nous ont donné un témoin de foi. Nous les honorons en courant notre propre tronçon avec courage et joie."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le début de leur tronçon** Ils ont commencé en quittant leur maison. C’était une décision de foi, prise avant de voir la voie."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 11:8–10",
+       "show": "Hébreux 11:8–10",
+       "text": "C'est par la foi qu'Abraham, lors de sa vocation, obéit et partit pour un lieu qu'il devait recevoir en héritage, et qu'il partit sans savoir où il allait. C'est par la foi qu'il vint s'établir dans la terre promise comme dans une terre étrangère, habitant sous des tentes, ainsi qu'Isaac et Jacob, les cohéritiers de la même promesse. Car il attendait la cité qui a de solides fondements, celle dont Dieu est l'architecte et le constructeur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la première qualité de nos pionniers était la foi."
+      },
+      {
+       "t": "p",
+       "text": "Le premier pas est toujours la foi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les côtes du milieu** Chaque course a un tronçon difficile. Le Seigneur a dit aux saints que les épreuves les façonneraient pour ce qui les attendait."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:31",
+       "show": "Doctrine et Alliances 136:31",
+       "text": "Mon peuple doit être mis à l’épreuve en tout, pour qu’il soit préparé à recevoir la gloire que j’ai pour lui, c’est-à-dire la gloire de Sion; et celui qui ne supporte pas le châtiment n’est pas digne de mon royaume."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:6",
+       "show": "Éther 12:6",
+       "text": "Et maintenant, moi, Moroni, je voudrais parler quelque peu de ces choses; je voudrais montrer au monde que la foi, ce sont les choses qu’on espère et qu’on ne voit pas; c’est pourquoi, ne contestez pas parce que vous ne voyez pas, car vous ne recevez de témoignage qu’après la mise à l’épreuve de votre foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que ses arrière-grands-parents ont suivi Jésus-Christ à pas de foi tout au long de leurs épreuves."
+      },
+      {
+       "t": "p",
+       "text": "Les côtes forment le coureur."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un rythme de louange** Le Seigneur leur a dit de louer, de chanter et de prier, qu’ils soient joyeux ou tristes."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:28–29",
+       "show": "Doctrine et Alliances 136:28–29",
+       "text": "Si tu es joyeux, loue le Seigneur par le chant, par la musique, par la danse et par une prière de louanges et d’actions de grâces. Si tu es triste, invoque le Seigneur, ton Dieu, en supplications afin que ton âme soit dans la joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nous leur sommes reconnaissants de n’avoir jamais abandonné."
+      },
+      {
+       "t": "p",
+       "text": "Chanter garde le rythme régulier."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des coéquipiers au bord de la route** Dans la course de la vie, des sauveteurs se tiennent sur la route. Quand les compagnies de charrettes à bras étaient bloquées, ils sont venus."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « More Than a Hero » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’Ephraïm Hanks sera à jamais un héros pour ces pionniers des charrettes à bras."
+      },
+      {
+       "t": "p",
+       "text": "Un sauveteur est un coéquipier qui se présente."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Second souffle** Quand un coureur est épuisé, un second souffle vient. Le Seigneur promet de renouveler ceux qui se confient en Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 40:31",
+       "show": "Ésaïe 40:31",
+       "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a fait pour les premiers pionniers, et Il le fera maintenant pour chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "La force peut venir quand on pense en avoir fini."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Prendre le témoin** C’est notre tour. Les Écritures disent que nous sommes entourés de ceux qui ont couru avant nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 12:1",
+       "show": "Hébreux 12:1",
+       "text": "Nous donc aussi, puisque nous sommes environnés d'une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il ne suffit pas d’étudier ou de reconstituer les réalisations de nos pionniers."
+      },
+      {
+       "t": "p",
+       "text": "Courez bien votre tronçon."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a chanté ou prié pendant un moment difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Paul et Silas chantent à minuit",
+    "ref": "Acts 16:25–26",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Paul et Silas étaient en prison. Ils ne se sont pas plaints. Ils ont chanté."
+     },
+     {
+      "t": "quote",
+      "text": "Vers le milieu de la nuit, Paul et Silas priaient et chantaient les louanges de Dieu, et les prisonniers les entendaient. Tout à coup il se fit un grand tremblement de terre, en sorte que les fondements de la prison furent ébranlés; au même instant, toutes les portes s'ouvrirent, et les liens de tous les prisonniers furent rompus."
+     },
+     {
+      "t": "p",
+      "text": "La louange dans une heure sombre a ouvert des portes. Les pionniers chantaient sur la piste pour la même raison. La joie nous donne de la force."
+     }
+    ],
+    "show": "Actes 16:25–26"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un cantique qui vous donne de la force. Deuxièmement, chantez-le ou fredonnez-le cette semaine quand vous êtes découragé. Troisièmement, apprenez-le à quelqu’un de votre famille."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour ceux qui ont couru avant moi. Je sais qu’ils ont porté l’Évangile avec foi. Je le porterai aussi. Je sais que Jésus-Christ marche à nos côtés. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une course de relais",
+   "invitations": [
+    "Je vous invite à choisir un cantique qui vous donne de la force.",
+    "Je vous invite à le chanter ou à le fredonner cette semaine quand vous êtes découragé.",
+    "Je vous invite à l’apprendre à quelqu’un de votre famille."
+   ],
+   "blessings": [
+    "L’Esprit élèvera votre cœur.",
+    "Le découragement perdra son emprise.",
+    "Votre famille sera fortifiée par la musique."
+   ],
+   "closingVerse": {
+    "ref": "Joshua 1:9",
+    "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
+    "show": "Josué 1:9"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans beaucoup de familles, il y a un vieil édredon de patchwork. Chaque carré a été cousu par une main différente, dans un morceau de tissu différent. Seul, un carré est petit. Ensemble, ils font quelque chose de chaud et de durable. Les pionniers étaient comme des carrés d’un grand édredon. Leurs histoires sont cousues ensemble dans ce que nous sommes."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les pionniers montrent comment de nombreux petits actes de foi deviennent quelque chose de solide. Ils nous rappellent que nous appartenons à quelque chose de plus grand que nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier point** L’édredon a commencé par un pas de foi. Ils ont quitté ce qu’ils connaissaient pour ce que Dieu promettait."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 11:8–10",
+       "show": "Hébreux 11:8–10",
+       "text": "C'est par la foi qu'Abraham, lors de sa vocation, obéit et partit pour un lieu qu'il devait recevoir en héritage, et qu'il partit sans savoir où il allait. C'est par la foi qu'il vint s'établir dans la terre promise comme dans une terre étrangère, habitant sous des tentes, ainsi qu'Isaac et Jacob, les cohéritiers de la même promesse. Car il attendait la cité qui a de solides fondements, celle dont Dieu est l'architecte et le constructeur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la première qualité de nos pionniers était la foi."
+      },
+      {
+       "t": "p",
+       "text": "Un bon travail commence par un point de foi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tiré bien serré** Un édredon est tiré serré quand on le coud. Le Seigneur a dit que son peuple serait éprouvé afin d’être préparé."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:31",
+       "show": "Doctrine et Alliances 136:31",
+       "text": "Mon peuple doit être mis à l’épreuve en tout, pour qu’il soit préparé à recevoir la gloire que j’ai pour lui, c’est-à-dire la gloire de Sion; et celui qui ne supporte pas le châtiment n’est pas digne de mon royaume."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:6",
+       "show": "Éther 12:6",
+       "text": "Et maintenant, moi, Moroni, je voudrais parler quelque peu de ces choses; je voudrais montrer au monde que la foi, ce sont les choses qu’on espère et qu’on ne voit pas; c’est pourquoi, ne contestez pas parce que vous ne voyez pas, car vous ne recevez de témoignage qu’après la mise à l’épreuve de votre foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que ses arrière-grands-parents ont suivi Jésus-Christ à pas de foi tout au long de leurs épreuves."
+      },
+      {
+       "t": "p",
+       "text": "La tension est ce qui tient les points en place."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un fil brillant sur un tissu sombre** Les pionniers ont ajouté de la couleur aux jours difficiles par des chants et des prières."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:28–29",
+       "show": "Doctrine et Alliances 136:28–29",
+       "text": "Si tu es joyeux, loue le Seigneur par le chant, par la musique, par la danse et par une prière de louanges et d’actions de grâces. Si tu es triste, invoque le Seigneur, ton Dieu, en supplications afin que ton âme soit dans la joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nous leur sommes reconnaissants de n’avoir jamais abandonné."
+      },
+      {
+       "t": "p",
+       "text": "La joie est un fil qui vaut la peine d’être gardé."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des carrés réunis** Aucun carré ne tient seul. Les pionniers étaient liés les uns aux autres par l’attention."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « More Than a Hero » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’Ephraïm Hanks sera à jamais un héros pour ces pionniers des charrettes à bras."
+      },
+      {
+       "t": "p",
+       "text": "Les sauveteurs ont recousu l’édredon."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Raccommodé par le Seigneur** Quand un point a lâché, le Seigneur l’a raccommodé. Il a donné la force de continuer."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 40:31",
+       "show": "Ésaïe 40:31",
+       "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a fait pour les premiers pionniers, et Il le fera maintenant pour chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "Il raccommode encore ce qui est déchiré."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Votre carré** L’édredon n’est pas terminé. Nous ajoutons notre propre carré, dans la foi, à la lignée de ceux qui nous ont précédés."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 12:1",
+       "show": "Hébreux 12:1",
+       "text": "Nous donc aussi, puisque nous sommes environnés d'une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il ne suffit pas d’étudier ou de reconstituer les réalisations de nos pionniers."
+      },
+      {
+       "t": "p",
+       "text": "Nos propres actes de foi s’ajoutent au même édredon."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu a pourvu à ce qui était nécessaire sur une route difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La manne dans le désert",
+    "ref": "Exodus 16:14–15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Israël était dans le désert sans nourriture. Le Seigneur a envoyé du pain du ciel."
+     },
+     {
+      "t": "quote",
+      "text": "Quand cette rosée fut dissipée, il y avait à la surface du désert quelque chose de menu comme des grains, quelque chose de menu comme la gelée blanche sur la terre. Les enfants d'Israël regardèrent et ils se dirent l'un à l'autre: Qu'est-ce que cela? car ils ne savaient pas ce que c'était. Moïse leur dit: C'est le pain que L'Éternel vous donne pour nourriture."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur a pourvu dans un endroit qui n’avait rien. De nombreux pionniers ont parlé du même genre d’aide dans leur propre désert."
+     }
+    ],
+    "show": "Exode 16:14–15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez à un parent ou à un membre plus âgé de vous parler d’un moment où Dieu l’a aidé. Deuxièmement, écrivez l’histoire. Troisièmement, partagez-la avec votre famille."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant de faire partie de cet édredon de foi. Je sais que Dieu pourvoit dans le désert. Je sais qu’Il nous connaît chacun par notre nom. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un édredon de famille",
+   "invitations": [
+    "Je vous invite à demander à un parent ou à un membre plus âgé de vous parler d’un moment où Dieu l’a aidé.",
+    "Je vous invite à écrire l’histoire.",
+    "Je vous invite à la partager avec votre famille."
+   ],
+   "blessings": [
+    "Vous entendrez comment Dieu a béni votre famille.",
+    "Son histoire sera conservée.",
+    "Votre famille grandira dans la foi."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 32:7",
+    "text": "Rappelle à ton souvenir les anciens jours, Passe en revue les années, génération par génération, Interroge ton père, et il te l'apprendra, Tes vieillards, et ils te le diront.",
+    "show": "Deutéronome 32:7"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Sur un sentier de montagne, on voit parfois un petit tas de pierres. Quelqu’un avant vous l’a placé là. Il dit une chose : le chemin passe par ici, et d’autres l’ont parcouru. Les pionniers ont laissé des tas de ce genre dans tout l’Ouest. Certains sont des pierres. Beaucoup sont des histoires."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les pionniers ont balisé la piste de leur foi. Nous pouvons suivre leurs marques, et nous pouvons en laisser pour ceux qui viendront après nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La première pierre** La piste a commencé quand quelqu’un a choisi de partir. Il a fait confiance à Dieu et s’est mis en route vers un endroit qu’il n’avait pas vu."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 11:8–10",
+       "show": "Hébreux 11:8–10",
+       "text": "C'est par la foi qu'Abraham, lors de sa vocation, obéit et partit pour un lieu qu'il devait recevoir en héritage, et qu'il partit sans savoir où il allait. C'est par la foi qu'il vint s'établir dans la terre promise comme dans une terre étrangère, habitant sous des tentes, ainsi qu'Isaac et Jacob, les cohéritiers de la même promesse. Car il attendait la cité qui a de solides fondements, celle dont Dieu est l'architecte et le constructeur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la première qualité de nos pionniers était la foi."
+      },
+      {
+       "t": "p",
+       "text": "Chaque piste commence par un pas courageux."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un terrain raide** La piste n’était pas facile. Le Seigneur a dit que son peuple serait mis à l’épreuve pour être prêt pour ce qu’Il lui réservait."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:31",
+       "show": "Doctrine et Alliances 136:31",
+       "text": "Mon peuple doit être mis à l’épreuve en tout, pour qu’il soit préparé à recevoir la gloire que j’ai pour lui, c’est-à-dire la gloire de Sion; et celui qui ne supporte pas le châtiment n’est pas digne de mon royaume."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:6",
+       "show": "Éther 12:6",
+       "text": "Et maintenant, moi, Moroni, je voudrais parler quelque peu de ces choses; je voudrais montrer au monde que la foi, ce sont les choses qu’on espère et qu’on ne voit pas; c’est pourquoi, ne contestez pas parce que vous ne voyez pas, car vous ne recevez de témoignage qu’après la mise à l’épreuve de votre foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que ses arrière-grands-parents ont suivi Jésus-Christ à pas de foi tout au long de leurs épreuves."
+      },
+      {
+       "t": "p",
+       "text": "Un terrain raide donne des jambes solides."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des chants en chemin** Ils chantaient en marchant. Le Seigneur leur a donné des mots pour les jours heureux et les jours tristes."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 136:28–29",
+       "show": "Doctrine et Alliances 136:28–29",
+       "text": "Si tu es joyeux, loue le Seigneur par le chant, par la musique, par la danse et par une prière de louanges et d’actions de grâces. Si tu es triste, invoque le Seigneur, ton Dieu, en supplications afin que ton âme soit dans la joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Nous leur sommes reconnaissants de n’avoir jamais abandonné."
+      },
+      {
+       "t": "p",
+       "text": "Un chant raccourcit une longue route."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une main sur la piste** Certains se tiennent aux endroits difficiles et aident les autres à traverser. Le sauvetage fait partie du chemin."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–9",
+       "show": "Mosiah 18:8–9",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle —"
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « More Than a Hero » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’Ephraïm Hanks sera à jamais un héros pour ces pionniers des charrettes à bras."
+      },
+      {
+       "t": "p",
+       "text": "Les meilleurs guides de sentier tendent la main aux autres derrière eux."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Se reposer et grimper de nouveau** Les randonneurs s’arrêtent, boivent et se reposent. Le Seigneur fait de même pour son peuple. Il donne la force de grimper de nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 40:31",
+       "show": "Ésaïe 40:31",
+       "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point."
+      },
+      {
+       "t": "p",
+       "text": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres, a donné cet enseignement dans son discours « Follow Jesus Christ with Footsteps of Faith » (titre original anglais) à la conférence générale d’octobre 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a fait pour les premiers pionniers, et Il le fera maintenant pour chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "Il fera de même pour vous."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ajoutez votre pierre** La piste est toujours ouverte. Nous suivons les marques laissées pour nous. Puis nous en laissons quelques-unes de notre part."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 12:1",
+       "show": "Hébreux 12:1",
+       "text": "Nous donc aussi, puisque nous sommes environnés d'une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Following the Pioneers » (titre original anglais) à la conférence générale d’octobre 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il ne suffit pas d’étudier ou de reconstituer les réalisations de nos pionniers."
+      },
+      {
+       "t": "p",
+       "text": "Parcourez la piste. Puis balisez-la pour la personne suivante."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où on lui a demandé d’être courageux et où il a trouvé Dieu proche. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Fortifie-toi et prends courage",
+    "ref": "Joshua 1:9",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Josué devait conduire Israël dans un nouveau pays après Moïse. Il a dû se sentir petit. Le Seigneur lui a parlé."
+     },
+     {
+      "t": "quote",
+      "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur n’a pas promis une route facile. Il a promis de l’accompagner. Les pionniers ont marché sur cette promesse."
+     }
+    ],
+    "show": "Josué 1:9"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne dont la foi a marqué un chemin pour vous. Deuxièmement, dites-lui merci, ou écrivez-le si elle n’est plus là. Troisièmement, choisissez une chose que vous ferez ce mois-ci pour que quelqu’un d’autre puisse suivre votre foi."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour la piste que les pionniers ont balisée. Je sais que leur foi était réelle. Je sais que Dieu va avec nous partout où nous allons. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des pierres qui balisent une piste",
+   "invitations": [
+    "Je vous invite à penser à une personne dont la foi a marqué un chemin pour vous, et à la remercier, ou à l’écrire si elle n’est plus là.",
+    "Je vous invite à choisir une chose que vous ferez ce mois-ci pour que quelqu’un d’autre puisse suivre votre foi.",
+    "Je vous invite à partager une histoire de foi avec un jeune."
+   ],
+   "blessings": [
+    "Vous ressentirez de la reconnaissance pour ceux qui sont venus avant vous.",
+    "Vous deviendrez un repère sur la piste de quelqu’un d’autre.",
+    "La foi se transmettra à la génération suivante."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:9",
+    "text": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+    "show": "Galates 6:9"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Dallin H. Oaks, du Collège des douze apôtres",
+    "Talk": "« Following the Pioneers » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1997"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président M. Russell Ballard, président par intérim du Collège des douze apôtres",
+    "Talk": "« Follow Jesus Christ with Footsteps of Faith » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président M. Russell Ballard",
+    "Talk": "« Follow Jesus Christ with Footsteps of Faith » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022"
+   },
+   {
+    "Point": "4",
+    "Speaker": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président",
+    "Talk": "« More Than a Hero » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2023"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président M. Russell Ballard",
+    "Talk": "« Follow Jesus Christ with Footsteps of Faith » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Following the Pioneers » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1997"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Emballer une charrette et quitter sa maison",
+    "Story": "Néphi dit oui",
+    "Reference": "1 Néphi 3:7"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Des histoires que nous racontons encore et des chants que nous chantons",
+    "Story": "À travers la mer à pied sec",
+    "Reference": "Exode 14:21–22"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une course de relais",
+    "Story": "Paul et Silas chantent à minuit",
+    "Reference": "Actes 16:25–26"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un édredon de famille",
+    "Story": "La manne dans le désert",
+    "Reference": "Exode 16:14–15"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Des pierres qui balisent une piste",
+    "Story": "Fortifie-toi et prends courage",
+    "Reference": "Josué 1:9"
+   }
+  ],
+  "verses": "Hébreux 11:8–10; Doctrine et Alliances 136:31; Éther 12:6; Doctrine et Alliances 136:28–29; Mosiah 18:8–9; Ésaïe 40:31; Hébreux 12:1; 1 Néphi 3:7; Exode 14:21–22; Actes 16:25–26; Exode 16:14–15; Josué 1:9."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

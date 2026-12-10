@@ -1,0 +1,1275 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "priesthood-blessings",
+ "title": "Les bénédictions de la prêtrise",
+ "phase": 5,
+ "order": 6,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à la dernière fois où vous avez eu peur, où vous étiez malade ou perdu. De quoi aviez-vous le plus besoin ? Souvent, ce n’est pas un conseil. C’est quelqu’un de stable qui pose la main sur votre tête et dit : Dieu vous connaît. C’est une bénédiction de la prêtrise. C’est l’amour de Dieu, exprimé par l’un de ses serviteurs."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les bénédictions de la prêtrise sont un don de Dieu. Elles apportent consolation, direction et guérison, et elles sont ouvertes à tous les membres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le but est de bénir** La prêtrise existe pour bénir les autres au nom du Seigneur. Pierre a donné ce qu’il avait, et cela a suffi."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 6:24–26",
+       "show": "Nombres 6:24–26",
+       "text": "Que l'Éternel te bénisse, et qu'il te garde! Que l'Éternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Éternel tourne sa face vers toi, et qu'il te donne la paix!"
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:6–7",
+       "show": "Actes 3:6–7",
+       "text": "Alors Pierre lui dit: Je n'ai ni argent, ni or; mais ce que j'ai, je te le donne: au nom de Jésus-Christ de Nazareth, lève-toi et marche. Et le prenant par la main droite, il le fit lever. Au même instant, ses pieds et ses chevilles devinrent fermes;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous recevons la prêtrise afin de pouvoir bénir des personnes pour le Seigneur, en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Une bénédiction ne concerne jamais celui qui la donne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un modèle pour les malades** Les Écritures montrent comment demander une bénédiction. Faites appeler les anciens. Ils prient et oignent d’huile."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:14–15",
+       "show": "Jacques 5:14–15",
+       "text": "Quelqu'un parmi vous est-il malade? Qu'il appelle les anciens de l'Église, et que les anciens prient pour lui, en l'oignant d'huile au nom du Seigneur; la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s'il a commis des péchés, il lui sera pardonné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que des miracles se produisent quand l’autorité de la prêtrise est utilisée pour bénir les malades."
+      },
+      {
+       "t": "p",
+       "text": "Vous avez le droit de demander. Vous n’avez pas besoin d’attendre une crise."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi compte** Jésus a pris la main d’une jeune fille et lui a dit de se lever. La foi fait partie de toute guérison."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:41–42",
+       "show": "Marc 5:41–42",
+       "text": "Il la saisit par la main, et lui dit: Talitha koumi, ce qui signifie: Jeune fille, lève-toi, je te le dis. Aussitôt la jeune fille se leva, et se mit à marcher; car elle avait douze ans. Et ils furent dans un grand étonnement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "La foi est essentielle pour la guérison par les pouvoirs du ciel."
+      },
+      {
+       "t": "p",
+       "text": "La foi ne signifie pas toujours la certitude. Elle signifie la confiance."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des bénédictions de direction** Toutes les bénédictions ne concernent pas la maladie. Un père peut bénir ses enfants pour leur donner direction ou courage. Jacob l’a fait pour ses petits-fils."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 48:15–16",
+       "show": "Genèse 48:15–16",
+       "text": "Il bénit Joseph, et dit: Que le Dieu en présence duquel ont marché mes pères, Abraham et Isaac, que le Dieu qui m'a conduit depuis que j'existe jusqu'à ce jour, que l'ange qui m'a délivré de tout mal, bénisse ces enfants! Qu'ils soient appelés de mon nom et du nom de mes pères, Abraham et Isaac, et qu'ils multiplient en abondance au milieu du pays!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il faut toujours prier pour savoir quelle bénédiction le Seigneur réserve et que l’on peut donner en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Celui qui donne la bénédiction écoute avant de parler."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La volonté du Seigneur, non la nôtre** Une bénédiction ne promet pas le résultat que nous attendons. Elle remet l’issue entre les mains du Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 42:43–44",
+       "show": "Doctrine et Alliances 42:43–44",
+       "text": "Et tous ceux d’entre vous qui sont malades et n’ont pas la foi pour être guéris, mais croient, seront nourris en toute tendresse avec des herbes et une nourriture légère, et ce, pas de la main d’un ennemi. Et les anciens de l’Église, deux ou plus, seront appelés, prieront pour eux et poseront les mains sur eux en mon nom. S’ils meurent, ils mourront pour moi, et s’ils vivent, ils vivront pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Heureusement, les paroles prononcées dans une bénédiction de guérison ne sont pas essentielles à son effet de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Le pouvoir est à Dieu. Les paroles ne sont que le canal."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ouvert à vous** Vous pouvez demander. Vous n’avez pas besoin d’une occasion spéciale ni d’une vie parfaite."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Laudy Ruth Kaouk Alvarez, membre de la 14e paroisse de Slate Canyon, a donné cet enseignement dans son discours « How the Priesthood Blesses Youth » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, quelles que soient nos circonstances, nous pouvons toujours avoir accès aux bénédictions de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "Si vous en avez besoin, demandez."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a donné ou reçu une bénédiction de la prêtrise. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Naaman est guéri",
+    "ref": "2 Kings 5:10, 14",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Naaman avait la lèpre. Le prophète lui a dit de se laver sept fois dans le Jourdain. Au début, Naaman s’est mis en colère, mais il l’a fait."
+     },
+     {
+      "t": "quote",
+      "text": "Élisée lui fit dire par un messager: Va, et lave-toi sept fois dans le Jourdain; ta chair redeviendra saine, et tu seras pur. Il descendit alors et se plongea sept fois dans le Jourdain, selon la parole de l'homme de Dieu; et sa chair redevint comme la chair d'un jeune enfant, et il fut pur."
+     },
+     {
+      "t": "p",
+      "text": "L’instruction était simple. L’obéissance a apporté le miracle. Quand nous suivons les voies simples du Seigneur, Il peut guérir."
+     }
+    ],
+    "show": "2 Rois 5:10, 14"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à qui, dans votre entourage, pourrait avoir besoin d’une bénédiction. Deuxièmement, proposez de l’aider à en demander une. Troisièmement, si vous détenez la prêtrise, préparez-vous à donner une bénédiction avec amour."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les bénédictions de la prêtrise sont réelles. Je sais que Dieu y exprime sa consolation. J’ai senti son amour par les mains de ses serviteurs. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une main stable sur votre tête",
+   "invitations": [
+    "Je vous invite à penser à qui, dans votre entourage, pourrait avoir besoin d’une bénédiction.",
+    "Je vous invite à proposer de l’aider à en demander une.",
+    "Je vous invite à vous préparer à donner une bénédiction avec amour, si vous détenez la prêtrise."
+   ],
+   "blessings": [
+    "Quelqu’un sera consolé.",
+    "Vous verrez l’amour du Seigneur à l’œuvre.",
+    "Vous serez prêt à bénir selon la direction de l’Esprit."
+   ],
+   "closingVerse": {
+    "ref": "Psalms 147:3",
+    "text": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures.",
+    "show": "Psaumes 147:3"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une chambre d’hôpital est silencieuse. Des machines bourdonnent. Une mère est assise près de son fils et n’a plus de mots. Puis un détenteur de la prêtrise arrive, pose les mains sur la tête du garçon et donne une bénédiction. La chambre ne change pas. Mais quelque chose change. La paix entre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Une bénédiction de la prêtrise est un moment où le ciel touche la terre. Dieu s’en sert pour guérir, guider, consoler et fortifier."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**À quoi servent les bénédictions** Dieu donne la prêtrise pour que ses enfants soient bénis."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 6:24–26",
+       "show": "Nombres 6:24–26",
+       "text": "Que l'Éternel te bénisse, et qu'il te garde! Que l'Éternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Éternel tourne sa face vers toi, et qu'il te donne la paix!"
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:6–7",
+       "show": "Actes 3:6–7",
+       "text": "Alors Pierre lui dit: Je n'ai ni argent, ni or; mais ce que j'ai, je te le donne: au nom de Jésus-Christ de Nazareth, lève-toi et marche. Et le prenant par la main droite, il le fit lever. Au même instant, ses pieds et ses chevilles devinrent fermes;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous recevons la prêtrise afin de pouvoir bénir des personnes pour le Seigneur, en son nom."
+      },
+      {
+       "t": "p",
+       "text": "La prêtrise est faite pour être donnée."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Comment demander** Le modèle du Seigneur est clair. Demandez aux anciens, et ils viendront."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:14–15",
+       "show": "Jacques 5:14–15",
+       "text": "Quelqu'un parmi vous est-il malade? Qu'il appelle les anciens de l'Église, et que les anciens prient pour lui, en l'oignant d'huile au nom du Seigneur; la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s'il a commis des péchés, il lui sera pardonné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que des miracles se produisent quand l’autorité de la prêtrise est utilisée pour bénir les malades."
+      },
+      {
+       "t": "p",
+       "text": "N’hésitez pas à demander. Les dirigeants sont heureux d’aider."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un toucher et une parole** Jésus guérissait par un toucher et une parole. Les bénédictions de la prêtrise suivent son modèle."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:41–42",
+       "show": "Marc 5:41–42",
+       "text": "Il la saisit par la main, et lui dit: Talitha koumi, ce qui signifie: Jeune fille, lève-toi, je te le dis. Aussitôt la jeune fille se leva, et se mit à marcher; car elle avait douze ans. Et ils furent dans un grand étonnement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "La foi est essentielle pour la guérison par les pouvoirs du ciel."
+      },
+      {
+       "t": "p",
+       "text": "Apportez votre foi, même petite."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des paroles pour votre vie** Les bénédictions peuvent aussi donner un conseil pour une décision difficile ou un nouveau défi."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 48:15–16",
+       "show": "Genèse 48:15–16",
+       "text": "Il bénit Joseph, et dit: Que le Dieu en présence duquel ont marché mes pères, Abraham et Isaac, que le Dieu qui m'a conduit depuis que j'existe jusqu'à ce jour, que l'ange qui m'a délivré de tout mal, bénisse ces enfants! Qu'ils soient appelés de mon nom et du nom de mes pères, Abraham et Isaac, et qu'ils multiplient en abondance au milieu du pays!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il faut toujours prier pour savoir quelle bénédiction le Seigneur réserve et que l’on peut donner en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Les paroles viennent de Dieu, et non de celui qui donne la bénédiction."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faire confiance à l’issue** Une bénédiction ne se termine pas toujours par une guérison. Nous faisons confiance à Dieu pour ce qui vient ensuite."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 42:43–44",
+       "show": "Doctrine et Alliances 42:43–44",
+       "text": "Et tous ceux d’entre vous qui sont malades et n’ont pas la foi pour être guéris, mais croient, seront nourris en toute tendresse avec des herbes et une nourriture légère, et ce, pas de la main d’un ennemi. Et les anciens de l’Église, deux ou plus, seront appelés, prieront pour eux et poseront les mains sur eux en mon nom. S’ils meurent, ils mourront pour moi, et s’ils vivent, ils vivront pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Heureusement, les paroles prononcées dans une bénédiction de guérison ne sont pas essentielles à son effet de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Dans les mains du Seigneur, chaque issue est une miséricorde."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pour nous tous** Quel que soit votre âge ou votre situation, vous pouvez demander une bénédiction. La promesse est que Dieu est avec vous."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Laudy Ruth Kaouk Alvarez, membre de la 14e paroisse de Slate Canyon, a donné cet enseignement dans son discours « How the Priesthood Blesses Youth » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, quelles que soient nos circonstances, nous pouvons toujours avoir accès aux bénédictions de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "Vous n’êtes jamais trop loin pour demander."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a tendu la main vers l’aide du Sauveur avec foi. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Une femme touche son vêtement",
+    "ref": "Matthew 9:20–22",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une femme était malade depuis douze ans. Elle n’avait pas la force de demander à voix haute. Elle a tendu la main avec foi."
+     },
+     {
+      "t": "quote",
+      "text": "Et voici, une femme atteinte d'une perte de sang depuis douze ans s'approcha par derrière, et toucha le bord de son vêtement. Car elle disait en elle-même: Si je puis seulement toucher son vêtement, je serai guérie. Jésus se retourna, et dit, en la voyant: Prends courage, ma fille, ta foi t'a guérie. Et cette femme fut guérie à l'heure même."
+     },
+     {
+      "t": "p",
+      "text": "Parfois la foi est silencieuse. Jésus-Christ l’a vue et l’a appelée sa fille. Il nous voit de la même manière."
+     }
+    ],
+    "show": "Matthieu 9:20–22"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, sachez qui vous pouvez appeler si vous ou votre famille avez besoin d’une bénédiction. Deuxièmement, gardez son numéro à portée de main. Troisièmement, remerciez quelqu’un qui vous a donné une bénédiction."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur guérit encore. Je sais qu’Il utilise ses serviteurs pour bénir ses enfants. Je sais que la paix peut venir même quand la réponse n’est pas celle que j’attendais. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une chambre d’hôpital silencieuse",
+   "invitations": [
+    "Je vous invite à savoir qui vous pouvez appeler si vous ou votre famille avez besoin d’une bénédiction.",
+    "Je vous invite à garder son numéro à portée de main.",
+    "Je vous invite à remercier quelqu’un qui vous a donné une bénédiction."
+   ],
+   "blessings": [
+    "Vous serez prêt en temps de besoin.",
+    "Votre famille se sentira en sécurité.",
+    "Un détenteur de la prêtrise sentira votre reconnaissance."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 11:28",
+    "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+    "show": "Matthieu 11:28"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un appel téléphonique peut changer une journée. Un ami dit : je suis là. On expire. Quelque chose se détend. Une bénédiction de la prêtrise est un appel du ciel de cette façon. Dieu nous dit, par un serviteur, que nous sommes connus et aimés."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Quand nous recevons une bénédiction, Dieu nous parle directement. Ses paroles peuvent nous élever, nous guider et nous guérir de façons que nous n’attendons peut-être pas."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Donnée en son nom** Les paroles d’une bénédiction n’appartiennent pas à celui qui la donne. Elles appartiennent au Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 6:24–26",
+       "show": "Nombres 6:24–26",
+       "text": "Que l'Éternel te bénisse, et qu'il te garde! Que l'Éternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Éternel tourne sa face vers toi, et qu'il te donne la paix!"
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:6–7",
+       "show": "Actes 3:6–7",
+       "text": "Alors Pierre lui dit: Je n'ai ni argent, ni or; mais ce que j'ai, je te le donne: au nom de Jésus-Christ de Nazareth, lève-toi et marche. Et le prenant par la main droite, il le fit lever. Au même instant, ses pieds et ses chevilles devinrent fermes;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous recevons la prêtrise afin de pouvoir bénir des personnes pour le Seigneur, en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Pierre n’avait pas d’argent. Il avait le pouvoir de la prêtrise. Cela a suffi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faire appeler les anciens** Le Seigneur nous a dit quoi faire dans une heure difficile. Nous appelons, et ils viennent."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:14–15",
+       "show": "Jacques 5:14–15",
+       "text": "Quelqu'un parmi vous est-il malade? Qu'il appelle les anciens de l'Église, et que les anciens prient pour lui, en l'oignant d'huile au nom du Seigneur; la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s'il a commis des péchés, il lui sera pardonné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que des miracles se produisent quand l’autorité de la prêtrise est utilisée pour bénir les malades."
+      },
+      {
+       "t": "p",
+       "text": "Les miracles ont une façon de se produire discrètement."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi ouvre la porte** Jésus a dit à une fille de se lever, et elle s’est levée. La foi fait de la place à la guérison."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:41–42",
+       "show": "Marc 5:41–42",
+       "text": "Il la saisit par la main, et lui dit: Talitha koumi, ce qui signifie: Jeune fille, lève-toi, je te le dis. Aussitôt la jeune fille se leva, et se mit à marcher; car elle avait douze ans. Et ils furent dans un grand étonnement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "La foi est essentielle pour la guérison par les pouvoirs du ciel."
+      },
+      {
+       "t": "p",
+       "text": "Nous donnons la foi que nous avons. Le Seigneur fait le reste."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une parole qui convient à votre vie** Certaines bénédictions guident. Elles parlent de votre défi réel."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 48:15–16",
+       "show": "Genèse 48:15–16",
+       "text": "Il bénit Joseph, et dit: Que le Dieu en présence duquel ont marché mes pères, Abraham et Isaac, que le Dieu qui m'a conduit depuis que j'existe jusqu'à ce jour, que l'ange qui m'a délivré de tout mal, bénisse ces enfants! Qu'ils soient appelés de mon nom et du nom de mes pères, Abraham et Isaac, et qu'ils multiplient en abondance au milieu du pays!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il faut toujours prier pour savoir quelle bénédiction le Seigneur réserve et que l’on peut donner en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Celui qui donne la bénédiction demande. Le Seigneur répond."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La laisser entre ses mains** Nous prions pour la guérison, et nous prions aussi pour accepter la volonté du Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 42:43–44",
+       "show": "Doctrine et Alliances 42:43–44",
+       "text": "Et tous ceux d’entre vous qui sont malades et n’ont pas la foi pour être guéris, mais croient, seront nourris en toute tendresse avec des herbes et une nourriture légère, et ce, pas de la main d’un ennemi. Et les anciens de l’Église, deux ou plus, seront appelés, prieront pour eux et poseront les mains sur eux en mon nom. S’ils meurent, ils mourront pour moi, et s’ils vivent, ils vivront pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Heureusement, les paroles prononcées dans une bénédiction de guérison ne sont pas essentielles à son effet de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Ce qui compte, c’est l’amour du Seigneur, et non une formulation parfaite."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tout le monde peut demander** Que vous soyez jeune ou âgé, nouveau ou membre de toujours, vous pouvez demander une bénédiction."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Laudy Ruth Kaouk Alvarez, membre de la 14e paroisse de Slate Canyon, a donné cet enseignement dans son discours « How the Priesthood Blesses Youth » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, quelles que soient nos circonstances, nous pouvons toujours avoir accès aux bénédictions de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "La porte est ouverte."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a été accueilli avec bonté à un moment de besoin. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Bartimée demande la vue",
+    "ref": "Mark 10:51–52",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un aveugle a crié vers Jésus. Jésus s’est arrêté et lui a demandé ce qu’il voulait."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus, prenant la parole, lui dit: Que veux-tu que je te fasse? Rabbouni, lui répondit l'aveugle, que je recouvre la vue. Et Jésus lui dit: Va, ta foi t'a sauvé. Aussitôt il recouvra la vue, et suivit Jésus dans le chemin."
+     },
+     {
+      "t": "p",
+      "text": "Bartimée a demandé simplement. Jésus-Christ écoute quand nous demandons simplement, nous aussi. Une bénédiction est une façon de demander."
+     }
+    ],
+    "show": "Marc 10:51–52"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, écrivez ce pour quoi vous avez le plus besoin d’aide en ce moment. Deuxièmement, décidez si une bénédiction vous aiderait, et si oui, contactez une personne de confiance. Troisièmement, après l’avoir reçue, écrivez ce que vous avez ressenti."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous entend. Je sais qu’Il répond par l’intermédiaire de ses serviteurs. Je sais qu’une bénédiction est un moment de paix et d’amour. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un appel téléphonique d’un ami",
+   "invitations": [
+    "Je vous invite à écrire ce pour quoi vous avez le plus besoin d’aide en ce moment.",
+    "Je vous invite à décider si une bénédiction vous aiderait, et si oui, à contacter une personne de confiance.",
+    "Je vous invite à écrire ce que vous avez ressenti après l’avoir reçue."
+   ],
+   "blessings": [
+    "Vous verrez plus clair dans votre besoin.",
+    "Vous recevrez consolation et direction.",
+    "Vous vous souviendrez de ce que le Seigneur vous a enseigné."
+   ],
+   "closingVerse": {
+    "ref": "John 14:27",
+    "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point.",
+    "show": "Jean 14:27"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une boussole ne vous déplace pas. Elle indique la direction. Une bénédiction de la prêtrise est souvent ainsi. Elle ne supprime pas le chemin difficile. Elle vous montre où est le Seigneur, et qu’Il l’emprunte avec vous."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les bénédictions de la prêtrise nous donnent direction, consolation et espérance. Elles nous rappellent que Dieu est proche, même quand le chemin ne change pas."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bénir les autres pour le Seigneur** Le but de cette autorité est de servir. Un serviteur bénit au nom du Maître."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 6:24–26",
+       "show": "Nombres 6:24–26",
+       "text": "Que l'Éternel te bénisse, et qu'il te garde! Que l'Éternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Éternel tourne sa face vers toi, et qu'il te donne la paix!"
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:6–7",
+       "show": "Actes 3:6–7",
+       "text": "Alors Pierre lui dit: Je n'ai ni argent, ni or; mais ce que j'ai, je te le donne: au nom de Jésus-Christ de Nazareth, lève-toi et marche. Et le prenant par la main droite, il le fit lever. Au même instant, ses pieds et ses chevilles devinrent fermes;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous recevons la prêtrise afin de pouvoir bénir des personnes pour le Seigneur, en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne boussole indique le Seigneur, et non elle-même."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un chemin que le Seigneur a tracé** Les Écritures montrent comment demander une bénédiction. C’est simple, et c’est ancien."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:14–15",
+       "show": "Jacques 5:14–15",
+       "text": "Quelqu'un parmi vous est-il malade? Qu'il appelle les anciens de l'Église, et que les anciens prient pour lui, en l'oignant d'huile au nom du Seigneur; la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s'il a commis des péchés, il lui sera pardonné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que des miracles se produisent quand l’autorité de la prêtrise est utilisée pour bénir les malades."
+      },
+      {
+       "t": "p",
+       "text": "Suivez le chemin que le Seigneur a déjà tracé."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La confiance qui oriente l’aiguille** La foi permet à l’aiguille de se stabiliser. C’est ainsi que nous nous tournons vers le ciel."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:41–42",
+       "show": "Marc 5:41–42",
+       "text": "Il la saisit par la main, et lui dit: Talitha koumi, ce qui signifie: Jeune fille, lève-toi, je te le dis. Aussitôt la jeune fille se leva, et se mit à marcher; car elle avait douze ans. Et ils furent dans un grand étonnement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "La foi est essentielle pour la guérison par les pouvoirs du ciel."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur stable trouve le vrai nord."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une direction pour votre voyage** Les bénédictions peuvent vous orienter vers une décision ou une nouvelle saison de vie. Jacob l’a fait pour sa famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 48:15–16",
+       "show": "Genèse 48:15–16",
+       "text": "Il bénit Joseph, et dit: Que le Dieu en présence duquel ont marché mes pères, Abraham et Isaac, que le Dieu qui m'a conduit depuis que j'existe jusqu'à ce jour, que l'ange qui m'a délivré de tout mal, bénisse ces enfants! Qu'ils soient appelés de mon nom et du nom de mes pères, Abraham et Isaac, et qu'ils multiplient en abondance au milieu du pays!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il faut toujours prier pour savoir quelle bénédiction le Seigneur réserve et que l’on peut donner en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Les paroles viennent de Celui qui connaît la carte."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quand le chemin reste raide** Parfois la montée reste difficile. Une bénédiction nous aide à continuer et à faire confiance au Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 42:43–44",
+       "show": "Doctrine et Alliances 42:43–44",
+       "text": "Et tous ceux d’entre vous qui sont malades et n’ont pas la foi pour être guéris, mais croient, seront nourris en toute tendresse avec des herbes et une nourriture légère, et ce, pas de la main d’un ennemi. Et les anciens de l’Église, deux ou plus, seront appelés, prieront pour eux et poseront les mains sur eux en mon nom. S’ils meurent, ils mourront pour moi, et s’ils vivent, ils vivront pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Heureusement, les paroles prononcées dans une bénédiction de guérison ne sont pas essentielles à son effet de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Son amour nous accompagne même quand la route est longue."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une boussole pour tous** Chaque voyageur peut l’utiliser. Vous n’avez pas besoin d’être fort ou parfait d’abord."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Laudy Ruth Kaouk Alvarez, membre de la 14e paroisse de Slate Canyon, a donné cet enseignement dans son discours « How the Priesthood Blesses Youth » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, quelles que soient nos circonstances, nous pouvons toujours avoir accès aux bénédictions de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "Demandez, et soyez orienté vers la maison."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a été guéri dans son corps ou dans son esprit, ou a trouvé la paix après une bénédiction. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus guérit au coucher du soleil",
+    "ref": "Luke 4:40",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "À la fin d’une longue journée, des gens ont amené leurs malades à Jésus."
+     },
+     {
+      "t": "quote",
+      "text": "Après le coucher du soleil, tous ceux qui avaient des malades atteints de diverses maladies les lui amenèrent. Il imposa les mains à chacun d'eux, et il les guérit."
+     },
+     {
+      "t": "p",
+      "text": "Il ne les a pas renvoyés, bien qu’il fût tard et qu’Il fût fatigué. Il a donné à chacun son toucher. Nous suivons son modèle quand nous imposons les mains à une personne dans le besoin."
+     }
+    ],
+    "show": "Luc 4:40"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui porte un lourd fardeau. Deuxièmement, appelez-le ou rendez-lui visite cette semaine. Troisièmement, proposez d’organiser une bénédiction de la prêtrise s’il le souhaite."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les bénédictions nous dirigent vers Jésus-Christ. Je sais qu’Il se soucie de chaque fardeau. Je sais que son pouvoir est réel. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une boussole",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui porte un lourd fardeau.",
+    "Je vous invite à l’appeler ou à lui rendre visite cette semaine.",
+    "Je vous invite à proposer d’organiser une bénédiction de la prêtrise s’il le souhaite."
+   ],
+   "blessings": [
+    "Quelqu’un se sentira pensé.",
+    "Quelqu’un sentira l’amour du Seigneur.",
+    "Vous partagerez son fardeau."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:2",
+    "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.",
+    "show": "Galates 6:2"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un marin qui fait un long quart de nuit cherche une seule chose : une lumière stable à l’horizon. Elle n’enlève pas les vagues. Elle lui dit qu’il n’est pas seul et qu’il y a une terre là-bas. Une bénédiction de la prêtrise peut être cette lumière. Elle ne calme pas toujours la mer. Elle nous dit que Dieu est proche."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Une bénédiction de la prêtrise est une lumière venant du Seigneur. Elle nous montre son amour, sa proximité et sa sollicitude."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière est allumée en son nom** Celui qui donne la bénédiction allume la lampe, et le Seigneur fournit l’huile."
+      },
+      {
+       "t": "verse",
+       "ref": "Numbers 6:24–26",
+       "show": "Nombres 6:24–26",
+       "text": "Que l'Éternel te bénisse, et qu'il te garde! Que l'Éternel fasse luire sa face sur toi, et qu'il t'accorde sa grâce! Que l'Éternel tourne sa face vers toi, et qu'il te donne la paix!"
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 3:6–7",
+       "show": "Actes 3:6–7",
+       "text": "Alors Pierre lui dit: Je n'ai ni argent, ni or; mais ce que j'ai, je te le donne: au nom de Jésus-Christ de Nazareth, lève-toi et marche. Et le prenant par la main droite, il le fit lever. Au même instant, ses pieds et ses chevilles devinrent fermes;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous recevons la prêtrise afin de pouvoir bénir des personnes pour le Seigneur, en son nom."
+      },
+      {
+       "t": "p",
+       "text": "La lumière est à Lui, même quand nous tenons la lampe."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’huile pour la lampe** L’huile d’une bénédiction est un signe de consécration et de guérison. Les anciens prient pour nous avec foi."
+      },
+      {
+       "t": "verse",
+       "ref": "James 5:14–15",
+       "show": "Jacques 5:14–15",
+       "text": "Quelqu'un parmi vous est-il malade? Qu'il appelle les anciens de l'Église, et que les anciens prient pour lui, en l'oignant d'huile au nom du Seigneur; la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s'il a commis des péchés, il lui sera pardonné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que des miracles se produisent quand l’autorité de la prêtrise est utilisée pour bénir les malades."
+      },
+      {
+       "t": "p",
+       "text": "Une petite flamme peut éclairer toute une pièce."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi garde la flamme** La fille de Marc 5 s’est levée quand Jésus l’a appelée. La foi garde une lampe allumée."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:41–42",
+       "show": "Marc 5:41–42",
+       "text": "Il la saisit par la main, et lui dit: Talitha koumi, ce qui signifie: Jeune fille, lève-toi, je te le dis. Aussitôt la jeune fille se leva, et se mit à marcher; car elle avait douze ans. Et ils furent dans un grand étonnement."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "La foi est essentielle pour la guérison par les pouvoirs du ciel."
+      },
+      {
+       "t": "p",
+       "text": "Un peu de foi donne quand même de la lumière."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lumière pour le chemin à venir** Les bénédictions peuvent éclairer le chemin vers un choix, un appel ou un défi."
+      },
+      {
+       "t": "verse",
+       "ref": "Genesis 48:15–16",
+       "show": "Genèse 48:15–16",
+       "text": "Il bénit Joseph, et dit: Que le Dieu en présence duquel ont marché mes pères, Abraham et Isaac, que le Dieu qui m'a conduit depuis que j'existe jusqu'à ce jour, que l'ange qui m'a délivré de tout mal, bénisse ces enfants! Qu'ils soient appelés de mon nom et du nom de mes pères, Abraham et Isaac, et qu'ils multiplient en abondance au milieu du pays!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Bless in His Name » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Il faut toujours prier pour savoir quelle bénédiction le Seigneur réserve et que l’on peut donner en son nom."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur sait à quoi ressemble le prochain kilomètre."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quand le vent souffle** Les tempêtes éprouvent la flamme. Nous croyons que le Seigneur tient à la fois la lampe et la mer."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 42:43–44",
+       "show": "Doctrine et Alliances 42:43–44",
+       "text": "Et tous ceux d’entre vous qui sont malades et n’ont pas la foi pour être guéris, mais croient, seront nourris en toute tendresse avec des herbes et une nourriture légère, et ce, pas de la main d’un ennemi. Et les anciens de l’Église, deux ou plus, seront appelés, prieront pour eux et poseront les mains sur eux en mon nom. S’ils meurent, ils mourront pour moi, et s’ils vivent, ils vivront pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Healing the Sick » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Heureusement, les paroles prononcées dans une bénédiction de guérison ne sont pas essentielles à son effet de guérison."
+      },
+      {
+       "t": "p",
+       "text": "La lumière ne dépend pas de mains parfaites."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lumière que tout marin peut utiliser** Toute personne, n’importe quelle nuit, peut la chercher."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Laudy Ruth Kaouk Alvarez, membre de la 14e paroisse de Slate Canyon, a donné cet enseignement dans son discours « How the Priesthood Blesses Youth » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, quelles que soient nos circonstances, nous pouvons toujours avoir accès aux bénédictions de la prêtrise."
+      },
+      {
+       "t": "p",
+       "text": "La lumière est pour vous."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a senti la proximité du Seigneur pendant une nuit difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Venez à moi",
+    "ref": "Matthew 11:28",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus a lancé une invitation simple à tous ceux qui étaient fatigués."
+     },
+     {
+      "t": "quote",
+      "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos."
+     },
+     {
+      "t": "p",
+      "text": "Il ne nous demande pas d’être forts d’abord. Il nous demande de venir. Une bénédiction de la prêtrise est une façon de venir à Lui."
+     }
+    ],
+    "show": "Matthieu 11:28"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, si vous êtes chargé, dites-le à quelqu’un de confiance. Deuxièmement, demandez si une bénédiction vous aiderait. Troisièmement, remerciez le Seigneur dans la prière après en avoir reçu une."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur éclaire le chemin. Je sais que les bénédictions sont réelles et qu’elles apportent la paix. Je sais que Jésus-Christ est le guérisseur de chaque âme. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un phare pour un quart de nuit",
+   "invitations": [
+    "Je vous invite à le dire à quelqu’un de confiance si vous êtes chargé.",
+    "Je vous invite à demander si une bénédiction vous aiderait.",
+    "Je vous invite à remercier le Seigneur dans la prière après en avoir reçu une."
+   ],
+   "blessings": [
+    "Vous ne porterez pas seul votre fardeau.",
+    "Vous recevrez la consolation du Seigneur.",
+    "Votre reconnaissance approfondira votre foi."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:29",
+    "text": "Il donne de la force à celui qui est fatigué, Et il augmente la vigueur de celui qui tombe en défaillance.",
+    "show": "Ésaïe 40:29"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Bless in His Name » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2021"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Dallin H. Oaks, du Collège des douze apôtres",
+    "Talk": "« Healing the Sick » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Dallin H. Oaks, du Collège des douze apôtres",
+    "Talk": "« Healing the Sick » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Bless in His Name » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2021"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Dallin H. Oaks, du Collège des douze apôtres",
+    "Talk": "« Healing the Sick » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Laudy Ruth Kaouk Alvarez, membre de la 14e paroisse de Slate Canyon",
+    "Talk": "« How the Priesthood Blesses Youth » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2020"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une main stable sur votre tête",
+    "Story": "Naaman est guéri",
+    "Reference": "2 Rois 5:10, 14"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une chambre d’hôpital silencieuse",
+    "Story": "Une femme touche son vêtement",
+    "Reference": "Matthieu 9:20–22"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un appel téléphonique d’un ami",
+    "Story": "Bartimée demande la vue",
+    "Reference": "Marc 10:51–52"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une boussole",
+    "Story": "Jésus guérit au coucher du soleil",
+    "Reference": "Luc 4:40"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un phare pour un quart de nuit",
+    "Story": "Venez à moi",
+    "Reference": "Matthieu 11:28"
+   }
+  ],
+  "verses": "Nombres 6:24–26; Actes 3:6–7; Jacques 5:14–15; Marc 5:41–42; Genèse 48:15–16; Doctrine et Alliances 42:43–44; Ésaïe 41:10; 2 Rois 5:10, 14; Matthieu 9:20–22; Marc 10:51–52; Luc 4:40; Matthieu 11:28."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

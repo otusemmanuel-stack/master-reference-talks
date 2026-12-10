@@ -1,0 +1,1335 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-church-of-jesus-christ",
+ "title": "L’Église de Jésus-Christ",
+ "phase": 5,
+ "order": 7,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une maison a un propriétaire. Son nom figure sur l’acte, et c’est lui qui décide comment elle est gérée. L’Église de Jésus-Christ est ainsi. Elle n’est l’Église d’aucune personne. Elle appartient au Sauveur, et Il la dirige."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’Église de Jésus-Christ est son Église. Elle porte son nom, repose sur les apôtres et les prophètes, et c’est un lieu où chaque personne a sa place."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Son Église, bâtie sur Lui** Jésus a dit à Pierre qu’Il bâtirait son Église. Rien ne prévaudrait contre elle."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 16:18",
+       "show": "Matthieu 16:18",
+       "text": "Et moi, je te dis que tu es Pierre, et que sur cette pierre je bâtirai mon Église, et que les portes du séjour des morts ne prévaudront point contre elle."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ nous a dit d’appeler l’Église par son nom, parce que c’est son Église, remplie de son pouvoir."
+      },
+      {
+       "t": "p",
+       "text": "C’est son Église avant d’être la nôtre."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Appelée de son nom** Le Seigneur a dit aux Néphites de nommer l’Église d’après Lui. Il a dit la même chose à Joseph Smith."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 27:7–8",
+       "show": "3 Néphi 27:7–8",
+       "text": "C’est pourquoi, tout ce que vous ferez, vous le ferez en mon nom; c’est pourquoi vous appellerez l’Église de mon nom; et vous invoquerez le Père en mon nom, pour qu’il bénisse l’Église à cause de moi. Et comment est-elle mon Église, si elle n’est pas appelée de mon nom? Car si une Église est appelée du nom de Moïse, alors c’est l’Église de Moïse, ou si elle est appelée du nom d’un homme, alors c’est l’Église d’un homme; mais si elle est appelée de mon nom, alors c’est mon Église, si elle est édifiée sur mon Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:4",
+       "show": "Doctrine et Alliances 115:4",
+       "text": "Car c’est là le nom que portera mon Église dans les derniers jours, c’est-à-dire l’Église de Jésus-Christ des Saints des Derniers Jours."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Ainsi, le nom de l’Église n’est pas négociable."
+      },
+      {
+       "t": "p",
+       "text": "Le nom nous dit à qui appartient l’Église."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un fondement sûr** L’Église repose sur les apôtres et les prophètes, Jésus-Christ étant la principale pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19–20",
+       "show": "Éphésiens 2:19–20",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu. Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–13",
+       "show": "Éphésiens 4:11–13",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il dirige son Église aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "La pierre angulaire n’a pas bougé."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un seul corps, plusieurs membres** L’Église n’est pas un bâtiment. Ce sont des personnes, unies par le Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:12",
+       "show": "1 Corinthiens 12:12",
+       "text": "Car, comme le corps est un et a plusieurs membres, et comme tous les membres du corps, malgré leur nombre, ne forment qu'un seul corps, ainsi en est-il de Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:26–27",
+       "show": "1 Corinthiens 12:26–27",
+       "text": "Et si un membre souffre, tous les membres souffrent avec lui; si un membre est honoré, tous les membres se réjouissent avec lui. Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Église de Jésus-Christ semble attirer les personnes bonnes et attentionnées, honnêtes et travailleuses."
+      },
+      {
+       "t": "p",
+       "text": "Quand un membre souffre, nous le ressentons tous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un lieu pour les imparfaits** Jésus a dit qu’Il était venu pour les malades, non pour ceux qui se portent bien. L’Église est un lieu pour ceux qui apprennent encore."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 9:12",
+       "show": "Matthieu 9:12",
+       "text": "Ce que Jésus ayant entendu, il dit: Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est conçue pour nourrir les imparfaits, ceux qui luttent et ceux qui sont épuisés."
+      },
+      {
+       "t": "p",
+       "text": "Vous n’avez pas besoin d’arriver parfait."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Brillez, et invitez** Le Seigneur a demandé à son peuple de se lever et de briller. Une lumière est faite pour être vue."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:5",
+       "show": "Doctrine et Alliances 115:5",
+       "text": "En vérité, je vous le dis à tous: Levez-vous, brillez, afin que votre lumière soit une bannière pour les nations."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de la place pour vous ici."
+      },
+      {
+       "t": "p",
+       "text": "Dites-le à un ami. Et pensez-le vraiment."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est senti accueilli dans l’Église. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "L’Église primitive",
+    "ref": "Acts 2:42",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Après la résurrection de Jésus, ses disciples se réunissaient souvent."
+     },
+     {
+      "t": "quote",
+      "text": "Ils persévéraient dans l'enseignement des apôtres, dans la communion fraternelle, dans la fraction du pain, et dans les prières."
+     },
+     {
+      "t": "p",
+      "text": "Leur vie était simple. Ils apprenaient, partageaient des repas, priaient. C’est encore le cœur de l’Église aujourd’hui."
+     }
+    ],
+    "show": "Actes 2:42"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, saluez cette semaine, à l’église, une personne que vous ne connaissez pas bien. Deuxièmement, demandez comment vous pouvez l’aider à se sentir à sa place. Troisièmement, invitez quelqu’un à une réunion ou à une activité."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que c’est l’Église de Jésus-Christ. Je sais qu’Il la dirige par des prophètes et des apôtres. Je sais qu’il y a de la place pour tous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une maison avec un propriétaire",
+   "invitations": [
+    "Je vous invite à saluer cette semaine, à l’église, une personne que vous ne connaissez pas bien.",
+    "Je vous invite à demander comment vous pouvez l’aider à se sentir à sa place.",
+    "Je vous invite à inviter quelqu’un à une réunion ou à une activité."
+   ],
+   "blessings": [
+    "Quelqu’un se sentira accueilli.",
+    "Votre paroisse ou votre branche grandira dans l’unité.",
+    "Quelqu’un trouvera sa place parmi les saints."
+   ],
+   "closingVerse": {
+    "ref": "Romans 12:4-5",
+    "text": "Car, comme nous avons plusieurs membres dans un seul corps, et que tous les membres n'ont pas la même fonction, ainsi, nous qui sommes plusieurs, nous formons un seul corps en Christ, et nous sommes tous membres les uns des autres.",
+    "show": "Romains 12:4–5"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Si quelqu’un vous demande où vous allez le dimanche, que répondez-vous ? Vous pourriez dire : à une église. Mais il y a une meilleure réponse. Vous pourriez dire : je vais à l’Église de Jésus-Christ. Le nom n’est pas un détail. Il dit à qui appartient l’Église et pourquoi nous nous réunissons."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "C’est l’Église du Christ. Son nom, ses apôtres et son peuple font ce qu’elle est."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La promesse de bâtir** Jésus a dit qu’Il bâtirait son Église. Il a dit qu’elle durerait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 16:18",
+       "show": "Matthieu 16:18",
+       "text": "Et moi, je te dis que tu es Pierre, et que sur cette pierre je bâtirai mon Église, et que les portes du séjour des morts ne prévaudront point contre elle."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ nous a dit d’appeler l’Église par son nom, parce que c’est son Église, remplie de son pouvoir."
+      },
+      {
+       "t": "p",
+       "text": "Le bâtisseur est aussi le propriétaire."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pourquoi le nom compte** Une Église nommée d’après un homme est l’Église d’un homme. Une Église nommée d’après Jésus-Christ est la sienne."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 27:7–8",
+       "show": "3 Néphi 27:7–8",
+       "text": "C’est pourquoi, tout ce que vous ferez, vous le ferez en mon nom; c’est pourquoi vous appellerez l’Église de mon nom; et vous invoquerez le Père en mon nom, pour qu’il bénisse l’Église à cause de moi. Et comment est-elle mon Église, si elle n’est pas appelée de mon nom? Car si une Église est appelée du nom de Moïse, alors c’est l’Église de Moïse, ou si elle est appelée du nom d’un homme, alors c’est l’Église d’un homme; mais si elle est appelée de mon nom, alors c’est mon Église, si elle est édifiée sur mon Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:4",
+       "show": "Doctrine et Alliances 115:4",
+       "text": "Car c’est là le nom que portera mon Église dans les derniers jours, c’est-à-dire l’Église de Jésus-Christ des Saints des Derniers Jours."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Ainsi, le nom de l’Église n’est pas négociable."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a choisi le nom. Nous le gardons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des apôtres et des prophètes** Paul a dit que l’Église est bâtie sur les apôtres et les prophètes. Ils nous aident à parvenir à l’unité de la foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19–20",
+       "show": "Éphésiens 2:19–20",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu. Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–13",
+       "show": "Éphésiens 4:11–13",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il dirige son Église aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "Il donne encore des apôtres et des prophètes."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Appartenir les uns aux autres** Paul nous a appelés le corps du Christ. Chaque membre compte."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:12",
+       "show": "1 Corinthiens 12:12",
+       "text": "Car, comme le corps est un et a plusieurs membres, et comme tous les membres du corps, malgré leur nombre, ne forment qu'un seul corps, ainsi en est-il de Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:26–27",
+       "show": "1 Corinthiens 12:26–27",
+       "text": "Et si un membre souffre, tous les membres souffrent avec lui; si un membre est honoré, tous les membres se réjouissent avec lui. Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Église de Jésus-Christ semble attirer les personnes bonnes et attentionnées, honnêtes et travailleuses."
+      },
+      {
+       "t": "p",
+       "text": "Nous valons mieux ensemble."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pour ceux qui guérissent encore** L’Église n’est pas un musée de gens parfaits. C’est un hôpital pour le cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 9:12",
+       "show": "Matthieu 9:12",
+       "text": "Ce que Jésus ayant entendu, il dit: Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est conçue pour nourrir les imparfaits, ceux qui luttent et ceux qui sont épuisés."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez venir tel que vous êtes."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lumière pour les nations** Le Seigneur a dit que son peuple devait être un étendard. Nous le faisons par notre façon de vivre et par ceux que nous invitons."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:5",
+       "show": "Doctrine et Alliances 115:5",
+       "text": "En vérité, je vous le dis à tous: Levez-vous, brillez, afin que votre lumière soit une bannière pour les nations."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de la place pour vous ici."
+      },
+      {
+       "t": "p",
+       "text": "Votre invitation pourrait être la première que quelqu’un entend."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un à l’église lui a témoigné de la bonté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Zachée descend",
+    "ref": "Luke 19:5–6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Zachée est monté dans un arbre pour voir Jésus. Jésus a levé les yeux et l’a appelé par son nom."
+     },
+     {
+      "t": "quote",
+      "text": "Lorsque Jésus fut arrivé à cet endroit, il leva les yeux et lui dit: Zachée, hâte-toi de descendre; car il faut que je demeure aujourd'hui dans ta maison. Zachée se hâta de descendre, et le reçut avec joie."
+     },
+     {
+      "t": "p",
+      "text": "Jésus n’a pas attendu que Zachée soit parfait. Il s’est invité chez lui. Son Église doit accueillir les gens de la même manière."
+     }
+    ],
+    "show": "Luc 19:5–6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, remarquez quelqu’un qui est assis seul ce dimanche et asseyez-vous avec lui. Deuxièmement, apprenez son nom. Troisièmement, invitez-le à quelque chose cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est à la tête de son Église. Je sais qu’Il nous connaît chacun. Je suis reconnaissant pour son Église et pour les personnes qui la composent. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La réponse que vous donnez au sujet du dimanche",
+   "invitations": [
+    "Je vous invite à remarquer quelqu’un qui est assis seul ce dimanche et à vous asseoir avec lui.",
+    "Je vous invite à apprendre son nom.",
+    "Je vous invite à l’inviter à quelque chose cette semaine."
+   ],
+   "blessings": [
+    "Une personne qui se sentait seule se sentira incluse.",
+    "Vous vous ferez un nouvel ami.",
+    "Votre paroisse ou votre branche ressemblera davantage à une famille."
+   ],
+   "closingVerse": {
+    "ref": "John 13:35",
+    "text": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres.",
+    "show": "Jean 13:35"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à une table de famille. Pas une table raffinée. Juste une table avec beaucoup de chaises, où l’on est bienvenu, où les assiettes circulent, et où quelqu’un fait toujours de la place pour un de plus. C’est une bonne image de l’Église de Jésus-Christ. C’est la table du Christ, et la famille est rassemblée autour d’elle."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’Église est la table de famille du Sauveur. Il l’a bâtie, Il la dirige, et Il a mis une place pour chacun de nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sa table, sa maison** Jésus a dit qu’Il bâtirait son Église, et c’est Lui le bâtisseur."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 16:18",
+       "show": "Matthieu 16:18",
+       "text": "Et moi, je te dis que tu es Pierre, et que sur cette pierre je bâtirai mon Église, et que les portes du séjour des morts ne prévaudront point contre elle."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ nous a dit d’appeler l’Église par son nom, parce que c’est son Église, remplie de son pouvoir."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a invités. Nous ne L’avons pas invité."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le nom sur la porte** L’écriteau d’une maison dit à qui elle est. Le nom de l’Église dit qu’elle appartient au Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 27:7–8",
+       "show": "3 Néphi 27:7–8",
+       "text": "C’est pourquoi, tout ce que vous ferez, vous le ferez en mon nom; c’est pourquoi vous appellerez l’Église de mon nom; et vous invoquerez le Père en mon nom, pour qu’il bénisse l’Église à cause de moi. Et comment est-elle mon Église, si elle n’est pas appelée de mon nom? Car si une Église est appelée du nom de Moïse, alors c’est l’Église de Moïse, ou si elle est appelée du nom d’un homme, alors c’est l’Église d’un homme; mais si elle est appelée de mon nom, alors c’est mon Église, si elle est édifiée sur mon Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:4",
+       "show": "Doctrine et Alliances 115:4",
+       "text": "Car c’est là le nom que portera mon Église dans les derniers jours, c’est-à-dire l’Église de Jésus-Christ des Saints des Derniers Jours."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Ainsi, le nom de l’Église n’est pas négociable."
+      },
+      {
+       "t": "p",
+       "text": "Ce nom n’est pas à nous de le changer."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La charpente de la maison** Chaque maison a besoin d’une charpente. L’Église du Christ a pour charpente des apôtres et des prophètes, et Il en est la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19–20",
+       "show": "Éphésiens 2:19–20",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu. Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–13",
+       "show": "Éphésiens 4:11–13",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il dirige son Église aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "La maison a un chef de famille."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tous à table** Un corps a plusieurs membres. Une table a plusieurs chaises. Chacune compte."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:12",
+       "show": "1 Corinthiens 12:12",
+       "text": "Car, comme le corps est un et a plusieurs membres, et comme tous les membres du corps, malgré leur nombre, ne forment qu'un seul corps, ainsi en est-il de Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:26–27",
+       "show": "1 Corinthiens 12:26–27",
+       "text": "Et si un membre souffre, tous les membres souffrent avec lui; si un membre est honoré, tous les membres se réjouissent avec lui. Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Église de Jésus-Christ semble attirer les personnes bonnes et attentionnées, honnêtes et travailleuses."
+      },
+      {
+       "t": "p",
+       "text": "Quand quelqu’un manque, nous le ressentons."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un repas pour ceux qui ont faim** Certains viennent à la table fatigués ou découragés. L’Église est faite pour les nourrir."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 9:12",
+       "show": "Matthieu 9:12",
+       "text": "Ce que Jésus ayant entendu, il dit: Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est conçue pour nourrir les imparfaits, ceux qui luttent et ceux qui sont épuisés."
+      },
+      {
+       "t": "p",
+       "text": "Personne n’a besoin de manger seul."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Approchez une chaise** On nous demande de briller et d’inviter les autres à la table."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:5",
+       "show": "Doctrine et Alliances 115:5",
+       "text": "En vérité, je vous le dis à tous: Levez-vous, brillez, afin que votre lumière soit une bannière pour les nations."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de la place pour vous ici."
+      },
+      {
+       "t": "p",
+       "text": "Dites à quelqu’un qu’il y a une place pour lui."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un repas, un rassemblement ou une paroisse lui a fait l’effet d’une famille. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Un seul cœur",
+    "ref": "Acts 4:32",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les premiers chrétiens partageaient ce qu’ils avaient. Ils prenaient soin les uns des autres."
+     },
+     {
+      "t": "quote",
+      "text": "La multitude de ceux qui avaient cru n'était qu'un cœur et qu'une âme. Nul ne disait que ses biens lui appartinssent en propre, mais tout était commun entre eux."
+     },
+     {
+      "t": "p",
+      "text": "Ils vivaient comme une famille. C’est l’invitation de l’Église aujourd’hui : n’avoir qu’un seul cœur."
+     }
+    ],
+    "show": "Actes 4:32"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne qui peut se sentir seule à l’église. Deuxièmement, apportez-lui une petite attention cette semaine, comme un mot ou une friandise. Troisièmement, asseyez-vous avec elle dimanche prochain."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’Église est la famille du Christ. Je sais qu’Il a une place pour chacun de nous. Je suis reconnaissant d’y appartenir. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une table de famille",
+   "invitations": [
+    "Je vous invite à penser à une personne qui peut se sentir seule à l’église.",
+    "Je vous invite à lui apporter une petite attention cette semaine, comme un mot ou une friandise.",
+    "Je vous invite à vous asseoir avec elle dimanche prochain."
+   ],
+   "blessings": [
+    "Elle se sentira pensée.",
+    "Vous ressentirez de la joie à servir.",
+    "L’amour de Jésus-Christ sera ressenti dans votre paroisse ou votre branche."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:2",
+    "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.",
+    "show": "Galates 6:2"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une gare ne ferme jamais ses portes au passager suivant. Les gens viennent de partout, avec toutes sortes de bagages. Le chef de train ne demande pas qui ils étaient hier. Il demande s’ils veulent aller à la prochaine station. L’Église de Jésus-Christ est ainsi. C’est un lieu pour les voyageurs qui rentrent chez eux."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’Église est la façon qu’a le Seigneur de nous aider à voyager jusqu’à Lui. Elle a une direction, des dirigeants et de la place pour tous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Seigneur a posé les rails** Jésus a promis que son Église durerait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 16:18",
+       "show": "Matthieu 16:18",
+       "text": "Et moi, je te dis que tu es Pierre, et que sur cette pierre je bâtirai mon Église, et que les portes du séjour des morts ne prévaudront point contre elle."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ nous a dit d’appeler l’Église par son nom, parce que c’est son Église, remplie de son pouvoir."
+      },
+      {
+       "t": "p",
+       "text": "Les rails vont là où Il les dirige."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un nom sur le train** Le Seigneur nous a dit comment appeler son Église pour que personne ne se trompe sur qui la dirige."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 27:7–8",
+       "show": "3 Néphi 27:7–8",
+       "text": "C’est pourquoi, tout ce que vous ferez, vous le ferez en mon nom; c’est pourquoi vous appellerez l’Église de mon nom; et vous invoquerez le Père en mon nom, pour qu’il bénisse l’Église à cause de moi. Et comment est-elle mon Église, si elle n’est pas appelée de mon nom? Car si une Église est appelée du nom de Moïse, alors c’est l’Église de Moïse, ou si elle est appelée du nom d’un homme, alors c’est l’Église d’un homme; mais si elle est appelée de mon nom, alors c’est mon Église, si elle est édifiée sur mon Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:4",
+       "show": "Doctrine et Alliances 115:4",
+       "text": "Car c’est là le nom que portera mon Église dans les derniers jours, c’est-à-dire l’Église de Jésus-Christ des Saints des Derniers Jours."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Ainsi, le nom de l’Église n’est pas négociable."
+      },
+      {
+       "t": "p",
+       "text": "Son nom reste sur son Église."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des chefs de train qu’Il a choisis** Il a donné des apôtres et des prophètes pour guider le voyage."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19–20",
+       "show": "Éphésiens 2:19–20",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu. Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–13",
+       "show": "Éphésiens 4:11–13",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il dirige son Église aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "Il est le mécanicien de toute la ligne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des passagers ensemble** Nous ne voyageons pas seuls. Nous sommes un seul corps, qui voyage ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:12",
+       "show": "1 Corinthiens 12:12",
+       "text": "Car, comme le corps est un et a plusieurs membres, et comme tous les membres du corps, malgré leur nombre, ne forment qu'un seul corps, ainsi en est-il de Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:26–27",
+       "show": "1 Corinthiens 12:26–27",
+       "text": "Et si un membre souffre, tous les membres souffrent avec lui; si un membre est honoré, tous les membres se réjouissent avec lui. Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Église de Jésus-Christ semble attirer les personnes bonnes et attentionnées, honnêtes et travailleuses."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne compagnie rend le voyage plus léger."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les voyageurs fatigués sont bienvenus** Certains arrivent épuisés. Ce sont exactement ceux pour qui l’Église a été faite."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 9:12",
+       "show": "Matthieu 9:12",
+       "text": "Ce que Jésus ayant entendu, il dit: Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est conçue pour nourrir les imparfaits, ceux qui luttent et ceux qui sont épuisés."
+      },
+      {
+       "t": "p",
+       "text": "Le repos fait partie du voyage."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faire signe depuis le quai** On nous demande de briller et d’appeler ceux qui attendent encore de monter."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:5",
+       "show": "Doctrine et Alliances 115:5",
+       "text": "En vérité, je vous le dis à tous: Levez-vous, brillez, afin que votre lumière soit une bannière pour les nations."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de la place pour vous ici."
+      },
+      {
+       "t": "p",
+       "text": "Il y a toujours de la place dans ce train."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a été invité alors qu’il n’était pas sûr d’avoir sa place. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Il y a encore de la place",
+    "ref": "Luke 14:22–23",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dans la parabole du Sauveur, un homme a rempli sa table d’invités. Le serviteur lui a dit qu’il y avait encore de la place."
+     },
+     {
+      "t": "quote",
+      "text": "Le serviteur dit: Maître, ce que tu as ordonné a été fait, et il y a encore de la place. Et le maître dit au serviteur: Va dans les chemins et le long des haies, et ceux que tu trouveras, contrains-les d'entrer, afin que ma maison soit remplie."
+     },
+     {
+      "t": "p",
+      "text": "Le maître voulait une maison pleine. Le Sauveur veut que son Église soit remplie de personnes qui se sentent désirées."
+     }
+    ],
+    "show": "Luc 14:22–23"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne que vous pourriez inviter à quelque chose à l’église. Deuxièmement, demandez-le-lui gentiment et sans pression. Troisièmement, accueillez-la chaleureusement quand elle viendra."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que c’est l’Église de Jésus-Christ. Je sais qu’Il la dirige. Je sais qu’il y a de la place pour tous, et je suis reconnaissant qu’il y en ait pour moi. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une gare",
+   "invitations": [
+    "Je vous invite à penser à une personne que vous pourriez inviter à quelque chose à l’église.",
+    "Je vous invite à le lui demander gentiment et sans pression.",
+    "Je vous invite à l’accueillir chaleureusement quand elle viendra."
+   ],
+   "blessings": [
+    "Votre invitation sera reçue avec bienveillance.",
+    "Elle sentira l’Esprit.",
+    "Votre paroisse ou votre branche deviendra plus forte."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 18:20",
+    "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux.",
+    "show": "Matthieu 18:20"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un feu de camp ne fait pas de spectacle. Il donne de la chaleur. Ceux qui ont froid se rapprochent, et ils restent parce qu’il est bon de s’asseoir près des autres. L’Église de Jésus-Christ est faite pour être comme un feu par une nuit froide. Le Christ l’a allumé. Nous l’entretenons. Et il y a une place près de lui pour vous."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’Église est un lieu de chaleur et de lumière, allumé par le Sauveur. Elle est pour quiconque veut se rapprocher de Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le feu, c’est Lui qui l’a allumé** Jésus a promis de bâtir son Église et a dit qu’elle durerait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 16:18",
+       "show": "Matthieu 16:18",
+       "text": "Et moi, je te dis que tu es Pierre, et que sur cette pierre je bâtirai mon Église, et que les portes du séjour des morts ne prévaudront point contre elle."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ nous a dit d’appeler l’Église par son nom, parce que c’est son Église, remplie de son pouvoir."
+      },
+      {
+       "t": "p",
+       "text": "La chaleur vient de Lui."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Son nom sur le cercle du feu** Le Seigneur a nommé l’Église d’après Lui. Le nom dit qui a allumé le feu."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 27:7–8",
+       "show": "3 Néphi 27:7–8",
+       "text": "C’est pourquoi, tout ce que vous ferez, vous le ferez en mon nom; c’est pourquoi vous appellerez l’Église de mon nom; et vous invoquerez le Père en mon nom, pour qu’il bénisse l’Église à cause de moi. Et comment est-elle mon Église, si elle n’est pas appelée de mon nom? Car si une Église est appelée du nom de Moïse, alors c’est l’Église de Moïse, ou si elle est appelée du nom d’un homme, alors c’est l’Église d’un homme; mais si elle est appelée de mon nom, alors c’est mon Église, si elle est édifiée sur mon Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:4",
+       "show": "Doctrine et Alliances 115:4",
+       "text": "Car c’est là le nom que portera mon Église dans les derniers jours, c’est-à-dire l’Église de Jésus-Christ des Saints des Derniers Jours."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Ainsi, le nom de l’Église n’est pas négociable."
+      },
+      {
+       "t": "p",
+       "text": "Le nom garde l’attention sur Lui."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardiens de la flamme** Les apôtres et les prophètes aident à entretenir le feu. Ils exécutent sa direction."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19–20",
+       "show": "Éphésiens 2:19–20",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu. Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–13",
+       "show": "Éphésiens 4:11–13",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « The Correct Name of the Church » (titre original anglais) à la conférence générale d’octobre 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il dirige son Église aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur est toujours Celui qui craque l’allumette."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Au chaud ensemble** Un feu brûle mieux quand les bûches sont proches. Nous nous aidons à brûler."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:12",
+       "show": "1 Corinthiens 12:12",
+       "text": "Car, comme le corps est un et a plusieurs membres, et comme tous les membres du corps, malgré leur nombre, ne forment qu'un seul corps, ainsi en est-il de Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 12:26–27",
+       "show": "1 Corinthiens 12:26–27",
+       "text": "Et si un membre souffre, tous les membres souffrent avec lui; si un membre est honoré, tous les membres se réjouissent avec lui. Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Église de Jésus-Christ semble attirer les personnes bonnes et attentionnées, honnêtes et travailleuses."
+      },
+      {
+       "t": "p",
+       "text": "Une bûche seule s’éteint vite. Ensemble, nous durons."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Venez vous mettre à l’abri du froid** Ceux qui sont fatigués, blessés ou incertains sont bienvenus près du feu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 9:12",
+       "show": "Matthieu 9:12",
+       "text": "Ce que Jésus ayant entendu, il dit: Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est conçue pour nourrir les imparfaits, ceux qui luttent et ceux qui sont épuisés."
+      },
+      {
+       "t": "p",
+       "text": "Personne n’a trop froid pour s’approcher."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lumière que l’on voit de loin** On voit un feu la nuit de très loin. On nous demande de briller pour que d’autres puissent le trouver."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 115:5",
+       "show": "Doctrine et Alliances 115:5",
+       "text": "En vérité, je vous le dis à tous: Levez-vous, brillez, afin que votre lumière soit une bannière pour les nations."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Come, Join with Us » (titre original anglais) à la conférence générale d’octobre 2013."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de la place pour vous ici."
+      },
+      {
+       "t": "p",
+       "text": "Gardez une place près du feu pour quelqu’un d’autre."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a senti la présence du Sauveur dans un rassemblement de membres. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Rassemblés en son nom",
+    "ref": "Matthew 18:20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus a fait une promesse au sujet même du plus petit rassemblement."
+     },
+     {
+      "t": "quote",
+      "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux."
+     },
+     {
+      "t": "p",
+      "text": "L’Église n’a pas besoin d’une grande foule pour être son Église. Là où son peuple se rassemble en son nom, Il est présent."
+     }
+    ],
+    "show": "Matthieu 18:20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un moment à l’église où vous vous êtes senti proche de Jésus-Christ. Deuxièmement, écrivez-le. Troisièmement, partagez-le avec quelqu’un cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’Église de Jésus-Christ est vraie. Je sais qu’Il l’a allumée et qu’Il la dirige. J’ai senti sa chaleur parmi son peuple. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un feu de camp",
+   "invitations": [
+    "Je vous invite à penser à un moment à l’église où vous vous êtes senti proche de Jésus-Christ.",
+    "Je vous invite à l’écrire.",
+    "Je vous invite à le partager avec quelqu’un cette semaine."
+   ],
+   "blessings": [
+    "Vous vous souviendrez de la façon dont le Seigneur a touché votre cœur.",
+    "Votre témoignage grandira quand vous le partagerez.",
+    "Quelqu’un sentira l’Esprit par vos paroles."
+   ],
+   "closingVerse": {
+    "ref": "Luke 24:32",
+    "text": "Et ils se dirent l'un à l'autre: Notre cœur ne brûlait-il pas au dedans de nous, lorsqu'il nous parlait en chemin et nous expliquait les Écritures?",
+    "show": "Luc 24:32"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Russell M. Nelson, président de l’Église",
+    "Talk": "« The Correct Name of the Church » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2018"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président Russell M. Nelson, président de l’Église",
+    "Talk": "« The Correct Name of the Church » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2018"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Russell M. Nelson, président de l’Église",
+    "Talk": "« The Correct Name of the Church » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2018"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Come, Join with Us » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2013"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Come, Join with Us » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2013"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Come, Join with Us » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2013"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une maison avec un propriétaire",
+    "Story": "L’Église primitive",
+    "Reference": "Actes 2:42"
+   },
+   {
+    "Version": "2",
+    "Analogy": "La réponse que vous donnez au sujet du dimanche",
+    "Story": "Zachée descend",
+    "Reference": "Luc 19:5–6"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une table de famille",
+    "Story": "Un seul cœur",
+    "Reference": "Actes 4:32"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une gare",
+    "Story": "Il y a encore de la place",
+    "Reference": "Luc 14:22–23"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un feu de camp",
+    "Story": "Rassemblés en son nom",
+    "Reference": "Matthieu 18:20"
+   }
+  ],
+  "verses": "Matthieu 16:18; 3 Néphi 27:7–8; Doctrine et Alliances 115:4, 115:5; Éphésiens 2:19–20, 4:11–13; 1 Corinthiens 12:12, 12:26–27; Matthieu 9:12; Actes 2:42; Luc 19:5–6; Actes 4:32; Luc 14:22–23; Matthieu 18:20."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
