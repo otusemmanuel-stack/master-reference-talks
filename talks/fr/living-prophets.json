@@ -1,0 +1,1565 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "living-prophets",
+ "title": "Les prophètes vivants",
+ "phase": 4,
+ "order": 8,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un phare ne bouge pas. Il se tient sur le rivage et brille pour que les navires trouvent des eaux sûres. Le capitaine n’a pas besoin d’aimer les récifs. Il a seulement besoin de voir où ils sont."
+    },
+    {
+     "t": "p",
+     "text": "Les prophètes sont ainsi pour nous. Voyons pourquoi Dieu nous en donne."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu a toujours appelé des prophètes. Il les prépare et Il parle par eux. Nous avons un prophète vivant aujourd’hui. Quand nous le suivons, nous restons en sécurité et stables."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dieu nous donne des phares."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur ne laisse pas ses enfants dans l’obscurité. Amos a dit qu’Il révèle ses desseins aux prophètes. Paul a dit que nul ne s’attribue cet honneur à lui-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Père céleste a choisi de révéler la vérité à ses enfants par l’intermédiaire d’un prophète."
+      },
+      {
+       "t": "p",
+       "text": "C’est ainsi que Dieu a toujours instruit ses enfants."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Construit avec soin."
+      },
+      {
+       "t": "p",
+       "text": "Un phare est bâti pour durer. Dieu prépare un prophète avec le temps. Moïse a été envoyé pour conduire Israël. Samuel a grandi dans le temple, et le Seigneur était avec lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 3:10",
+       "show": "Exode 3:10",
+       "text": "Maintenant, va, je t'enverrai auprès de Pharaon, et tu feras sortir d'Égypte mon peuple, les enfants d'Israël."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 3:19",
+       "show": "1 Samuel 3:19",
+       "text": "Samuel grandissait. L'Éternel était avec lui, et il ne laissa tomber à terre aucune de ses paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un prophète est quelqu’un que Dieu a personnellement préparé, appelé, corrigé, inspiré, repris, sanctifié et soutenu."
+      },
+      {
+       "t": "p",
+       "text": "Dieu reste proche de ceux qu’Il appelle."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une lumière pour aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "Dieu appelle encore un prophète pour diriger son Église. Le Seigneur a dit que le président de l’Église est voyant, révélateur, traducteur et prophète. Il nous a dit de prêter attention à ses paroles."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 107:91–92",
+       "show": "Doctrine et Alliances 107:91–92",
+       "text": "Et de plus, le devoir du Président de l’office de la Haute Prêtrise est de présider l’Église entière et d’être semblable à Moïse; voici, il y a là de la sagesse; oui, d’être voyant, révélateur, traducteur et prophète, ayant tous les dons que Dieu confère au chef de l’Église."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–5",
+       "show": "Doctrine et Alliances 21:4–5",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que les prophètes, voyants et révélateurs constituent le fondement continu de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur n’a pas cessé d’appeler des prophètes."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Croyez et soyez affermis."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Josaphat a dit à son peuple de croire les prophètes du Seigneur et de prospérer. Le Seigneur a dit à l’Église qu’un seul est désigné pour recevoir les commandements et les révélations pour elle."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Chronicles 20:20",
+       "show": "2 Chroniques 20:20",
+       "text": "Le lendemain, ils se mirent en marche de grand matin pour le désert de Tekoa. A leur départ, Josaphat se présenta et dit: Écoutez-moi, Juda et habitants de Jérusalem! Confiez-vous en l'Éternel, votre Dieu, et vous serez affermis; confiez-vous en ses prophètes, et vous réussirez."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 43:3",
+       "show": "Doctrine et Alliances 43:3",
+       "text": "Et vous saurez ceci en toute certitude, que nul autre n’est désigné pour vous, pour recevoir des commandements et des révélations jusqu’à ce que je le reprenne, s’il me reste fidèle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Savoir par révélation qu’il y a un prophète vivant sur la terre change tout."
+      },
+      {
+       "t": "p",
+       "text": "La confiance grandit quand nous le savons par nous-mêmes."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "À l’abri des vents."
+      },
+      {
+       "t": "p",
+       "text": "Un phare aide pendant les tempêtes. Paul a dit que Dieu a donné des apôtres et des prophètes pour que nous ne soyons pas emportés à tout vent de doctrine. Moïse a enseigné que Dieu susciterait un prophète."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–14",
+       "show": "Éphésiens 4:11–14",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ, afin que nous ne soyons plus des enfants, flottants et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction,"
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 18:15",
+       "show": "Deutéronome 18:15",
+       "text": "L'Éternel, ton Dieu, te suscitera du milieu de toi, d'entre tes frères, un prophète comme moi: vous l'écouterez!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres sont mandatés par Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous donne des guides pour que nous ne dérivions pas."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Bâti sur un fondement solide."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est bâtie sur les apôtres et les prophètes, Jésus-Christ étant la principale pierre angulaire. Dieu a aussi promis de faire surgir de nouveau sa parole dans les derniers jours."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:20",
+       "show": "Éphésiens 2:20",
+       "text": "Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:41",
+       "show": "Moïse 1:41",
+       "text": "Et le jour où les enfants des hommes mépriseront mes paroles et en retireront beaucoup du livre que tu vas écrire, voici, j’en susciterai un autre semblable à toi. Et elles seront de nouveau parmi les enfants des hommes — parmi tous ceux qui croient."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "C’est pourquoi nous ne devons pas chercher à utiliser les paroles des prophètes du passé pour écarter les enseignements des prophètes vivants."
+      },
+      {
+       "t": "p",
+       "text": "La lumière brille encore, et ce n’est pas la même lumière chaque nuit. Elle est pour la tempête de ce soir."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a suivi le conseil d’un prophète. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Noé et l’arche",
+    "ref": "Genesis 6:13–14",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Noé a été averti d’un déluge qui n’était pas encore venu. Le ciel était clair."
+     },
+     {
+      "t": "quote",
+      "text": "Alors Dieu dit à Noé: La fin de toute chair est arrêtée par devers moi; car ils ont rempli la terre de violence; voici, je vais les détruire avec la terre. Fais-toi une arche de bois de gopher; tu disposeras cette arche en cellules, et tu l'enduiras de poix en dedans et en dehors."
+     },
+     {
+      "t": "p",
+      "text": "Noé a écouté et a construit. Il a été sauvé parce qu’il a fait confiance à l’avertissement du prophète avant que la pluie ne vienne."
+     }
+    ],
+    "show": "Genèse 6:13–14"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, lisez ou écoutez le dernier discours de conférence générale du prophète. Deuxièmement, choisissez une chose qu’il nous a demandé de faire. Troisièmement, faites-la pendant une semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu appelle des prophètes aujourd’hui. Je sais qu’Il parle par eux. Je sais que suivre Jésus-Christ, avec un prophète pour nous guider, apporte la paix. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un phare",
+   "invitations": [
+    "Je vous invite à lire ou à écouter le dernier discours de conférence générale du prophète.",
+    "Je vous invite à choisir une chose qu’il nous a demandé de faire.",
+    "Je vous invite à la faire pendant une semaine."
+   ],
+   "blessings": [
+    "Vous entendrez la voix du Seigneur par son serviteur.",
+    "Vous verrez comment le conseil s’applique à votre vie.",
+    "Vous serez béni en le suivant."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 30:21",
+    "text": "Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche.",
+    "show": "Ésaïe 30:21"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Chaque jour, des millions de personnes consultent la météo avant de quitter la maison. Elles ne font pas les prévisions. Elles font confiance à quelqu’un qui voit ce qui vient."
+    },
+    {
+     "t": "p",
+     "text": "Un prophète est en quelque sorte un prévisionniste. Il voit ce que Dieu lui montre. Voici pourquoi c’est important."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu parle par des prophètes. Il les prépare et les envoie. Un prophète vivant dirige l’Église aujourd’hui. Quand nous écoutons et agissons, nous sommes mieux préparés pour ce qui nous attend."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dieu avertit ses enfants."
+      },
+      {
+       "t": "p",
+       "text": "Amos a dit que le Seigneur révèle ses desseins à ses prophètes. Paul a dit qu’un prophète est appelé par Dieu, et non par lui-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Père céleste a choisi de révéler la vérité à ses enfants par l’intermédiaire d’un prophète."
+      },
+      {
+       "t": "p",
+       "text": "C’est un modèle, et il n’a pas changé."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Formé pour voir."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a préparé Moïse avant de l’envoyer. Il était avec Samuel pendant qu’il grandissait."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 3:10",
+       "show": "Exode 3:10",
+       "text": "Maintenant, va, je t'enverrai auprès de Pharaon, et tu feras sortir d'Égypte mon peuple, les enfants d'Israël."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 3:19",
+       "show": "1 Samuel 3:19",
+       "text": "Samuel grandissait. L'Éternel était avec lui, et il ne laissa tomber à terre aucune de ses paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un prophète est quelqu’un que Dieu a personnellement préparé, appelé, corrigé, inspiré, repris, sanctifié et soutenu."
+      },
+      {
+       "t": "p",
+       "text": "Il n’est pas seul."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les prévisions du jour."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit que le président de l’Église est voyant, révélateur, traducteur et prophète. Nous devons prêter attention à ses paroles."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 107:91–92",
+       "show": "Doctrine et Alliances 107:91–92",
+       "text": "Et de plus, le devoir du Président de l’office de la Haute Prêtrise est de présider l’Église entière et d’être semblable à Moïse; voici, il y a là de la sagesse; oui, d’être voyant, révélateur, traducteur et prophète, ayant tous les dons que Dieu confère au chef de l’Église."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–5",
+       "show": "Doctrine et Alliances 21:4–5",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que les prophètes, voyants et révélateurs constituent le fondement continu de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Les prévisions d’hier ne suffisent pas."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Faire confiance, puis se préparer."
+      },
+      {
+       "t": "p",
+       "text": "Josaphat a dit que croire les prophètes de Dieu apporte la force. Le Seigneur a dit que nul autre n’est désigné pour recevoir la révélation pour toute l’Église."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Chronicles 20:20",
+       "show": "2 Chroniques 20:20",
+       "text": "Le lendemain, ils se mirent en marche de grand matin pour le désert de Tekoa. A leur départ, Josaphat se présenta et dit: Écoutez-moi, Juda et habitants de Jérusalem! Confiez-vous en l'Éternel, votre Dieu, et vous serez affermis; confiez-vous en ses prophètes, et vous réussirez."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 43:3",
+       "show": "Doctrine et Alliances 43:3",
+       "text": "Et vous saurez ceci en toute certitude, que nul autre n’est désigné pour vous, pour recevoir des commandements et des révélations jusqu’à ce que je le reprenne, s’il me reste fidèle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Savoir par révélation qu’il y a un prophète vivant sur la terre change tout."
+      },
+      {
+       "t": "p",
+       "text": "Nous nous préparons quand nous faisons confiance aux prévisions."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pas emportés à tout vent."
+      },
+      {
+       "t": "p",
+       "text": "Paul a dit que Dieu a donné des prophètes et des apôtres pour que nous ne soyons pas emportés à tout vent de doctrine. Moïse a dit que Dieu susciterait un prophète et que nous devions l’écouter."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–14",
+       "show": "Éphésiens 4:11–14",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ, afin que nous ne soyons plus des enfants, flottants et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction,"
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 18:15",
+       "show": "Deutéronome 18:15",
+       "text": "L'Éternel, ton Dieu, te suscitera du milieu de toi, d'entre tes frères, un prophète comme moi: vous l'écouterez!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres sont mandatés par Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous donne de l’aide contre les vents."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un seul fondement."
+      },
+      {
+       "t": "p",
+       "text": "L’Église repose sur les apôtres et les prophètes, le Christ étant la pierre angulaire. Dieu a promis que ses paroles seraient données de nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:20",
+       "show": "Éphésiens 2:20",
+       "text": "Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:41",
+       "show": "Moïse 1:41",
+       "text": "Et le jour où les enfants des hommes mépriseront mes paroles et en retireront beaucoup du livre que tu vas écrire, voici, j’en susciterai un autre semblable à toi. Et elles seront de nouveau parmi les enfants des hommes — parmi tous ceux qui croient."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "C’est pourquoi nous ne devons pas chercher à utiliser les paroles des prophètes du passé pour écarter les enseignements des prophètes vivants."
+      },
+      {
+       "t": "p",
+       "text": "Les anciens prophètes et les nouveaux enseignent le même Sauveur."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a suivi le conseil d’un prophète. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Puisse tout le peuple de l’Éternel être composé de prophètes",
+    "ref": "Numbers 11:29",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "On a demandé à Moïse d’empêcher deux hommes qui prophétisaient dans le camp."
+     },
+     {
+      "t": "quote",
+      "text": "Moïse lui répondit: Es-tu jaloux pour moi? Puisse tout le peuple de l'Éternel être composé de prophètes; et veuille l'Éternel mettre son esprit sur eux!"
+     },
+     {
+      "t": "p",
+      "text": "Moïse n’a pas vu dans les prophètes des rivaux. Il voulait que tous entendent Dieu. Aujourd’hui, l’Esprit donne à chacun de nous la révélation personnelle, et le prophète dirige toute l’Église."
+     }
+    ],
+    "show": "Nombres 11:29"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez un message récent du prophète. Deuxièmement, écrivez une chose qu’il vous demande de faire. Troisièmement, partagez-la avec votre famille ou un ami."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous parle par des prophètes vivants. Je sais qu’Il pense à nous. Je sais que Jésus-Christ dirige cette Église. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des prévisions météo",
+   "invitations": [
+    "Je vous invite à trouver un message récent du prophète.",
+    "Je vous invite à écrire une chose qu’il vous demande de faire.",
+    "Je vous invite à la partager avec votre famille ou un ami."
+   ],
+   "blessings": [
+    "Vous serez averti et guidé.",
+    "Vous aurez une étape claire à franchir.",
+    "Votre famille sera fortifiée."
+   ],
+   "closingVerse": {
+    "ref": "Amos 8:11",
+    "text": "Voici, les jours viennent, dit le Seigneur, l'Éternel, Où j'enverrai la famine dans le pays, Non pas la disette du pain et la soif de l'eau, Mais la faim et la soif d'entendre les paroles de l'Éternel.",
+    "show": "Amos 8:11"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Sur une haute montagne, un bon guide sait où est le sentier. Vous pouvez être fort, mais vous avez quand même besoin de quelqu’un qui a vu la piste."
+    },
+    {
+     "t": "p",
+     "text": "Dieu nous donne un guide de ce genre. Voyons qui il est et pourquoi nous le suivons."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu appelle un prophète pour guider ses enfants. Il le fait depuis le commencement. Aujourd’hui, Il nous guide par un prophète vivant. En le suivant, nous trouvons le chemin sûr."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le guide est appelé."
+      },
+      {
+       "t": "p",
+       "text": "Personne ne se porte volontaire pour être prophète. Paul a dit que Dieu l’appelle. Amos a dit que Dieu fait connaître ses desseins aux prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Père céleste a choisi de révéler la vérité à ses enfants par l’intermédiaire d’un prophète."
+      },
+      {
+       "t": "p",
+       "text": "Dieu a choisi le modèle, et Il choisit le guide."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le guide est préparé."
+      },
+      {
+       "t": "p",
+       "text": "Les bons guides passent des années sur la piste. Dieu a préparé Moïse et Samuel avant qu’ils ne conduisent."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 3:10",
+       "show": "Exode 3:10",
+       "text": "Maintenant, va, je t'enverrai auprès de Pharaon, et tu feras sortir d'Égypte mon peuple, les enfants d'Israël."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 3:19",
+       "show": "1 Samuel 3:19",
+       "text": "Samuel grandissait. L'Éternel était avec lui, et il ne laissa tomber à terre aucune de ses paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un prophète est quelqu’un que Dieu a personnellement préparé, appelé, corrigé, inspiré, repris, sanctifié et soutenu."
+      },
+      {
+       "t": "p",
+       "text": "Dieu façonne ceux qu’Il envoie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le guide est là maintenant."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit que le président de l’Église est voyant, révélateur, traducteur et prophète. On nous dit de recevoir sa parole avec patience et avec foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 107:91–92",
+       "show": "Doctrine et Alliances 107:91–92",
+       "text": "Et de plus, le devoir du Président de l’office de la Haute Prêtrise est de présider l’Église entière et d’être semblable à Moïse; voici, il y a là de la sagesse; oui, d’être voyant, révélateur, traducteur et prophète, ayant tous les dons que Dieu confère au chef de l’Église."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–5",
+       "show": "Doctrine et Alliances 21:4–5",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que les prophètes, voyants et révélateurs constituent le fondement continu de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Un guide d’autrefois ne peut pas vous conduire sur la piste d’aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Faites confiance au guide."
+      },
+      {
+       "t": "p",
+       "text": "Josaphat a dit que ceux qui croient les prophètes prospéreront. Le Seigneur a dit à l’Église qu’un seul est désigné pour recevoir la révélation pour elle."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Chronicles 20:20",
+       "show": "2 Chroniques 20:20",
+       "text": "Le lendemain, ils se mirent en marche de grand matin pour le désert de Tekoa. A leur départ, Josaphat se présenta et dit: Écoutez-moi, Juda et habitants de Jérusalem! Confiez-vous en l'Éternel, votre Dieu, et vous serez affermis; confiez-vous en ses prophètes, et vous réussirez."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 43:3",
+       "show": "Doctrine et Alliances 43:3",
+       "text": "Et vous saurez ceci en toute certitude, que nul autre n’est désigné pour vous, pour recevoir des commandements et des révélations jusqu’à ce que je le reprenne, s’il me reste fidèle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Savoir par révélation qu’il y a un prophète vivant sur la terre change tout."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous savons, nous pouvons grimper avec confiance."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "En sécurité sur la crête."
+      },
+      {
+       "t": "p",
+       "text": "Paul a dit que des prophètes et des apôtres sont donnés afin que nous ne soyons pas emportés à tout vent. Moïse a dit d’écouter le prophète que Dieu suscite."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–14",
+       "show": "Éphésiens 4:11–14",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ, afin que nous ne soyons plus des enfants, flottants et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction,"
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 18:15",
+       "show": "Deutéronome 18:15",
+       "text": "L'Éternel, ton Dieu, te suscitera du milieu de toi, d'entre tes frères, un prophète comme moi: vous l'écouterez!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres sont mandatés par Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le guide nous éloigne des falaises."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La piste est bâtie sur le roc."
+      },
+      {
+       "t": "p",
+       "text": "L’Église repose sur les apôtres et les prophètes, le Christ étant la pierre angulaire. Dieu a aussi promis que ses paroles seraient données de nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:20",
+       "show": "Éphésiens 2:20",
+       "text": "Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:41",
+       "show": "Moïse 1:41",
+       "text": "Et le jour où les enfants des hommes mépriseront mes paroles et en retireront beaucoup du livre que tu vas écrire, voici, j’en susciterai un autre semblable à toi. Et elles seront de nouveau parmi les enfants des hommes — parmi tous ceux qui croient."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "C’est pourquoi nous ne devons pas chercher à utiliser les paroles des prophètes du passé pour écarter les enseignements des prophètes vivants."
+      },
+      {
+       "t": "p",
+       "text": "Chaque guide montre le même sommet, Jésus-Christ."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a suivi le conseil d’un prophète. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La faim et la soif d’entendre",
+    "ref": "Amos 8:11–12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Amos a décrit un temps où les gens désireraient entendre Dieu et ne trouveraient pas sa parole."
+     },
+     {
+      "t": "quote",
+      "text": "Voici, les jours viennent, dit le Seigneur, l'Éternel, Où j'enverrai la famine dans le pays, Non pas la disette du pain et la soif de l'eau, Mais la faim et la soif d'entendre les paroles de l'Éternel. Ils seront alors errants d'une mer à l'autre, Du septentrion à l'orient, Ils iront çà et là pour chercher la parole de l'Éternel, Et ils ne la trouveront pas."
+     },
+     {
+      "t": "p",
+      "text": "Un prophète vivant signifie que nous n’avons pas à errer. La parole de Dieu est disponible maintenant."
+     }
+    ],
+    "show": "Amos 8:11–12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, marquez un conseil du prophète que vous n’avez pas encore suivi. Deuxièmement, faites un petit plan pour le suivre. Troisièmement, dites à un ami dans une semaine où vous en êtes."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu ne nous a pas laissés sans guide. Je sais qu’Il dirige son Église par un prophète vivant. Je sais que Jésus-Christ en est le chef. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un guide de montagne",
+   "invitations": [
+    "Je vous invite à marquer un conseil du prophète que vous n’avez pas encore suivi.",
+    "Je vous invite à faire un petit plan pour le suivre.",
+    "Je vous invite à dire à un ami, au bout d’une semaine, comment cela s’est passé."
+   ],
+   "blessings": [
+    "Vous gagnerez la force de suivre.",
+    "Les petits pas deviendront des habitudes durables.",
+    "Un ami sera encouragé par votre exemple."
+   ],
+   "closingVerse": {
+    "ref": "D&C 1:38",
+    "text": "Ce que moi, le Seigneur, ai dit, je l’ai dit, et je ne m’en excuse pas; et même si les cieux et la terre passent, ma parole ne passera pas, mais s’accomplira entièrement, que ce soit par ma voix ou par la voix de mes serviteurs, c’est la même chose.",
+    "show": "Doctrine et Alliances 1:38"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans certaines familles, une personne plus âgée est celle que tout le monde appelle quand il arrive quelque chose de grave. Elle a longtemps vécu. Elle a beaucoup vu. Et elle se soucie de chacun."
+    },
+    {
+     "t": "p",
+     "text": "Un prophète est ainsi pour la famille de Dieu. Voyons comment."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu appelle des prophètes pour prendre soin de sa famille. Ils enseignent ce que Dieu leur montre. Nous avons un prophète vivant aujourd’hui. Quand nous écoutons, nous trouvons la paix et une direction."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dieu veille sur sa famille."
+      },
+      {
+       "t": "p",
+       "text": "Il ne laisse pas ses enfants sans aide. Amos a dit qu’Il fait connaître ses desseins aux prophètes. Paul a dit qu’Il les appelle."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Père céleste a choisi de révéler la vérité à ses enfants par l’intermédiaire d’un prophète."
+      },
+      {
+       "t": "p",
+       "text": "C’est ainsi qu’un Père aimant reste proche."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Sage par l’expérience."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a préparé Moïse pendant de nombreuses années, et Il était avec Samuel dès sa jeunesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 3:10",
+       "show": "Exode 3:10",
+       "text": "Maintenant, va, je t'enverrai auprès de Pharaon, et tu feras sortir d'Égypte mon peuple, les enfants d'Israël."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 3:19",
+       "show": "1 Samuel 3:19",
+       "text": "Samuel grandissait. L'Éternel était avec lui, et il ne laissa tomber à terre aucune de ses paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un prophète est quelqu’un que Dieu a personnellement préparé, appelé, corrigé, inspiré, repris, sanctifié et soutenu."
+      },
+      {
+       "t": "p",
+       "text": "Dieu l’a instruit pendant toute une vie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Celui qui parle maintenant pour la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit que le président de l’Église est voyant, révélateur, traducteur et prophète. Sa parole doit être reçue avec patience et avec foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 107:91–92",
+       "show": "Doctrine et Alliances 107:91–92",
+       "text": "Et de plus, le devoir du Président de l’office de la Haute Prêtrise est de présider l’Église entière et d’être semblable à Moïse; voici, il y a là de la sagesse; oui, d’être voyant, révélateur, traducteur et prophète, ayant tous les dons que Dieu confère au chef de l’Église."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–5",
+       "show": "Doctrine et Alliances 21:4–5",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que les prophètes, voyants et révélateurs constituent le fondement continu de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "La famille de Dieu a aujourd’hui une voix vers qui se tourner."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Écouter nous rend plus forts."
+      },
+      {
+       "t": "p",
+       "text": "Josaphat a dit que croire les prophètes de Dieu apporte la force. Le Seigneur a dit que la révélation pour l’Église vient par celui qu’Il désigne."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Chronicles 20:20",
+       "show": "2 Chroniques 20:20",
+       "text": "Le lendemain, ils se mirent en marche de grand matin pour le désert de Tekoa. A leur départ, Josaphat se présenta et dit: Écoutez-moi, Juda et habitants de Jérusalem! Confiez-vous en l'Éternel, votre Dieu, et vous serez affermis; confiez-vous en ses prophètes, et vous réussirez."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 43:3",
+       "show": "Doctrine et Alliances 43:3",
+       "text": "Et vous saurez ceci en toute certitude, que nul autre n’est désigné pour vous, pour recevoir des commandements et des révélations jusqu’à ce que je le reprenne, s’il me reste fidèle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Savoir par révélation qu’il y a un prophète vivant sur la terre change tout."
+      },
+      {
+       "t": "p",
+       "text": "Une famille qui écoute se rapproche."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une voix stable dans un monde bruyant."
+      },
+      {
+       "t": "p",
+       "text": "Paul a dit que les prophètes et les apôtres nous aident à éviter tout vent de doctrine. Moïse a enseigné que Dieu susciterait un prophète à écouter."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–14",
+       "show": "Éphésiens 4:11–14",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ, afin que nous ne soyons plus des enfants, flottants et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction,"
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 18:15",
+       "show": "Deutéronome 18:15",
+       "text": "L'Éternel, ton Dieu, te suscitera du milieu de toi, d'entre tes frères, un prophète comme moi: vous l'écouterez!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres sont mandatés par Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Il y a beaucoup de voix. La sienne est stable."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une famille bâtie sur le Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est bâtie sur les apôtres et les prophètes, et Jésus-Christ est la pierre angulaire. Dieu a promis de donner de nouveau ses paroles dans les derniers jours."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:20",
+       "show": "Éphésiens 2:20",
+       "text": "Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:41",
+       "show": "Moïse 1:41",
+       "text": "Et le jour où les enfants des hommes mépriseront mes paroles et en retireront beaucoup du livre que tu vas écrire, voici, j’en susciterai un autre semblable à toi. Et elles seront de nouveau parmi les enfants des hommes — parmi tous ceux qui croient."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "C’est pourquoi nous ne devons pas chercher à utiliser les paroles des prophètes du passé pour écarter les enseignements des prophètes vivants."
+      },
+      {
+       "t": "p",
+       "text": "Les prophètes d’hier et d’aujourd’hui appartiennent à une même famille."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a suivi le conseil d’un prophète. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Un voyant est plus grand qu’un prophète",
+    "ref": "Mosiah 8:15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le roi Limhi a demandé un jour s’il existait un homme capable de traduire d’anciennes annales. Un homme de son peuple a répondu."
+     },
+     {
+      "t": "quote",
+      "text": "Et le roi dit qu’un voyant est plus grand qu’un prophète."
+     },
+     {
+      "t": "p",
+      "text": "Dieu donne à ses prophètes des dons pour aider toute la famille. Nous sommes bénis parce que quelqu’un accepte de voir pour nous."
+     }
+    ],
+    "show": "Mosiah 8:15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez à un membre de votre famille ce que le conseil d’un prophète a représenté pour lui. Deuxièmement, écoutez son histoire. Troisièmement, partagez-en une de la vôtre."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu aime sa famille et nous donne un prophète. Je sais que ses paroles viennent du Seigneur. Je sais que Jésus-Christ vit et dirige son Église. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un sage aîné dans la famille",
+   "invitations": [
+    "Je vous invite à demander à un membre de votre famille ce que le conseil d’un prophète a représenté pour lui.",
+    "Je vous invite à écouter son histoire.",
+    "Je vous invite à en partager une de la vôtre."
+   ],
+   "blessings": [
+    "Vous entendrez comment le Seigneur a béni votre famille.",
+    "Votre foi sera fortifiée par la sienne.",
+    "Votre famille sera rapprochée."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 32:7",
+    "text": "Rappelle à ton souvenir les anciens jours, Passe en revue les années, génération par génération, Interroge ton père, et il te l'apprendra, Tes vieillards, et ils te le diront.",
+    "show": "Deutéronome 32:7"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une boussole n’a qu’une tâche. Elle indique le nord. On peut marcher longtemps et se perdre. Mais quand on consulte la boussole, on sait où l’on est."
+    },
+    {
+     "t": "p",
+     "text": "Les prophètes nous aident à peu près de la même manière. Ils nous dirigent vers Jésus-Christ. Voici ce que cela signifie."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu nous donne des prophètes pour montrer le chemin. Il l’a toujours fait. Aujourd’hui, nous avons un prophète vivant. Quand nous suivons son conseil, nous gardons le cap."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dieu nous a donné une boussole."
+      },
+      {
+       "t": "p",
+       "text": "Il fait connaître ses desseins à ses prophètes. Et personne ne choisit ce rôle. C’est Dieu qui appelle."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Père céleste a choisi de révéler la vérité à ses enfants par l’intermédiaire d’un prophète."
+      },
+      {
+       "t": "p",
+       "text": "La boussole est un don de Dieu."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Éprouvée et fidèle."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne boussole est faite avec soin. Moïse a été envoyé pour conduire Israël, et Samuel a grandi avec le Seigneur à ses côtés."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 3:10",
+       "show": "Exode 3:10",
+       "text": "Maintenant, va, je t'enverrai auprès de Pharaon, et tu feras sortir d'Égypte mon peuple, les enfants d'Israël."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 3:19",
+       "show": "1 Samuel 3:19",
+       "text": "Samuel grandissait. L'Éternel était avec lui, et il ne laissa tomber à terre aucune de ses paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Un prophète est quelqu’un que Dieu a personnellement préparé, appelé, corrigé, inspiré, repris, sanctifié et soutenu."
+      },
+      {
+       "t": "p",
+       "text": "Dieu l’a rendu prêt."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une boussole pour ce jour."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit que le président de l’Église est voyant, révélateur, traducteur et prophète. L’Église doit prêter attention à ses paroles avec patience et avec foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 107:91–92",
+       "show": "Doctrine et Alliances 107:91–92",
+       "text": "Et de plus, le devoir du Président de l’office de la Haute Prêtrise est de présider l’Église entière et d’être semblable à Moïse; voici, il y a là de la sagesse; oui, d’être voyant, révélateur, traducteur et prophète, ayant tous les dons que Dieu confère au chef de l’Église."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–5",
+       "show": "Doctrine et Alliances 21:4–5",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que les prophètes, voyants et révélateurs constituent le fondement continu de l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Dieu donne encore une direction."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Consultez-la souvent."
+      },
+      {
+       "t": "p",
+       "text": "Une boussole n’aide que si on la regarde. Josaphat a dit que croire les prophètes apporte la force. Le Seigneur nous a dit qui est désigné pour recevoir la révélation pour l’Église."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Chronicles 20:20",
+       "show": "2 Chroniques 20:20",
+       "text": "Le lendemain, ils se mirent en marche de grand matin pour le désert de Tekoa. A leur départ, Josaphat se présenta et dit: Écoutez-moi, Juda et habitants de Jérusalem! Confiez-vous en l'Éternel, votre Dieu, et vous serez affermis; confiez-vous en ses prophètes, et vous réussirez."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 43:3",
+       "show": "Doctrine et Alliances 43:3",
+       "text": "Et vous saurez ceci en toute certitude, que nul autre n’est désigné pour vous, pour recevoir des commandements et des révélations jusqu’à ce que je le reprenne, s’il me reste fidèle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Savoir par révélation qu’il y a un prophète vivant sur la terre change tout."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous la consultons souvent, nous restons sur la bonne voie."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le vrai nord dans la tempête."
+      },
+      {
+       "t": "p",
+       "text": "Paul a dit que Dieu a donné des apôtres et des prophètes pour que nous ne soyons pas emportés à tout vent. Moïse a dit que nous devons écouter le prophète que Dieu suscite."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:11–14",
+       "show": "Éphésiens 4:11–14",
+       "text": "Et il a donné les uns comme apôtres, les autres comme prophètes, les autres comme évangélistes, les autres comme pasteurs et docteurs, pour le perfectionnement des saints en vue de l'œuvre du ministère et de l'édification du corps de Christ, jusqu'à ce que nous soyons tous parvenus à l'unité de la foi et de la connaissance du Fils de Dieu, à l'état d'homme fait, à la mesure de la stature parfaite de Christ, afin que nous ne soyons plus des enfants, flottants et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction,"
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 18:15",
+       "show": "Deutéronome 18:15",
+       "text": "L'Éternel, ton Dieu, te suscitera du milieu de toi, d'entre tes frères, un prophète comme moi: vous l'écouterez!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Prophets, Seers, and Revelators » (titre original anglais) à la conférence générale d’octobre 2004."
+      },
+      {
+       "t": "p",
+       "text": "La Première Présidence et le Collège des douze apôtres sont mandatés par Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Dans la tempête, l’aiguille indique toujours juste."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Vers le Christ."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est bâtie sur les apôtres et les prophètes. Jésus-Christ est la pierre angulaire. Dieu a promis qu’Il donnerait de nouveau ses paroles dans les derniers jours."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:20",
+       "show": "Éphésiens 2:20",
+       "text": "Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:41",
+       "show": "Moïse 1:41",
+       "text": "Et le jour où les enfants des hommes mépriseront mes paroles et en retireront beaucoup du livre que tu vas écrire, voici, j’en susciterai un autre semblable à toi. Et elles seront de nouveau parmi les enfants des hommes — parmi tous ceux qui croient."
+      },
+      {
+       "t": "p",
+       "text": "Elder Allen D. Haynie, des soixante-dix, a donné cet enseignement dans son discours « A Living Prophet for the Latter Days » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "C’est pourquoi nous ne devons pas chercher à utiliser les paroles des prophètes du passé pour écarter les enseignements des prophètes vivants."
+      },
+      {
+       "t": "p",
+       "text": "Tout vrai prophète montre le Sauveur."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a suivi le conseil d’un prophète. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jusqu’aux temps du rétablissement de toutes choses",
+    "ref": "Acts 3:21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Pierre a parlé à une foule de Jésus-Christ et de ce qui viendrait dans les derniers jours."
+     },
+     {
+      "t": "quote",
+      "text": "que le ciel doit recevoir jusqu'aux temps du rétablissement de toutes choses, dont Dieu a parlé anciennement par la bouche de ses saints prophètes."
+     },
+     {
+      "t": "p",
+      "text": "Dieu parle par des prophètes depuis le commencement. Il le fait encore."
+     }
+    ],
+    "show": "Actes 3:21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous où vous avez le plus besoin de direction. Deuxièmement, cherchez le conseil du prophète sur ce sujet. Troisièmement, suivez-en une partie cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu parle par ses prophètes. Je sais qu’Il en a appelé un pour diriger son Église aujourd’hui. Je sais qu’ils montrent tous Jésus-Christ. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une boussole",
+   "invitations": [
+    "Je vous invite à vous demander où vous avez le plus besoin de direction.",
+    "Je vous invite à chercher le conseil du prophète sur ce sujet.",
+    "Je vous invite à en suivre une partie cette semaine."
+   ],
+   "blessings": [
+    "Vous trouverez une direction pour votre propre besoin.",
+    "Vous sentirez l’Esprit le confirmer.",
+    "Vous marcherez avec plus d’assurance."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Allen D. Haynie",
+    "Talk": "« A Living Prophet for the Latter Days » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Allen D. Haynie",
+    "Talk": "« A Living Prophet for the Latter Days » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Jeffrey R. Holland",
+    "Talk": "« Prophets, Seers, and Revelators » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2004 (Ensign, nov. 2004, p. 6–9)"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Allen D. Haynie",
+    "Talk": "« A Living Prophet for the Latter Days » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Jeffrey R. Holland",
+    "Talk": "« Prophets, Seers, and Revelators » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2004"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Allen D. Haynie",
+    "Talk": "« A Living Prophet for the Latter Days » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un phare",
+    "Story": "Noé et l’arche",
+    "Reference": "Genèse 6:13–14"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Des prévisions météo",
+    "Story": "Puisse tout le peuple de l’Éternel être composé de prophètes",
+    "Reference": "Nombres 11:29"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un guide de montagne",
+    "Story": "La faim et la soif d’entendre",
+    "Reference": "Amos 8:11–12"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un sage aîné dans la famille",
+    "Story": "Un voyant est plus grand qu’un prophète",
+    "Reference": "Mosiah 8:15"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une boussole",
+    "Story": "Jusqu’aux temps du rétablissement de toutes choses",
+    "Reference": "Actes 3:21"
+   }
+  ],
+  "verses": "Amos 3:7; Hébreux 5:4; Exode 3:10; 1 Samuel 3:19; Doctrine et Alliances 107:91–92; 21:4–5; 2 Chroniques 20:20; Doctrine et Alliances 43:3; Éphésiens 4:11–14; Deutéronome 18:15; Éphésiens 2:20; Moïse 1:41."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

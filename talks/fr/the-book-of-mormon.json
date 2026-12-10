@@ -1,0 +1,1565 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-book-of-mormon",
+ "title": "Le Livre de Mormon",
+ "phase": 4,
+ "order": 5,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Certains puzzles ont une pièce qui semble petite. Mais l’image n’est pas complète sans elle."
+    },
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon est une pièce de ce genre. Il s’accorde avec la Bible, et l’image de Jésus-Christ est plus complète avec les deux. Aujourd’hui, je veux parler de ce livre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon est un autre témoignage de Jésus-Christ. Il s’ajoute à la Bible. Nous pouvons savoir qu’il est vrai en le demandant à Dieu. Il a été écrit pour notre époque. Il nous donne un fondement sûr et quelque chose de bon à partager."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une pièce qui s’ajuste."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a dit qu’ils parlent du Christ, se réjouissent dans le Christ et écrivent sur le Christ. À la fin de son récit, il a exhorté chacun à croire au Christ et a dit que ces paroles nous enseignent à faire le bien."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 33:10",
+       "show": "2 Néphi 33:10",
+       "text": "Et maintenant, mes frères bien-aimés, et toi aussi, Juif, et vous toutes, extrémités de la terre, écoutez ces paroles et croyez au Christ; et si vous ne croyez pas en ces paroles, croyez au Christ. Et si vous croyez au Christ, vous croirez en ces paroles, car elles sont les paroles du Christ, et il me les a données; et elles enseignent à tous les hommes qu’ils doivent faire le bien."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a dit ceci du Livre de Mormon dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que c’est un autre témoignage de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Son but tout entier est de Le montrer."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Deux récits, un seul but."
+      },
+      {
+       "t": "p",
+       "text": "Ézéchiel a écrit sur deux bâtons, l’un pour Juda et l’autre pour Joseph, réunis en un seul. On a dit à Joseph d’autrefois que les écrits des deux peuples croîtraient ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 37:16–17",
+       "show": "Ézéchiel 37:16–17",
+       "text": "Et toi, fils de l'homme, prends une pièce de bois, et écris dessus: Pour Juda et pour les enfants d'Israël qui lui sont associés. Prends une autre pièce de bois, et écris dessus: Pour Joseph, bois d'Éphraïm et de toute la maison d'Israël qui lui est associée. Rapproche-les l'une et l'autre pour en former une seule pièce, en sorte qu'elles soient unies dans ta main."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:12",
+       "show": "2 Néphi 3:12",
+       "text": "C’est pourquoi, le fruit de tes reins écrira, et le fruit des reins de Juda écrira, et ce qui sera écrit par le fruit de tes reins, et aussi ce qui sera écrit par le fruit des reins de Juda, se rejoindra pour confondre les fausses doctrines, et mettre fin aux querelles, et faire régner la paix parmi le fruit de tes reins, et le faire parvenir à la connaissance de ses pères dans les derniers jours, et aussi à la connaissance de mes alliances, dit le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Joseph Smith a dit ceci, cité dans l’introduction du Livre de Mormon. C’est une déclaration d’un prophète, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit aux frères que le Livre de Mormon était le plus correct de tous les livres sur la terre et la clef de voûte de notre religion, et qu’un homme se rapprocherait plus de Dieu en suivant ses préceptes qu’en suivant ceux de tout autre livre."
+      },
+      {
+       "t": "p",
+       "text": "La Bible et le Livre de Mormon se tiennent côte à côte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Vous pouvez savoir qu’il est vrai."
+      },
+      {
+       "t": "p",
+       "text": "Moroni nous a invités à demander à Dieu avec un cœur sincère. Le Sauveur a dit que, si nous choisissons de faire la volonté de Dieu, nous saurons."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "John 7:17",
+       "show": "Jean 7:17",
+       "text": "Si quelqu'un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu, ou si je parle de mon chef."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Livre de Mormon est véritablement la parole de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "L’invitation est ouverte à tous."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Fait pour notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Mormon a dit qu’il a vu notre temps et qu’il nous a parlé comme si nous étions présents. Moroni a dit qu’un jour nous nous souviendrons de ses paroles devant Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 8:34–35",
+       "show": "Mormon 8:34–35",
+       "text": "Voici, le Seigneur m’a montré des choses grandes et merveilleuses concernant ce qui doit venir sous peu, ce jour-là où ces choses paraîtront parmi vous. Voici, je vous parle comme si vous étiez présents, et cependant vous ne l’êtes pas. Mais voici, Jésus-Christ vous a montrés à moi, et je sais ce que vous faites."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:27",
+       "show": "Moroni 10:27",
+       "text": "Et je vous exhorte à vous souvenir de ces choses; car le temps vient rapidement où vous saurez que je ne mens pas, car vous me verrez à la barre de Dieu; et le Seigneur Dieu vous dira: Ne vous ai-je pas annoncé mes paroles, qui ont été écrites par cet homme, semblable à quelqu’un qui crie d’entre les morts, oui, comme quelqu’un qui parle de la poussière?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « The Book of Mormon Is the Word of God » (titre original anglais), paru dans l’Ensign de janvier 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que le Livre de Mormon a été écrit pour nous aujourd’hui. Dieu est l’auteur du livre. C’est le récit d’un peuple déchu, compilé par des hommes inspirés pour notre bénédiction. Ce peuple n’a jamais eu le livre : il était destiné à nous. Mormon, l’ancien prophète dont le livre porte le nom, a abrégé des siècles de récits. Dieu, qui connaît la fin depuis le commencement, lui a dit ce qu’il devait inclure dans son abrégé et dont nous aurions besoin à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Le livre répond aux questions que nous nous posons aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un fondement sûr."
+      },
+      {
+       "t": "p",
+       "text": "Hélaman a dit à ses fils de bâtir sur le Christ, le rocher. Néphi a dit d’aller de l’avant et de nous faire un festin de la parole du Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:12",
+       "show": "Hélaman 5:12",
+       "text": "Et maintenant, mes fils, souvenez-vous, souvenez-vous que c’est sur le roc de notre Rédempteur, qui est le Christ, le Fils de Dieu, que vous devez bâtir votre fondation; afin que lorsque le diable enverra ses vents puissants, oui, ses traits dans le tourbillon, oui, lorsque toute sa grêle et sa puissante tempête s’abattront sur vous, cela n’ait aucun pouvoir sur vous, pour vous entraîner en bas jusqu’au gouffre de misère et de malheur sans fin, à cause du roc sur lequel vous êtes bâtis, qui est une fondation sûre, une fondation telle que si les hommes construisent sur elle, ils ne peuvent tomber."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:20",
+       "show": "2 Néphi 31:20",
+       "text": "C’est pourquoi, vous devez marcher résolument, avec constance dans le Christ, ayant une espérance d’une pureté parfaite et l’amour de Dieu et de tous les hommes; c’est pourquoi, si vous marchez résolument, vous faisant un festin de la parole du Christ, et persévérez jusqu’à la fin, voici, ainsi dit le Père: Vous aurez la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safety for the Soul » (titre original anglais) à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu pourvoit toujours à la sécurité de l’âme, et qu’avec le Livre de Mormon, Il l’a fait de nouveau à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Nous n’avons pas à affronter seuls les tempêtes."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Partagez le fruit."
+      },
+      {
+       "t": "p",
+       "text": "Léhi a trouvé la joie dans le fruit et a voulu que sa famille en ait aussi. Alma voulait amener des âmes à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:10–12",
+       "show": "1 Néphi 8:10–12",
+       "text": "Et il arriva que je vis un arbre dont le fruit était désirable pour rendre heureux. Et il arriva que je m’avançai et que j’en mangeai du fruit; et je vis qu’il était très doux, au-delà de tout ce que j’avais jamais goûté auparavant. Oui, et je vis que son fruit était blanc, au point de dépasser en blancheur tout ce que j’avais jamais vu. Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 29:9",
+       "show": "Alma 29:9",
+       "text": "Je sais ce que le Seigneur m’a commandé, et j’y mets ma gloire. Mais je ne me glorifie pas de moi-même, mais je tire ma gloire de ce que le Seigneur m’a commandé; oui, et c’est là ma gloire, de pouvoir, peut-être, être un instrument entre les mains de Dieu pour amener quelque âme au repentir; et c’est là ma joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il contient les réponses aux questions les plus pressantes de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Quand quelque chose nous aide, nous voulons que les autres l’aient aussi."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai concernant le Livre de Mormon. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi trouve un moyen",
+    "ref": "1 Nephi 3:7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "On a demandé à Néphi de rapporter les plaques d’airain, et cela semblait impossible. Il a répondu à son père."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que moi, Néphi, je dis à mon père: J’irai et je ferai la chose que le Seigneur a commandée, car je sais que le Seigneur ne donne pas de commandements aux enfants des hommes sans leur préparer la voie pour qu’ils puissent accomplir ce qu’il leur commande."
+     },
+     {
+      "t": "p",
+      "text": "Les plaques étaient difficiles à obtenir. Mais elles contenaient les paroles dont la famille avait besoin. De la même façon, le Livre de Mormon peut combler les vides de notre vie."
+     }
+    ],
+    "show": "1 Néphi 3:7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez chaque jour une heure pour lire, même cinq minutes. Deuxièmement, demandez à Dieu ce qu’Il veut que vous appreniez. Troisièmement, parlez cette semaine à une personne de quelque chose que vous avez trouvé."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Livre de Mormon est vrai. Il m’a rapproché de Dieu. Il rend témoignage de Jésus-Christ à chaque page. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une pièce de puzzle qui s’ajuste",
+   "invitations": [
+    "Je vous invite à choisir chaque jour une heure pour lire, même cinq minutes.",
+    "Je vous invite à demander à Dieu ce qu’Il veut que vous appreniez.",
+    "Je vous invite à parler cette semaine à une personne de quelque chose que vous avez trouvé."
+   ],
+   "blessings": [
+    "Vous vous rapprocherez de Dieu.",
+    "Vous serez instruit par l’Esprit.",
+    "Votre témoignage grandira en le partageant."
+   ],
+   "closingVerse": {
+    "ref": "Moroni 7:19",
+    "text": "C’est pourquoi, je vous supplie, frères, de rechercher diligemment dans la lumière du Christ afin de discerner le bien du mal; et si vous vous saisissez de toute bonne chose, et ne la condamnez pas, vous serez certainement enfants du Christ.",
+    "show": "Moroni 7:19"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une capsule temporelle est scellée pour être ouverte par des gens du futur. Celui qui la remplit pense à ce dont ils auront besoin."
+    },
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon est comme cela. D’anciens prophètes l’ont écrit pour nous, et Dieu l’a gardé en sécurité. Ouvrons-le ensemble."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon a été écrit pour notre époque. Il montre Jésus-Christ. Il s’ajoute à la Bible, et il nous invite à demander à Dieu s’il est vrai. Il nous donne de la force et quelque chose à partager."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le message principal."
+      },
+      {
+       "t": "p",
+       "text": "Chaque auteur du livre avait un seul sujet. Néphi a dit qu’ils parlent du Christ et écrivent sur le Christ. Il a dit que ces paroles sont les paroles du Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 33:10",
+       "show": "2 Néphi 33:10",
+       "text": "Et maintenant, mes frères bien-aimés, et toi aussi, Juif, et vous toutes, extrémités de la terre, écoutez ces paroles et croyez au Christ; et si vous ne croyez pas en ces paroles, croyez au Christ. Et si vous croyez au Christ, vous croirez en ces paroles, car elles sont les paroles du Christ, et il me les a données; et elles enseignent à tous les hommes qu’ils doivent faire le bien."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a dit ceci du Livre de Mormon dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que c’est un autre témoignage de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le message qu’il contient, c’est le Christ."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Deux récits, réunis."
+      },
+      {
+       "t": "p",
+       "text": "Ézéchiel a vu deux bâtons devenir un seul. Il a été promis à Joseph d’autrefois que les écrits de deux peuples croîtraient ensemble pour apporter la paix et la vérité."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 37:16–17",
+       "show": "Ézéchiel 37:16–17",
+       "text": "Et toi, fils de l'homme, prends une pièce de bois, et écris dessus: Pour Juda et pour les enfants d'Israël qui lui sont associés. Prends une autre pièce de bois, et écris dessus: Pour Joseph, bois d'Éphraïm et de toute la maison d'Israël qui lui est associée. Rapproche-les l'une et l'autre pour en former une seule pièce, en sorte qu'elles soient unies dans ta main."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:12",
+       "show": "2 Néphi 3:12",
+       "text": "C’est pourquoi, le fruit de tes reins écrira, et le fruit des reins de Juda écrira, et ce qui sera écrit par le fruit de tes reins, et aussi ce qui sera écrit par le fruit des reins de Juda, se rejoindra pour confondre les fausses doctrines, et mettre fin aux querelles, et faire régner la paix parmi le fruit de tes reins, et le faire parvenir à la connaissance de ses pères dans les derniers jours, et aussi à la connaissance de mes alliances, dit le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Joseph Smith a dit ceci, cité dans l’introduction du Livre de Mormon. C’est une déclaration d’un prophète, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit aux frères que le Livre de Mormon était le plus correct de tous les livres sur la terre et la clef de voûte de notre religion, et qu’un homme se rapprocherait plus de Dieu en suivant ses préceptes qu’en suivant ceux de tout autre livre."
+      },
+      {
+       "t": "p",
+       "text": "Deux récits qui travaillent ensemble."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Ouvrez-le et voyez."
+      },
+      {
+       "t": "p",
+       "text": "Une boîte scellée ne montre rien tant qu’on ne l’ouvre pas. Moroni nous a invités à lire et à demander à Dieu. Le Sauveur a dit que ceux qui font sa volonté sauront."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "John 7:17",
+       "show": "Jean 7:17",
+       "text": "Si quelqu'un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu, ou si je parle de mon chef."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Livre de Mormon est véritablement la parole de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "La seule façon de savoir est de l’ouvrir et de demander."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Rempli pour vous."
+      },
+      {
+       "t": "p",
+       "text": "Les auteurs ont vu notre époque. Mormon a dit qu’il nous parlait comme si nous étions là. Moroni a dit qu’un jour nous nous tiendrons devant Dieu et nous souviendrons de ses paroles."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 8:34–35",
+       "show": "Mormon 8:34–35",
+       "text": "Voici, le Seigneur m’a montré des choses grandes et merveilleuses concernant ce qui doit venir sous peu, ce jour-là où ces choses paraîtront parmi vous. Voici, je vous parle comme si vous étiez présents, et cependant vous ne l’êtes pas. Mais voici, Jésus-Christ vous a montrés à moi, et je sais ce que vous faites."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:27",
+       "show": "Moroni 10:27",
+       "text": "Et je vous exhorte à vous souvenir de ces choses; car le temps vient rapidement où vous saurez que je ne mens pas, car vous me verrez à la barre de Dieu; et le Seigneur Dieu vous dira: Ne vous ai-je pas annoncé mes paroles, qui ont été écrites par cet homme, semblable à quelqu’un qui crie d’entre les morts, oui, comme quelqu’un qui parle de la poussière?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « The Book of Mormon Is the Word of God » (titre original anglais), paru dans l’Ensign de janvier 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que le Livre de Mormon a été écrit pour nous aujourd’hui. Dieu est l’auteur du livre. C’est le récit d’un peuple déchu, compilé par des hommes inspirés pour notre bénédiction. Ce peuple n’a jamais eu le livre : il était destiné à nous. Mormon, l’ancien prophète dont le livre porte le nom, a abrégé des siècles de récits. Dieu, qui connaît la fin depuis le commencement, lui a dit ce qu’il devait inclure dans son abrégé et dont nous aurions besoin à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Il a été rempli en pensant à vous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Fait pour durer."
+      },
+      {
+       "t": "p",
+       "text": "Hélaman a dit à ses fils de bâtir sur le rocher du Christ. Néphi a dit d’aller de l’avant avec espérance, en nous faisant un festin de la parole du Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:12",
+       "show": "Hélaman 5:12",
+       "text": "Et maintenant, mes fils, souvenez-vous, souvenez-vous que c’est sur le roc de notre Rédempteur, qui est le Christ, le Fils de Dieu, que vous devez bâtir votre fondation; afin que lorsque le diable enverra ses vents puissants, oui, ses traits dans le tourbillon, oui, lorsque toute sa grêle et sa puissante tempête s’abattront sur vous, cela n’ait aucun pouvoir sur vous, pour vous entraîner en bas jusqu’au gouffre de misère et de malheur sans fin, à cause du roc sur lequel vous êtes bâtis, qui est une fondation sûre, une fondation telle que si les hommes construisent sur elle, ils ne peuvent tomber."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:20",
+       "show": "2 Néphi 31:20",
+       "text": "C’est pourquoi, vous devez marcher résolument, avec constance dans le Christ, ayant une espérance d’une pureté parfaite et l’amour de Dieu et de tous les hommes; c’est pourquoi, si vous marchez résolument, vous faisant un festin de la parole du Christ, et persévérez jusqu’à la fin, voici, ainsi dit le Père: Vous aurez la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safety for the Soul » (titre original anglais) à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu pourvoit toujours à la sécurité de l’âme, et qu’avec le Livre de Mormon, Il l’a fait de nouveau à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Ce qui a été scellé pour nous tient toujours."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Transmettez-le."
+      },
+      {
+       "t": "p",
+       "text": "Léhi a goûté le fruit et a voulu que sa famille le goûte aussi. Alma a souhaité être un instrument entre les mains de Dieu pour le bien des autres."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:10–12",
+       "show": "1 Néphi 8:10–12",
+       "text": "Et il arriva que je vis un arbre dont le fruit était désirable pour rendre heureux. Et il arriva que je m’avançai et que j’en mangeai du fruit; et je vis qu’il était très doux, au-delà de tout ce que j’avais jamais goûté auparavant. Oui, et je vis que son fruit était blanc, au point de dépasser en blancheur tout ce que j’avais jamais vu. Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 29:9",
+       "show": "Alma 29:9",
+       "text": "Je sais ce que le Seigneur m’a commandé, et j’y mets ma gloire. Mais je ne me glorifie pas de moi-même, mais je tire ma gloire de ce que le Seigneur m’a commandé; oui, et c’est là ma gloire, de pouvoir, peut-être, être un instrument entre les mains de Dieu pour amener quelque âme au repentir; et c’est là ma joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il contient les réponses aux questions les plus pressantes de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne nouvelle est faite pour être partagée."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où le Livre de Mormon l’a béni. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Par des choses petites et simples",
+    "ref": "Alma 37:6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a donné à son fils Hélaman les annales sacrées et lui a dit comment les garder."
+     },
+     {
+      "t": "quote",
+      "text": "Or, il se peut que tu penses que c’est là folie de ma part; mais voici, je te dis que c’est par des choses petites et simples que de grandes choses sont réalisées; et de petits moyens confondent, dans de nombreux cas, les sages."
+     },
+     {
+      "t": "p",
+      "text": "Un livre conservé pendant des centaines d’années peut sembler une petite chose. Mais Dieu utilise des moyens petits et simples pour bénir de nombreuses vies. Le Livre de Mormon en est un."
+     }
+    ],
+    "show": "Alma 37:6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, lisez quelques versets et demandez : « Pourquoi le Seigneur a-t-Il mis cela dans le livre pour moi ? » Deuxièmement, écrivez ce qui vous vient à l’esprit. Troisièmement, notez chaque semaine ce que vous apprenez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Livre de Mormon est la parole de Dieu. Je sais qu’il a été écrit pour nous. Je sais qu’il nous conduit à Jésus-Christ. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une capsule temporelle",
+   "invitations": [
+    "Je vous invite à lire quelques versets et à demander : « Pourquoi le Seigneur a-t-Il mis cela dans le livre pour moi ? »",
+    "Je vous invite à écrire ce qui vous vient à l’esprit.",
+    "Je vous invite à noter chaque semaine ce que vous apprenez."
+   ],
+   "blessings": [
+    "Vous trouverez des messages écrits pour vous.",
+    "Vous vous souviendrez de ce que l’Esprit enseigne.",
+    "Vous verrez votre progrès."
+   ],
+   "closingVerse": {
+    "ref": "Moroni 7:13",
+    "text": "Mais voici, ce qui est de Dieu invite et incite continuellement à faire ce qui est bien; c’est pourquoi, tout ce qui invite et incite à faire le bien, et à aimer Dieu, et à le servir, est inspiré de Dieu.",
+    "show": "Moroni 7:13"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "On ne peut pas connaître le goût d’un fruit en lisant à son sujet. Il faut le goûter."
+    },
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon fonctionne ainsi. Nous pouvons lire ce que disent les autres, mais la meilleure preuve vient quand nous l’essayons nous-mêmes."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon est un autre témoin de Jésus-Christ. Avec la Bible, il enseigne son Évangile. Chacun peut le mettre à l’épreuve en le lisant, en priant et en vivant ce qu’il enseigne. Il a été écrit pour nous, et il nous garde stables."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "De quoi il parle."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a dit que les auteurs se réjouissent dans le Christ et écrivent sur Lui. Il a dit que le livre enseigne à tous les hommes à faire le bien."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 33:10",
+       "show": "2 Néphi 33:10",
+       "text": "Et maintenant, mes frères bien-aimés, et toi aussi, Juif, et vous toutes, extrémités de la terre, écoutez ces paroles et croyez au Christ; et si vous ne croyez pas en ces paroles, croyez au Christ. Et si vous croyez au Christ, vous croirez en ces paroles, car elles sont les paroles du Christ, et il me les a données; et elles enseignent à tous les hommes qu’ils doivent faire le bien."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a dit ceci du Livre de Mormon dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que c’est un autre témoignage de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "La première chose à goûter, c’est combien il enseigne sur Lui."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Deux témoins."
+      },
+      {
+       "t": "p",
+       "text": "Ézéchiel a vu deux bâtons devenir un seul. Joseph d’autrefois a appris que les deux récits croîtraient ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 37:16–17",
+       "show": "Ézéchiel 37:16–17",
+       "text": "Et toi, fils de l'homme, prends une pièce de bois, et écris dessus: Pour Juda et pour les enfants d'Israël qui lui sont associés. Prends une autre pièce de bois, et écris dessus: Pour Joseph, bois d'Éphraïm et de toute la maison d'Israël qui lui est associée. Rapproche-les l'une et l'autre pour en former une seule pièce, en sorte qu'elles soient unies dans ta main."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:12",
+       "show": "2 Néphi 3:12",
+       "text": "C’est pourquoi, le fruit de tes reins écrira, et le fruit des reins de Juda écrira, et ce qui sera écrit par le fruit de tes reins, et aussi ce qui sera écrit par le fruit des reins de Juda, se rejoindra pour confondre les fausses doctrines, et mettre fin aux querelles, et faire régner la paix parmi le fruit de tes reins, et le faire parvenir à la connaissance de ses pères dans les derniers jours, et aussi à la connaissance de mes alliances, dit le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Joseph Smith a dit ceci, cité dans l’introduction du Livre de Mormon. C’est une déclaration d’un prophète, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit aux frères que le Livre de Mormon était le plus correct de tous les livres sur la terre et la clef de voûte de notre religion, et qu’un homme se rapprocherait plus de Dieu en suivant ses préceptes qu’en suivant ceux de tout autre livre."
+      },
+      {
+       "t": "p",
+       "text": "Deux témoins rendent la vérité plus forte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Goûtez et voyez."
+      },
+      {
+       "t": "p",
+       "text": "Moroni nous a dit comment le savoir. Le Sauveur a dit que faire sa volonté amène à savoir."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "John 7:17",
+       "show": "Jean 7:17",
+       "text": "Si quelqu'un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu, ou si je parle de mon chef."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Livre de Mormon est véritablement la parole de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "L’épreuve est simple. Lisez, demandez et vivez-le."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Écrit en pensant à vous."
+      },
+      {
+       "t": "p",
+       "text": "Mormon a parlé à travers les âges comme si nous étions là. Moroni a dit que nous entendrons de nouveau ses paroles devant Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 8:34–35",
+       "show": "Mormon 8:34–35",
+       "text": "Voici, le Seigneur m’a montré des choses grandes et merveilleuses concernant ce qui doit venir sous peu, ce jour-là où ces choses paraîtront parmi vous. Voici, je vous parle comme si vous étiez présents, et cependant vous ne l’êtes pas. Mais voici, Jésus-Christ vous a montrés à moi, et je sais ce que vous faites."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:27",
+       "show": "Moroni 10:27",
+       "text": "Et je vous exhorte à vous souvenir de ces choses; car le temps vient rapidement où vous saurez que je ne mens pas, car vous me verrez à la barre de Dieu; et le Seigneur Dieu vous dira: Ne vous ai-je pas annoncé mes paroles, qui ont été écrites par cet homme, semblable à quelqu’un qui crie d’entre les morts, oui, comme quelqu’un qui parle de la poussière?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « The Book of Mormon Is the Word of God » (titre original anglais), paru dans l’Ensign de janvier 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que le Livre de Mormon a été écrit pour nous aujourd’hui. Dieu est l’auteur du livre. C’est le récit d’un peuple déchu, compilé par des hommes inspirés pour notre bénédiction. Ce peuple n’a jamais eu le livre : il était destiné à nous. Mormon, l’ancien prophète dont le livre porte le nom, a abrégé des siècles de récits. Dieu, qui connaît la fin depuis le commencement, lui a dit ce qu’il devait inclure dans son abrégé et dont nous aurions besoin à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Les leçons sont destinées à nous, maintenant."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Stable dans la tempête."
+      },
+      {
+       "t": "p",
+       "text": "Hélaman a dit de bâtir sur le rocher du Christ. Néphi a dit de continuer, nourris de sa parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:12",
+       "show": "Hélaman 5:12",
+       "text": "Et maintenant, mes fils, souvenez-vous, souvenez-vous que c’est sur le roc de notre Rédempteur, qui est le Christ, le Fils de Dieu, que vous devez bâtir votre fondation; afin que lorsque le diable enverra ses vents puissants, oui, ses traits dans le tourbillon, oui, lorsque toute sa grêle et sa puissante tempête s’abattront sur vous, cela n’ait aucun pouvoir sur vous, pour vous entraîner en bas jusqu’au gouffre de misère et de malheur sans fin, à cause du roc sur lequel vous êtes bâtis, qui est une fondation sûre, une fondation telle que si les hommes construisent sur elle, ils ne peuvent tomber."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:20",
+       "show": "2 Néphi 31:20",
+       "text": "C’est pourquoi, vous devez marcher résolument, avec constance dans le Christ, ayant une espérance d’une pureté parfaite et l’amour de Dieu et de tous les hommes; c’est pourquoi, si vous marchez résolument, vous faisant un festin de la parole du Christ, et persévérez jusqu’à la fin, voici, ainsi dit le Père: Vous aurez la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safety for the Soul » (titre original anglais) à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu pourvoit toujours à la sécurité de l’âme, et qu’avec le Livre de Mormon, Il l’a fait de nouveau à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Il nous garde stables quand tout vacille."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Offrez un avant-goût."
+      },
+      {
+       "t": "p",
+       "text": "Léhi n’a pas gardé le fruit pour lui. Alma souhaitait amener les autres à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:10–12",
+       "show": "1 Néphi 8:10–12",
+       "text": "Et il arriva que je vis un arbre dont le fruit était désirable pour rendre heureux. Et il arriva que je m’avançai et que j’en mangeai du fruit; et je vis qu’il était très doux, au-delà de tout ce que j’avais jamais goûté auparavant. Oui, et je vis que son fruit était blanc, au point de dépasser en blancheur tout ce que j’avais jamais vu. Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 29:9",
+       "show": "Alma 29:9",
+       "text": "Je sais ce que le Seigneur m’a commandé, et j’y mets ma gloire. Mais je ne me glorifie pas de moi-même, mais je tire ma gloire de ce que le Seigneur m’a commandé; oui, et c’est là ma gloire, de pouvoir, peut-être, être un instrument entre les mains de Dieu pour amener quelque âme au repentir; et c’est là ma joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il contient les réponses aux questions les plus pressantes de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Invitez un ami à essayer."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai concernant le Livre de Mormon. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Essayer la graine",
+    "ref": "Alma 32:28",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a enseigné à une foule comment mettre à l’épreuve la parole de Dieu, à l’aide d’une graine."
+     },
+     {
+      "t": "quote",
+      "text": "Maintenant, nous allons comparer la parole à une semence. Or, si vous faites de la place pour qu’une semence puisse être plantée dans votre cœur, voici, si c’est une vraie semence, ou une bonne semence, si vous ne la chassez pas par votre incrédulité en résistant à l’Esprit du Seigneur, voici, elle commencera à gonfler dans votre sein; et lorsque vous sentirez ces mouvements de gonflement, vous commencerez à dire en vous-mêmes: Il faut nécessairement que ce soit une bonne semence, ou que la parole soit bonne, car elle commence à m’épanouir l’âme; oui, elle commence à m’éclairer l’intelligence, oui, elle commence à m’être délicieuse."
+     },
+     {
+      "t": "p",
+      "text": "Nous n’avons pas besoin d’avoir toutes les réponses d’abord. Il nous suffit de donner à la parole de la place pour grandir. Ensuite nous pouvons voir ce qu’elle fait en nous."
+     }
+    ],
+    "show": "Alma 32:28"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un chapitre et lisez-le lentement. Deuxièmement, priez et demandez à Dieu s’il est vrai. Troisièmement, faites cette semaine une chose qu’il enseigne et remarquez ce qui change."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "J’ai essayé la parole, et je sais qu’elle est bonne. Le Livre de Mormon m’a aidé à connaître Jésus-Christ. Je sais qu’il est vrai. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un test de dégustation",
+   "invitations": [
+    "Je vous invite à choisir un chapitre et à le lire lentement.",
+    "Je vous invite à prier et à demander à Dieu s’il est vrai.",
+    "Je vous invite à faire cette semaine une chose qu’il enseigne et à remarquer ce qui change."
+   ],
+   "blessings": [
+    "Vous recevrez un témoignage du Saint-Esprit.",
+    "Votre prière recevra une réponse.",
+    "Vous verrez le fruit de ce que vous lisez et mettez en pratique."
+   ],
+   "closingVerse": {
+    "ref": "Alma 32:43",
+    "text": "Alors, mes frères, vous récolterez les récompenses de votre foi, et de votre diligence, et de votre patience, et de votre longanimité, attendant que l’arbre vous donne du fruit.",
+    "show": "Alma 32:43"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Certaines voix sont discrètes, et on ne les entend que lorsqu’on écoute. Ce sont celles qui méritent la confiance."
+    },
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon porte une voix de ce genre. Elle est calme, constante et sûre. Écoutons."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon parle de Jésus-Christ. Il se tient avec la Bible. Dieu nous dira qu’il est vrai si nous le Lui demandons. Il a été écrit pour notre époque, et il nous garde stables. Nous pouvons le partager."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La voix parle du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a dit que les auteurs parlent du Christ et écrivent sur le Christ. Chaque page Le montre."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 33:10",
+       "show": "2 Néphi 33:10",
+       "text": "Et maintenant, mes frères bien-aimés, et toi aussi, Juif, et vous toutes, extrémités de la terre, écoutez ces paroles et croyez au Christ; et si vous ne croyez pas en ces paroles, croyez au Christ. Et si vous croyez au Christ, vous croirez en ces paroles, car elles sont les paroles du Christ, et il me les a données; et elles enseignent à tous les hommes qu’ils doivent faire le bien."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a dit ceci du Livre de Mormon dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que c’est un autre témoignage de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elle ressemble au Sauveur."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Deux voix en harmonie."
+      },
+      {
+       "t": "p",
+       "text": "Ézéchiel a écrit sur deux bâtons réunis dans une seule main. On a dit à Joseph d’autrefois que deux récits croîtraient ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 37:16–17",
+       "show": "Ézéchiel 37:16–17",
+       "text": "Et toi, fils de l'homme, prends une pièce de bois, et écris dessus: Pour Juda et pour les enfants d'Israël qui lui sont associés. Prends une autre pièce de bois, et écris dessus: Pour Joseph, bois d'Éphraïm et de toute la maison d'Israël qui lui est associée. Rapproche-les l'une et l'autre pour en former une seule pièce, en sorte qu'elles soient unies dans ta main."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:12",
+       "show": "2 Néphi 3:12",
+       "text": "C’est pourquoi, le fruit de tes reins écrira, et le fruit des reins de Juda écrira, et ce qui sera écrit par le fruit de tes reins, et aussi ce qui sera écrit par le fruit des reins de Juda, se rejoindra pour confondre les fausses doctrines, et mettre fin aux querelles, et faire régner la paix parmi le fruit de tes reins, et le faire parvenir à la connaissance de ses pères dans les derniers jours, et aussi à la connaissance de mes alliances, dit le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Joseph Smith a dit ceci, cité dans l’introduction du Livre de Mormon. C’est une déclaration d’un prophète, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit aux frères que le Livre de Mormon était le plus correct de tous les livres sur la terre et la clef de voûte de notre religion, et qu’un homme se rapprocherait plus de Dieu en suivant ses préceptes qu’en suivant ceux de tout autre livre."
+      },
+      {
+       "t": "p",
+       "text": "Elles disent la même chose avec deux voix."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Écoutez et demandez."
+      },
+      {
+       "t": "p",
+       "text": "Moroni a dit de demander à Dieu avec un cœur sincère. Le Sauveur a promis que ceux qui font sa volonté sauront."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "John 7:17",
+       "show": "Jean 7:17",
+       "text": "Si quelqu'un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu, ou si je parle de mon chef."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Livre de Mormon est véritablement la parole de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le Saint-Esprit parlera quand nous demanderons."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une voix pour notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Mormon a dit qu’il nous parlait comme si nous étions présents. Moroni a dit que ses paroles nous seront rappelées devant Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 8:34–35",
+       "show": "Mormon 8:34–35",
+       "text": "Voici, le Seigneur m’a montré des choses grandes et merveilleuses concernant ce qui doit venir sous peu, ce jour-là où ces choses paraîtront parmi vous. Voici, je vous parle comme si vous étiez présents, et cependant vous ne l’êtes pas. Mais voici, Jésus-Christ vous a montrés à moi, et je sais ce que vous faites."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:27",
+       "show": "Moroni 10:27",
+       "text": "Et je vous exhorte à vous souvenir de ces choses; car le temps vient rapidement où vous saurez que je ne mens pas, car vous me verrez à la barre de Dieu; et le Seigneur Dieu vous dira: Ne vous ai-je pas annoncé mes paroles, qui ont été écrites par cet homme, semblable à quelqu’un qui crie d’entre les morts, oui, comme quelqu’un qui parle de la poussière?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « The Book of Mormon Is the Word of God » (titre original anglais), paru dans l’Ensign de janvier 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que le Livre de Mormon a été écrit pour nous aujourd’hui. Dieu est l’auteur du livre. C’est le récit d’un peuple déchu, compilé par des hommes inspirés pour notre bénédiction. Ce peuple n’a jamais eu le livre : il était destiné à nous. Mormon, l’ancien prophète dont le livre porte le nom, a abrégé des siècles de récits. Dieu, qui connaît la fin depuis le commencement, lui a dit ce qu’il devait inclure dans son abrégé et dont nous aurions besoin à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Elle était destinée au temps où nous vivons."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une voix qui affermit."
+      },
+      {
+       "t": "p",
+       "text": "Hélaman a dit de bâtir sur le Christ, afin que les tempêtes ne puissent pas nous abattre. Néphi a dit de persévérer avec espérance."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:12",
+       "show": "Hélaman 5:12",
+       "text": "Et maintenant, mes fils, souvenez-vous, souvenez-vous que c’est sur le roc de notre Rédempteur, qui est le Christ, le Fils de Dieu, que vous devez bâtir votre fondation; afin que lorsque le diable enverra ses vents puissants, oui, ses traits dans le tourbillon, oui, lorsque toute sa grêle et sa puissante tempête s’abattront sur vous, cela n’ait aucun pouvoir sur vous, pour vous entraîner en bas jusqu’au gouffre de misère et de malheur sans fin, à cause du roc sur lequel vous êtes bâtis, qui est une fondation sûre, une fondation telle que si les hommes construisent sur elle, ils ne peuvent tomber."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:20",
+       "show": "2 Néphi 31:20",
+       "text": "C’est pourquoi, vous devez marcher résolument, avec constance dans le Christ, ayant une espérance d’une pureté parfaite et l’amour de Dieu et de tous les hommes; c’est pourquoi, si vous marchez résolument, vous faisant un festin de la parole du Christ, et persévérez jusqu’à la fin, voici, ainsi dit le Père: Vous aurez la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safety for the Soul » (titre original anglais) à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu pourvoit toujours à la sécurité de l’âme, et qu’avec le Livre de Mormon, Il l’a fait de nouveau à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Quand le monde est bruyant, cette voix reste calme."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Transmettez la voix."
+      },
+      {
+       "t": "p",
+       "text": "Léhi voulait que sa famille partage ce qu’il avait trouvé. Alma espérait amener des âmes à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:10–12",
+       "show": "1 Néphi 8:10–12",
+       "text": "Et il arriva que je vis un arbre dont le fruit était désirable pour rendre heureux. Et il arriva que je m’avançai et que j’en mangeai du fruit; et je vis qu’il était très doux, au-delà de tout ce que j’avais jamais goûté auparavant. Oui, et je vis que son fruit était blanc, au point de dépasser en blancheur tout ce que j’avais jamais vu. Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 29:9",
+       "show": "Alma 29:9",
+       "text": "Je sais ce que le Seigneur m’a commandé, et j’y mets ma gloire. Mais je ne me glorifie pas de moi-même, mais je tire ma gloire de ce que le Seigneur m’a commandé; oui, et c’est là ma gloire, de pouvoir, peut-être, être un instrument entre les mains de Dieu pour amener quelque âme au repentir; et c’est là ma joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il contient les réponses aux questions les plus pressantes de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Quelqu’un près de vous attend peut-être de l’entendre."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai concernant le Livre de Mormon. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Une voix douce qui perça l’âme",
+    "ref": "3 Nephi 11:3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les gens près du temple de Bountiful ont entendu une voix venant du ciel."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que tandis qu’ils s’entretenaient de la sorte, ils entendirent une voix paraissant venir du ciel; et ils jetèrent les regards alentour, car ils ne comprenaient pas la voix qu’ils entendaient; et ce n’était pas une voix dure, et ce n’était pas non plus une voix forte; néanmoins, et malgré que ce fût une voix douce, elle perça ceux qui entendirent jusqu’au plus profond d’eux-mêmes, de sorte qu’il n’y eut pas une partie de leur corps qu’elle ne fît trembler; oui, elle les perça jusqu’à l’âme même et fit brûler leur cœur."
+     },
+     {
+      "t": "p",
+      "text": "Au début, ils ne l’ont pas comprise. Mais ils ont continué d’écouter. Quand nous lisons le Livre de Mormon avec un cœur calme, nous pouvons ressentir cette même chaleur."
+     }
+    ],
+    "show": "3 Néphi 11:3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez un endroit calme et un moment calme pour lire. Deuxièmement, arrêtez-vous quand un verset ressort et réfléchissez-y. Troisièmement, écrivez ce que vous avez ressenti."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous parle par le Livre de Mormon. J’ai ressenti son Esprit en lisant. Je sais qu’il est vrai. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une voix calme en qui l’on a confiance",
+   "invitations": [
+    "Je vous invite à trouver un endroit calme et un moment calme pour lire.",
+    "Je vous invite à vous arrêter quand un verset ressort et à y réfléchir.",
+    "Je vous invite à écrire ce que vous avez ressenti."
+   ],
+   "blessings": [
+    "Vous reconnaîtrez la petite voix douce.",
+    "Vous comprendrez plus profondément.",
+    "Vous vous souviendrez de ce que vous avez ressenti."
+   ],
+   "closingVerse": {
+    "ref": "D&C 85:6",
+    "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:",
+    "show": "Doctrine et Alliances 85:6"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une maison tient ou s’écroule selon ce qu’il y a dessous. On ne voit pas les fondations, mais tout en dépend."
+    },
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon nous aide à bien bâtir. Voyons ce qu’il nous donne."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Livre de Mormon est un autre témoignage de Jésus-Christ. Il fonctionne avec la Bible. Nous pouvons demander à Dieu et savoir qu’il est vrai. Il a été écrit pour notre époque, et c’est une base solide pour notre vie. Il mérite d’être partagé."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La pierre angulaire."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a dit que les auteurs parlent du Christ et écrivent sur le Christ. Tout dans le livre est bâti sur Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:26",
+       "show": "2 Néphi 25:26",
+       "text": "Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 33:10",
+       "show": "2 Néphi 33:10",
+       "text": "Et maintenant, mes frères bien-aimés, et toi aussi, Juif, et vous toutes, extrémités de la terre, écoutez ces paroles et croyez au Christ; et si vous ne croyez pas en ces paroles, croyez au Christ. Et si vous croyez au Christ, vous croirez en ces paroles, car elles sont les paroles du Christ, et il me les a données; et elles enseignent à tous les hommes qu’ils doivent faire le bien."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a dit ceci du Livre de Mormon dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que c’est un autre témoignage de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le Christ est le centre de toute la structure."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Deux murs, une maison."
+      },
+      {
+       "t": "p",
+       "text": "Ézéchiel a vu deux bâtons devenir un seul. Joseph d’autrefois a appris que les deux récits croîtraient ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Ezekiel 37:16–17",
+       "show": "Ézéchiel 37:16–17",
+       "text": "Et toi, fils de l'homme, prends une pièce de bois, et écris dessus: Pour Juda et pour les enfants d'Israël qui lui sont associés. Prends une autre pièce de bois, et écris dessus: Pour Joseph, bois d'Éphraïm et de toute la maison d'Israël qui lui est associée. Rapproche-les l'une et l'autre pour en former une seule pièce, en sorte qu'elles soient unies dans ta main."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:12",
+       "show": "2 Néphi 3:12",
+       "text": "C’est pourquoi, le fruit de tes reins écrira, et le fruit des reins de Juda écrira, et ce qui sera écrit par le fruit de tes reins, et aussi ce qui sera écrit par le fruit des reins de Juda, se rejoindra pour confondre les fausses doctrines, et mettre fin aux querelles, et faire régner la paix parmi le fruit de tes reins, et le faire parvenir à la connaissance de ses pères dans les derniers jours, et aussi à la connaissance de mes alliances, dit le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Joseph Smith a dit ceci, cité dans l’introduction du Livre de Mormon. C’est une déclaration d’un prophète, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit aux frères que le Livre de Mormon était le plus correct de tous les livres sur la terre et la clef de voûte de notre religion, et qu’un homme se rapprocherait plus de Dieu en suivant ses préceptes qu’en suivant ceux de tout autre livre."
+      },
+      {
+       "t": "p",
+       "text": "Ensemble, ils supportent plus de poids."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Testez le terrain."
+      },
+      {
+       "t": "p",
+       "text": "Un constructeur vérifie le terrain avant de bâtir. Moroni a dit de demander à Dieu, et le Sauveur a dit que faire sa volonté amène à savoir."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "John 7:17",
+       "show": "Jean 7:17",
+       "text": "Si quelqu'un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu, ou si je parle de mon chef."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Livre de Mormon est véritablement la parole de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons vérifier par nous-mêmes."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dessiné pour votre terrain."
+      },
+      {
+       "t": "p",
+       "text": "Un bon plan s’adapte au terrain. Mormon a dit qu’il a vu notre époque. Moroni a dit que nous nous souviendrons de ses paroles devant Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 8:34–35",
+       "show": "Mormon 8:34–35",
+       "text": "Voici, le Seigneur m’a montré des choses grandes et merveilleuses concernant ce qui doit venir sous peu, ce jour-là où ces choses paraîtront parmi vous. Voici, je vous parle comme si vous étiez présents, et cependant vous ne l’êtes pas. Mais voici, Jésus-Christ vous a montrés à moi, et je sais ce que vous faites."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:27",
+       "show": "Moroni 10:27",
+       "text": "Et je vous exhorte à vous souvenir de ces choses; car le temps vient rapidement où vous saurez que je ne mens pas, car vous me verrez à la barre de Dieu; et le Seigneur Dieu vous dira: Ne vous ai-je pas annoncé mes paroles, qui ont été écrites par cet homme, semblable à quelqu’un qui crie d’entre les morts, oui, comme quelqu’un qui parle de la poussière?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « The Book of Mormon Is the Word of God » (titre original anglais), paru dans l’Ensign de janvier 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que le Livre de Mormon a été écrit pour nous aujourd’hui. Dieu est l’auteur du livre. C’est le récit d’un peuple déchu, compilé par des hommes inspirés pour notre bénédiction. Ce peuple n’a jamais eu le livre : il était destiné à nous. Mormon, l’ancien prophète dont le livre porte le nom, a abrégé des siècles de récits. Dieu, qui connaît la fin depuis le commencement, lui a dit ce qu’il devait inclure dans son abrégé et dont nous aurions besoin à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "Il répond aux besoins de notre temps."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand la tempête vient."
+      },
+      {
+       "t": "p",
+       "text": "Hélaman a dit de bâtir sur le rocher du Christ. Néphi a dit de continuer avec espérance, en nous faisant un festin de la parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 5:12",
+       "show": "Hélaman 5:12",
+       "text": "Et maintenant, mes fils, souvenez-vous, souvenez-vous que c’est sur le roc de notre Rédempteur, qui est le Christ, le Fils de Dieu, que vous devez bâtir votre fondation; afin que lorsque le diable enverra ses vents puissants, oui, ses traits dans le tourbillon, oui, lorsque toute sa grêle et sa puissante tempête s’abattront sur vous, cela n’ait aucun pouvoir sur vous, pour vous entraîner en bas jusqu’au gouffre de misère et de malheur sans fin, à cause du roc sur lequel vous êtes bâtis, qui est une fondation sûre, une fondation telle que si les hommes construisent sur elle, ils ne peuvent tomber."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 31:20",
+       "show": "2 Néphi 31:20",
+       "text": "C’est pourquoi, vous devez marcher résolument, avec constance dans le Christ, ayant une espérance d’une pureté parfaite et l’amour de Dieu et de tous les hommes; c’est pourquoi, si vous marchez résolument, vous faisant un festin de la parole du Christ, et persévérez jusqu’à la fin, voici, ainsi dit le Père: Vous aurez la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safety for the Soul » (titre original anglais) à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu pourvoit toujours à la sécurité de l’âme, et qu’avec le Livre de Mormon, Il l’a fait de nouveau à notre époque."
+      },
+      {
+       "t": "p",
+       "text": "De bonnes fondations tiennent quand le vent souffle."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Aidez les autres à bâtir."
+      },
+      {
+       "t": "p",
+       "text": "Léhi voulait que sa famille ait le fruit. Alma souhaitait amener les autres à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:10–12",
+       "show": "1 Néphi 8:10–12",
+       "text": "Et il arriva que je vis un arbre dont le fruit était désirable pour rendre heureux. Et il arriva que je m’avançai et que j’en mangeai du fruit; et je vis qu’il était très doux, au-delà de tout ce que j’avais jamais goûté auparavant. Oui, et je vis que son fruit était blanc, au point de dépasser en blancheur tout ce que j’avais jamais vu. Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 29:9",
+       "show": "Alma 29:9",
+       "text": "Je sais ce que le Seigneur m’a commandé, et j’y mets ma gloire. Mais je ne me glorifie pas de moi-même, mais je tire ma gloire de ce que le Seigneur m’a commandé; oui, et c’est là ma gloire, de pouvoir, peut-être, être un instrument entre les mains de Dieu pour amener quelque âme au repentir; et c’est là ma joie."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il contient les réponses aux questions les plus pressantes de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Ce qui nous soutient peut soutenir aussi les autres."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai concernant le Livre de Mormon. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Écoutez-le",
+    "ref": "3 Nephi 11:7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Après que la voix est venue pour la troisième fois, les gens l’ont comprise."
+     },
+     {
+      "t": "quote",
+      "text": "Voici mon Fils bien-aimé, en qui je me complais, en qui j’ai glorifié mon nom: écoutez-le."
+     },
+     {
+      "t": "p",
+      "text": "Le Père les a dirigés vers Jésus-Christ. C’est ce que fait aussi le Livre de Mormon. Il nous dirige vers le Sauveur et nous invite à bâtir sur Lui."
+     }
+    ],
+    "show": "3 Néphi 11:7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, lisez le Livre de Mormon chaque jour, même un peu. Deuxièmement, cherchez ce qu’il enseigne sur Jésus-Christ. Troisièmement, faites un changement dans votre semaine pour bâtir sur Lui."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est le rocher sur lequel nous bâtissons. Je sais que le Livre de Mormon nous conduit à Lui. Je sais qu’il est vrai. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une pierre de fondation",
+   "invitations": [
+    "Je vous invite à lire le Livre de Mormon chaque jour, même un peu.",
+    "Je vous invite à chercher ce qu’il enseigne sur Jésus-Christ.",
+    "Je vous invite à faire un changement dans votre semaine pour bâtir sur Lui."
+   ],
+   "blessings": [
+    "Votre témoignage reposera sur un fondement solide.",
+    "Vous en viendrez à connaître plus pleinement le Sauveur.",
+    "Votre vie sera bâtie sur Lui."
+   ],
+   "closingVerse": {
+    "ref": "3 Nephi 27:21",
+    "text": "En vérité, en vérité, je vous le dis, c’est là mon Évangile; et vous savez les choses que vous devez faire dans mon Église; car les œuvres que vous m’avez vu faire, vous les ferez aussi; car ce que vous m’avez vu faire, cela même vous le ferez;",
+    "show": "3 Néphi 27:21"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2017 (Ensign, nov. 2017)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le prophète Joseph Smith",
+    "Talk": "Cité dans l’introduction du Livre de Mormon",
+    "Source": "Et non un discours de conférence"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2017"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Président Ezra Taft Benson",
+    "Talk": "« The Book of Mormon Is the Word of God » (titre original anglais)",
+    "Source": "Ensign, janv. 1988, 3 (article de magazine, et non un discours de conférence)"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Jeffrey R. Holland",
+    "Talk": "« Safety for the Soul » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2009 (Ensign, nov. 2009)"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« The Book of Mormon: What Would Your Life Be Like without It? » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2017"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une pièce de puzzle qui s’ajuste",
+    "Story": "Néphi trouve un moyen",
+    "Reference": "1 Néphi 3:7"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une capsule temporelle",
+    "Story": "Par des choses petites et simples",
+    "Reference": "Alma 37:6"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un test de dégustation",
+    "Story": "Essayer la graine",
+    "Reference": "Alma 32:28"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une voix calme en qui l’on a confiance",
+    "Story": "Une voix douce qui perça l’âme",
+    "Reference": "3 Néphi 11:3"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une pierre de fondation",
+    "Story": "Écoutez-le",
+    "Reference": "3 Néphi 11:7"
+   }
+  ],
+  "verses": "2 Néphi 25:26; 2 Néphi 33:10; Ézéchiel 37:16–17; 2 Néphi 3:12; Moroni 10:4–5; Jean 7:17; Mormon 8:34–35; Moroni 10:27; Hélaman 5:12; 2 Néphi 31:20; 1 Néphi 8:10–12; Alma 29:9."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

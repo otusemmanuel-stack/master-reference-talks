@@ -1,0 +1,1565 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-doctrine-and-covenants",
+ "title": "Doctrine et Alliances",
+ "phase": 4,
+ "order": 7,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pour entendre une station de radio, il faut s’y accorder. Le signal est toujours là. Le travail, c’est le réglage."
+    },
+    {
+     "t": "p",
+     "text": "Doctrine et Alliances est un livre sur la façon de s’accorder à Dieu. Voyons comment il nous aide."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Doctrine et Alliances nous enseigne que Dieu parle encore. Sa voix vient par l’Esprit, souvent petit à petit. Nous faisons notre part en étudiant, en demandant et en agissant. Il donne la paix, l’espérance et un témoignage de Jésus-Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le signal est là."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Oliver Cowdery comment Il parle. Il parle à l’esprit et au cœur par le Saint-Esprit. Il nous a aussi dit de chercher d’abord sa parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 11:21",
+       "show": "Doctrine et Alliances 11:21",
+       "text": "Ne cherche pas à annoncer ma parole, mais cherche tout d’abord à obtenir ma parole, et alors ta langue sera déliée; puis, si tu le désires, tu auras mon Esprit et ma parole, oui, la puissance de Dieu pour convaincre les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’esprit de révélation est réel, et qu’il peut agir et agit dans notre vie personnelle et dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Dieu parle. Nous pouvons apprendre à écouter."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Accordez-vous petit à petit."
+      },
+      {
+       "t": "p",
+       "text": "La révélation vient souvent par petites touches. Le Seigneur nous a demandé de persévérer et de ne pas nous lasser."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 90:24",
+       "show": "Doctrine et Alliances 90:24",
+       "text": "Cherchez diligemment, priez toujours et croyez, et tout concourra à votre bien, si vous marchez en droiture et vous souvenez de l’alliance que vous avez faite les uns envers les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, le plus souvent, la révélation vient par petites touches, au fil du temps."
+      },
+      {
+       "t": "p",
+       "text": "La patience nous aide à entendre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Étudiez-le dans votre esprit, puis demandez."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Oliver de réfléchir d’abord, puis de demander. Il a aussi dit de chercher l’instruction par l’étude et aussi par la foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 9:8",
+       "show": "Doctrine et Alliances 9:8",
+       "text": "Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Dieu ne nous demande pas de rester assis à attendre. Il nous demande de travailler."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Apprenez de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur nous invite à apprendre de Lui. Il nous rappelle que chaque âme compte pour Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:10",
+       "show": "Doctrine et Alliances 18:10",
+       "text": "Souvenez-vous que les âmes ont une grande valeur aux yeux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "Il veut entendre parler de notre vie réelle."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La paix quand le signal est faible."
+      },
+      {
+       "t": "p",
+       "text": "Parfois la réponse est lente et la vie est difficile. Le Seigneur a dit à Joseph, à la prison de Liberty, que les temps difficiles sont courts. Il a aussi dit qu’Il est lié quand nous faisons ce qu’Il dit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Humiliez-vous devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "L’humilité ouvre la porte à sa paix."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un témoignage du Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Joseph Smith et Sidney Rigdon ont vu le Sauveur et ont témoigné qu’Il vit. Le Seigneur a aussi appelé tous les hommes à se repentir et à être baptisés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:22–24",
+       "show": "Doctrine et Alliances 76:22–24",
+       "text": "Et maintenant, après les nombreux témoignages qui ont été rendus de lui, voici le témoignage, le dernier de tous, que nous rendons de lui: qu’il vit! Car nous le vîmes, et ce, à la droite de Dieu; et nous entendîmes la voix rendre témoignage qu’il est le Fils unique du Père; que par lui, à travers lui et en lui, les mondes sont et furent créés, et que les habitants en sont des fils et des filles engendrés pour Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 33:11",
+       "show": "Doctrine et Alliances 33:11",
+       "text": "oui, repentez-vous tous et soyez tous baptisés pour la rémission de vos péchés; oui, soyez baptisés d’eau, et alors viendra le baptême de feu et du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018. Il nous a conseillé de consigner ce que nous recevons."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé d’écrire les pensées qui nous viennent à l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Ce que nous écrivons, nous nous en souvenons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Un murmure doux et léger",
+    "ref": "1 Kings 19:12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Élie se cachait dans une grotte. Il s’attendait à un signe puissant."
+     },
+     {
+      "t": "quote",
+      "text": "Et après le tremblement de terre, un feu: l'Éternel n'était pas dans le feu. Et après le feu, un murmure doux et léger."
+     },
+     {
+      "t": "p",
+      "text": "La voix de Dieu était calme. Quand nous ralentissons, nous pouvons l’entendre aussi."
+     }
+    ],
+    "show": "1 Rois 19:12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez chaque jour un moment calme et posez à Dieu une vraie question. Deuxièmement, écrivez ce qui vous vient à l’esprit. Troisièmement, agissez sur une chose avant la fin de la journée."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu parle à ses enfants aujourd’hui. Je sais que Doctrine et Alliances nous enseigne à écouter. Je sais que Jésus-Christ vit. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Régler une radio",
+   "invitations": [
+    "Je vous invite à choisir chaque jour un moment calme et à poser à Dieu une vraie question.",
+    "Je vous invite à écrire ce qui vous vient à l’esprit.",
+    "Je vous invite à agir sur une chose avant la fin de la journée."
+   ],
+   "blessings": [
+    "Vous vous approcherez de Lui.",
+    "Vous reconnaîtrez ses réponses.",
+    "Votre foi grandira à mesure que vous agirez."
+   ],
+   "closingVerse": {
+    "ref": "D&C 88:63",
+    "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira.",
+    "show": "Doctrine et Alliances 88:63"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans un tunnel sombre, une lampe de poche n’éclaire que quelques pas devant soi. Mais à chaque pas, quelques autres apparaissent."
+    },
+    {
+     "t": "p",
+     "text": "Doctrine et Alliances enseigne que Dieu nous guide de cette façon. Avançons ensemble."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu nous parle aujourd’hui par le Saint-Esprit. Doctrine et Alliances montre comment. Le guidage vient souvent pas à pas. Nous étudions, nous demandons et nous agissons. Et Il promet la paix et un témoignage de Jésus-Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La lumière est réelle."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit qu’Il parle à notre esprit et à notre cœur. Il a dit que nous devons d’abord chercher sa parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 11:21",
+       "show": "Doctrine et Alliances 11:21",
+       "text": "Ne cherche pas à annoncer ma parole, mais cherche tout d’abord à obtenir ma parole, et alors ta langue sera déliée; puis, si tu le désires, tu auras mon Esprit et ma parole, oui, la puissance de Dieu pour convaincre les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’esprit de révélation est réel, et qu’il peut agir et agit dans notre vie personnelle et dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "La lampe de poche fonctionne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quelques pas à la fois."
+      },
+      {
+       "t": "p",
+       "text": "Les grandes choses naissent des petites. Le Seigneur nous a dit de continuer à chercher et à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 90:24",
+       "show": "Doctrine et Alliances 90:24",
+       "text": "Cherchez diligemment, priez toujours et croyez, et tout concourra à votre bien, si vous marchez en droiture et vous souvenez de l’alliance que vous avez faite les uns envers les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, le plus souvent, la révélation vient par petites touches, au fil du temps."
+      },
+      {
+       "t": "p",
+       "text": "Nous marchons selon ce que nous voyons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Réfléchir, demander, ressentir."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a enseigné un modèle. Nous y réfléchissons. Ensuite nous demandons. Puis Il confirme."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 9:8",
+       "show": "Doctrine et Alliances 9:8",
+       "text": "Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Nous tenons la lampe de poche. Nous faisons le travail."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Là où la lumière conduit."
+      },
+      {
+       "t": "p",
+       "text": "Elle conduit à Jésus-Christ. Le Seigneur nous demande d’apprendre de Lui. Chaque âme a une grande valeur à ses yeux."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:10",
+       "show": "Doctrine et Alliances 18:10",
+       "text": "Souvenez-vous que les âmes ont une grande valeur aux yeux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons Lui dire ce qui est sombre."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand le tunnel est long."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Joseph que les temps difficiles seraient courts, et qu’Il tient sa parole quand nous tenons la nôtre."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Humiliez-vous devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le tunnel a une fin. Continuez à marcher."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Ce que nous voyons au bout."
+      },
+      {
+       "t": "p",
+       "text": "Joseph Smith et Sidney Rigdon ont vu le Sauveur et ont dit : Il vit. Le Seigneur invite tous les hommes à se repentir et à être baptisés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:22–24",
+       "show": "Doctrine et Alliances 76:22–24",
+       "text": "Et maintenant, après les nombreux témoignages qui ont été rendus de lui, voici le témoignage, le dernier de tous, que nous rendons de lui: qu’il vit! Car nous le vîmes, et ce, à la droite de Dieu; et nous entendîmes la voix rendre témoignage qu’il est le Fils unique du Père; que par lui, à travers lui et en lui, les mondes sont et furent créés, et que les habitants en sont des fils et des filles engendrés pour Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 33:11",
+       "show": "Doctrine et Alliances 33:11",
+       "text": "oui, repentez-vous tous et soyez tous baptisés pour la rémission de vos péchés; oui, soyez baptisés d’eau, et alors viendra le baptême de feu et du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018. Il nous a conseillé de consigner ce que nous recevons."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé d’écrire les pensées qui nous viennent à l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Gardez une trace de chaque pas."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Parle, Éternel, car ton serviteur écoute",
+    "ref": "1 Samuel 3:10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Samuel était un garçon dans le temple. Il a entendu son nom pendant la nuit."
+     },
+     {
+      "t": "quote",
+      "text": "L'Éternel vint et se présenta, et il appela comme les autres fois: Samuel, Samuel! Et Samuel répondit: Parle, car ton serviteur écoute."
+     },
+     {
+      "t": "p",
+      "text": "Au début, il ne savait pas qui l’appelait. Puis il a appris à écouter. Nous pouvons apprendre nous aussi."
+     }
+    ],
+    "show": "1 Samuel 3:10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez à Dieu la prochaine étape, pas tout le plan. Deuxièmement, faites-la. Troisièmement, écrivez ce que vous avez appris."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous guide pas à pas. Je sais que sa lumière suffit toujours pour le prochain pas. Je sais que Jésus-Christ est la lumière du monde. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lampe de poche dans un tunnel",
+   "invitations": [
+    "Je vous invite à demander à Dieu la prochaine étape, pas tout le plan.",
+    "Je vous invite à faire cette étape.",
+    "Je vous invite à écrire ce que vous avez appris."
+   ],
+   "blessings": [
+    "Vous recevrez de la lumière pour le prochain pas.",
+    "Vous apprendrez précepte sur précepte.",
+    "Vous vous souviendrez de la façon dont Il vous a conduit."
+   ],
+   "closingVerse": {
+    "ref": "D&C 98:12",
+    "text": "Car il donnera aux fidèles ligne sur ligne, précepte sur précepte, et je vous mettrai ainsi à l’épreuve.",
+    "show": "Doctrine et Alliances 98:12"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un jardin ne pousse pas tout seul. Quelqu’un plante, arrose et attend. Et puis, avec le temps, il y a quelque chose à manger."
+    },
+    {
+     "t": "p",
+     "text": "Doctrine et Alliances nous enseigne à entretenir notre vie spirituelle de la même façon. Voyons comment."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu nous parle maintenant. Doctrine et Alliances montre comment L’entendre. Nous étudions, nous demandons et nous attendons avec patience. Le résultat est la paix et un témoignage plus fort de Jésus-Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La graine est réelle."
+      },
+      {
+       "t": "p",
+       "text": "Dieu a promis de parler à notre esprit et à notre cœur. Il nous a dit de chercher d’abord sa parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 11:21",
+       "show": "Doctrine et Alliances 11:21",
+       "text": "Ne cherche pas à annoncer ma parole, mais cherche tout d’abord à obtenir ma parole, et alors ta langue sera déliée; puis, si tu le désires, tu auras mon Esprit et ma parole, oui, la puissance de Dieu pour convaincre les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’esprit de révélation est réel, et qu’il peut agir et agit dans notre vie personnelle et dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "La graine est déjà entre nos mains."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La croissance est lente."
+      },
+      {
+       "t": "p",
+       "text": "Les bons jardins prennent du temps. Le Seigneur nous a dit de ne pas nous lasser, car les petites choses mènent aux grandes."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 90:24",
+       "show": "Doctrine et Alliances 90:24",
+       "text": "Cherchez diligemment, priez toujours et croyez, et tout concourra à votre bien, si vous marchez en droiture et vous souvenez de l’alliance que vous avez faite les uns envers les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, le plus souvent, la révélation vient par petites touches, au fil du temps."
+      },
+      {
+       "t": "p",
+       "text": "Nous continuons à arroser, même quand nous ne voyons pas de croissance."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le travail dans le jardin."
+      },
+      {
+       "t": "p",
+       "text": "Les jardins demandent du travail. Le Seigneur a demandé à Oliver de l’étudier dans son esprit, puis de demander. Il nous a dit à tous de chercher l’instruction par l’étude et aussi par la foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 9:8",
+       "show": "Doctrine et Alliances 9:8",
+       "text": "Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Le travail nous revient, et la croissance vient de Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le soleil et la pluie."
+      },
+      {
+       "t": "p",
+       "text": "Un jardin a besoin de plus que de travail. Il a besoin de lumière. Le Seigneur nous invite à apprendre de Lui, et chaque âme a de la valeur à ses yeux."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:10",
+       "show": "Doctrine et Alliances 18:10",
+       "text": "Souvenez-vous que les âmes ont une grande valeur aux yeux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "Nous apportons nos besoins au Jardinier."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand le temps est dur."
+      },
+      {
+       "t": "p",
+       "text": "Les tempêtes viennent. Le Seigneur a dit à Joseph que la saison difficile serait courte. Il a aussi dit qu’Il tient ses promesses quand nous gardons sa parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Humiliez-vous devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur humble reste tendre dans la tempête."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La récolte."
+      },
+      {
+       "t": "p",
+       "text": "La récolte est un témoignage de Jésus-Christ. Joseph et Sidney ont témoigné qu’Il vit. Le Seigneur demande à tous de se repentir et d’être baptisés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:22–24",
+       "show": "Doctrine et Alliances 76:22–24",
+       "text": "Et maintenant, après les nombreux témoignages qui ont été rendus de lui, voici le témoignage, le dernier de tous, que nous rendons de lui: qu’il vit! Car nous le vîmes, et ce, à la droite de Dieu; et nous entendîmes la voix rendre témoignage qu’il est le Fils unique du Père; que par lui, à travers lui et en lui, les mondes sont et furent créés, et que les habitants en sont des fils et des filles engendrés pour Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 33:11",
+       "show": "Doctrine et Alliances 33:11",
+       "text": "oui, repentez-vous tous et soyez tous baptisés pour la rémission de vos péchés; oui, soyez baptisés d’eau, et alors viendra le baptême de feu et du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018. Il nous a conseillé de consigner ce que nous recevons."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé d’écrire les pensées qui nous viennent à l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Nous consignons la récolte par écrit pour ne pas l’oublier."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Je le sais par moi-même",
+    "ref": "Alma 5:46",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a dit au peuple comment il était parvenu à connaître la vérité."
+     },
+     {
+      "t": "quote",
+      "text": "Voici, je vous dis qu’elles me sont révélées par l’Esprit-Saint de Dieu. Voici, j’ai jeûné et prié de nombreux jours afin de connaître ces choses par moi-même. Et maintenant, je sais par moi-même qu’elles sont vraies; car le Seigneur Dieu me les a manifestées par son Esprit-Saint; et c’est là l’esprit de révélation qui est en moi."
+     },
+     {
+      "t": "p",
+      "text": "Il n’a pas emprunté la connaissance d’un autre. Il a fait le travail et a reçu la sienne."
+     }
+    ],
+    "show": "Alma 5:46"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, plantez une question dans la prière cette semaine. Deuxièmement, étudiez chaque jour les Écritures à ce sujet. Troisièmement, écrivez en fin de semaine ce que vous avez remarqué."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu répond aux prières. Je sais qu’Il a répondu aux miennes, souvent petit à petit. Je sais que Doctrine et Alliances est vrai. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un jardin",
+   "invitations": [
+    "Je vous invite à planter une question dans la prière cette semaine.",
+    "Je vous invite à étudier chaque jour les Écritures à ce sujet.",
+    "Je vous invite à écrire à la fin de la semaine ce que vous avez remarqué."
+   ],
+   "blessings": [
+    "La paix viendra à votre esprit pendant que vous cherchez.",
+    "La compréhension grandira de jour en jour.",
+    "Vous verrez sa réponse prendre forme."
+   ],
+   "closingVerse": {
+    "ref": "D&C 6:23",
+    "text": "N’ai-je pas apaisé ton esprit à ce sujet? Quel témoignage plus grand peux-tu avoir que celui de Dieu?",
+    "show": "Doctrine et Alliances 6:23"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un bon ami parle avec vous, pas seulement à vous. Vous partagez ce que vous avez en tête. Il répond. Et avec le temps, vous connaissez sa voix."
+    },
+    {
+     "t": "p",
+     "text": "La prière et la révélation fonctionnent ainsi. Doctrine et Alliances nous montre comment."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu parle avec nous. Il enseigne par le Saint-Esprit, souvent par petites touches. Nous réfléchissons, nous demandons et nous agissons. Il donne la paix dans les moments difficiles et un témoignage de Jésus-Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dieu parle vraiment."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Oliver Cowdery qu’Il parle à l’esprit et au cœur. Il a dit de chercher d’abord sa parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 11:21",
+       "show": "Doctrine et Alliances 11:21",
+       "text": "Ne cherche pas à annoncer ma parole, mais cherche tout d’abord à obtenir ma parole, et alors ta langue sera déliée; puis, si tu le désires, tu auras mon Esprit et ma parole, oui, la puissance de Dieu pour convaincre les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’esprit de révélation est réel, et qu’il peut agir et agit dans notre vie personnelle et dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "C’est une vraie conversation."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La conversation prend du temps."
+      },
+      {
+       "t": "p",
+       "text": "Les amitiés grandissent lentement. Notre capacité à reconnaître sa voix aussi. Le Seigneur a dit que les petites choses mènent aux grandes."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 90:24",
+       "show": "Doctrine et Alliances 90:24",
+       "text": "Cherchez diligemment, priez toujours et croyez, et tout concourra à votre bien, si vous marchez en droiture et vous souvenez de l’alliance que vous avez faite les uns envers les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, le plus souvent, la révélation vient par petites touches, au fil du temps."
+      },
+      {
+       "t": "p",
+       "text": "Chaque conversation ajoute un peu plus de confiance."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Parlez, puis écoutez."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Oliver de l’étudier dans son esprit, puis de demander. Nous devons aussi chercher la sagesse dans les bons livres."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 9:8",
+       "show": "Doctrine et Alliances 9:8",
+       "text": "Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes conversations demandent un effort des deux côtés."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dites ce qui vous préoccupe vraiment."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur nous demande d’apprendre de Lui et de nous souvenir que les âmes comptent pour Lui. Cela veut dire que nous comptons aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:10",
+       "show": "Doctrine et Alliances 18:10",
+       "text": "Souvenez-vous que les âmes ont une grande valeur aux yeux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "Nos peurs ne Le choquent pas."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand les mots sont difficiles à trouver."
+      },
+      {
+       "t": "p",
+       "text": "Parfois nous souffrons et nous n’avons pas de mots. Le Seigneur a dit à Joseph que les temps difficiles ne durent qu’un petit moment."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Humiliez-vous devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Il est proche des humbles."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Ce qu’Il nous dit de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Joseph Smith et Sidney Rigdon ont vu le Sauveur et ont dit au monde qu’Il vit. Le Seigneur nous invite à nous repentir et à être baptisés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:22–24",
+       "show": "Doctrine et Alliances 76:22–24",
+       "text": "Et maintenant, après les nombreux témoignages qui ont été rendus de lui, voici le témoignage, le dernier de tous, que nous rendons de lui: qu’il vit! Car nous le vîmes, et ce, à la droite de Dieu; et nous entendîmes la voix rendre témoignage qu’il est le Fils unique du Père; que par lui, à travers lui et en lui, les mondes sont et furent créés, et que les habitants en sont des fils et des filles engendrés pour Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 33:11",
+       "show": "Doctrine et Alliances 33:11",
+       "text": "oui, repentez-vous tous et soyez tous baptisés pour la rémission de vos péchés; oui, soyez baptisés d’eau, et alors viendra le baptême de feu et du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018. Il nous a conseillé de consigner ce que nous recevons."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé d’écrire les pensées qui nous viennent à l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Un journal nous aide à nous souvenir de ses réponses."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Conduit par l’Esprit",
+    "ref": "1 Nephi 4:6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi est entré de nuit dans Jérusalem sans plan."
+     },
+     {
+      "t": "quote",
+      "text": "Et j’étais conduit par l’Esprit, ne sachant pas d’avance ce que j’allais faire."
+     },
+     {
+      "t": "p",
+      "text": "Il a fait chaque pas à mesure qu’il se présentait. L’Esprit l’y a rencontré. Nous pouvons apprendre à faire de même."
+     }
+    ],
+    "show": "1 Néphi 4:6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, parlez à Dieu chaque jour, à voix haute ou dans votre cœur. Deuxièmement, faites une pause et écoutez quelques minutes. Troisièmement, écrivez une ligne sur ce que vous avez ressenti."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous entend et nous parle. Je sais que Doctrine et Alliances nous montre comment écouter. Je sais que Jésus-Christ est notre ami et notre Sauveur. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une conversation avec un ami",
+   "invitations": [
+    "Je vous invite à parler à Dieu chaque jour, à voix haute ou dans votre cœur.",
+    "Je vous invite à faire une pause et à écouter quelques minutes.",
+    "Je vous invite à écrire une ligne sur ce que vous avez ressenti."
+   ],
+   "blessings": [
+    "Vos prières deviendront une conversation.",
+    "Vous entendrez la voix douce et subtile.",
+    "Vous vous souviendrez de ce qu’Il vous enseigne."
+   ],
+   "closingVerse": {
+    "ref": "D&C 85:6",
+    "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:",
+    "show": "Doctrine et Alliances 85:6"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Il y a des appels qu’on attend. Le téléphone sonne, et on est heureux d’entendre la voix. On ne regrette pas d’avoir attendu."
+    },
+    {
+     "t": "p",
+     "text": "Le guidage de Dieu peut ressembler à cela. Doctrine et Alliances nous enseigne comment répondre quand Il appelle."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu nous appelle par le Saint-Esprit. Doctrine et Alliances nous aide à répondre. Nous étudions, nous demandons et nous agissons. Il apporte la paix, même dans les moments difficiles, et Il rend témoignage de Jésus-Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il appelle."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit qu’Il parle à notre esprit et à notre cœur par le Saint-Esprit. Il nous a demandé de chercher d’abord sa parole."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 11:21",
+       "show": "Doctrine et Alliances 11:21",
+       "text": "Ne cherche pas à annoncer ma parole, mais cherche tout d’abord à obtenir ma parole, et alors ta langue sera déliée; puis, si tu le désires, tu auras mon Esprit et ma parole, oui, la puissance de Dieu pour convaincre les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’esprit de révélation est réel, et qu’il peut agir et agit dans notre vie personnelle et dans l’Église."
+      },
+      {
+       "t": "p",
+       "text": "L’appel est réel."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un peu à la fois."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur ne dit pas toujours tout d’un coup. Il nous demande de continuer à chercher et à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 90:24",
+       "show": "Doctrine et Alliances 90:24",
+       "text": "Cherchez diligemment, priez toujours et croyez, et tout concourra à votre bien, si vous marchez en droiture et vous souvenez de l’alliance que vous avez faite les uns envers les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Spirit of Revelation » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, le plus souvent, la révélation vient par petites touches, au fil du temps."
+      },
+      {
+       "t": "p",
+       "text": "Les réponses viennent par de courts appels, pas par de longs discours."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Décrochez le téléphone."
+      },
+      {
+       "t": "p",
+       "text": "Il faut répondre à un appel. Le Seigneur a dit à Oliver de l’étudier dans son esprit et de demander. Il nous a dit de chercher la sagesse dans les bons livres."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 9:8",
+       "show": "Doctrine et Alliances 9:8",
+       "text": "Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Nous écoutons mieux quand nous sommes prêts."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Qui est au bout du fil."
+      },
+      {
+       "t": "p",
+       "text": "C’est Jésus-Christ, qui nous invite à apprendre de Lui. À ses yeux, chaque âme a une grande valeur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:10",
+       "show": "Doctrine et Alliances 18:10",
+       "text": "Souvenez-vous que les âmes ont une grande valeur aux yeux de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé de prier au nom de Jésus-Christ au sujet de nos préoccupations, de nos peurs et de nos faiblesses."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons le rappeler avec ce que nous avons sur le cœur."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand la ligne est silencieuse."
+      },
+      {
+       "t": "p",
+       "text": "Parfois nous n’entendons rien pendant un moment. Le Seigneur a dit à Joseph que les temps difficiles seraient courts. Il a aussi dit qu’Il est lié quand nous faisons ce qu’Il dit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Humiliez-vous devant Dieu."
+      },
+      {
+       "t": "p",
+       "text": "L’humilité nous garde près du téléphone."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Ce que l’appel confirme."
+      },
+      {
+       "t": "p",
+       "text": "Joseph Smith et Sidney Rigdon ont témoigné que Jésus-Christ vit. Le Seigneur invite tous les hommes à se repentir et à être baptisés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 76:22–24",
+       "show": "Doctrine et Alliances 76:22–24",
+       "text": "Et maintenant, après les nombreux témoignages qui ont été rendus de lui, voici le témoignage, le dernier de tous, que nous rendons de lui: qu’il vit! Car nous le vîmes, et ce, à la droite de Dieu; et nous entendîmes la voix rendre témoignage qu’il est le Fils unique du Père; que par lui, à travers lui et en lui, les mondes sont et furent créés, et que les habitants en sont des fils et des filles engendrés pour Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 33:11",
+       "show": "Doctrine et Alliances 33:11",
+       "text": "oui, repentez-vous tous et soyez tous baptisés pour la rémission de vos péchés; oui, soyez baptisés d’eau, et alors viendra le baptême de feu et du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018. Il nous a conseillé de consigner ce que nous recevons."
+      },
+      {
+       "t": "p",
+       "text": "Il a conseillé d’écrire les pensées qui nous viennent à l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Des notes nous aident à nous souvenir de ce qui nous a été dit."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Si quelqu’un d’entre vous manque de sagesse",
+    "ref": "James 1:5",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le jeune Joseph Smith a lu ce verset, et il a changé sa vie."
+     },
+     {
+      "t": "quote",
+      "text": "Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée."
+     },
+     {
+      "t": "p",
+      "text": "Il a demandé, et Dieu a répondu. La même invitation nous est ouverte."
+     }
+    ],
+    "show": "Jacques 1:5"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une question que vous avez et posez-la aujourd’hui à Dieu. Deuxièmement, écoutez quelques minutes dans le calme. Troisièmement, écrivez ce que vous avez ressenti et ce que vous ferez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu entend et répond. Je sais qu’Il est patient envers nous. Je sais que Doctrine et Alliances est vrai et que Jésus-Christ dirige cette Église. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un appel téléphonique",
+   "invitations": [
+    "Je vous invite à choisir une question que vous avez et à la poser aujourd’hui à Dieu.",
+    "Je vous invite à écouter quelques minutes dans le calme.",
+    "Je vous invite à écrire ce que vous avez ressenti et ce que vous ferez."
+   ],
+   "blessings": [
+    "Vous recevrez une réponse en son temps.",
+    "Vous saurez quoi faire ensuite.",
+    "Vous agirez avec confiance."
+   ],
+   "closingVerse": {
+    "ref": "D&C 84:85",
+    "text": "Ne vous souciez pas d’avance de ce que vous direz, mais amassez continuellement dans votre esprit les paroles de vie, et la part qui sera attribuée à tout homme vous sera donnée à l’heure même.",
+    "show": "Doctrine et Alliances 84:85"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder David A. Bednar",
+    "Talk": "« The Spirit of Revelation » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2011"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder David A. Bednar",
+    "Talk": "« The Spirit of Revelation » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2011"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« Revelation for the Church, Revelation for Our Lives » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« Revelation for the Church, Revelation for Our Lives » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« Revelation for the Church, Revelation for Our Lives » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« Revelation for the Church, Revelation for Our Lives » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Régler une radio",
+    "Story": "Un murmure doux et léger",
+    "Reference": "1 Rois 19:12"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une lampe de poche dans un tunnel",
+    "Story": "Parle, Éternel, car ton serviteur écoute",
+    "Reference": "1 Samuel 3:10"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un jardin",
+    "Story": "Je le sais par moi-même",
+    "Reference": "Alma 5:46"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une conversation avec un ami",
+    "Story": "Conduit par l’Esprit",
+    "Reference": "1 Néphi 4:6"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un appel téléphonique",
+    "Story": "Si quelqu’un d’entre vous manque de sagesse",
+    "Reference": "Jacques 1:5"
+   }
+  ],
+  "verses": "Doctrine et Alliances 8:2–3; 11:21; 64:33; 90:24; 9:8; 88:118; 19:23; 18:10; 121:7–8; 82:10; 76:22–24; 33:11."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

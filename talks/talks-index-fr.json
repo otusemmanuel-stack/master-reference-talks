@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 4,
- "count": 13,
+ "indexVersion": 5,
+ "count": 17,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -107,6 +107,38 @@
    "order": 4,
    "file": "fr/studying-the-scriptures.json",
    "bytes": 72540
+  },
+  {
+   "id": "the-book-of-mormon",
+   "title": "Le Livre de Mormon",
+   "phase": 4,
+   "order": 5,
+   "file": "fr/the-book-of-mormon.json",
+   "bytes": 77261
+  },
+  {
+   "id": "the-bible",
+   "title": "La Bible",
+   "phase": 4,
+   "order": 6,
+   "file": "fr/the-bible.json",
+   "bytes": 58926
+  },
+  {
+   "id": "the-doctrine-and-covenants",
+   "title": "Doctrine et Alliances",
+   "phase": 4,
+   "order": 7,
+   "file": "fr/the-doctrine-and-covenants.json",
+   "bytes": 63480
+  },
+  {
+   "id": "living-prophets",
+   "title": "Les prophètes vivants",
+   "phase": 4,
+   "order": 8,
+   "file": "fr/living-prophets.json",
+   "bytes": 64445
   }
  ]
 }
