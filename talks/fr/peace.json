@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "peace",
+ "title": "La paix",
+ "phase": 8,
+ "order": 7,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Secouez une boule à neige, et toute la scène tourbillonne. On n’y voit plus rien. Mais posez-la et attendez. Peu à peu, la neige retombe, et la scène redevient claire. Notre esprit peut ressembler à cette boule à neige. La paix, c’est ce qui arrive quand nous la posons et la laissons se calmer."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La paix est le calme qui vient quand nous déposons nos soucis entre les mains du Sauveur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une invitation** Le Sauveur n’attend pas que nous soyons calmes pour venir. Il nous invite tels que nous sommes."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–29",
+       "show": "Matthieu 11:28–29",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’invitation du Sauveur à venir à Lui est une offre de paix."
+      },
+      {
+       "t": "p",
+       "text": "Venez tels que vous êtes."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas comme le monde donne** Le monde offre des solutions rapides. Le Sauveur donne quelque chose de plus profond."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Sauveur a dit qu’Il donnerait la paix à sa manière, et non à la manière du monde."
+      },
+      {
+       "t": "p",
+       "text": "Sa paix est différente."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une voix douce** Quand la neige retombe, nous pouvons entendre de nouveau. L’Esprit parle doucement."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 6:23",
+       "show": "Doctrine et Alliances 6:23",
+       "text": "N’ai-je pas apaisé ton esprit à ce sujet? Quel témoignage plus grand peux-tu avoir que celui de Dieu?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit dira la paix à votre âme."
+      },
+      {
+       "t": "p",
+       "text": "Écoutez l’Esprit."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La paix au milieu de la tempête** La boule à neige peut encore être secouée. La paix ne veut pas dire l’absence de problèmes. Elle veut dire que nous sommes tenus au milieu d’eux."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:33",
+       "show": "Jean 16:33",
+       "text": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons avoir sa paix avec nous, quels que soient les troubles du monde."
+      },
+      {
+       "t": "p",
+       "text": "Sa paix demeure."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprendre à être calme** Nous nous apaisons en apprenant du Christ et en marchant dans son Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Cette paix vient des assurances exprimées par une voix douce et subtile."
+      },
+      {
+       "t": "p",
+       "text": "Apprenez de Lui."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La transmettre** Une fois que notre propre neige est retombée, nous pouvons aider celle de quelqu’un d’autre à retomber aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:9",
+       "show": "Matthieu 5:9",
+       "text": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Puissiez-vous trouver la paix, aider beaucoup d’autres à la trouver et la transmettre."
+      },
+      {
+       "t": "p",
+       "text": "Transmettez-la."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la paix est venue dans un moment difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus apaise la mer",
+    "ref": "Mark 4:38–39",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les disciples étaient dans une barque quand une tempête a éclaté. Jésus dormait à l’arrière."
+     },
+     {
+      "t": "quote",
+      "text": "Et lui, il dormait à la poupe sur le coussin. Ils le réveillèrent, et lui dirent: Maître, ne t'inquiètes-tu pas de ce que nous périssons? S'étant réveillé, il menaça le vent, et dit à la mer: Silence! tais-toi! Et le vent cessa, et il y eut un grand calme."
+     },
+     {
+      "t": "p",
+      "text": "Le Sauveur a parlé à la tempête, et elle a obéi. Il peut aussi parler à la tempête qui est en nous."
+     }
+    ],
+    "show": "Marc 4:38–39"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez cinq minutes de calme aujourd’hui. Deuxièmement, nommez un souci et parlez-en à notre Père céleste. Troisièmement, restez immobile, et écoutez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ donne une paix que le monde ne peut pas donner. Je sais que notre Père céleste nous entend quand nous demandons le calme. Je sais que le Saint-Esprit dit la paix à notre âme. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une boule à neige qui se calme",
+   "invitations": [
+    "Je vous invite à trouver cinq minutes de calme aujourd’hui.",
+    "Je vous invite à nommer un souci et à en parler à notre Père céleste.",
+    "Je vous invite à rester immobile, et à écouter."
+   ],
+   "blessings": [
+    "Votre souci s’apaisera.",
+    "Vous sentirez sa paix.",
+    "Vous entendrez la voix douce et subtile."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 46:1-2",
+    "text": "Au chef des chantres. Des fils de Koré. Sur alamoth. Cantique. Dieu est pour nous un refuge et un appui, Un secours qui ne manque jamais dans la détresse. C'est pourquoi nous sommes sans crainte quand la terre est bouleversée, Et que les montagnes chancellent au cœur des mers,",
+    "show": "Psaumes 46:1–2"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un navire dans un port peut quand même être ballotté par les vagues. Ce qui l’empêche de dériver, c’est l’ancre. L’ancre n’arrête pas le mouvement de l’eau. Elle retient quand même le navire en place. C’est ainsi que la paix fonctionne dans une vie agitée. Ce n’est pas une mer calme. C’est une ancre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La paix est une ancre. Elle nous tient fermes même quand les eaux sont agitées."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le port, c’est le Christ** Le Sauveur nous invite à venir à Lui, et c’est là que l’ancre tient."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–29",
+       "show": "Matthieu 11:28–29",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’invitation du Sauveur à venir à Lui est une offre de paix."
+      },
+      {
+       "t": "p",
+       "text": "Venez au port."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas une ancre superficielle** La paix du monde dérape à la première tempête. Celle du Sauveur tient."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Sauveur a dit qu’Il donnerait la paix à sa manière, et non à la manière du monde."
+      },
+      {
+       "t": "p",
+       "text": "Son ancre tient."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La chaîne vers l’ancre** Une ancre a besoin d’une chaîne qui la relie au navire. L’Esprit est cette chaîne pour nous."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 6:23",
+       "show": "Doctrine et Alliances 6:23",
+       "text": "N’ai-je pas apaisé ton esprit à ce sujet? Quel témoignage plus grand peux-tu avoir que celui de Dieu?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit dira la paix à votre âme."
+      },
+      {
+       "t": "p",
+       "text": "Restez connectés."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les vagues viendront** L’ancre n’est pas faite pour les jours calmes. Elle est faite pour les jours où le vent souffle."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:33",
+       "show": "Jean 16:33",
+       "text": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons avoir sa paix avec nous, quels que soient les troubles du monde."
+      },
+      {
+       "t": "p",
+       "text": "Tenez dans le vent."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Jetez l’ancre chaque jour** On ne jette pas l’ancre une fois pour toutes. Nous apprenons de Lui et la jetons de nouveau chaque jour."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Cette paix vient des assurances exprimées par une voix douce et subtile."
+      },
+      {
+       "t": "p",
+       "text": "Jetez-la chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un port pour les autres** Un navire stable peut servir de refuge à d’autres bateaux. Nous pouvons aider les autres à trouver la paix aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:9",
+       "show": "Matthieu 5:9",
+       "text": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Puissiez-vous trouver la paix, aider beaucoup d’autres à la trouver et la transmettre."
+      },
+      {
+       "t": "p",
+       "text": "Soyez un port."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est senti maintenu fermement pendant des jours difficiles. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les soldats d’Hélaman",
+    "ref": "Alma 58:10–11",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les jeunes soldats d’Hélaman ont affronté une guerre difficile. Ils ont prié pour avoir de la force."
+     },
+     {
+      "t": "quote",
+      "text": "C’est pourquoi nous déversâmes notre âme en prières à Dieu, pour qu’il nous fortifiât et nous délivrât des mains de nos ennemis, oui, et nous donnât aussi de la force, afin de pouvoir conserver nos villes, et nos terres, et nos possessions, pour le soutien de notre peuple. Oui, et il arriva que le Seigneur, notre Dieu, nous donna l’assurance qu’il nous délivrerait; oui, au point qu’il apaisa notre âme, et nous accorda une grande foi, et nous fit espérer obtenir notre délivrance en lui."
+     },
+     {
+      "t": "p",
+      "text": "La guerre ne s’est pas arrêtée tout de suite. Mais le Seigneur a dit la paix à leur âme. Ils ont tenu bon grâce à cela."
+     }
+    ],
+    "show": "Alma 58:10–11"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelque chose qui vous ébranle en ce moment. Deuxièmement, agenouillez-vous et parlez-en à notre Père céleste. Troisièmement, notez une chose qu’Il met dans votre esprit."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur est notre ancre. Je sais que notre Père céleste dit la paix à ses enfants. Je sais que la paix n’est pas la fin des tempêtes, mais la force de les affronter. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une ancre",
+   "invitations": [
+    "Je vous invite à penser à quelque chose qui vous ébranle en ce moment.",
+    "Je vous invite à vous agenouiller et à en parler à notre Père céleste.",
+    "Je vous invite à noter une chose qu’Il met dans votre esprit."
+   ],
+   "blessings": [
+    "Vous vous sentirez ancré.",
+    "Vous serez entendu.",
+    "Vous recevrez une direction."
+   ],
+   "closingVerse": {
+    "ref": "Hebrews 6:19",
+    "text": "Cette espérance, nous la possédons comme une ancre de l'âme, sûre et solide; elle pénètre au delà du voile,",
+    "show": "Hébreux 6:19"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à une pièce calme à la fin d’une journée bruyante. Vous fermez la porte. Le bruit s’estompe. Vous pouvez entendre vos propres pensées. Rien n’a changé dans le monde. Mais vous avez un endroit où vous reposer. La paix est une pièce de ce genre. Le Christ en garde la porte ouverte."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La paix est une pièce calme que le Sauveur nous ouvre, quel que soit le bruit du monde."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La porte ouverte** Le Sauveur tient la porte ouverte. Nous n’avons qu’à entrer."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–29",
+       "show": "Matthieu 11:28–29",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’invitation du Sauveur à venir à Lui est une offre de paix."
+      },
+      {
+       "t": "p",
+       "text": "Entrez."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une pièce que le monde ne peut pas construire** Le monde construit des pièces bruyantes. Le Sauveur en donne une calme."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Sauveur a dit qu’Il donnerait la paix à sa manière, et non à la manière du monde."
+      },
+      {
+       "t": "p",
+       "text": "Sa pièce est calme."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que l’on entend à l’intérieur** Dans une pièce calme, on entend la voix douce. L’Esprit dit la paix."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 6:23",
+       "show": "Doctrine et Alliances 6:23",
+       "text": "N’ai-je pas apaisé ton esprit à ce sujet? Quel témoignage plus grand peux-tu avoir que celui de Dieu?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit dira la paix à votre âme."
+      },
+      {
+       "t": "p",
+       "text": "Écoutez à l’intérieur."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Du bruit dehors, du calme dedans** Le bruit dehors ne s’arrêtera peut-être pas. Mais la paix demeure dans la pièce."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:33",
+       "show": "Jean 16:33",
+       "text": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons avoir sa paix avec nous, quels que soient les troubles du monde."
+      },
+      {
+       "t": "p",
+       "text": "Le calme à l’intérieur."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprendre le chemin** Nous apprenons le chemin vers la pièce en apprenant du Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Cette paix vient des assurances exprimées par une voix douce et subtile."
+      },
+      {
+       "t": "p",
+       "text": "Apprenez le chemin."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la place pour les autres** Une fois que nous avons une pièce calme, nous pouvons inviter quelqu’un d’autre à y entrer."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:9",
+       "show": "Matthieu 5:9",
+       "text": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Puissiez-vous trouver la paix, aider beaucoup d’autres à la trouver et la transmettre."
+      },
+      {
+       "t": "p",
+       "text": "Invitez quelqu’un."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a trouvé la paix après une période difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La femme qui a touché son vêtement",
+    "ref": "Luke 8:43–44, 48",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une femme était malade depuis douze ans. Elle avait tout dépensé pour des médecins. Elle est venue à Jésus-Christ avec foi."
+     },
+     {
+      "t": "quote",
+      "text": "Or, il y avait une femme atteinte d'une perte de sang depuis douze ans, et qui avait dépensé tout son bien pour les médecins, sans qu'aucun ait pu la guérir. Elle s'approcha par derrière, et toucha le bord du vêtement de Jésus. Au même instant la perte de sang s'arrêta. Jésus lui dit: Ma fille, ta foi t'a sauvée; va en paix."
+     },
+     {
+      "t": "p",
+      "text": "Elle a tendu la main dans son besoin, et Il l’a renvoyée en paix. La paix commence quand nous tendons la main vers Lui."
+     }
+    ],
+    "show": "Luc 8:43–44, 48"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un petit endroit et un moment où vous pouvez être calme chaque jour. Deuxièmement, priez-y, ne serait-ce qu’une minute. Troisièmement, notez tout sentiment de paix qui vient."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur ouvre une porte de paix à chacun de nous. Je sais que notre Père céleste écoute dans le calme. Je sais que le Saint-Esprit apporte le calme aux cœurs troublés. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une pièce calme",
+   "invitations": [
+    "Je vous invite à choisir un petit endroit et un moment où vous pouvez être calme chaque jour.",
+    "Je vous invite à y prier, ne serait-ce qu’une minute.",
+    "Je vous invite à noter tout sentiment de paix qui vient."
+   ],
+   "blessings": [
+    "Vous aurez un lieu de paix.",
+    "Vous sentirez l’Esprit.",
+    "Vous vous souviendrez de ce que la paix fait ressentir."
+   ],
+   "closingVerse": {
+    "ref": "D&C 121:7-8",
+    "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis.",
+    "show": "Doctrine et Alliances 121:7–8"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand une tempête fait plier un grand arbre, les branches se débattent. Mais les racines sont profondes, et l’arbre reste en place. On ne voit pas les racines. On voit seulement l’arbre debout après le passage du vent. La paix chez une personne ressemble beaucoup à ces racines. Elle est invisible, profonde et stable."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La paix est un système de racines. Elle nous garde debout quand le vent souffle fort."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Où vont les racines** Les racines vont vers le Sauveur. Il est la source de l’eau."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–29",
+       "show": "Matthieu 11:28–29",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’invitation du Sauveur à venir à Lui est une offre de paix."
+      },
+      {
+       "t": "p",
+       "text": "Tendez vers Lui."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus profond que le sol du monde** Un sol peu profond ne retient pas un arbre. La paix du Sauveur va plus profond que celle du monde."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Sauveur a dit qu’Il donnerait la paix à sa manière, et non à la manière du monde."
+      },
+      {
+       "t": "p",
+       "text": "Allez plus profond."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’eau d’en bas** Les racines boivent une eau que nous ne voyons pas. L’Esprit dit la paix d’une manière que nous ressentons plus que nous ne la voyons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 6:23",
+       "show": "Doctrine et Alliances 6:23",
+       "text": "N’ai-je pas apaisé ton esprit à ce sujet? Quel témoignage plus grand peux-tu avoir que celui de Dieu?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit dira la paix à votre âme."
+      },
+      {
+       "t": "p",
+       "text": "Buvez d’en bas."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tenir dans le vent** Le vent ne demande pas la permission. Les racines gardent l’arbre debout."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:33",
+       "show": "Jean 16:33",
+       "text": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons avoir sa paix avec nous, quels que soient les troubles du monde."
+      },
+      {
+       "t": "p",
+       "text": "Tenez à travers le vent."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les racines grandissent lentement** Les racines s’approfondissent année après année. Nous grandissons dans la paix en apprenant de Lui peu à peu."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Cette paix vient des assurances exprimées par une voix douce et subtile."
+      },
+      {
+       "t": "p",
+       "text": "Grandissez lentement."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’ombre pour les autres** Un arbre stable donne de l’ombre. Quelqu’un qui a la paix peut l’offrir aux autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:9",
+       "show": "Matthieu 5:9",
+       "text": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Puissiez-vous trouver la paix, aider beaucoup d’autres à la trouver et la transmettre."
+      },
+      {
+       "t": "p",
+       "text": "Offrez un peu d’ombre."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa foi l’a gardé stable sous la pression. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le peuple d’Alma en servitude",
+    "ref": "Mosiah 24:14–15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma et son peuple portaient de lourds fardeaux. Ils ont prié, et le Seigneur a répondu."
+     },
+     {
+      "t": "quote",
+      "text": "Et j’allégerai aussi les fardeaux qui sont mis sur vos épaules, de sorte que vous ne pourrez plus les sentir sur votre dos pendant que vous êtes en servitude; et cela, je le ferai pour que vous soyez plus tard témoins pour moi, et que vous sachiez avec certitude que moi, le Seigneur Dieu, j’interviens effectivement en faveur de mon peuple dans ses afflictions. Et alors, il arriva que les fardeaux qui étaient imposés à Alma et à ses frères furent rendus légers; oui, le Seigneur les fortifia, de sorte qu’ils purent supporter leurs fardeaux avec facilité, et ils se soumirent de bon cœur et avec patience à toute la volonté du Seigneur."
+     },
+     {
+      "t": "p",
+      "text": "Les fardeaux n’ont pas été ôtés d’un coup. Ils ont été allégés. Le Seigneur les a fortifiés, et la paix est venue alors qu’ils portaient encore la charge."
+     }
+    ],
+    "show": "Mosiah 24:14–15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une chose qui vous semble lourde. Deuxièmement, demandez à notre Père céleste de l’alléger, pas seulement de l’ôter. Troisièmement, cherchez la force qui vient."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est la source de la paix. Je sais que notre Père céleste nous fortifie dans nos épreuves. Je sais que les racines que nous plongeons dans la foi tiennent dans chaque tempête. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des racines d’arbre",
+   "invitations": [
+    "Je vous invite à nommer une chose qui vous semble lourde.",
+    "Je vous invite à demander à notre Père céleste de l’alléger, pas seulement de l’ôter.",
+    "Je vous invite à chercher la force qui vient."
+   ],
+   "blessings": [
+    "Votre fardeau sera plus léger.",
+    "Vous recevrez de la force.",
+    "Vous grandirez à travers elle."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:29",
+    "text": "Il donne de la force à celui qui est fatigué, Et il augmente la vigueur de celui qui tombe en défaillance.",
+    "show": "Ésaïe 40:29"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un parent qui fredonne une berceuse en pleine nuit ne règle rien. Le bébé est toujours fatigué. La maison est toujours sombre. Mais le son doux apaise l’enfant. La paix peut venir ainsi. Une voix douce, une présence stable, et le cœur ralentit. La paix du Sauveur ressemble beaucoup à cela."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La paix est une voix douce qui apaise le cœur, même quand rien n’a changé autour de nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Venez tout près** Un enfant s’approche pour entendre le chant. Le Sauveur nous invite de la même façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–29",
+       "show": "Matthieu 11:28–29",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’invitation du Sauveur à venir à Lui est une offre de paix."
+      },
+      {
+       "t": "p",
+       "text": "Venez tout près."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un autre genre de chant** Le monde est bruyant et rapide. Le Sauveur est doux."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Sauveur a dit qu’Il donnerait la paix à sa manière, et non à la manière du monde."
+      },
+      {
+       "t": "p",
+       "text": "Il la donne avec douceur."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La voix dans le noir** Une berceuse est une voix, pas une lumière. L’Esprit nous dit la paix dans le noir."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 6:23",
+       "show": "Doctrine et Alliances 6:23",
+       "text": "N’ai-je pas apaisé ton esprit à ce sujet? Quel témoignage plus grand peux-tu avoir que celui de Dieu?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « My Peace I Leave with You » (titre original anglais) à la conférence générale d’avril 2017."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit dira la paix à votre âme."
+      },
+      {
+       "t": "p",
+       "text": "Écoutez dans le noir."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Même quand la nuit continue** La nuit n’est pas encore finie. Mais le chant est toujours là."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:33",
+       "show": "Jean 16:33",
+       "text": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons avoir sa paix avec nous, quels que soient les troubles du monde."
+      },
+      {
+       "t": "p",
+       "text": "Le chant demeure."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprenez l’air** Un enfant apprend une berceuse en l’entendant souvent. Nous apprenons sa paix de la même façon."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 19:23",
+       "show": "Doctrine et Alliances 19:23",
+       "text": "Apprends de moi et écoute mes paroles; marche dans l’humilité de mon Esprit, et tu auras la paix en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dennis E. Simmons, des soixante-dix, a donné cet enseignement dans son discours « His Peace » (titre original anglais) à la conférence générale d’avril 1997."
+      },
+      {
+       "t": "p",
+       "text": "Cette paix vient des assurances exprimées par une voix douce et subtile."
+      },
+      {
+       "t": "p",
+       "text": "Apprenez l’air."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chantez-le à quelqu’un d’autre** Ce qui nous a apaisés peut en apaiser un autre. Nous pouvons chanter le chant à ceux qui ne peuvent pas dormir."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:9",
+       "show": "Matthieu 5:9",
+       "text": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Finding Personal Peace » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Puissiez-vous trouver la paix, aider beaucoup d’autres à la trouver et la transmettre."
+      },
+      {
+       "t": "p",
+       "text": "Chantez-le à votre tour."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une parole douce de paix l’a atteint. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La paix dans la prison",
+    "ref": "Helaman 5:46–47",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi et Léhi étaient en prison, entourés d’une foule. Une voix leur est venue."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva qu’une voix leur parvint, oui, une voix agréable, comme si c’était un chuchotement, disant: La paix, la paix soit sur vous, à cause de votre foi en mon Bien-aimé, qui était dès la fondation du monde."
+     },
+     {
+      "t": "p",
+      "text": "La voix était agréable, comme un murmure. Elle est venue dans un lieu de danger. La paix peut nous atteindre n’importe où."
+     }
+    ],
+    "show": "Hélaman 5:46–47"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un souci qui vous empêche de dormir la nuit. Deuxièmement, priez à ce sujet avant de vous coucher et demandez la paix. Troisièmement, reposez-vous, et croyez qu’Il vous a entendu."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur dit la paix à ceux qui viennent à Lui. Je sais que notre Père céleste est près de nous, même dans le noir. Je sais que le Saint-Esprit peut calmer n’importe quel cœur troublé. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une berceuse",
+   "invitations": [
+    "Je vous invite à choisir un souci qui vous empêche de dormir la nuit.",
+    "Je vous invite à prier à ce sujet avant de vous coucher et à demander la paix.",
+    "Je vous invite à vous reposer, et à croire qu’Il vous a entendu."
+   ],
+   "blessings": [
+    "Vous ressentirez la paix.",
+    "Vous dormirez sous ses soins.",
+    "Vous vous réveillerez avec de l’espérance."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 54:10",
+    "text": "Quand les montagnes s'éloigneraient, Quand les collines chancelleraient, Mon amour ne s'éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l'Éternel, qui a compassion de toi.",
+    "show": "Ésaïe 54:10"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Finding Personal Peace » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence",
+    "Talk": "« My Peace I Leave with You » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2017 (session générale des femmes)"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence",
+    "Talk": "« My Peace I Leave with You » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2017 (session générale des femmes)"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Dennis E. Simmons, des soixante-dix",
+    "Talk": "« His Peace » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1997"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Dennis E. Simmons, des soixante-dix",
+    "Talk": "« His Peace » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1997"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Henry B. Eyring, deuxième conseiller dans la Première Présidence",
+    "Talk": "« Finding Personal Peace » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une boule à neige qui se calme",
+    "Story": "Jésus apaise la mer",
+    "Reference": "Marc 4:38–39"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une ancre",
+    "Story": "Les soldats d’Hélaman",
+    "Reference": "Alma 58:10–11"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une pièce calme",
+    "Story": "La femme qui a touché son vêtement",
+    "Reference": "Luc 8:43–44, 48"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Des racines d’arbre",
+    "Story": "Le peuple d’Alma en servitude",
+    "Reference": "Mosiah 24:14–15"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une berceuse",
+    "Story": "La paix dans la prison",
+    "Reference": "Hélaman 5:46–47"
+   }
+  ],
+  "verses": "Matthieu 11:28–29, Jean 14:27, Doctrine et Alliances 6:23, Jean 16:33, Doctrine et Alliances 19:23, Matthieu 5:9, and the story verses listed above."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

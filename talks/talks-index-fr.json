@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 20,
- "count": 51,
+ "indexVersion": 21,
+ "count": 53,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -411,6 +411,22 @@
    "order": 6,
    "file": "fr/unity.json",
    "bytes": 48734
+  },
+  {
+   "id": "peace",
+   "title": "La paix",
+   "phase": 8,
+   "order": 7,
+   "file": "fr/peace.json",
+   "bytes": 46509
+  },
+  {
+   "id": "joy",
+   "title": "La joie",
+   "phase": 8,
+   "order": 8,
+   "file": "fr/joy.json",
+   "bytes": 46318
   }
  ]
 }

@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "joy",
+ "title": "La joie",
+ "phase": 8,
+ "order": 8,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Par une nuit froide, un feu de camp change tout. Les gens rapprochent leurs chaises. Les visages s’éclairent. Quelqu’un raconte une histoire. Personne ne l’avait prévu. Le feu les a simplement rassemblés. La joie dans l’Évangile ressemble à ce feu. Elle nous réchauffe, et elle attire les autres."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La joie est un feu entretenu par Jésus-Christ. Elle nous réchauffe et attire les autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**D’où vient le feu** Le feu n’est pas allumé par nos seuls efforts. Il vient du Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:11",
+       "show": "Jean 15:11",
+       "text": "Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la joie vient de Lui et à cause de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Il allume le feu."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faits pour le feu** Nous n’avons pas été faits pour rester dans le froid. Nous avons été faits pour avoir de la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons été créés pour avoir de la joie."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons été faits pour la joie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la force dans la chaleur** Un feu donne de la lumière et de la force. La joie aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Nehemiah 8:10",
+       "show": "Néhémie 8:10",
+       "text": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Éternel sera votre force."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est puissante, et se concentrer sur la joie fait entrer la puissance de Dieu dans notre vie."
+      },
+      {
+       "t": "p",
+       "text": "La joie donne de la force."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La chaleur n’est pas la facilité** Un feu est chaud, mais nous devons encore ramasser du bois. La joie et le confort ne sont pas la même chose."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:20, 22",
+       "show": "Jean 16:20, 22",
+       "text": "En vérité, en vérité, je vous le dis, vous pleurerez et vous vous lamenterez, et le monde se réjouira: vous serez dans la tristesse, mais votre tristesse se changera en joie. Vous donc aussi, vous êtes maintenant dans la tristesse; mais je vous reverrai, et votre cœur se réjouira, et nul ne vous ravira votre joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Mais la joie et le confort ne sont pas la même chose."
+      },
+      {
+       "t": "p",
+       "text": "La joie n’est pas le confort."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don pour les fidèles** Le feu est un don. Il reste allumé pour ceux qui reviennent toujours."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est un don pour les fidèles."
+      },
+      {
+       "t": "p",
+       "text": "Revenez toujours."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il partage son feu** Le Sauveur veut que nous ayons de la joie. Il ne la garde pas pour Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "John 17:13",
+       "show": "Jean 17:13",
+       "text": "Et maintenant je vais à toi, et je dis ces choses dans le monde, afin qu'ils aient en eux ma joie parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il veut partager sa joie avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Il la partage."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a ressenti une vraie joie, même pendant une période difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La joie d’Alma",
+    "ref": "Alma 36:20–21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma avait porté une profonde douleur à cause de ses péchés. Puis il s’est tourné vers Jésus-Christ."
+     },
+     {
+      "t": "quote",
+      "text": "Et oh quelle joie, et quelle lumière merveilleuse je vis! Oui, mon âme était remplie d’une joie aussi extrême que l’avait été ma souffrance. Oui, je te le dis, mon fils, qu’il ne pouvait rien y avoir d’aussi raffiné ni d’aussi cruel que mes souffrances. Oui, et je te le dis encore, mon fils, que d’autre part, il ne peut rien y avoir d’aussi raffiné ni d’aussi doux que ma joie."
+     },
+     {
+      "t": "p",
+      "text": "La douleur était réelle, et la joie aussi. Le Sauveur a pris l’une et donné l’autre."
+     }
+    ],
+    "show": "Alma 36:20–21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à ce qui vous apporte une vraie joie, pas seulement du plaisir. Deuxièmement, faites-lui un peu plus de place cette semaine. Troisièmement, parlez-en à quelqu’un."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est la source de la joie. Je sais que notre Père céleste nous a faits pour l’avoir. Je sais que la joie peut vivre en nous même les jours difficiles. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un feu de camp",
+   "invitations": [
+    "Je vous invite à penser à ce qui vous apporte une vraie joie, pas seulement du plaisir.",
+    "Je vous invite à lui faire un peu plus de place cette semaine.",
+    "Je vous invite à en parler à quelqu’un."
+   ],
+   "blessings": [
+    "Vous sentirez une vraie joie.",
+    "Votre vie sera plus pleine.",
+    "Quelqu’un sera encouragé."
+   ],
+   "closingVerse": {
+    "ref": "1 Nephi 8:12",
+    "text": "Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits.",
+    "show": "1 Néphi 8:12"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un cerf-volant ne s’élève pas en courant contre le vent. Il s’élève parce que le vent le soulève. Vous tenez la ficelle. Vous le laissez monter. La joie ressemble beaucoup à cela. Nous ne pouvons pas la fabriquer par nos seuls efforts. Elle nous soulève quand nous sommes au bon endroit, dans le vent du Sauveur."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La joie est un vent qui nous soulève. Nous tenons la ficelle, et le Sauveur envoie le vent."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le vent vient de Lui** La poussée est la sienne. Nous n’avons qu’à nous ouvrir."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:11",
+       "show": "Jean 15:11",
+       "text": "Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la joie vient de Lui et à cause de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Le vent est le sien."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faits pour voler** Un cerf-volant est fait pour voler. Nous avons été faits pour avoir de la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons été créés pour avoir de la joie."
+      },
+      {
+       "t": "p",
+       "text": "Faits pour nous élever."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la puissance dans l’air** Le vent a de la puissance. La joie aussi, et se concentrer sur elle apporte la force de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Nehemiah 8:10",
+       "show": "Néhémie 8:10",
+       "text": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Éternel sera votre force."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est puissante, et se concentrer sur la joie fait entrer la puissance de Dieu dans notre vie."
+      },
+      {
+       "t": "p",
+       "text": "Elle porte de la puissance."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le vent n’est pas toujours calme** Le meilleur vent pour un cerf-volant n’est pas une brise. Il a un peu de force. La joie et le confort ne sont pas la même chose."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:20, 22",
+       "show": "Jean 16:20, 22",
+       "text": "En vérité, en vérité, je vous le dis, vous pleurerez et vous vous lamenterez, et le monde se réjouira: vous serez dans la tristesse, mais votre tristesse se changera en joie. Vous donc aussi, vous êtes maintenant dans la tristesse; mais je vous reverrai, et votre cœur se réjouira, et nul ne vous ravira votre joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Mais la joie et le confort ne sont pas la même chose."
+      },
+      {
+       "t": "p",
+       "text": "La joie peut s’élever dans un vent difficile."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don pour ceux qui tiennent la ficelle** Nous tenons la ficelle en restant fidèles. La joie est un don pour ceux qui le font."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est un don pour les fidèles."
+      },
+      {
+       "t": "p",
+       "text": "Tenez bon."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il veut nous voir là-haut** Le Sauveur veut que nous nous élevions, pas que nous restions coincés. Il veut partager sa joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 17:13",
+       "show": "Jean 17:13",
+       "text": "Et maintenant je vais à toi, et je dis ces choses dans le monde, afin qu'ils aient en eux ma joie parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il veut partager sa joie avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Laissez-Le vous soulever."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est senti soulevé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Une bonne nouvelle, une grande joie",
+    "ref": "Luke 2:10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Des bergers étaient dans les champs la nuit. Un ange est apparu avec une nouvelle."
+     },
+     {
+      "t": "quote",
+      "text": "Mais l'ange leur dit: Ne craignez point; car je vous annonce une bonne nouvelle, qui sera pour tout le peuple le sujet d'une grande joie:"
+     },
+     {
+      "t": "p",
+      "text": "L’ange a dit que la joie était pour tout le peuple. Elle n’était pas réservée à quelques-uns. La naissance de Jésus-Christ est la raison pour laquelle la joie est possible pour chacun de nous."
+     }
+    ],
+    "show": "Luc 2:10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un fardeau que vous tenez trop serré. Deuxièmement, priez et laissez-en partir une partie. Troisièmement, remarquez ce qui s’allège."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste veut que nous nous élevions. Je sais que Jésus-Christ nous soulève quand nous nous tournons vers Lui. Je sais que la joie est réelle, et qu’elle est pour tous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un cerf-volant",
+   "invitations": [
+    "Je vous invite à penser à un fardeau que vous tenez trop serré.",
+    "Je vous invite à prier et à en laisser partir une partie.",
+    "Je vous invite à remarquer ce qui s’allège."
+   ],
+   "blessings": [
+    "Vous vous sentirez plus léger.",
+    "Vous sentirez sa force.",
+    "La joie reviendra."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:31",
+    "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+    "show": "Ésaïe 40:31"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une source dans les collines ne demande pas où va l’eau. Elle continue simplement de couler. Les voyageurs s’arrêtent et boivent. Des jardins poussent en aval. La source ne tarit jamais, car elle est alimentée par des profondeurs. La joie est ainsi. Elle coule d’une source que nous ne voyons pas, et elle nourrit bien plus que nous."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La joie est une source. Elle coule de Jésus-Christ, et elle ne tarit pas."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La source** Chaque source a son origine. Pour la joie, c’est le Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:11",
+       "show": "Jean 15:11",
+       "text": "Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la joie vient de Lui et à cause de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Allez à la source."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faite pour couler** Nous avons été créés pour cela. La joie fait partie du plan."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons été créés pour avoir de la joie."
+      },
+      {
+       "t": "p",
+       "text": "Faite pour couler."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la puissance dans l’eau** Une source peut faire tourner un moulin. La joie fait entrer la puissance de Dieu dans notre vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Nehemiah 8:10",
+       "show": "Néhémie 8:10",
+       "text": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Éternel sera votre force."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est puissante, et se concentrer sur la joie fait entrer la puissance de Dieu dans notre vie."
+      },
+      {
+       "t": "p",
+       "text": "Elle donne de la puissance."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’eau en saison sèche** Les meilleures sources coulent en saison sèche. La joie aussi. Elle n’est pas la même chose que le confort."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:20, 22",
+       "show": "Jean 16:20, 22",
+       "text": "En vérité, en vérité, je vous le dis, vous pleurerez et vous vous lamenterez, et le monde se réjouira: vous serez dans la tristesse, mais votre tristesse se changera en joie. Vous donc aussi, vous êtes maintenant dans la tristesse; mais je vous reverrai, et votre cœur se réjouira, et nul ne vous ravira votre joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Mais la joie et le confort ne sont pas la même chose."
+      },
+      {
+       "t": "p",
+       "text": "Elle coule dans les temps secs."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don à boire** La source est un don. Nous la recevons en vivant fidèlement."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est un don pour les fidèles."
+      },
+      {
+       "t": "p",
+       "text": "Buvez et soyez reconnaissant."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Partagée en aval** Le Sauveur veut que nous ayons sa joie. Et une source qui se partage fait pousser des jardins."
+      },
+      {
+       "t": "verse",
+       "ref": "John 17:13",
+       "show": "Jean 17:13",
+       "text": "Et maintenant je vais à toi, et je dis ces choses dans le monde, afin qu'ils aient en eux ma joie parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il veut partager sa joie avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Partagez-la en aval."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la joie est venue du Sauveur à un moment où il ne s’y attendait pas. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Léhi goûte le fruit",
+    "ref": "1 Nephi 8:11–12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Léhi a vu l’arbre de vie dans un rêve. Il a goûté le fruit."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que je m’avançai et que j’en mangeai du fruit; et je vis qu’il était très doux, au-delà de tout ce que j’avais jamais goûté auparavant. Oui, et je vis que son fruit était blanc, au point de dépasser en blancheur tout ce que j’avais jamais vu. Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+     },
+     {
+      "t": "p",
+      "text": "La joie est venue, et avec elle le désir de la partager. Léhi n’a pas gardé le fruit pour lui. Il voulait que sa famille le goûte aussi."
+     }
+    ],
+    "show": "1 Néphi 8:11–12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un moment de vraie joie dans votre vie. Deuxièmement, demandez ce qui vous y a conduit. Troisièmement, faites-en davantage, et partagez-le avec quelqu’un."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la joie du Seigneur est réelle. Je sais que notre Père céleste la donne à ceux qui viennent à Lui. Je sais que Jésus-Christ en est la source. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une source",
+   "invitations": [
+    "Je vous invite à penser à un moment de vraie joie dans votre vie.",
+    "Je vous invite à demander ce qui vous y a conduit.",
+    "Je vous invite à en faire davantage, et à le partager avec quelqu’un."
+   ],
+   "blessings": [
+    "Vous verrez d’où vient la joie.",
+    "Vous la retrouverez.",
+    "Quelqu’un d’autre la trouvera aussi."
+   ],
+   "closingVerse": {
+    "ref": "Romans 15:13",
+    "text": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!",
+    "show": "Romains 15:13"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un arc-en-ciel n’apparaît que lorsque la pluie et le soleil se rencontrent. S’il n’y avait que du soleil, il n’y aurait pas d’arc-en-ciel. S’il n’y avait que de la pluie, nous n’en verrions pas non plus. Les plus belles couleurs viennent quand les deux sont dans le ciel ensemble. La joie est ainsi. Elle peut briller à travers nos larmes."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La joie peut apparaître dans le ciel même où tombe la pluie."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La Lumière derrière la couleur** Un arc-en-ciel a besoin de lumière. La lumière de la joie est Jésus-Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:11",
+       "show": "Jean 15:11",
+       "text": "Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la joie vient de Lui et à cause de Lui."
+      },
+      {
+       "t": "p",
+       "text": "La Lumière est la sienne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faits pour le voir** Nous n’avons pas été faits seulement pour supporter la pluie. Nous avons été faits pour avoir de la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons été créés pour avoir de la joie."
+      },
+      {
+       "t": "p",
+       "text": "Faits pour la joie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la force dans la tempête** L’arc-en-ciel se lève là où la tempête se brise. La joie donne alors de la force."
+      },
+      {
+       "t": "verse",
+       "ref": "Nehemiah 8:10",
+       "show": "Néhémie 8:10",
+       "text": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Éternel sera votre force."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est puissante, et se concentrer sur la joie fait entrer la puissance de Dieu dans notre vie."
+      },
+      {
+       "t": "p",
+       "text": "La joie apporte de la force."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La pluie et la lumière ensemble** La joie n’attend pas que la pluie s’arrête. La joie et le confort ne sont pas la même chose."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:20, 22",
+       "show": "Jean 16:20, 22",
+       "text": "En vérité, en vérité, je vous le dis, vous pleurerez et vous vous lamenterez, et le monde se réjouira: vous serez dans la tristesse, mais votre tristesse se changera en joie. Vous donc aussi, vous êtes maintenant dans la tristesse; mais je vous reverrai, et votre cœur se réjouira, et nul ne vous ravira votre joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Mais la joie et le confort ne sont pas la même chose."
+      },
+      {
+       "t": "p",
+       "text": "La joie et la pluie peuvent se rencontrer."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don pour ceux qui restent** Ceux qui continuent de lever les yeux voient l’arc-en-ciel. La joie est un don pour les fidèles."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est un don pour les fidèles."
+      },
+      {
+       "t": "p",
+       "text": "Continuez de lever les yeux."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le montrer** Quand nous voyons un arc-en-ciel, nous appelons les autres à regarder. Le Sauveur veut partager sa joie avec nous, et nous pouvons la partager avec les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "John 17:13",
+       "show": "Jean 17:13",
+       "text": "Et maintenant je vais à toi, et je dis ces choses dans le monde, afin qu'ils aient en eux ma joie parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il veut partager sa joie avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Montrez-le."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la joie est venue pendant une dure épreuve. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La joie d’Ammon",
+    "ref": "Alma 26:11",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ammon avait affronté le danger et la difficulté pendant sa mission. Et pourtant, il parlait de joie."
+     },
+     {
+      "t": "quote",
+      "text": "Mais Ammon lui dit: Je ne me vante pas de ma force, ni de ma sagesse; mais voici, ma joie est pleine, oui, mon cœur déborde de joie, et je me réjouirai à cause de mon Dieu."
+     },
+     {
+      "t": "p",
+      "text": "La joie d’Ammon ne venait pas de jours faciles. Elle venait de ce que Dieu avait fait. Une joie qui repose sur Lui peut remplir un cœur même après des temps difficiles."
+     }
+    ],
+    "show": "Alma 26:11"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une épreuve que vous traversez maintenant. Deuxièmement, cherchez-y une petite chose dont vous pouvez être heureux. Troisièmement, remerciez notre Père céleste pour cela à voix haute."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur change la peine en joie. Je sais que notre Père céleste est avec nous dans la tempête. Je sais que la joie peut remplir un cœur même quand les larmes coulent. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un arc-en-ciel",
+   "invitations": [
+    "Je vous invite à penser à une épreuve que vous traversez maintenant.",
+    "Je vous invite à y chercher une petite chose dont vous pouvez être heureux.",
+    "Je vous invite à remercier notre Père céleste pour cela à voix haute."
+   ],
+   "blessings": [
+    "Vous trouverez de l’espérance dans l’épreuve.",
+    "Votre regard changera.",
+    "Votre reconnaissance apportera de la joie."
+   ],
+   "closingVerse": {
+    "ref": "Romans 5:3-4",
+    "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance.",
+    "show": "Romains 5:3–4"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une cloche ne sonne pas toute seule. Quelque chose doit la frapper. Mais une fois qu’elle sonne, le son se répand dans toute la vallée, et tous ceux qui l’entendent savent que quelque chose de bon est arrivé. La joie est une cloche. Quand le Sauveur touche notre cœur, elle sonne. Et les autres l’entendent."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La joie est une cloche que le Sauveur fait sonner en nous. Elle porte plus loin que nous le pensons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Qui frappe la cloche** La cloche sonne quand le Sauveur nous touche."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:11",
+       "show": "Jean 15:11",
+       "text": "Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la joie vient de Lui et à cause de Lui."
+      },
+      {
+       "t": "p",
+       "text": "Il la fait sonner."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Fondue pour sonner** Une cloche est faite pour sonner. Nous avons été faits pour la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons été créés pour avoir de la joie."
+      },
+      {
+       "t": "p",
+       "text": "Faits pour sonner."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un son plein de force** Une cloche s’entend à travers le brouillard. La joie a une puissance qui nous porte à travers les temps difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "Nehemiah 8:10",
+       "show": "Néhémie 8:10",
+       "text": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Éternel sera votre force."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est puissante, et se concentrer sur la joie fait entrer la puissance de Dieu dans notre vie."
+      },
+      {
+       "t": "p",
+       "text": "Elle traverse le brouillard."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sonner dans une saison difficile** Une cloche peut sonner dans la tempête. La joie et le confort ne sont pas la même chose, et la joie peut sonner dans une saison difficile."
+      },
+      {
+       "t": "verse",
+       "ref": "John 16:20, 22",
+       "show": "Jean 16:20, 22",
+       "text": "En vérité, en vérité, je vous le dis, vous pleurerez et vous vous lamenterez, et le monde se réjouira: vous serez dans la tristesse, mais votre tristesse se changera en joie. Vous donc aussi, vous êtes maintenant dans la tristesse; mais je vous reverrai, et votre cœur se réjouira, et nul ne vous ravira votre joie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Mais la joie et le confort ne sont pas la même chose."
+      },
+      {
+       "t": "p",
+       "text": "Sonnez dans la tempête."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don pour les fidèles** Le clocher est entretenu par des mains fidèles. La joie est un don pour les fidèles."
+      },
+      {
+       "t": "verse",
+       "ref": "Galatians 5:22",
+       "show": "Galates 5:22",
+       "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "La joie est un don pour les fidèles."
+      },
+      {
+       "t": "p",
+       "text": "Entretenez le clocher."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Entendue par les autres** Une cloche est faite pour être entendue. Le Sauveur veut que nous ayons sa joie, et que nous la partagions."
+      },
+      {
+       "t": "verse",
+       "ref": "John 17:13",
+       "show": "Jean 17:13",
+       "text": "Et maintenant je vais à toi, et je dis ces choses dans le monde, afin qu'ils aient en eux ma joie parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, des soixante-dix, a donné cet enseignement dans son discours « There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il veut partager sa joie avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Qu’elle soit entendue."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa joie a touché quelqu’un d’autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Paul et Silas chantent en prison",
+    "ref": "Acts 16:25, 34",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Paul et Silas étaient en prison à minuit. Ils chantaient. Un geôlier les a entendus."
+     },
+     {
+      "t": "quote",
+      "text": "Vers le milieu de la nuit, Paul et Silas priaient et chantaient les louanges de Dieu, et les prisonniers les entendaient. Les ayant conduits dans son logement, il leur servit à manger, et il se réjouit avec toute sa famille de ce qu'il avait cru en Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Leur joie a retenti depuis une cellule. Le geôlier l’a entendue. Lui et toute sa famille ont cru et se sont réjouis."
+     }
+    ],
+    "show": "Actes 16:25, 34"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une façon de laisser voir votre joie cette semaine. Deuxièmement, partagez une parole aimable, un chant ou un sourire. Troisièmement, remarquez qui l’entend."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est la joie. Je sais que notre Père céleste la donne à ceux qui le cherchent. Je sais que la joie partagée grandit. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une cloche",
+   "invitations": [
+    "Je vous invite à penser à une façon de laisser voir votre joie cette semaine.",
+    "Je vous invite à partager une parole aimable, un chant ou un sourire.",
+    "Je vous invite à remarquer qui l’entend."
+   ],
+   "blessings": [
+    "Votre joie se répandra.",
+    "Quelqu’un sera soulevé.",
+    "Vous ressentirez plus de joie."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 5:16",
+    "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
+    "show": "Matthieu 5:16"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Russell M. Nelson, président du Collège des douze apôtres",
+    "Talk": "« Joy and Spiritual Survival » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Craig C. Christensen, des soixante-dix",
+    "Talk": "« There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Russell M. Nelson, président du Collège des douze apôtres",
+    "Talk": "« Joy and Spiritual Survival » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Craig C. Christensen, des soixante-dix",
+    "Talk": "« There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Russell M. Nelson, président du Collège des douze apôtres",
+    "Talk": "« Joy and Spiritual Survival » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Craig C. Christensen, des soixante-dix",
+    "Talk": "« There Can Be Nothing So Exquisite and Sweet as Was My Joy » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un feu de camp",
+    "Story": "La joie d’Alma",
+    "Reference": "Alma 36:20–21"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un cerf-volant",
+    "Story": "Une bonne nouvelle, une grande joie",
+    "Reference": "Luc 2:10"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une source",
+    "Story": "Léhi goûte le fruit",
+    "Reference": "1 Néphi 8:11–12"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un arc-en-ciel",
+    "Story": "La joie d’Ammon",
+    "Reference": "Alma 26:11"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une cloche",
+    "Story": "Paul et Silas chantent en prison",
+    "Reference": "Actes 16:25, 34"
+   }
+  ],
+  "verses": "Jean 15:11, 2 Néphi 2:25, Néhémie 8:10, Jean 16:20 and 16:22, Galates 5:22, Jean 17:13, and the story verses listed above."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
