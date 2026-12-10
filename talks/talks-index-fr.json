@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 13,
- "count": 37,
+ "indexVersion": 14,
+ "count": 39,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -299,6 +299,22 @@
    "order": 1,
    "file": "fr/tithing.json",
    "bytes": 51558
+  },
+  {
+   "id": "fasting-and-fast-offerings",
+   "title": "Le jeûne et les offrandes de jeûne",
+   "phase": 7,
+   "order": 2,
+   "file": "fr/fasting-and-fast-offerings.json",
+   "bytes": 56057
+  },
+  {
+   "id": "the-sabbath-day",
+   "title": "Le jour du sabbat",
+   "phase": 7,
+   "order": 3,
+   "file": "fr/the-sabbath-day.json",
+   "bytes": 54088
   }
  ]
 }

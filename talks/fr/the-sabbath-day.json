@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-sabbath-day",
+ "title": "Le jour du sabbat",
+ "phase": 7,
+ "order": 3,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Lors d’un long trajet en voiture, un bon conducteur s’arrête pour se reposer. Pas parce que la voiture est en panne. Parce que le conducteur en a besoin. Après un court arrêt, la route paraît plus lumineuse. Dieu a placé une aire de repos dans chaque semaine. Elle s’appelle le sabbat. Il ne l’a pas donnée pour nous ralentir. Il l’a donnée pour que nous puissions continuer à bien avancer."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le sabbat est une aire de repos hebdomadaire donnée par Dieu. Il nous renouvelle et nous rapproche de Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don de repos** Dieu a mis à part le septième jour. C’est un jour pour se reposer du travail quotidien et être renouvelé."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 20:8–10",
+       "show": "Exode 20:8–10",
+       "text": "Souviens-toi du jour du repos, pour le sanctifier. Tu travailleras six jours, et tu feras tout ton ouvrage. Mais le septième jour est le jour du repos de l'Éternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu nous a donné ce jour spécial, non pour les divertissements ou le travail quotidien, mais pour nous reposer de nos obligations et recevoir un soulagement physique et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "C’est un don de repos."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le centre de la journée** L’étape la plus importante du sabbat est la Sainte-Cène. Nous renouvelons nos alliances et nous nous souvenons du Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:9–10",
+       "show": "Doctrine et Alliances 59:9–10",
+       "text": "Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements; car en vérité, c’est ce jour qui t’est désigné pour que tu te reposes de tes labeurs et pour que tu présentes tes dévotions au Très-Haut."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que prendre la Sainte-Cène est le centre de notre observance du jour du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "La Sainte-Cène est le centre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un signe d’amour** La façon dont nous observons ce jour montre ce que nous ressentons pour Dieu. C’est un signe entre Lui et nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 31:16–17",
+       "show": "Exode 31:16–17",
+       "text": "Les enfants d'Israël observeront le sabbat, en le célébrant, eux et leurs descendants, comme une alliance perpétuelle. Ce sera entre moi et les enfants d'Israël un signe qui devra durer à perpétuité; car en six jours l'Éternel a fait les cieux et la terre, et le septième jour il a cessé son œuvre et il s'est reposé."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Quel signe donnerez-vous au Seigneur pour montrer votre amour pour Lui ?"
+      },
+      {
+       "t": "p",
+       "text": "Il montre notre amour."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Adoration et délices** Le sabbat est plus qu’un jour de congé. C’est un jour d’adoration. Et Ésaïe a dit de l’appeler une délice."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:13–14",
+       "show": "Ésaïe 58:13–14",
+       "text": "Si tu retiens ton pied pendant le sabbat, Pour ne pas faire ta volonté en mon saint jour, Si tu fais du sabbat tes délices, Pour sanctifier l'Éternel en le glorifiant, Et si tu l'honores en ne suivant point tes voies, En ne te livrant pas à tes penchants et à de vains discours, Alors tu mettras ton plaisir en l'Éternel, Et je te ferai monter sur les hauteurs du pays, Je te ferai jouir de l'héritage de Jacob, ton père; Car la bouche de l'Éternel a parlé."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Le modèle d’observance du jour du sabbat doit toujours inclure l’adoration."
+      },
+      {
+       "t": "p",
+       "text": "L’adoration remplit la journée."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La gratitude le dimanche** Le sabbat est un bon jour pour compter nos bénédictions. La gratitude ouvre notre cœur à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:20",
+       "show": "Mosiah 2:20",
+       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gratitude on the Sabbath Day » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons compter toutes ces bénédictions chaque dimanche et ressentir de la reconnaissance."
+      },
+      {
+       "t": "p",
+       "text": "Comptez vos bénédictions."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Fait pour nous** Jésus-Christ a enseigné que le sabbat a été fait pour les hommes. Il nous sert, et il nous conduit à Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 2:27–28",
+       "show": "Marc 2:27–28",
+       "text": "Puis il leur dit: Le sabbat a été fait pour l'homme, et non l'homme pour le sabbat, de sorte que le Fils de l'homme est maître même du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "La foi en Dieu engendre l’amour du sabbat ; la foi dans le sabbat engendre l’amour de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le sabbat fait grandir notre foi."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un jour du sabbat a été reposant. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Dieu se repose le septième jour",
+    "ref": "Genesis 2:2–3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quand la création a été achevée, Dieu a fait quelque chose que nous n’attendrions peut-être pas."
+     },
+     {
+      "t": "quote",
+      "text": "Dieu acheva au septième jour son œuvre, qu'il avait faite: et il se reposa au septième jour de toute son œuvre, qu'il avait faite. Dieu bénit le septième jour, et il le sanctifia, parce qu'en ce jour il se reposa de toute son œuvre qu'il avait créée en la faisant."
+     },
+     {
+      "t": "p",
+      "text": "Dieu a béni et sanctifié le jour du repos. Nous pouvons recevoir cette bénédiction chaque semaine."
+     }
+    ],
+    "show": "Genèse 2:2–3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, planifiez votre sabbat à l’avance. Terminez les tâches ménagères et les courses les autres jours. Deuxièmement, choisissez une chose qui vous aide à vous sentir proche de Dieu, comme un cantique, une visite en famille ou une lettre. Troisièmement, terminez la journée en nommant une bénédiction."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le sabbat est un don de Dieu. Je sais qu’il nous renouvelle. Je sais que Jésus-Christ est Seigneur du sabbat. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une aire de repos sur un long trajet",
+   "invitations": [
+    "Je vous invite à planifier votre sabbat à l’avance et à terminer les tâches ménagères et les courses les autres jours.",
+    "Je vous invite à choisir une chose qui vous aide à vous sentir proche de Dieu, comme un cantique, une visite en famille ou une lettre.",
+    "Je vous invite à terminer la journée en nommant une bénédiction."
+   ],
+   "blessings": [
+    "Votre sabbat sera un jour de repos.",
+    "Vous vous sentirez plus proche de Dieu.",
+    "Votre cœur sera plein de gratitude."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 11:28-30",
+    "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger.",
+    "show": "Matthieu 11:28–30"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Votre téléphone marche bien toute la journée. Mais le soir, la batterie est faible. Si vous ne le branchez pas, il s’éteint. Les gens sont pareils. Après six jours de travail et de soucis, nous sommes à plat. Dieu nous a donné un jour pour nous brancher. C’est le sabbat. Nous nous reposons, nous adorons, et nous sommes rechargés."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le sabbat est l’endroit où nous nous rechargeons. Nous nous branchons à Dieu et nous sommes renouvelés."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un jour pour se brancher** Dieu a mis ce jour à part pour le repos et le renouvellement. Nous n’avons pas à le mériter. Il est donné."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 20:8–10",
+       "show": "Exode 20:8–10",
+       "text": "Souviens-toi du jour du repos, pour le sanctifier. Tu travailleras six jours, et tu feras tout ton ouvrage. Mais le septième jour est le jour du repos de l'Éternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu nous a donné ce jour spécial, non pour les divertissements ou le travail quotidien, mais pour nous reposer de nos obligations et recevoir un soulagement physique et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "Il est donné, pas gagné."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le chargeur principal** La Sainte-Cène est l’endroit où nous nous branchons le plus pleinement. Nous renouvelons nos promesses et sentons son Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:9–10",
+       "show": "Doctrine et Alliances 59:9–10",
+       "text": "Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements; car en vérité, c’est ce jour qui t’est désigné pour que tu te reposes de tes labeurs et pour que tu présentes tes dévotions au Très-Haut."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que prendre la Sainte-Cène est le centre de notre observance du jour du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "La Sainte-Cène nous renouvelle."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un signe que nous sommes reliés** Observer le sabbat est un signe de notre lien avec Dieu. Cela montre que nous voulons rester connectés."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 31:16–17",
+       "show": "Exode 31:16–17",
+       "text": "Les enfants d'Israël observeront le sabbat, en le célébrant, eux et leurs descendants, comme une alliance perpétuelle. Ce sera entre moi et les enfants d'Israël un signe qui devra durer à perpétuité; car en six jours l'Éternel a fait les cieux et la terre, et le septième jour il a cessé son œuvre et il s'est reposé."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Quel signe donnerez-vous au Seigneur pour montrer votre amour pour Lui ?"
+      },
+      {
+       "t": "p",
+       "text": "Cela montre que nous sommes reliés."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Se charger par l’adoration** Ce qui nous recharge, c’est l’adoration. Nous pouvons chanter, prier, lire et écouter, et appeler ce jour une délice."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:13–14",
+       "show": "Ésaïe 58:13–14",
+       "text": "Si tu retiens ton pied pendant le sabbat, Pour ne pas faire ta volonté en mon saint jour, Si tu fais du sabbat tes délices, Pour sanctifier l'Éternel en le glorifiant, Et si tu l'honores en ne suivant point tes voies, En ne te livrant pas à tes penchants et à de vains discours, Alors tu mettras ton plaisir en l'Éternel, Et je te ferai monter sur les hauteurs du pays, Je te ferai jouir de l'héritage de Jacob, ton père; Car la bouche de l'Éternel a parlé."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Le modèle d’observance du jour du sabbat doit toujours inclure l’adoration."
+      },
+      {
+       "t": "p",
+       "text": "L’adoration recharge l’âme."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pleins de reconnaissance** Quand nous sommes rechargés, la gratitude vient facilement. Compter nos bénédictions le dimanche garde la charge."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:20",
+       "show": "Mosiah 2:20",
+       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gratitude on the Sabbath Day » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons compter toutes ces bénédictions chaque dimanche et ressentir de la reconnaissance."
+      },
+      {
+       "t": "p",
+       "text": "La reconnaissance nous garde chargés."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pour notre bien** Le sabbat a été fait pour notre bien, pas comme un fardeau. Jésus-Christ est Seigneur de ce jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 2:27–28",
+       "show": "Marc 2:27–28",
+       "text": "Puis il leur dit: Le sabbat a été fait pour l'homme, et non l'homme pour le sabbat, de sorte que le Fils de l'homme est maître même du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "La foi en Dieu engendre l’amour du sabbat ; la foi dans le sabbat engendre l’amour de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Il est pour notre bien."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est préparé à l’avance pour que son sabbat soit paisible. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Israël ramasse deux fois plus de pain",
+    "ref": "Exodus 16:22–23",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dans le désert, le peuple ramassait la manne chaque matin. Le sixième jour, quelque chose a changé."
+     },
+     {
+      "t": "quote",
+      "text": "Le sixième jour, ils ramassèrent une quantité double de nourriture, deux omers pour chacun. Tous les principaux de l'assemblée vinrent le rapporter à Moïse. Et Moïse leur dit: C'est ce que l'Éternel a ordonné. Demain est le jour du repos, le sabbat consacré à l'Éternel; faites cuire ce que vous avez à faire cuire, faites bouillir ce que vous avez à faire bouillir, et mettez en réserve jusqu'au matin tout ce qui restera."
+     },
+     {
+      "t": "p",
+      "text": "Ils se sont préparés le sixième jour pour pouvoir se reposer le septième. Un sabbat paisible commence souvent la veille."
+     }
+    ],
+    "show": "Exode 16:22–23"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une tâche que vous terminerez avant dimanche. Deuxièmement, mettez votre téléphone de côté pendant une partie du sabbat. Troisièmement, passez ce temps avec Dieu ou avec votre famille."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le sabbat recharge mon âme. Je sais que le Seigneur pourvoit quand je me prépare. Je sais que Jésus-Christ est la source de tout renouvellement. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Recharger un téléphone",
+   "invitations": [
+    "Je vous invite à choisir une tâche que vous terminerez avant dimanche.",
+    "Je vous invite à mettre votre téléphone de côté pendant une partie du sabbat.",
+    "Je vous invite à passer ce temps avec Dieu ou avec votre famille."
+   ],
+   "blessings": [
+    "Vous vous sentirez renouvelé.",
+    "Vous serez présent auprès de ceux que vous aimez.",
+    "Vous sentirez l’Esprit."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:31",
+    "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+    "show": "Ésaïe 40:31"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Chaque famille a une table. La plupart des jours, on mange vite. Mais les jours spéciaux, la table est dressée avec soin. Tout le monde s’assoit ensemble. Personne ne regarde l’heure. Ces repas-là, nous nous en souvenons. Le sabbat est cette sorte de table. Elle est dressée par Dieu, et Il nous invite à nous asseoir."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le sabbat est une table dressée par Dieu. Nous venons pour nous reposer, être nourris et être avec Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une invitation à se reposer** Dieu nous a invités à mettre la semaine de côté et à nous reposer. C’est un don, pas une corvée."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 20:8–10",
+       "show": "Exode 20:8–10",
+       "text": "Souviens-toi du jour du repos, pour le sanctifier. Tu travailleras six jours, et tu feras tout ton ouvrage. Mais le septième jour est le jour du repos de l'Éternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu nous a donné ce jour spécial, non pour les divertissements ou le travail quotidien, mais pour nous reposer de nos obligations et recevoir un soulagement physique et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "Il nous invite."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le pain et l’eau** Au centre de la table de Dieu se trouve la Sainte-Cène. C’est là que nous nous souvenons du Sauveur et renouvelons nos promesses."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:9–10",
+       "show": "Doctrine et Alliances 59:9–10",
+       "text": "Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements; car en vérité, c’est ce jour qui t’est désigné pour que tu te reposes de tes labeurs et pour que tu présentes tes dévotions au Très-Haut."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que prendre la Sainte-Cène est le centre de notre observance du jour du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "La Sainte-Cène est le plat principal."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une place que nous choisissons** Personne n’est forcé de venir à la table. Nous choisissons de venir. Ce choix est un signe de l’amour que nous Lui portons."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 31:16–17",
+       "show": "Exode 31:16–17",
+       "text": "Les enfants d'Israël observeront le sabbat, en le célébrant, eux et leurs descendants, comme une alliance perpétuelle. Ce sera entre moi et les enfants d'Israël un signe qui devra durer à perpétuité; car en six jours l'Éternel a fait les cieux et la terre, et le septième jour il a cessé son œuvre et il s'est reposé."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Quel signe donnerez-vous au Seigneur pour montrer votre amour pour Lui ?"
+      },
+      {
+       "t": "p",
+       "text": "Nous choisissons de venir."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Adorer ensemble** Une table sert à partager. Le sabbat, nous adorons ensemble, en famille et avec notre famille de la paroisse ou de la branche. Cela apporte de la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:13–14",
+       "show": "Ésaïe 58:13–14",
+       "text": "Si tu retiens ton pied pendant le sabbat, Pour ne pas faire ta volonté en mon saint jour, Si tu fais du sabbat tes délices, Pour sanctifier l'Éternel en le glorifiant, Et si tu l'honores en ne suivant point tes voies, En ne te livrant pas à tes penchants et à de vains discours, Alors tu mettras ton plaisir en l'Éternel, Et je te ferai monter sur les hauteurs du pays, Je te ferai jouir de l'héritage de Jacob, ton père; Car la bouche de l'Éternel a parlé."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Le modèle d’observance du jour du sabbat doit toujours inclure l’adoration."
+      },
+      {
+       "t": "p",
+       "text": "Nous adorons ensemble."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des remerciements à table** Avant un bon repas, nous rendons grâces. Le sabbat est un jour pour cela."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:20",
+       "show": "Mosiah 2:20",
+       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gratitude on the Sabbath Day » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons compter toutes ces bénédictions chaque dimanche et ressentir de la reconnaissance."
+      },
+      {
+       "t": "p",
+       "text": "Rendez grâces."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La table est pour nous** Jésus-Christ a enseigné que le sabbat a été fait pour l’homme, et non l’homme pour le sabbat. Il est là pour nous bénir."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 2:27–28",
+       "show": "Marc 2:27–28",
+       "text": "Puis il leur dit: Le sabbat a été fait pour l'homme, et non l'homme pour le sabbat, de sorte que le Fils de l'homme est maître même du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "La foi en Dieu engendre l’amour du sabbat ; la foi dans le sabbat engendre l’amour de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Il est là pour nous bénir."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a adoré le jour du sabbat et s’est senti proche de Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus-Christ à la synagogue",
+    "ref": "Luke 4:16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le Sauveur était dans sa ville natale, et Il a fait ce qu’Il faisait toujours."
+     },
+     {
+      "t": "quote",
+      "text": "Il se rendit à Nazareth, où il avait été élevé, et, selon sa coutume, il entra dans la synagogue le jour du sabbat. Il se leva pour faire la lecture,"
+     },
+     {
+      "t": "p",
+      "text": "L’adoration le jour du sabbat était sa coutume. C’était une habitude, pas un geste unique. Des habitudes comme celle-là façonnent une vie."
+     }
+    ],
+    "show": "Luc 4:16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, prenez l’habitude d’arriver tôt à la réunion de Sainte-Cène. Deuxièmement, asseyez-vous avec des membres de votre famille ou de la paroisse ou branche que vous aimez. Troisièmement, partagez ce soir-là une chose que vous avez apprise à table."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le sabbat est une table dressée par Dieu. Je sais que nous sommes bénis quand nous venons. Je sais que Jésus-Christ a fait de l’adoration sa coutume, et je Le suis. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une table de famille dressée avec soin",
+   "invitations": [
+    "Je vous invite à prendre l’habitude d’arriver tôt à la réunion de Sainte-Cène.",
+    "Je vous invite à vous asseoir avec des membres de votre famille ou de la paroisse ou branche que vous aimez.",
+    "Je vous invite à partager ce soir-là une chose que vous avez apprise à table."
+   ],
+   "blessings": [
+    "Vous adorerez dans la paix.",
+    "L’Esprit sera avec vous.",
+    "Votre famille sera unie."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 18:20",
+    "text": "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux.",
+    "show": "Matthieu 18:20"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un agriculteur avisé laisse un champ se reposer. Pendant une saison, rien n’y est planté. Le sol se rétablit. La récolte suivante est plus forte. Sans repos, même un sol riche s’épuise. Dieu nous a donné le sabbat pour la même raison. Il permet à notre cœur de se rétablir afin que nous grandissions bien."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le sabbat est le repos du sol de notre âme. Nous nous rétablissons, puis nous grandissons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un repos qui renouvelle** Dieu a mis à part un jour pour se reposer du travail quotidien. Le corps et l’esprit sont restaurés."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 20:8–10",
+       "show": "Exode 20:8–10",
+       "text": "Souviens-toi du jour du repos, pour le sanctifier. Tu travailleras six jours, et tu feras tout ton ouvrage. Mais le septième jour est le jour du repos de l'Éternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu nous a donné ce jour spécial, non pour les divertissements ou le travail quotidien, mais pour nous reposer de nos obligations et recevoir un soulagement physique et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "Le repos apporte le renouveau."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que nous plantons le dimanche** Se reposer ne veut pas dire ne rien faire. La meilleure chose que nous plantons le sabbat, c’est la Sainte-Cène et les promesses que nous renouvelons."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:9–10",
+       "show": "Doctrine et Alliances 59:9–10",
+       "text": "Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements; car en vérité, c’est ce jour qui t’est désigné pour que tu te reposes de tes labeurs et pour que tu présentes tes dévotions au Très-Haut."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que prendre la Sainte-Cène est le centre de notre observance du jour du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "La meilleure semence est la Sainte-Cène."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une promesse dans le sol** Quand nous laissons le champ se reposer, nous montrons que nous croyons à la récolte. Observer le sabbat est un signe que nous faisons confiance à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 31:16–17",
+       "show": "Exode 31:16–17",
+       "text": "Les enfants d'Israël observeront le sabbat, en le célébrant, eux et leurs descendants, comme une alliance perpétuelle. Ce sera entre moi et les enfants d'Israël un signe qui devra durer à perpétuité; car en six jours l'Éternel a fait les cieux et la terre, et le septième jour il a cessé son œuvre et il s'est reposé."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Quel signe donnerez-vous au Seigneur pour montrer votre amour pour Lui ?"
+      },
+      {
+       "t": "p",
+       "text": "Cela montre notre confiance."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le bien qui grandit** Notre joie grandit quand nous adorons. Ésaïe a dit que nous trouverions nos délices dans le Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:13–14",
+       "show": "Ésaïe 58:13–14",
+       "text": "Si tu retiens ton pied pendant le sabbat, Pour ne pas faire ta volonté en mon saint jour, Si tu fais du sabbat tes délices, Pour sanctifier l'Éternel en le glorifiant, Et si tu l'honores en ne suivant point tes voies, En ne te livrant pas à tes penchants et à de vains discours, Alors tu mettras ton plaisir en l'Éternel, Et je te ferai monter sur les hauteurs du pays, Je te ferai jouir de l'héritage de Jacob, ton père; Car la bouche de l'Éternel a parlé."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Le modèle d’observance du jour du sabbat doit toujours inclure l’adoration."
+      },
+      {
+       "t": "p",
+       "text": "La joie naît de l’adoration."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un sol reconnaissant** Le meilleur sol est celui qui retient l’eau. Un cœur reconnaissant retient les bénédictions du Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:20",
+       "show": "Mosiah 2:20",
+       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gratitude on the Sabbath Day » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons compter toutes ces bénédictions chaque dimanche et ressentir de la reconnaissance."
+      },
+      {
+       "t": "p",
+       "text": "La gratitude retient l’eau."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un champ soigné pour nous** Le sabbat est entretenu pour notre bien. Jésus-Christ en est le Seigneur, et Il se soucie de notre croissance."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 2:27–28",
+       "show": "Marc 2:27–28",
+       "text": "Puis il leur dit: Le sabbat a été fait pour l'homme, et non l'homme pour le sabbat, de sorte que le Fils de l'homme est maître même du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "La foi en Dieu engendre l’amour du sabbat ; la foi dans le sabbat engendre l’amour de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Il soigne le champ pour nous."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait du bien le jour du sabbat à quelqu’un dans le besoin. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus-Christ guérit le jour du sabbat",
+    "ref": "Matthew 12:10–12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Certains dirigeants ont essayé de piéger le Sauveur à propos d’une règle du sabbat. Un homme à la main sèche se tenait devant Lui."
+     },
+     {
+      "t": "quote",
+      "text": "Et voici, il s'y trouvait un homme qui avait la main sèche. Ils demandèrent à Jésus: Est-il permis de faire une guérison les jours de sabbat? C'était afin de pouvoir l'accuser. Il leur répondit: Lequel d'entre vous, s'il n'a qu'une brebis et qu'elle tombe dans une fosse le jour du sabbat, ne la saisira pour l'en retirer? Combien un homme ne vaut-il pas plus qu'une brebis! Il est donc permis de faire du bien les jours de sabbat."
+     },
+     {
+      "t": "p",
+      "text": "Le sabbat est un jour pour faire le bien. Servir, rendre visite et relever les autres lui conviennent bien."
+     }
+    ],
+    "show": "Matthieu 12:10–12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, planifiez un acte de service pour dimanche prochain. Deuxièmement, rendez visite ou téléphonez à quelqu’un qui est seul. Troisièmement, reposez-vous bien, sachant que vous avez fait le bien."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le sabbat aide mon âme à grandir. Je sais que faire le bien le jour du sabbat apporte de la joie. Je sais que Jésus-Christ guérit et relève chaque jour, y compris celui-ci. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un champ laissé au repos",
+   "invitations": [
+    "Je vous invite à planifier un acte de service pour dimanche prochain.",
+    "Je vous invite à rendre visite ou à téléphoner à quelqu’un qui est seul.",
+    "Je vous invite à bien vous reposer, sachant que vous avez fait le bien."
+   ],
+   "blessings": [
+    "Quelqu’un se sentira pensé.",
+    "Vous ressentirez de la joie à servir.",
+    "Votre repos sera paisible."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 25:40",
+    "text": "Et le roi leur répondra: Je vous le dis en vérité, toutes les fois que vous avez fait ces choses à l'un de ces plus petits de mes frères, c'est à moi que vous les avez faites.",
+    "show": "Matthieu 25:40"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une vieille horloge ne marque l’heure correctement que si quelqu’un la remonte. Si vous sautez une semaine, elle ralentit. Puis elle s’arrête. Remonter prend à peine une minute. Mais cela fait marcher toute l’horloge. Le sabbat est notre remontage hebdomadaire. Nous faisons une pause, nous nous tournons vers Dieu, et la semaine qui vient se passe mieux."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le sabbat remonte notre horloge spirituelle. Un peu de temps avec Dieu fait bien marcher toute la semaine."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le temps de remonter** Dieu nous a donné un jour pour nous arrêter et être renouvelés. Cela nous empêche de nous épuiser."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 20:8–10",
+       "show": "Exode 20:8–10",
+       "text": "Souviens-toi du jour du repos, pour le sanctifier. Tu travailleras six jours, et tu feras tout ton ouvrage. Mais le septième jour est le jour du repos de l'Éternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu nous a donné ce jour spécial, non pour les divertissements ou le travail quotidien, mais pour nous reposer de nos obligations et recevoir un soulagement physique et spirituel."
+      },
+      {
+       "t": "p",
+       "text": "Arrêtez-vous et remontez."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La clé qui remonte** La Sainte-Cène est la clé. Quand nous la prenons, nous renouvelons nos promesses et nous nous souvenons de Jésus-Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:9–10",
+       "show": "Doctrine et Alliances 59:9–10",
+       "text": "Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements; car en vérité, c’est ce jour qui t’est désigné pour que tu te reposes de tes labeurs et pour que tu présentes tes dévotions au Très-Haut."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que prendre la Sainte-Cène est le centre de notre observance du jour du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "La Sainte-Cène est la clé."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un temps bien employé** La façon dont nous passons ce jour dit à Dieu ce que nous ressentons pour Lui. C’est un signe entre Lui et nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Exodus 31:16–17",
+       "show": "Exode 31:16–17",
+       "text": "Les enfants d'Israël observeront le sabbat, en le célébrant, eux et leurs descendants, comme une alliance perpétuelle. Ce sera entre moi et les enfants d'Israël un signe qui devra durer à perpétuité; car en six jours l'Éternel a fait les cieux et la terre, et le septième jour il a cessé son œuvre et il s'est reposé."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "Quel signe donnerez-vous au Seigneur pour montrer votre amour pour Lui ?"
+      },
+      {
+       "t": "p",
+       "text": "Il montre notre amour."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les rouages de l’adoration** L’adoration fait tourner les rouages. La prière, les cantiques, les Écritures et la Sainte-Cène font tourner les roues."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 58:13–14",
+       "show": "Ésaïe 58:13–14",
+       "text": "Si tu retiens ton pied pendant le sabbat, Pour ne pas faire ta volonté en mon saint jour, Si tu fais du sabbat tes délices, Pour sanctifier l'Éternel en le glorifiant, Et si tu l'honores en ne suivant point tes voies, En ne te livrant pas à tes penchants et à de vains discours, Alors tu mettras ton plaisir en l'Éternel, Et je te ferai monter sur les hauteurs du pays, Je te ferai jouir de l'héritage de Jacob, ton père; Car la bouche de l'Éternel a parlé."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath and the Sacrament » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Le modèle d’observance du jour du sabbat doit toujours inclure l’adoration."
+      },
+      {
+       "t": "p",
+       "text": "L’adoration fait tourner les roues."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bien compter les heures** Un bon emploi du temps, c’est la gratitude. Le dimanche, nous pouvons compter nos bénédictions une à une."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:20",
+       "show": "Mosiah 2:20",
+       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « Gratitude on the Sabbath Day » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons compter toutes ces bénédictions chaque dimanche et ressentir de la reconnaissance."
+      },
+      {
+       "t": "p",
+       "text": "Comptez bien les heures."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’horloge est pour nous** L’horloge sert les gens, et le sabbat nous sert. Jésus-Christ en est le Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 2:27–28",
+       "show": "Marc 2:27–28",
+       "text": "Puis il leur dit: Le sabbat a été fait pour l'homme, et non l'homme pour le sabbat, de sorte que le Fils de l'homme est maître même du sabbat."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Sabbath Is a Delight » (titre original anglais) à la conférence générale d’avril 2015."
+      },
+      {
+       "t": "p",
+       "text": "La foi en Dieu engendre l’amour du sabbat ; la foi dans le sabbat engendre l’amour de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Il nous sert."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où observer le sabbat est devenu une habitude régulière dans son foyer. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Alma enseigne au peuple à observer le sabbat",
+    "ref": "Mosiah 18:23",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a rassemblé une nouvelle Église dans le désert. Il leur a donné quelques instructions claires."
+     },
+     {
+      "t": "quote",
+      "text": "Et il leur commanda d’observer le jour du sabbat, et de le sanctifier, et ils devaient aussi rendre grâces tous les jours au Seigneur, leur Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Il a associé le sabbat à des remerciements quotidiens. Le sabbat remonte l’horloge, et la gratitude la fait tourner toute la semaine."
+     }
+    ],
+    "show": "Mosiah 18:23"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, fixez une heure régulière chaque dimanche pour un moment calme avec Dieu. Deuxièmement, rendez grâces à voix haute, même brièvement. Troisièmement, emportez une pensée de la journée jusqu’au lundi."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le sabbat est un don. Je sais qu’il garde mon esprit en bon état de marche. Je sais que Jésus-Christ est Seigneur du sabbat. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Remonter une horloge",
+   "invitations": [
+    "Je vous invite à fixer une heure régulière chaque dimanche pour un moment calme avec Dieu.",
+    "Je vous invite à rendre grâces à voix haute, même brièvement.",
+    "Je vous invite à emporter une pensée de la journée jusqu’au lundi."
+   ],
+   "blessings": [
+    "Vous sentirez sa paix.",
+    "Votre gratitude grandira.",
+    "Le dimanche bénira toute votre semaine."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 100:4",
+    "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!",
+    "show": "Psaumes 100:4"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Russell M. Nelson, du Collège des douze apôtres",
+    "Talk": "« The Sabbath Is a Delight » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2015"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder L. Tom Perry, du Collège des douze apôtres",
+    "Talk": "« The Sabbath and the Sacrament » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2011"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Russell M. Nelson, du Collège des douze apôtres",
+    "Talk": "« The Sabbath Is a Delight » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2015"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder L. Tom Perry, du Collège des douze apôtres",
+    "Talk": "« The Sabbath and the Sacrament » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2011"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence",
+    "Talk": "« Gratitude on the Sabbath Day » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Russell M. Nelson, du Collège des douze apôtres",
+    "Talk": "« The Sabbath Is a Delight » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2015"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une aire de repos sur un long trajet",
+    "Story": "Dieu se repose le septième jour",
+    "Reference": "Genèse 2:2–3"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Recharger un téléphone",
+    "Story": "Israël ramasse deux fois plus de pain",
+    "Reference": "Exode 16:22–23"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une table de famille dressée avec soin",
+    "Story": "Jésus-Christ à la synagogue",
+    "Reference": "Luc 4:16"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un champ laissé au repos",
+    "Story": "Jésus-Christ guérit le jour du sabbat",
+    "Reference": "Matthieu 12:10–12"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Remonter une horloge",
+    "Story": "Alma enseigne au peuple à observer le sabbat",
+    "Reference": "Mosiah 18:23"
+   }
+  ],
+  "verses": "Exode 20:8–10. Doctrine et Alliances 59:9–10. Exode 31:16–17. Ésaïe 58:13–14. Mosiah 2:20. Marc 2:27–28. Genèse 2:2–3. Exode 16:22–23. Luc 4:16. Matthieu 12:10–12. Mosiah 18:23."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
