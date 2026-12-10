@@ -1,0 +1,1565 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-love-of-jesus-christ",
+ "title": "L’amour de Jésus-Christ",
+ "phase": 3,
+ "order": 2,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand un adolescent rentre tard, beaucoup de parents laissent la lumière du porche allumée. C’est peu de chose. Mais cela dit : « On t’attend. Tu es le bienvenu ici. Rentre à la maison. »"
+    },
+    {
+     "t": "p",
+     "text": "L’amour du Sauveur ressemble à cette lumière. Elle est toujours allumée. Elle ne dépend pas de la façon dont nous avons réussi aujourd’hui. J’aimerais parler de l’amour de Jésus-Christ."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’amour de Jésus-Christ est réel, et il est personnel. Le Père a envoyé son Fils parce qu’Il nous aime. Le Fils a donné sa vie parce qu’Il nous aime. Il tend les bras. Il connaît notre peine de l’intérieur. Et rien de ce que nous faisons ne peut Le faire cesser de nous aimer. Quand nous ressentons cet amour, nous voulons aimer les autres comme Il le fait."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le Père a donné son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Jean a écrit le verset le plus aimé de la Bible. Dieu a tant aimé le monde qu’Il a donné son Fils. Et dans sa lettre, Jean l’a dit de nouveau. L’amour de Dieu a été manifesté quand Il a envoyé Jésus afin que nous vivions par Lui. L’amour est venu en premier. Nous ne l’avons pas mérité."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:16",
+       "show": "Jean 3:16",
+       "text": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:9–10",
+       "show": "1 Jean 4:9–10",
+       "text": "L'amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui. Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu. L’amour de Dieu pour ses enfants s’exprime de la manière la plus profonde dans le don de Jésus comme notre Rédempteur. Participer à l’amour de Dieu, c’est participer à l’expiation de Jésus, aux libérations et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "L’expiation est le don. L’amour en est la raison."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il a donné sa propre vie."
+      },
+      {
+       "t": "p",
+       "text": "Jésus s’est appelé lui-même le bon berger. Un bon berger reste avec les brebis, même si cela lui coûte. Jésus a dit qu’Il connaît ses brebis et qu’Il donnerait sa vie pour elles. Puis Il a dit que personne n’a un plus grand amour que celui-là."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:11, 14–15",
+       "show": "Jean 10:11, 14–15",
+       "text": "Je suis le bon berger. Le bon berger donne sa vie pour ses brebis. Je suis le bon berger. Je connais mes brebis, et elles me connaissent, comme le Père me connaît et comme je connais le Père; et je donne ma vie pour mes brebis."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David B. Haight, du Collège des douze apôtres, a posé cette question dans un article paru dans l’Ensign d’avril 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a demandé où nous en sommes, comme membres de l’Église, pour ce qui est de nous souvenir de notre Seigneur et Sauveur, de son sacrifice et de la dette que nous avons envers Lui."
+      },
+      {
+       "t": "p",
+       "text": "C’est une question légitime. Nous nous souvenons parce que nous sommes reconnaissants."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Ses bras sont ouverts."
+      },
+      {
+       "t": "p",
+       "text": "Deux auteurs du Livre de Mormon ont employé la même image. Léhi a dit qu’il était entouré des bras de son amour. Mormon a dit que certains souhaiteront avoir été serrés dans les bras de Jésus. L’invitation est là. Nous n’avons qu’à venir."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 5:11",
+       "show": "Mormon 5:11",
+       "text": "Car je sais que ceux-là seront attristés de la calamité de la maison d’Israël; oui, ils seront attristés de la destruction de ce peuple; ils seront attristés de ce que ce peuple ne s’est pas repenti, de sorte qu’il aurait pu être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que le mot expiation a un riche sens dans les langues sémitiques de l’époque de l’Ancien Testament. En hébreu, le mot de base est kaphar, un verbe qui signifie couvrir ou pardonner. Le mot araméen et arabe kafat, qui signifie une étreinte étroite, y est étroitement lié. Il a ajouté que le Livre de Mormon fait référence à cette étreinte, notamment dans les paroles de celui qui est entouré éternellement des bras de l’amour du Seigneur, et dans l’espérance d’être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Expiation veut dire étreinte étroite. C’est à ce point qu’Il veut être proche."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il sait ce que l’on ressent."
+      },
+      {
+       "t": "p",
+       "text": "Certains jours, nous pensons que personne ne comprend. Le Sauveur comprend. Alma a enseigné qu’Il a pris sur Lui nos douleurs, nos maladies et nos faiblesses afin de savoir comment nous aider. Et par Ésaïe, le Seigneur a dit qu’Il ne nous oublierait jamais. Il nous a gravés sur les paumes de ses mains."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:11–12",
+       "show": "Alma 7:11–12",
+       "text": "Et il ira, subissant des souffrances, et des afflictions, et des tentations de toute espèce; et cela, afin que s’accomplisse la parole qui dit qu’il prendra sur lui les souffrances et les maladies de son peuple. Et il prendra sur lui la mort, afin de détacher les liens de la mort qui lient son peuple; et il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 49:15–16",
+       "show": "Ésaïe 49:15–16",
+       "text": "Une femme oublie-t-elle l'enfant qu'elle allaite? N'a-t-elle pas pitié du fruit de ses entrailles? Quand elle l'oublierait, Moi je ne t'oublierai point. Voici, je t'ai gravée sur mes mains; Tes murs sont toujours devant mes yeux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’avril 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi en Christ signifie que nous Lui faisons confiance, ainsi qu’à ses enseignements. Cela mène à l’espérance, et l’espérance apporte la charité, le pur amour du Christ, ce sentiment de paix qui vient quand nous percevons son intérêt, son amour et sa capacité de nous guérir ou d’alléger nos fardeaux par son pouvoir de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Il n’est pas loin. Il est proche, et Il se soucie de nous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Son amour ne cède pas."
+      },
+      {
+       "t": "p",
+       "text": "Paul a énuméré tout ce qu’il pouvait imaginer : la mort, la vie, les anges, les puissances, le présent, l’avenir. Rien de tout cela ne peut nous séparer de l’amour de Dieu en Christ. Et Néphi a rapporté que le Seigneur dit que son bras est étendu tout le jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 28:32",
+       "show": "2 Néphi 28:32",
+       "text": "Malheur aux Gentils, dit le Seigneur Dieu des armées! Car en dépit du fait que j’allongerai le bras pour eux de jour en jour, ils me renieront; néanmoins, je serai miséricordieux envers eux, dit le Seigneur Dieu, s’ils se repentent et viennent à moi; car mon bras est allongé toute la journée, dit le Seigneur Dieu des armées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 2006."
+      },
+      {
+       "t": "p",
+       "text": "Il s’est adressé à tous ceux qui pensent être perdus ou sans espoir, ou qui pensent avoir fait trop de mal pendant trop longtemps, à tous ceux qui craignent d’être abandonnés quelque part sur les plaines hivernales de la vie après avoir brisé leur charrette à bras. Il leur a rappelé le refrain inlassable de Jéhovah : sa main est encore étendue. Le Seigneur tend son bras vers ceux qui Le renient, et Il sera miséricordieux envers eux s’ils se repentent et viennent à Lui. Sa miséricorde dure à jamais. C’est le pur amour du Christ, la charité qui ne périt jamais, cette compassion qui demeure même quand toute autre force disparaît."
+      },
+      {
+       "t": "p",
+       "text": "Sa main est encore étendue. C’est une bonne nouvelle."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous aimons parce qu’Il nous a aimés."
+      },
+      {
+       "t": "p",
+       "text": "Jésus a donné à ses disciples un commandement nouveau. Aimez-vous les uns les autres comme je vous ai aimés. Jean l’a dit simplement : nous L’aimons parce qu’Il nous a aimés le premier. L’amour descend vers nous, puis il se répand autour de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:19",
+       "show": "1 Jean 4:19",
+       "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son livre Mormon Doctrine, page 121. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que, de tous les attributs de la divinité et de la perfection, la charité est celui qu’il faut désirer le plus ardemment. La charité est bien plus que de l’amour : c’est un amour éternel, un amour parfait, le pur amour du Christ qui dure à jamais. C’est un amour tellement centré sur la justice que celui qui le possède n’a d’autre but ni d’autre désir que le bien éternel de sa propre âme et de celle de ceux qui l’entourent."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous recevons son amour, nous avons davantage à donner."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a ressenti l’amour de Jésus-Christ. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus bénit les petits enfants",
+    "ref": "Mark 10:13–16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Des parents amenaient leurs enfants à Jésus. Les disciples pensaient qu’Il était trop occupé et ont essayé de les renvoyer."
+     },
+     {
+      "t": "quote",
+      "text": "On lui amena des petits enfants, afin qu'il les touchât. Mais les disciples reprirent ceux qui les amenaient. Jésus, voyant cela, fut indigné, et leur dit: Laissez venir à moi les petits enfants, et ne les en empêchez pas; car le royaume de Dieu est pour ceux qui leur ressemblent. Je vous le dis en vérité, quiconque ne recevra pas le royaume de Dieu comme un petit enfant n'y entrera point. Puis il les prit dans ses bras, et les bénit, en leur imposant les mains."
+     },
+     {
+      "t": "p",
+      "text": "Jésus n’était jamais trop occupé pour eux. Il les a pris et les a serrés dans ses bras. C’est ainsi qu’Il nous voit chacun. Nous ne le gênons jamais."
+     }
+    ],
+    "show": "Marc 10:13–16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, ce soir, repensez à un moment de cette semaine où vous avez ressenti l’amour du Sauveur. Écrivez-le. Deuxièmement, laissez une « lumière allumée » pour quelqu’un, avec un appel, un mot ou une parole aimable. Troisièmement, priez et demandez à notre Père céleste de vous aider à ressentir plus clairement l’amour de son Fils."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous aime chacun. Je sais que Jésus-Christ a donné sa vie parce qu’Il nous aime. Je sais que ses bras sont ouverts et que son amour ne finit pas. J’en témoigne au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lumière laissée allumée",
+   "invitations": [
+    "Je vous invite à écrire un moment de cette semaine où vous avez ressenti l’amour du Sauveur.",
+    "Je vous invite à laisser une « lumière allumée » pour quelqu’un, avec un appel, un mot ou une parole aimable.",
+    "Je vous invite à prier et à demander à notre Père céleste de vous aider à ressentir plus clairement l’amour de son Fils."
+   ],
+   "blessings": [
+    "Vous verrez sa main dans vos journées.",
+    "Quelqu’un saura qu’il n’est pas oublié.",
+    "Vous ressentirez plus clairement son amour."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 11:28",
+    "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+    "show": "Matthieu 11:28"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une mère peut reconnaître la voix de son enfant dans une pièce bondée. Elle l’entend avant de le voir. Personne ne le lui a appris. Elle le sait, simplement, parce qu’elle aime."
+    },
+    {
+     "t": "p",
+     "text": "Le Sauveur nous connaît chacun de cette façon. Son amour n’est pas général. Il est proche et personnel. J’aimerais parler de l’amour de Jésus-Christ."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Jésus nous aime chacun par notre nom. Le Père L’a envoyé. Il a donné sa vie librement. Il nous ouvre les bras et Il comprend notre peine. Son amour ne cède pas, même quand nous cédons. Et quand nous ressentons cet amour, il nous pousse à aimer les gens autour de nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’amour du Père est venu en premier."
+      },
+      {
+       "t": "p",
+       "text": "Avant même que nous priions, avant même que nous essayions, Dieu avait déjà agi. Il a envoyé son Fils. Jean l’a dit deux fois, dans son évangile et dans sa lettre. Nous sommes aimés parce qu’Il a choisi de nous aimer."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:16",
+       "show": "Jean 3:16",
+       "text": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:9–10",
+       "show": "1 Jean 4:9–10",
+       "text": "L'amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui. Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu. L’amour de Dieu pour ses enfants s’exprime de la manière la plus profonde dans le don de Jésus comme notre Rédempteur. Participer à l’amour de Dieu, c’est participer à l’expiation de Jésus, aux libérations et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "Saisir l’expiation, c’est saisir son amour."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il n’a pas pris nos vies. Il a donné la sienne."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a dit que personne ne Lui prenait la vie. Un berger qui prend soin de ses brebis se place entre elles et le danger. Jésus a fait de même pour nous. Il a dit qu’il n’y a pas de plus grand amour que celui-là."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:11, 14–15",
+       "show": "Jean 10:11, 14–15",
+       "text": "Je suis le bon berger. Le bon berger donne sa vie pour ses brebis. Je suis le bon berger. Je connais mes brebis, et elles me connaissent, comme le Père me connaît et comme je connais le Père; et je donne ma vie pour mes brebis."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David B. Haight, du Collège des douze apôtres, a posé cette question dans un article paru dans l’Ensign d’avril 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a demandé où nous en sommes, comme membres de l’Église, pour ce qui est de nous souvenir de notre Seigneur et Sauveur, de son sacrifice et de la dette que nous avons envers Lui."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne pouvons pas Le rembourser. Mais nous pouvons nous souvenir de Lui et vivre comme Il l’a enseigné."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il nous tient tout près."
+      },
+      {
+       "t": "p",
+       "text": "Léhi a dit qu’il se sentait enveloppé des bras de l’amour du Seigneur. Mormon a parlé d’être serré dans les bras de Jésus. Ce sont deux images d’une étreinte proche et sûre."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 5:11",
+       "show": "Mormon 5:11",
+       "text": "Car je sais que ceux-là seront attristés de la calamité de la maison d’Israël; oui, ils seront attristés de la destruction de ce peuple; ils seront attristés de ce que ce peuple ne s’est pas repenti, de sorte qu’il aurait pu être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que le mot expiation a un riche sens dans les langues sémitiques de l’époque de l’Ancien Testament. En hébreu, le mot de base est kaphar, un verbe qui signifie couvrir ou pardonner. Le mot araméen et arabe kafat, qui signifie une étreinte étroite, y est étroitement lié. Il a ajouté que le Livre de Mormon fait référence à cette étreinte, notamment dans les paroles de celui qui est entouré éternellement des bras de l’amour du Seigneur, et dans l’espérance d’être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "L’expiation est une étreinte. Il nous veut tout près."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il comprend de l’intérieur."
+      },
+      {
+       "t": "p",
+       "text": "C’est une chose de s’entendre dire : « Je comprends. » C’en est une autre d’être passé par là. Alma a dit que le Sauveur a pris sur Lui nos douleurs et nos faiblesses afin de savoir comment nous aider. Et le Seigneur a dit par Ésaïe que même si une mère pouvait oublier son enfant, Il ne nous oublierait pas."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:11–12",
+       "show": "Alma 7:11–12",
+       "text": "Et il ira, subissant des souffrances, et des afflictions, et des tentations de toute espèce; et cela, afin que s’accomplisse la parole qui dit qu’il prendra sur lui les souffrances et les maladies de son peuple. Et il prendra sur lui la mort, afin de détacher les liens de la mort qui lient son peuple; et il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 49:15–16",
+       "show": "Ésaïe 49:15–16",
+       "text": "Une femme oublie-t-elle l'enfant qu'elle allaite? N'a-t-elle pas pitié du fruit de ses entrailles? Quand elle l'oublierait, Moi je ne t'oublierai point. Voici, je t'ai gravée sur mes mains; Tes murs sont toujours devant mes yeux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’avril 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi en Christ signifie que nous Lui faisons confiance, ainsi qu’à ses enseignements. Cela mène à l’espérance, et l’espérance apporte la charité, le pur amour du Christ, ce sentiment de paix qui vient quand nous percevons son intérêt, son amour et sa capacité de nous guérir ou d’alléger nos fardeaux par son pouvoir de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons percevoir son intérêt. Il suffit de nous tourner vers Lui."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Rien ne coupe le lien."
+      },
+      {
+       "t": "p",
+       "text": "Paul en était sûr. Ni la mort, ni la vie, ni rien au ciel ou sur la terre ne peut nous séparer de l’amour de Dieu. Et le Seigneur a dit que son bras est tendu tout le jour, même vers ceux qui se détournent."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 28:32",
+       "show": "2 Néphi 28:32",
+       "text": "Malheur aux Gentils, dit le Seigneur Dieu des armées! Car en dépit du fait que j’allongerai le bras pour eux de jour en jour, ils me renieront; néanmoins, je serai miséricordieux envers eux, dit le Seigneur Dieu, s’ils se repentent et viennent à moi; car mon bras est allongé toute la journée, dit le Seigneur Dieu des armées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 2006."
+      },
+      {
+       "t": "p",
+       "text": "Il s’est adressé à tous ceux qui pensent être perdus ou sans espoir, ou qui pensent avoir fait trop de mal pendant trop longtemps, à tous ceux qui craignent d’être abandonnés quelque part sur les plaines hivernales de la vie après avoir brisé leur charrette à bras. Il leur a rappelé le refrain inlassable de Jéhovah : sa main est encore étendue. Le Seigneur tend son bras vers ceux qui Le renient, et Il sera miséricordieux envers eux s’ils se repentent et viennent à Lui. Sa miséricorde dure à jamais. C’est le pur amour du Christ, la charité qui ne périt jamais, cette compassion qui demeure même quand toute autre force disparaît."
+      },
+      {
+       "t": "p",
+       "text": "Si vous pensez être allé trop loin, relisez ceci."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Son amour passe par nous."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a donné un commandement nouveau : aimez-vous les uns les autres comme Il nous a aimés. Jean a expliqué d’où cela vient. Nous aimons parce qu’Il nous a aimés le premier."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:19",
+       "show": "1 Jean 4:19",
+       "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son livre Mormon Doctrine, page 121. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que, de tous les attributs de la divinité et de la perfection, la charité est celui qu’il faut désirer le plus ardemment. La charité est bien plus que de l’amour : c’est un amour éternel, un amour parfait, le pur amour du Christ qui dure à jamais. C’est un amour tellement centré sur la justice que celui qui le possède n’a d’autre but ni d’autre désir que le bien éternel de sa propre âme et de celle de ceux qui l’entourent."
+      },
+      {
+       "t": "p",
+       "text": "Son amour est un don. Nous le transmettons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a ressenti l’amour de Jésus-Christ. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La veuve de Naïn",
+    "ref": "Luke 7:11–15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une veuve marchait dans un cortège funèbre. Son fils unique était mort. Elle n’avait plus de mari et maintenant plus de fils."
+     },
+     {
+      "t": "quote",
+      "text": "Le jour suivant, Jésus alla dans une ville appelée Naïn; ses disciples et une grande foule faisaient route avec lui. Lorsqu'il fut près de la porte de la ville, voici, on portait en terre un mort, fils unique de sa mère, qui était veuve; et il y avait avec elle beaucoup de gens de la ville. Le Seigneur, l'ayant vue, fut ému de compassion pour elle, et lui dit: Ne pleure pas! Il s'approcha, et toucha le cercueil. Ceux qui le portaient s'arrêtèrent. Il dit: Jeune homme, je te le dis, lève-toi! Et le mort s'assit, et se mit à parler. Jésus le rendit à sa mère."
+     },
+     {
+      "t": "p",
+      "text": "Elle ne Lui a rien demandé. Il l’a vue, et Il a eu compassion. Son amour a remarqué son besoin avant qu’elle parle. Il remarque aussi les nôtres."
+     }
+    ],
+    "show": "Luc 7:11–15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez aujourd’hui un moment de calme et parlez à notre Père céleste de quelque chose qui vous fait mal. Sachez que Jésus comprend. Deuxièmement, pensez à quelqu’un qui se sent peut-être invisible. Remarquez cette personne, comme le Sauveur a remarqué la veuve. Troisièmement, prononcez son nom dans vos prières cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ me connaît par mon nom. Je sais qu’Il a donné sa vie pour moi et pour vous. Je sais que son amour est constant, même quand le mien ne l’est pas. J’en témoigne au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une mère qui reconnaît la voix de son enfant",
+   "invitations": [
+    "Je vous invite à parler à notre Père céleste de quelque chose qui vous fait mal.",
+    "Je vous invite à remarquer quelqu’un qui se sent peut-être invisible, comme le Sauveur a remarqué la veuve.",
+    "Je vous invite à prononcer son nom dans vos prières cette semaine."
+   ],
+   "blessings": [
+    "Vous serez consolé en sachant que Jésus-Christ comprend.",
+    "Quelqu’un qui se sentait invisible se sentira vu.",
+    "Vous commencerez à l’aimer comme Il l’aime."
+   ],
+   "closingVerse": {
+    "ref": "Psalms 147:3",
+    "text": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures.",
+    "show": "Psaumes 147:3"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un jour de froid, quelqu’un enlève son manteau et le pose sur vos épaules. Il ne dit pas grand-chose. Il le fait, simplement. Et vous avez chaud, et vous vous sentez vu."
+    },
+    {
+     "t": "p",
+     "text": "L’amour de Jésus-Christ ressemble à ce manteau. Il nous couvre quand nous avons froid, quand nous sommes fatigués ou effrayés. J’aimerais parler de son amour."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Père nous a assez aimés pour envoyer son Fils. Le Fils nous a assez aimés pour donner sa vie. À cause de cet amour, Il nous tient tout près, Il comprend nos difficultés et Il ne lâche pas. Nous ne pouvons pas le perdre. Nous pouvons seulement nous en détourner, et même alors, son bras reste tendu. Ceux qui ressentent cet amour veulent le partager."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’amour a envoyé un Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Pourquoi Dieu a-t-Il envoyé Jésus ? Jean donne la réponse en une phrase. Dieu a tant aimé le monde. Et dans sa lettre, Jean a ajouté que l’amour n’a pas commencé avec nous. Il nous a aimés le premier, puis Il a envoyé son Fils."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:16",
+       "show": "Jean 3:16",
+       "text": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:9–10",
+       "show": "1 Jean 4:9–10",
+       "text": "L'amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui. Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu. L’amour de Dieu pour ses enfants s’exprime de la manière la plus profonde dans le don de Jésus comme notre Rédempteur. Participer à l’amour de Dieu, c’est participer à l’expiation de Jésus, aux libérations et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "L’arbre de vie est l’amour de Dieu. Le fruit est l’expiation de son Fils."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’amour a payé le prix."
+      },
+      {
+       "t": "p",
+       "text": "Cela a coûté la vie à Jésus. Il l’a dit Lui-même, et Il a dit que c’était un choix. Il a dit à ses disciples que nul n’a un plus grand amour que celui qui donne sa vie pour ses amis. Il parlait de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:11, 14–15",
+       "show": "Jean 10:11, 14–15",
+       "text": "Je suis le bon berger. Le bon berger donne sa vie pour ses brebis. Je suis le bon berger. Je connais mes brebis, et elles me connaissent, comme le Père me connaît et comme je connais le Père; et je donne ma vie pour mes brebis."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David B. Haight, du Collège des douze apôtres, a posé cette question dans un article paru dans l’Ensign d’avril 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a demandé où nous en sommes, comme membres de l’Église, pour ce qui est de nous souvenir de notre Seigneur et Sauveur, de son sacrifice et de la dette que nous avons envers Lui."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur reconnaissant est la meilleure réponse."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’amour nous attire tout près."
+      },
+      {
+       "t": "p",
+       "text": "Un manteau sur les épaules est une forme d’étreinte. Léhi a parlé d’être entouré des bras de l’amour du Seigneur. Mormon a écrit sur l’espérance d’être serré dans les bras de Jésus. Ce ne sont pas des mots froids ni distants."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 5:11",
+       "show": "Mormon 5:11",
+       "text": "Car je sais que ceux-là seront attristés de la calamité de la maison d’Israël; oui, ils seront attristés de la destruction de ce peuple; ils seront attristés de ce que ce peuple ne s’est pas repenti, de sorte qu’il aurait pu être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que le mot expiation a un riche sens dans les langues sémitiques de l’époque de l’Ancien Testament. En hébreu, le mot de base est kaphar, un verbe qui signifie couvrir ou pardonner. Le mot araméen et arabe kafat, qui signifie une étreinte étroite, y est étroitement lié. Il a ajouté que le Livre de Mormon fait référence à cette étreinte, notamment dans les paroles de celui qui est entouré éternellement des bras de l’amour du Seigneur, et dans l’espérance d’être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Expier, c’est couvrir. Son amour nous couvre, comme un manteau."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’amour comprend."
+      },
+      {
+       "t": "p",
+       "text": "La personne qui offre son manteau n’a pas besoin de demander pourquoi vous avez froid. Elle a eu froid, elle aussi. Le Sauveur a connu nos douleurs, nos maladies et nos faiblesses. Alma a dit que c’était pour savoir comment nous aider. Et le Seigneur a dit qu’Il nous a gravés sur les paumes de ses mains."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:11–12",
+       "show": "Alma 7:11–12",
+       "text": "Et il ira, subissant des souffrances, et des afflictions, et des tentations de toute espèce; et cela, afin que s’accomplisse la parole qui dit qu’il prendra sur lui les souffrances et les maladies de son peuple. Et il prendra sur lui la mort, afin de détacher les liens de la mort qui lient son peuple; et il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 49:15–16",
+       "show": "Ésaïe 49:15–16",
+       "text": "Une femme oublie-t-elle l'enfant qu'elle allaite? N'a-t-elle pas pitié du fruit de ses entrailles? Quand elle l'oublierait, Moi je ne t'oublierai point. Voici, je t'ai gravée sur mes mains; Tes murs sont toujours devant mes yeux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’avril 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi en Christ signifie que nous Lui faisons confiance, ainsi qu’à ses enseignements. Cela mène à l’espérance, et l’espérance apporte la charité, le pur amour du Christ, ce sentiment de paix qui vient quand nous percevons son intérêt, son amour et sa capacité de nous guérir ou d’alléger nos fardeaux par son pouvoir de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Ce sentiment de paix est souvent la manière dont son amour arrive."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’amour reste."
+      },
+      {
+       "t": "p",
+       "text": "Un bon manteau reste sur nous pendant toute la tempête. Paul a dit que rien dans toute la création ne peut nous séparer de l’amour de Dieu. Le Seigneur a dit aussi que son bras est tendu tout le jour, même vers ceux qui se sont détournés."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 28:32",
+       "show": "2 Néphi 28:32",
+       "text": "Malheur aux Gentils, dit le Seigneur Dieu des armées! Car en dépit du fait que j’allongerai le bras pour eux de jour en jour, ils me renieront; néanmoins, je serai miséricordieux envers eux, dit le Seigneur Dieu, s’ils se repentent et viennent à moi; car mon bras est allongé toute la journée, dit le Seigneur Dieu des armées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 2006."
+      },
+      {
+       "t": "p",
+       "text": "Il s’est adressé à tous ceux qui pensent être perdus ou sans espoir, ou qui pensent avoir fait trop de mal pendant trop longtemps, à tous ceux qui craignent d’être abandonnés quelque part sur les plaines hivernales de la vie après avoir brisé leur charrette à bras. Il leur a rappelé le refrain inlassable de Jéhovah : sa main est encore étendue. Le Seigneur tend son bras vers ceux qui Le renient, et Il sera miséricordieux envers eux s’ils se repentent et viennent à Lui. Sa miséricorde dure à jamais. C’est le pur amour du Christ, la charité qui ne périt jamais, cette compassion qui demeure même quand toute autre force disparaît."
+      },
+      {
+       "t": "p",
+       "text": "Même quand toute autre force disparaît, sa compassion demeure."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’amour se transmet."
+      },
+      {
+       "t": "p",
+       "text": "Quand quelqu’un vous donne un manteau, vous commencez à remarquer qui d’autre a froid. Jésus a dit à ses disciples de s’aimer les uns les autres comme Il les avait aimés. Jean a écrit que nous aimons parce qu’Il nous a aimés le premier."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:19",
+       "show": "1 Jean 4:19",
+       "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son livre Mormon Doctrine, page 121. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que, de tous les attributs de la divinité et de la perfection, la charité est celui qu’il faut désirer le plus ardemment. La charité est bien plus que de l’amour : c’est un amour éternel, un amour parfait, le pur amour du Christ qui dure à jamais. C’est un amour tellement centré sur la justice que celui qui le possède n’a d’autre but ni d’autre désir que le bien éternel de sa propre âme et de celle de ceux qui l’entourent."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne gardons pas le manteau. Nous le transmettons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a ressenti l’amour de Jésus-Christ. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus pleure avec Marie",
+    "ref": "John 11:32–36",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Lazare était mort. Marie est venue à Jésus, le cœur brisé. Jésus savait déjà qu’Il ressusciterait Lazare. Mais regardez ce qu’Il a fait d’abord."
+     },
+     {
+      "t": "quote",
+      "text": "Lorsque Marie fut arrivée là où était Jésus, et qu'elle le vit, elle tomba à ses pieds, et lui dit: Seigneur, si tu eusses été ici, mon frère ne serait pas mort. Jésus, la voyant pleurer, elle et les Juifs qui étaient venus avec elle, frémit en son esprit, et fut tout ému. Et il dit: Où l'avez-vous mis? Seigneur, lui répondirent-ils, viens et vois. Jésus pleura. Sur quoi les Juifs dirent: Voyez comme il l'aimait."
+     },
+     {
+      "t": "p",
+      "text": "Il aurait pu éviter les larmes. Il ne l’a pas fait. Il s’est assis avec eux dans leur chagrin. C’est ce que fait l’amour. Il accepte de ressentir ce qu’un autre ressent."
+     }
+    ],
+    "show": "Jean 11:32–36"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui est en deuil ou qui traverse une épreuve. Apportez-lui un petit cadeau, ou asseyez-vous avec lui. Il n’est pas nécessaire de dire grand-chose. Deuxièmement, quand c’est vous qui souffrez, dites-le simplement au Sauveur. Il comprend déjà. Troisièmement, demandez dans la prière où vous pouvez donner votre « manteau » à quelqu’un cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ m’aime, et qu’Il vous aime. Je sais qu’Il a pleuré avec ceux qui pleuraient. Je sais qu’Il comprend encore notre chagrin. Je sais que son amour est un don que nous pouvons toujours recevoir. J’en témoigne au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un manteau sur des épaules glacées",
+   "invitations": [
+    "Je vous invite à apporter un petit cadeau à quelqu’un qui est en deuil ou qui traverse une épreuve, ou à vous asseoir avec lui.",
+    "Je vous invite à dire simplement au Sauveur quand c’est vous qui souffrez.",
+    "Je vous invite à demander dans la prière où vous pouvez donner votre « manteau » à quelqu’un cette semaine."
+   ],
+   "blessings": [
+    "Vous apporterez un réconfort que les mots seuls ne peuvent pas donner.",
+    "Vous découvrirez qu’Il comprend déjà.",
+    "On vous montrera où servir."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 53:4",
+    "text": "Cependant, ce sont nos souffrances qu'il a portées, C'est de nos douleurs qu'il s'est chargé; Et nous l'avons considéré comme puni, Frappé de Dieu, et humilié.",
+    "show": "Ésaïe 53:4"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez que vous soyez en eau profonde et que vous ne sachiez pas nager. Quelqu’un sur la rive vous lance une corde. Vous n’avez pas besoin d’être fort. Vous devez seulement vous accrocher, et il tire."
+    },
+    {
+     "t": "p",
+     "text": "L’amour de Jésus-Christ fonctionne comme cette corde. Il nous atteint là où nous sommes. J’aimerais parler de son amour."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Jésus-Christ nous aime chacun, et le Père L’a envoyé à cause de cet amour. Il a donné sa vie pour nous secourir. Il nous attire à Lui, Il connaît nos difficultés et Il ne lâche pas la corde. Aussi loin que nous nous sentions de Lui, Il n’est pas loin de nous. Et quand nous ressentons son amour, nous tendons la main aux autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La corde a été lancée la première."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne sommes pas montés vers Dieu. C’est Lui qui est descendu vers nous. Jean a écrit que Dieu a donné son Fils unique afin que nous ne périssions pas. Et il a écrit que l’amour a commencé avec Dieu, et non avec nous."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:16",
+       "show": "Jean 3:16",
+       "text": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:9–10",
+       "show": "1 Jean 4:9–10",
+       "text": "L'amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui. Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu. L’amour de Dieu pour ses enfants s’exprime de la manière la plus profonde dans le don de Jésus comme notre Rédempteur. Participer à l’amour de Dieu, c’est participer à l’expiation de Jésus, aux libérations et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "Il a fait le don avant que nous sachions que nous en avions besoin."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le sauveteur a tout donné."
+      },
+      {
+       "t": "p",
+       "text": "Un sauveteur risque parfois sa propre vie. Jésus a fait plus. Il a donné la sienne. En tant que bon berger, Il a dit qu’Il donnerait sa vie pour les brebis. Et Il a enseigné que c’est le plus grand amour qui existe."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:11, 14–15",
+       "show": "Jean 10:11, 14–15",
+       "text": "Je suis le bon berger. Le bon berger donne sa vie pour ses brebis. Je suis le bon berger. Je connais mes brebis, et elles me connaissent, comme le Père me connaît et comme je connais le Père; et je donne ma vie pour mes brebis."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David B. Haight, du Collège des douze apôtres, a posé cette question dans un article paru dans l’Ensign d’avril 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a demandé où nous en sommes, comme membres de l’Église, pour ce qui est de nous souvenir de notre Seigneur et Sauveur, de son sacrifice et de la dette que nous avons envers Lui."
+      },
+      {
+       "t": "p",
+       "text": "Nous nous souvenons de Lui chaque semaine à la Sainte-Cène. C’est une façon de dire merci."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il nous attire tout près."
+      },
+      {
+       "t": "p",
+       "text": "Un sauvetage se termine par une étreinte. Léhi s’est senti entouré des bras de l’amour du Seigneur. Mormon a écrit sur l’espérance d’être serré dans les bras de Jésus. C’est l’image d’être tenu, en sécurité et tout près."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 5:11",
+       "show": "Mormon 5:11",
+       "text": "Car je sais que ceux-là seront attristés de la calamité de la maison d’Israël; oui, ils seront attristés de la destruction de ce peuple; ils seront attristés de ce que ce peuple ne s’est pas repenti, de sorte qu’il aurait pu être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que le mot expiation a un riche sens dans les langues sémitiques de l’époque de l’Ancien Testament. En hébreu, le mot de base est kaphar, un verbe qui signifie couvrir ou pardonner. Le mot araméen et arabe kafat, qui signifie une étreinte étroite, y est étroitement lié. Il a ajouté que le Livre de Mormon fait référence à cette étreinte, notamment dans les paroles de celui qui est entouré éternellement des bras de l’amour du Seigneur, et dans l’espérance d’être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Le mot qui désigne l’expiation signifie étreinte. Cela en dit long sur Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il connaît l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Les meilleurs sauveteurs ont eux-mêmes été dans l’eau. Alma a enseigné que Jésus a pris sur Lui nos douleurs et nos faiblesses afin de savoir comment nous aider. Et Ésaïe a rapporté que le Seigneur dit qu’Il ne peut pas nous oublier. Il a nos noms sur ses mains."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:11–12",
+       "show": "Alma 7:11–12",
+       "text": "Et il ira, subissant des souffrances, et des afflictions, et des tentations de toute espèce; et cela, afin que s’accomplisse la parole qui dit qu’il prendra sur lui les souffrances et les maladies de son peuple. Et il prendra sur lui la mort, afin de détacher les liens de la mort qui lient son peuple; et il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 49:15–16",
+       "show": "Ésaïe 49:15–16",
+       "text": "Une femme oublie-t-elle l'enfant qu'elle allaite? N'a-t-elle pas pitié du fruit de ses entrailles? Quand elle l'oublierait, Moi je ne t'oublierai point. Voici, je t'ai gravée sur mes mains; Tes murs sont toujours devant mes yeux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’avril 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi en Christ signifie que nous Lui faisons confiance, ainsi qu’à ses enseignements. Cela mène à l’espérance, et l’espérance apporte la charité, le pur amour du Christ, ce sentiment de paix qui vient quand nous percevons son intérêt, son amour et sa capacité de nous guérir ou d’alléger nos fardeaux par son pouvoir de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Faites-Lui confiance. Accrochez-vous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il ne lâche pas."
+      },
+      {
+       "t": "p",
+       "text": "Paul a dit qu’il en était sûr. Rien dans la vie ni dans la mort, rien au-dessus ni au-dessous, ne peut nous séparer de l’amour de Dieu en Christ. Et le Seigneur a dit que son bras est étendu tout le jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 28:32",
+       "show": "2 Néphi 28:32",
+       "text": "Malheur aux Gentils, dit le Seigneur Dieu des armées! Car en dépit du fait que j’allongerai le bras pour eux de jour en jour, ils me renieront; néanmoins, je serai miséricordieux envers eux, dit le Seigneur Dieu, s’ils se repentent et viennent à moi; car mon bras est allongé toute la journée, dit le Seigneur Dieu des armées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 2006."
+      },
+      {
+       "t": "p",
+       "text": "Il s’est adressé à tous ceux qui pensent être perdus ou sans espoir, ou qui pensent avoir fait trop de mal pendant trop longtemps, à tous ceux qui craignent d’être abandonnés quelque part sur les plaines hivernales de la vie après avoir brisé leur charrette à bras. Il leur a rappelé le refrain inlassable de Jéhovah : sa main est encore étendue. Le Seigneur tend son bras vers ceux qui Le renient, et Il sera miséricordieux envers eux s’ils se repentent et viennent à Lui. Sa miséricorde dure à jamais. C’est le pur amour du Christ, la charité qui ne périt jamais, cette compassion qui demeure même quand toute autre force disparaît."
+      },
+      {
+       "t": "p",
+       "text": "Sa main est encore étendue. La corde est toujours là."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous lançons la corde aux autres."
+      },
+      {
+       "t": "p",
+       "text": "Une fois ramenés sur la rive, nous nous retournons et voyons d’autres personnes dans l’eau. Jésus nous a demandé d’aimer comme Il aime. Jean a dit que nous aimons parce qu’Il nous a aimés le premier."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:19",
+       "show": "1 Jean 4:19",
+       "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son livre Mormon Doctrine, page 121. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que, de tous les attributs de la divinité et de la perfection, la charité est celui qu’il faut désirer le plus ardemment. La charité est bien plus que de l’amour : c’est un amour éternel, un amour parfait, le pur amour du Christ qui dure à jamais. C’est un amour tellement centré sur la justice que celui qui le possède n’a d’autre but ni d’autre désir que le bien éternel de sa propre âme et de celle de ceux qui l’entourent."
+      },
+      {
+       "t": "p",
+       "text": "Aimer comme Lui, c’est vouloir le meilleur pour un autre, durablement."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a ressenti l’amour de Jésus-Christ. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "« Père, pardonne-leur »",
+    "ref": "Luke 23:33–34",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus fut cloué sur une croix. Ceux qui L’entouraient se moquaient de Lui et jouaient ses vêtements aux dés. Ce qu’Il a dit ensuite est difficile à imaginer."
+     },
+     {
+      "t": "quote",
+      "text": "Lorsqu'ils furent arrivés au lieu appelé Crâne, ils le crucifièrent là, ainsi que les deux malfaiteurs, l'un à droite, l'autre à gauche. Jésus dit: Père, pardonne-leur, car ils ne savent ce qu'ils font. Ils se partagèrent ses vêtements, en tirant au sort."
+     },
+     {
+      "t": "p",
+      "text": "À son heure la plus sombre, Il a prié pour ceux-là mêmes qui Lui faisaient du mal. Si son amour a pu les atteindre, il peut nous atteindre. Et il peut nous aider à pardonner à ceux qui nous blessent."
+     }
+    ],
+    "show": "Luc 23:33–34"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne que vous avez du mal à aimer. Priez pour elle par son nom, ne serait-ce qu’une minute. Deuxièmement, demandez à notre Père céleste de vous montrer où vous pouvez « lancer une corde » à quelqu’un cette semaine. Troisièmement, accrochez-vous à votre propre corde. Quand vous vous sentez loin, dites une courte prière et croyez qu’Il est proche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ vit et qu’Il m’aime. Je sais qu’Il a tout donné pour me ramener à la maison. Je sais qu’Il ne m’a jamais lâché et qu’Il ne me lâchera jamais. J’en témoigne au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une corde lancée à quelqu’un en eau profonde",
+   "invitations": [
+    "Je vous invite à prier par son nom pour une personne que vous avez du mal à aimer.",
+    "Je vous invite à demander à notre Père céleste où vous pouvez « lancer une corde » à quelqu’un cette semaine.",
+    "Je vous invite à dire une courte prière quand vous vous sentez loin."
+   ],
+   "blessings": [
+    "Votre cœur envers cette personne s’adoucira.",
+    "Vous verrez quelqu’un que vous pouvez aider.",
+    "Vous découvrirez qu’Il est proche."
+   ],
+   "closingVerse": {
+    "ref": "D&C 88:63",
+    "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira.",
+    "show": "Doctrine et Alliances 88:63"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans certaines maisons, il y a à table une chaise toujours gardée pour une personne. Peut-être un enfant qui est parti. Peut-être un invité qui viendra peut-être. La famille met le couvert, au cas où. Personne n’a besoin de le demander. La chaise est simplement là."
+    },
+    {
+     "t": "p",
+     "text": "Le Sauveur garde une place pour chacun de nous. J’aimerais parler de l’amour de Jésus-Christ."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous sommes aimés. Le Père a donné son Fils à cause de cet amour, et le Fils a donné sa vie. Il nous attire près de Lui, Il comprend ce que nous portons et Il ne cesse pas de nous aimer quand nous avons du mal. Il y a toujours une place pour nous auprès de Lui. Et quand nous le savons, nous voulons faire une place aux autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La place a été préparée par amour."
+      },
+      {
+       "t": "p",
+       "text": "Dieu n’a pas attendu que nous méritions une place. Il a envoyé son Fils le premier. Jean nous dit que Dieu a tant aimé le monde qu’Il a donné son Fils, et que l’amour a commencé avec Dieu, et non avec nous."
+      },
+      {
+       "t": "verse",
+       "ref": "John 3:16",
+       "show": "Jean 3:16",
+       "text": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:9–10",
+       "show": "1 Jean 4:9–10",
+       "text": "L'amour de Dieu a été manifesté envers nous en ce que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui. Et cet amour consiste, non point en ce que nous avons aimé Dieu, mais en ce qu'il nous a aimés et a envoyé son Fils comme victime expiatoire pour nos péchés."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neal A. Maxwell, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’arbre de vie est l’amour de Dieu. L’amour de Dieu pour ses enfants s’exprime de la manière la plus profonde dans le don de Jésus comme notre Rédempteur. Participer à l’amour de Dieu, c’est participer à l’expiation de Jésus, aux libérations et aux joies qu’elle peut apporter."
+      },
+      {
+       "t": "p",
+       "text": "Son don est la preuve de son amour."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le prix était sa vie."
+      },
+      {
+       "t": "p",
+       "text": "Il n’a pas seulement dit qu’Il nous aimait. Il l’a montré. Jésus a dit à ses disciples qu’Il était le bon berger qui donne sa vie pour les brebis. Il a dit qu’il n’y a pas de plus grand amour que de donner sa vie pour ses amis. Puis Il l’a fait."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:11, 14–15",
+       "show": "Jean 10:11, 14–15",
+       "text": "Je suis le bon berger. Le bon berger donne sa vie pour ses brebis. Je suis le bon berger. Je connais mes brebis, et elles me connaissent, comme le Père me connaît et comme je connais le Père; et je donne ma vie pour mes brebis."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:13",
+       "show": "Jean 15:13",
+       "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis."
+      },
+      {
+       "t": "p",
+       "text": "Elder David B. Haight, du Collège des douze apôtres, a posé cette question dans un article paru dans l’Ensign d’avril 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a demandé où nous en sommes, comme membres de l’Église, pour ce qui est de nous souvenir de notre Seigneur et Sauveur, de son sacrifice et de la dette que nous avons envers Lui."
+      },
+      {
+       "t": "p",
+       "text": "Se souvenir, c’est honorer ce que cela a coûté."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il nous accueille."
+      },
+      {
+       "t": "p",
+       "text": "Quand un enfant franchit la porte, le meilleur accueil est une étreinte. Léhi a dit qu’il était entouré des bras de l’amour du Seigneur. Mormon a écrit sur l’espérance d’être serré dans les bras de Jésus."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Mormon 5:11",
+       "show": "Mormon 5:11",
+       "text": "Car je sais que ceux-là seront attristés de la calamité de la maison d’Israël; oui, ils seront attristés de la destruction de ce peuple; ils seront attristés de ce que ce peuple ne s’est pas repenti, de sorte qu’il aurait pu être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que le mot expiation a un riche sens dans les langues sémitiques de l’époque de l’Ancien Testament. En hébreu, le mot de base est kaphar, un verbe qui signifie couvrir ou pardonner. Le mot araméen et arabe kafat, qui signifie une étreinte étroite, y est étroitement lié. Il a ajouté que le Livre de Mormon fait référence à cette étreinte, notamment dans les paroles de celui qui est entouré éternellement des bras de l’amour du Seigneur, et dans l’espérance d’être serré dans les bras de Jésus."
+      },
+      {
+       "t": "p",
+       "text": "La porte est ouverte, et ses bras aussi."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il sait ce que nous portons."
+      },
+      {
+       "t": "p",
+       "text": "Il ne nous accueille pas comme un étranger. Il connaît notre histoire. Alma a enseigné qu’Il a pris sur Lui nos douleurs, nos maladies et nos faiblesses afin de savoir comment nous aider. Et le Seigneur a dit par Ésaïe que nous sommes gravés sur ses mains."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:11–12",
+       "show": "Alma 7:11–12",
+       "text": "Et il ira, subissant des souffrances, et des afflictions, et des tentations de toute espèce; et cela, afin que s’accomplisse la parole qui dit qu’il prendra sur lui les souffrances et les maladies de son peuple. Et il prendra sur lui la mort, afin de détacher les liens de la mort qui lient son peuple; et il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 49:15–16",
+       "show": "Ésaïe 49:15–16",
+       "text": "Une femme oublie-t-elle l'enfant qu'elle allaite? N'a-t-elle pas pitié du fruit de ses entrailles? Quand elle l'oublierait, Moi je ne t'oublierai point. Voici, je t'ai gravée sur mes mains; Tes murs sont toujours devant mes yeux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’avril 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi en Christ signifie que nous Lui faisons confiance, ainsi qu’à ses enseignements. Cela mène à l’espérance, et l’espérance apporte la charité, le pur amour du Christ, ce sentiment de paix qui vient quand nous percevons son intérêt, son amour et sa capacité de nous guérir ou d’alléger nos fardeaux par son pouvoir de guérison."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous ressentons son intérêt pour nous, nous ressentons son amour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La place est toujours gardée."
+      },
+      {
+       "t": "p",
+       "text": "Même quand nous sommes partis pendant des années, la chaise reste. Paul a dit que rien ne peut nous séparer de l’amour de Dieu en Christ. Et le Seigneur a dit que son bras est étendu tout le jour, même vers ceux qui se sont détournés."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:38–39",
+       "show": "Romains 8:38–39",
+       "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 28:32",
+       "show": "2 Néphi 28:32",
+       "text": "Malheur aux Gentils, dit le Seigneur Dieu des armées! Car en dépit du fait que j’allongerai le bras pour eux de jour en jour, ils me renieront; néanmoins, je serai miséricordieux envers eux, dit le Seigneur Dieu, s’ils se repentent et viennent à moi; car mon bras est allongé toute la journée, dit le Seigneur Dieu des armées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jeffrey R. Holland, du Collège des douze apôtres, a donné cet enseignement dans un discours de la conférence générale d’octobre 2006."
+      },
+      {
+       "t": "p",
+       "text": "Il s’est adressé à tous ceux qui pensent être perdus ou sans espoir, ou qui pensent avoir fait trop de mal pendant trop longtemps, à tous ceux qui craignent d’être abandonnés quelque part sur les plaines hivernales de la vie après avoir brisé leur charrette à bras. Il leur a rappelé le refrain inlassable de Jéhovah : sa main est encore étendue. Le Seigneur tend son bras vers ceux qui Le renient, et Il sera miséricordieux envers eux s’ils se repentent et viennent à Lui. Sa miséricorde dure à jamais. C’est le pur amour du Christ, la charité qui ne périt jamais, cette compassion qui demeure même quand toute autre force disparaît."
+      },
+      {
+       "t": "p",
+       "text": "La chaise est toujours là. Elle le sera toujours."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous préparons une place pour les autres."
+      },
+      {
+       "t": "p",
+       "text": "Une personne qui a été accueillie sait accueillir. Jésus nous a dit de nous aimer les uns les autres comme Il nous a aimés. Jean a dit que nous aimons parce qu’Il nous a aimés le premier."
+      },
+      {
+       "t": "verse",
+       "ref": "John 13:34–35",
+       "show": "Jean 13:34–35",
+       "text": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres. A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 4:19",
+       "show": "1 Jean 4:19",
+       "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son livre Mormon Doctrine, page 121. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que, de tous les attributs de la divinité et de la perfection, la charité est celui qu’il faut désirer le plus ardemment. La charité est bien plus que de l’amour : c’est un amour éternel, un amour parfait, le pur amour du Christ qui dure à jamais. C’est un amour tellement centré sur la justice que celui qui le possède n’a d’autre but ni d’autre désir que le bien éternel de sa propre âme et de celle de ceux qui l’entourent."
+      },
+      {
+       "t": "p",
+       "text": "Qui pourrait avoir besoin d’une place à notre table ?"
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a ressenti l’amour de Jésus-Christ. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus bénit les enfants néphites",
+    "ref": "3 Nephi 17:21–24",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le Sauveur était venu auprès des Néphites. Après les avoir enseignés et guéris, Il a tourné son attention vers les enfants."
+     },
+     {
+      "t": "quote",
+      "text": "Et lorsqu’il eut dit ces paroles, il pleura, et la multitude en témoigna, et il prit leurs petits enfants, un par un, et les bénit, et pria le Père pour eux. Et lorsqu’il eut fait cela, il pleura de nouveau; et il parla à la multitude et lui dit: Voyez vos petits enfants. Et comme ils regardaient, ils jetèrent les regards vers le ciel, et ils virent les cieux ouverts, et ils virent des anges descendre du ciel comme au milieu d’un feu; et ils descendirent et entourèrent ces petits enfants, et ils étaient environnés de feu; et les anges les servirent."
+     },
+     {
+      "t": "p",
+      "text": "Il les a pris un à un. Pas comme une foule. Un à un. C’est ainsi qu’Il nous aime chacun. Il connaît chaque personne, et Il donne à chacune toute son attention."
+     }
+    ],
+    "show": "3 Néphi 17:21–24"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, préparez une « place » pour quelqu’un cette semaine. Invitez un voisin, un nouveau membre ou une personne qui est seule. Deuxièmement, souvenez-vous que le Sauveur vous voit un à un. Priez et dites-Lui ce que vous avez sur le cœur. Troisièmement, écrivez une manière dont vous avez ressenti son amour et partagez-la avec une personne proche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ nous aime chacun, un à un. Je sais qu’Il a donné sa vie pour nous. Je sais qu’il y a toujours une place pour nous auprès de Lui. Je sais que son amour peut changer notre façon de traiter les autres. J’en témoigne au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une place toujours gardée à table",
+   "invitations": [
+    "Je vous invite à préparer une « place » pour quelqu’un cette semaine. Invitez un voisin, un nouveau membre ou une personne qui est seule.",
+    "Je vous invite à prier et à dire au Sauveur ce que vous avez sur le cœur.",
+    "Je vous invite à écrire une manière dont vous avez ressenti son amour et à la partager avec une personne proche."
+   ],
+   "blessings": [
+    "Quelqu’un se sentira accueilli.",
+    "Vous sentirez qu’Il vous connaît un à un.",
+    "Votre témoignage de son amour grandira quand vous le partagerez."
+   ],
+   "closingVerse": {
+    "ref": "Jeremiah 31:3",
+    "text": "De loin l'Éternel se montre à moi: Je t'aime d'un amour éternel; C'est pourquoi je te conserve ma bonté.",
+    "show": "Jérémie 31:3"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Neal A. Maxwell",
+    "Talk": "Conférence générale d’octobre 1999 (discours « Lessons from Laman and Lemuel », titre original anglais)",
+    "Source": "Ensign, nov. 1999, 8"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder David B. Haight",
+    "Talk": "Article de magazine « Remembering the Savior’s Atonement » (titre original anglais), et non un discours de conférence",
+    "Source": "Ensign, avr. 1988, 7"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Russell M. Nelson",
+    "Talk": "Conférence générale d’octobre 1996 (discours « The Atonement », titre original anglais)",
+    "Source": "Ensign, nov. 1996, 34"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Richard G. Scott",
+    "Talk": "Conférence générale d’avril 1994 (discours « To Be Healed », titre original anglais)",
+    "Source": "Ensign, mai 1994, 8"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Jeffrey R. Holland",
+    "Talk": "Conférence générale d’octobre 2006 (discours « Prophets in the Land Again », titre original anglais)",
+    "Source": "Ensign, nov. 2006, 106–107"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Bruce R. McConkie",
+    "Talk": "Mormon Doctrine (livre, et non un discours de conférence)",
+    "Source": "Mormon Doctrine, 121"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une lumière laissée allumée",
+    "Story": "Jésus bénit les petits enfants",
+    "Reference": "Marc 10:13–16"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une mère qui reconnaît la voix de son enfant",
+    "Story": "La veuve de Naïn",
+    "Reference": "Luc 7:11–15"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un manteau sur des épaules glacées",
+    "Story": "Jésus pleure avec Marie",
+    "Reference": "Jean 11:32–36"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une corde lancée à quelqu’un en eau profonde",
+    "Story": "« Père, pardonne-leur »",
+    "Reference": "Luc 23:33–34"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une place toujours gardée à table",
+    "Story": "Jésus bénit les enfants néphites",
+    "Reference": "3 Néphi 17:21–24"
+   }
+  ],
+  "verses": "Jean 3:16; 1 Jean 4:9–10; Jean 10:11, 14–15; Jean 15:13; 2 Néphi 1:15; Mormon 5:11; Alma 7:11–12; Ésaïe 49:15–16; Romains 8:38–39; 2 Néphi 28:32; Jean 13:34–35; 1 Jean 4:19. Versets des récits : Marc 10:13–16; Luc 7:11–15; Jean 11:32–36; Luc 23:33–34; 3 Néphi 17:21–24."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "indexVersion": 1,
+ "count": 3,
+ "talks": [
+  {
+   "id": "becoming-like-jesus-christ",
+   "title": "Devenir semblable à Jésus-Christ",
+   "phase": 3,
+   "order": 1,
+   "file": "fr/becoming-like-jesus-christ.json",
+   "bytes": 85523
+  },
+  {
+   "id": "the-love-of-jesus-christ",
+   "title": "L’amour de Jésus-Christ",
+   "phase": 3,
+   "order": 2,
+   "file": "fr/the-love-of-jesus-christ.json",
+   "bytes": 80345
+  },
+  {
+   "id": "the-plan-of-happiness",
+   "title": "Le plan du bonheur",
+   "phase": 3,
+   "order": 3,
+   "file": "fr/the-plan-of-happiness.json",
+   "bytes": 84535
+  }
+ ]
+}
