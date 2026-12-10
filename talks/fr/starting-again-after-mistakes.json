@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "starting-again-after-mistakes",
+ "title": "Recommencer après des erreurs",
+ "phase": 9,
+ "order": 5,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez un cahier avec une page pleine de lignes barrées et de taches d’encre. Vous n’avez pas à continuer d’écrire sur cette page. Vous pouvez la tourner. La page suivante est propre. L’ancienne page est toujours là, mais elle n’a pas à être l’endroit où nous écrivons aujourd’hui. C’est ce que ressent un nouveau départ."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Par Jésus-Christ, nous pouvons tourner la page et recommencer."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une page propre est offerte** Le Sauveur ne nous demande pas d’effacer notre passé tout seuls. Il offre la page propre."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 1:18",
+       "show": "Ésaïe 1:18",
+       "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous peut avoir un nouveau départ par Jésus-Christ et grâce à Lui."
+      },
+      {
+       "t": "p",
+       "text": "La page est offerte."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus d’une page** Un cahier a beaucoup de pages. Dieu ne nous en donne pas une seule."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Jésus-Christ nous donne autant de nouveaux départs qu’il nous en faut."
+      },
+      {
+       "t": "p",
+       "text": "Il y a beaucoup de pages."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La joie d’un nouveau départ** Recommencer n’est pas seulement un devoir. C’est un don, et il apporte de la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le repentir n’est pas seulement possible, mais aussi joyeux, grâce à notre Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de la joie dedans."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tourner la page demande une main** Nous tournons la page en nous repentant. Nous nommons ce qui était mal et nous nous en détournons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:42–43",
+       "show": "Doctrine et Alliances 58:42–43",
+       "text": "Voici, celui qui s’est repenti de ses péchés est pardonné, et moi, le Seigneur, je ne m’en souviens plus. C’est à ceci que vous saurez si un homme se repent de ses péchés: voici, il les confessera et les délaissera."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Le repentir ouvre la porte à nos nouveaux départs, à nos nouveaux commencements et à nos secondes chances."
+      },
+      {
+       "t": "p",
+       "text": "Le repentir tourne la page."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une autre chance, grâce à Lui** Nous ne gagnons pas la page propre par nous-mêmes. Elle vient parce que le Sauveur a payé pour nos erreurs."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:13",
+       "show": "Alma 7:13",
+       "text": "Or, l’Esprit sait tout; néanmoins, le Fils de Dieu souffre selon la chair, afin de prendre sur lui les péchés de son peuple, afin d’effacer ses transgressions, selon le pouvoir de sa délivrance; et voici, tel est le témoignage qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Grâce à l’expiation de Jésus-Christ, nous avons une autre chance."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a rendu possible."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Vous n’êtes pas l’ancienne page** Les anciennes taches ne définissent pas la personne qui écrit maintenant."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 27:25",
+       "show": "Mosiah 27:25",
+       "text": "Et le Seigneur m’a dit: Ne t’étonne pas de ce que toute l’humanité, oui, les hommes et les femmes, toutes les nations, tribus, langues et peuples doivent naître de nouveau; oui, naître de Dieu, changer de leur état charnel et déchu à un état de justice, étant rachetés par Dieu, devenant ses fils et ses filles;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Vous n’avez pas à être qui vous avez été avant."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez être nouveau."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a recommencé après une erreur. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le fils qui est rentré à la maison",
+    "ref": "Luke 15:20–22, 24",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un fils avait tout gaspillé. Il est rentré à pied, sans savoir ce que son père dirait."
+     },
+     {
+      "t": "quote",
+      "text": "Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa. Le fils lui dit: Mon père, j'ai péché contre le ciel et contre toi, je ne suis plus digne d'être appelé ton fils. Mais le père dit à ses serviteurs: Apportez vite la plus belle robe, et l'en revêtez; mettez-lui un anneau au doigt, et des souliers aux pieds. car mon fils que voici était mort, et il est revenu à la vie; il était perdu, et il est retrouvé. Et ils commencèrent à se réjouir."
+     },
+     {
+      "t": "p",
+      "text": "Le père a couru. Il n’a pas attendu que le discours soit terminé. C’est ainsi que Dieu nous reçoit."
+     }
+    ],
+    "show": "Luc 15:20–22, 24"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une erreur qui pèse encore sur vous. Deuxièmement, priez et parlez-en honnêtement à notre Père céleste. Troisièmement, faites un pas pour réparer, et parlez à votre évêque ou président de branche s’il s’agit d’une affaire grave."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ nous donne une page propre. Je sais que le Père court à notre rencontre. Je sais que nous pouvons recommencer. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une page neuve de cahier",
+   "invitations": [
+    "Je vous invite à penser à une erreur qui pèse encore sur vous.",
+    "Je vous invite à prier et à en parler honnêtement à notre Père céleste.",
+    "Je vous invite à faire un pas pour réparer, et à parler à votre évêque ou président de branche s’il s’agit d’une affaire grave."
+   ],
+   "blessings": [
+    "Vous serez entendu.",
+    "Vous ressentirez du soulagement.",
+    "Vous trouverez le pardon et la paix."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 28:13",
+    "text": "Celui qui cache ses transgressions ne prospère point, Mais celui qui les avoue et les délaisse obtient miséricorde.",
+    "show": "Proverbes 28:13"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Vous prenez un mauvais virage. Le GPS dit une seule chose : « Recalcul de l’itinéraire. » Il ne vous gronde pas. Il ne vous dit pas que vous conduisez mal. Il trouve simplement un nouveau chemin à partir d’où vous êtes maintenant. C’est ainsi que le Sauveur nous traite après une erreur. Pas un sermon. Un nouvel itinéraire."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Sauveur recalcule à partir d’où nous sommes. Il ne gronde pas. Il donne un nouvel itinéraire."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La route est toujours ouverte** Un mauvais virage ne met pas fin au voyage. Un nouveau départ est toujours possible."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 1:18",
+       "show": "Ésaïe 1:18",
+       "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous peut avoir un nouveau départ par Jésus-Christ et grâce à Lui."
+      },
+      {
+       "t": "p",
+       "text": "La route est ouverte."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il recalcule aussi souvent que nécessaire** Le GPS ne manque pas de patience. Le Seigneur non plus."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Jésus-Christ nous donne autant de nouveaux départs qu’il nous en faut."
+      },
+      {
+       "t": "p",
+       "text": "Il n’en manque pas."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Heureux d’être de nouveau sur la bonne voie** Il y a du soulagement quand la route a de nouveau du sens. Le repentir apporte cette sorte de joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le repentir n’est pas seulement possible, mais aussi joyeux, grâce à notre Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Il y a du soulagement et de la joie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Prenez le virage** Le GPS ne peut aider que si nous tournons. Se repentir veut dire que nous confessons, que nous abandonnons et que nous nous détournons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:42–43",
+       "show": "Doctrine et Alliances 58:42–43",
+       "text": "Voici, celui qui s’est repenti de ses péchés est pardonné, et moi, le Seigneur, je ne m’en souviens plus. C’est à ceci que vous saurez si un homme se repent de ses péchés: voici, il les confessera et les délaissera."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Le repentir ouvre la porte à nos nouveaux départs, à nos nouveaux commencements et à nos secondes chances."
+      },
+      {
+       "t": "p",
+       "text": "Prenez le virage."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La carte a été payée** Quelqu’un a payé cet itinéraire. Grâce à l’expiation de Jésus-Christ, nous avons une autre chance."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:13",
+       "show": "Alma 7:13",
+       "text": "Or, l’Esprit sait tout; néanmoins, le Fils de Dieu souffre selon la chair, afin de prendre sur lui les péchés de son peuple, afin d’effacer ses transgressions, selon le pouvoir de sa délivrance; et voici, tel est le témoignage qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Grâce à l’expiation de Jésus-Christ, nous avons une autre chance."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a payé."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus le même conducteur** Après un mauvais virage, un bon conducteur apprend. Nous n’avons pas à rester la personne qui a fait l’erreur."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 27:25",
+       "show": "Mosiah 27:25",
+       "text": "Et le Seigneur m’a dit: Ne t’étonne pas de ce que toute l’humanité, oui, les hommes et les femmes, toutes les nations, tribus, langues et peuples doivent naître de nouveau; oui, naître de Dieu, changer de leur état charnel et déchu à un état de justice, étant rachetés par Dieu, devenant ses fils et ses filles;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Vous n’avez pas à être qui vous avez été avant."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez changer."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il est revenu sur la bonne route. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Pierre est rétabli",
+    "ref": "John 18:27; 21:15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Pierre avait nié connaître Jésus. Puis le Sauveur l’a retrouvé au bord de la mer."
+     },
+     {
+      "t": "quote",
+      "text": "Pierre le nia de nouveau. Et aussitôt le coq chanta. Après qu'ils eurent mangé, Jésus dit à Simon Pierre: Simon, fils de Jonas, m'aimes-tu plus que ne m'aiment ceux-ci? Il lui répondit: Oui, Seigneur, tu sais que je t'aime. Jésus lui dit: Pais mes agneaux."
+     },
+     {
+      "t": "p",
+      "text": "Le Sauveur ne s’est pas attardé sur le reniement. Il a interrogé Pierre sur son amour, et lui a donné du travail à faire."
+     }
+    ],
+    "show": "Jean 18:27; 21:15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un mauvais virage du passé que vous portez encore. Deuxièmement, demandez à notre Père céleste quel est le prochain bon pas. Troisièmement, faites-le, et laissez le reste au Sauveur."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur ne nous gronde pas pour nous remettre sur la route. Je sais qu’Il nous donne de nouveaux itinéraires. Je sais que son amour est patient. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un GPS qui recalcule",
+   "invitations": [
+    "Je vous invite à penser à un mauvais virage du passé que vous portez encore.",
+    "Je vous invite à demander à notre Père céleste quel est le prochain bon pas.",
+    "Je vous invite à le faire, et à laisser le reste au Sauveur."
+   ],
+   "blessings": [
+    "On vous montrera le chemin.",
+    "Vous aurez la paix.",
+    "Vous sentirez l’aide du Sauveur."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 55:7",
+    "text": "Que le méchant abandonne sa voie, Et l'homme d'iniquité ses pensées; Qu'il retourne à l'Éternel, qui aura pitié de lui, A notre Dieu, qui ne se lasse pas de pardonner.",
+    "show": "Ésaïe 55:7"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un bol préféré tombe et se fissure. La plupart des gens le jetteraient. Mais à certains endroits, des artisans réparent un bol cassé avec de l’or. Les fissures ne sont pas cachées. Elles deviennent une partie du bol. Il peut même valoir davantage qu’avant. Le Sauveur nous répare de façon semblable. Il ne nous jette pas."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Sauveur répare ce qui est brisé. Nous ne sommes pas jetés."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Réparateur propose** Le bol cassé ne se répare pas seul. Le Sauveur propose de le faire."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 1:18",
+       "show": "Ésaïe 1:18",
+       "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous peut avoir un nouveau départ par Jésus-Christ et grâce à Lui."
+      },
+      {
+       "t": "p",
+       "text": "Il propose de nous réparer."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Réparés encore et encore** Le Réparateur ne dit pas : « Plus jamais. » Il répare aussi souvent que nous venons."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Jésus-Christ nous donne autant de nouveaux départs qu’il nous en faut."
+      },
+      {
+       "t": "p",
+       "text": "Il répare aussi souvent qu’il le faut."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La joie d’être entier** Un bol réparé est de nouveau utile. Nous ressentons la même joie quand nous sommes pardonnés."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le repentir n’est pas seulement possible, mais aussi joyeux, grâce à notre Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Être entier apporte de la joie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous apportons les morceaux** Nous ne pouvons pas être réparés si nous cachons les morceaux. Nous les Lui apportons. Nous confessons et abandonnons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:42–43",
+       "show": "Doctrine et Alliances 58:42–43",
+       "text": "Voici, celui qui s’est repenti de ses péchés est pardonné, et moi, le Seigneur, je ne m’en souviens plus. C’est à ceci que vous saurez si un homme se repent de ses péchés: voici, il les confessera et les délaissera."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Le repentir ouvre la porte à nos nouveaux départs, à nos nouveaux commencements et à nos secondes chances."
+      },
+      {
+       "t": "p",
+       "text": "Apportez les morceaux."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il a payé l’or** La réparation Lui a coûté. L’expiation de Jésus-Christ est ce qui paie notre seconde chance."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:13",
+       "show": "Alma 7:13",
+       "text": "Or, l’Esprit sait tout; néanmoins, le Fils de Dieu souffre selon la chair, afin de prendre sur lui les péchés de son peuple, afin d’effacer ses transgressions, selon le pouvoir de sa délivrance; et voici, tel est le témoignage qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Grâce à l’expiation de Jésus-Christ, nous avons une autre chance."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a payé."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un nouveau bol, avec une histoire** Le bol réparé n’est plus ce qu’il était. Il est plus solide. Nous n’avons pas à rester ce que nous étions."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 27:25",
+       "show": "Mosiah 27:25",
+       "text": "Et le Seigneur m’a dit: Ne t’étonne pas de ce que toute l’humanité, oui, les hommes et les femmes, toutes les nations, tribus, langues et peuples doivent naître de nouveau; oui, naître de Dieu, changer de leur état charnel et déchu à un état de justice, étant rachetés par Dieu, devenant ses fils et ses filles;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Vous n’avez pas à être qui vous avez été avant."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez être changé."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a été réparé après un échec difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jonas reçoit un second appel",
+    "ref": "Jonah 3:1–3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jonas avait fui ce que Dieu lui avait demandé de faire. Puis Dieu lui a parlé de nouveau."
+     },
+     {
+      "t": "quote",
+      "text": "La parole de l'Éternel fut adressée à Jonas une seconde fois, en ces mots: Lève-toi, va à Ninive, la grande ville, et proclames-y la publication que je t'ordonne! Et Jonas se leva, et alla à Ninive, selon la parole de l'Éternel. Or Ninive était une très grande ville, de trois jours de marche."
+     },
+     {
+      "t": "p",
+      "text": "La parole est venue « une seconde fois ». Dieu n’a pas renoncé à Jonas. Jonas s’est levé et est parti."
+     }
+    ],
+    "show": "Jonas 3:1–3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un échec que vous préféreriez cacher. Deuxièmement, apportez-le à notre Père céleste dans la prière. Troisièmement, faites la prochaine bonne chose qu’Il met dans votre cœur."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur ne nous jette pas. Je sais qu’Il nous rend entiers. Je sais que ses seconds appels sont réels. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un bol réparé avec de l’or",
+   "invitations": [
+    "Je vous invite à penser à un échec que vous préféreriez cacher.",
+    "Je vous invite à l’apporter à notre Père céleste dans la prière.",
+    "Je vous invite à faire la prochaine bonne chose qu’Il met dans votre cœur."
+   ],
+   "blessings": [
+    "Vous serez reçu avec amour.",
+    "Vous serez guéri.",
+    "Vous serez rendu entier."
+   ],
+   "closingVerse": {
+    "ref": "2 Corinthians 7:10",
+    "text": "En effet, la tristesse selon Dieu produit une repentance à salut dont on ne se repent jamais, tandis que la tristesse du monde produit la mort.",
+    "show": "2 Corinthiens 7:10"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Après une longue semaine de boue, la cour est un désastre. Des traces de pas. Des flaques. Du brun partout. Puis il neige pendant la nuit. Au matin, tout est blanc et propre. La boue est toujours là-dessous. Mais toute la cour a un autre aspect. C’est ce que ressent le pardon. Le Seigneur a dit que nos péchés peuvent devenir blancs comme la neige."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Par Jésus-Christ, ce qui était boueux peut devenir blanc comme la neige."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La neige est offerte** Nous ne pouvons pas fabriquer la neige. Nous pouvons seulement la recevoir. Le Sauveur l’offre à tous."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 1:18",
+       "show": "Ésaïe 1:18",
+       "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous peut avoir un nouveau départ par Jésus-Christ et grâce à Lui."
+      },
+      {
+       "t": "p",
+       "text": "La neige est offerte."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il peut neiger de nouveau** L’hiver a beaucoup de chutes de neige. Nous n’en avons pas une seule."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Jésus-Christ nous donne autant de nouveaux départs qu’il nous en faut."
+      },
+      {
+       "t": "p",
+       "text": "Il peut neiger de nouveau."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La joie tranquille d’un matin blanc** Une chute de neige fraîche donne un sentiment de paix. Le pardon apporte une vraie joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le repentir n’est pas seulement possible, mais aussi joyeux, grâce à notre Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de la joie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous ouvrons la porte** La neige ne tombe pas dans une maison fermée. Nous ouvrons la porte. Nous nous repentons : nous confessons et abandonnons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:42–43",
+       "show": "Doctrine et Alliances 58:42–43",
+       "text": "Voici, celui qui s’est repenti de ses péchés est pardonné, et moi, le Seigneur, je ne m’en souviens plus. C’est à ceci que vous saurez si un homme se repent de ses péchés: voici, il les confessera et les délaissera."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Le repentir ouvre la porte à nos nouveaux départs, à nos nouveaux commencements et à nos secondes chances."
+      },
+      {
+       "t": "p",
+       "text": "Ouvrez la porte."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pourquoi la neige nous est donnée gratuitement** Elle n’est pas gratuite pour tout le monde. Le Sauveur a payé. Grâce à l’expiation de Jésus-Christ, nous avons une autre chance."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:13",
+       "show": "Alma 7:13",
+       "text": "Or, l’Esprit sait tout; néanmoins, le Fils de Dieu souffre selon la chair, afin de prendre sur lui les péchés de son peuple, afin d’effacer ses transgressions, selon le pouvoir de sa délivrance; et voici, tel est le témoignage qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Grâce à l’expiation de Jésus-Christ, nous avons une autre chance."
+      },
+      {
+       "t": "p",
+       "text": "Il a payé le prix."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sortez renouvelé** La personne qui entre dans une cour blanche marche avec précaution. Nous portons le nouveau départ avec soin. Nous n’avons pas à être qui nous avons été."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 27:25",
+       "show": "Mosiah 27:25",
+       "text": "Et le Seigneur m’a dit: Ne t’étonne pas de ce que toute l’humanité, oui, les hommes et les femmes, toutes les nations, tribus, langues et peuples doivent naître de nouveau; oui, naître de Dieu, changer de leur état charnel et déchu à un état de justice, étant rachetés par Dieu, devenant ses fils et ses filles;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Vous n’avez pas à être qui vous avez été avant."
+      },
+      {
+       "t": "p",
+       "text": "Sortez renouvelé."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est senti pardonné et purifié. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Alma trouve la miséricorde",
+    "ref": "Alma 36:18–20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma avait combattu l’Église. Dans sa plus profonde douleur, il s’est souvenu du Sauveur."
+     },
+     {
+      "t": "quote",
+      "text": "Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur: Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort. Et alors, voici, lorsque je pensai cela, je ne pus plus me souvenir de mes souffrances; oui, je n’étais plus déchiré par le souvenir de mes péchés. Et oh quelle joie, et quelle lumière merveilleuse je vis! Oui, mon âme était remplie d’une joie aussi extrême que l’avait été ma souffrance."
+     },
+     {
+      "t": "p",
+      "text": "Alma a crié. La douleur a fait place à la joie. La même miséricorde nous est ouverte."
+     }
+    ],
+    "show": "Alma 36:18–20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous ce qui est encore « boueux » dans votre vie et que vous pourriez apporter au Seigneur. Deuxièmement, priez pour obtenir miséricorde, et la force de l’abandonner. Troisièmement, acceptez le pardon en vivant différemment cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur peut nous rendre purs. Je sais que le pardon apporte la joie. Je sais qu’il peut neiger de nouveau. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La première neige sur la boue",
+   "invitations": [
+    "Je vous invite à vous demander ce qui est encore « boueux » dans votre vie et que vous pourriez apporter au Seigneur.",
+    "Je vous invite à prier pour obtenir miséricorde, et la force de l’abandonner.",
+    "Je vous invite à accepter le pardon en vivant différemment cette semaine."
+   ],
+   "blessings": [
+    "Vous serez pardonné.",
+    "Vous serez purifié.",
+    "Vous recommencerez."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 43:25",
+    "text": "C'est moi, moi qui efface tes transgressions pour l'amour de moi, Et je ne me souviendrai plus de tes péchés.",
+    "show": "Ésaïe 43:25"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Regardez un tout-petit apprendre à marcher. Elle se met debout. Elle vacille. Elle tombe. Et que fait-elle ? Elle ne dit pas : « Je ne suis pas douée pour ça. » Elle se relève et réessaie. Personne ne pense moins d’elle. Tout le monde l’encourage. Dieu nous regarde ainsi. Quand nous tombons, Il ne se détourne pas. Il attend que nous nous relevions."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Quand nous tombons, Dieu ne se détourne pas. Il nous encourage pendant que nous nous relevons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tous ceux qui marchent tombent** Personne n’apprend à marcher sans tomber. Personne ne vit sans erreurs. L’offre du Sauveur est pour tous."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 1:18",
+       "show": "Ésaïe 1:18",
+       "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous peut avoir un nouveau départ par Jésus-Christ et grâce à Lui."
+      },
+      {
+       "t": "p",
+       "text": "Tout le monde tombe."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus d’un essai** Elle n’a pas un seul essai. Elle en a autant qu’il lui en faut. Nous aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Jésus-Christ nous donne autant de nouveaux départs qu’il nous en faut."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup d’essais."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sourire quand elle se redresse** Un tout-petit rayonne quand il se relève. Le repentir peut apporter ce genre de joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le repentir n’est pas seulement possible, mais aussi joyeux, grâce à notre Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Relevez-vous avec joie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Se relever, ne pas rester à terre** Le tout-petit ne reste pas par terre. Se repentir veut dire que nous nous relevons : nous confessons et nous nous détournons de ce qui était mal."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:42–43",
+       "show": "Doctrine et Alliances 58:42–43",
+       "text": "Voici, celui qui s’est repenti de ses péchés est pardonné, et moi, le Seigneur, je ne m’en souviens plus. C’est à ceci que vous saurez si un homme se repent de ses péchés: voici, il les confessera et les délaissera."
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Le repentir ouvre la porte à nos nouveaux départs, à nos nouveaux commencements et à nos secondes chances."
+      },
+      {
+       "t": "p",
+       "text": "Relevez-vous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une main à tenir** La main d’un parent est là. La main du Sauveur est là, parce qu’Il a payé pour nos erreurs. Grâce à l’expiation de Jésus-Christ, nous avons une autre chance."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 7:13",
+       "show": "Alma 7:13",
+       "text": "Or, l’Esprit sait tout; néanmoins, le Fils de Dieu souffre selon la chair, afin de prendre sur lui les péchés de son peuple, afin d’effacer ses transgressions, selon le pouvoir de sa délivrance; et voici, tel est le témoignage qui est en moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dale G. Renlund, du Collège des douze apôtres, a donné cet enseignement dans son discours « Repentance: A Joyful Choice » (titre original anglais) à la conférence générale d’octobre 2016 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Grâce à l’expiation de Jésus-Christ, nous avons une autre chance."
+      },
+      {
+       "t": "p",
+       "text": "Prenez sa main."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas un bébé qui rampe pour toujours** Le tout-petit devient un coureur. Nous ne restons pas coincés au moment de notre pire jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 27:25",
+       "show": "Mosiah 27:25",
+       "text": "Et le Seigneur m’a dit: Ne t’étonne pas de ce que toute l’humanité, oui, les hommes et les femmes, toutes les nations, tribus, langues et peuples doivent naître de nouveau; oui, naître de Dieu, changer de leur état charnel et déchu à un état de justice, étant rachetés par Dieu, devenant ses fils et ses filles;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Patrick Kearon, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ and Your New Beginning » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi soir)."
+      },
+      {
+       "t": "p",
+       "text": "Vous n’avez pas à être qui vous avez été avant."
+      },
+      {
+       "t": "p",
+       "text": "Vous grandirez."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il est tombé et s’est relevé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Saul devient Paul",
+    "ref": "Acts 9:15, 20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Saul avait combattu l’Église. Puis le Seigneur l’a appelé à une nouvelle œuvre."
+     },
+     {
+      "t": "quote",
+      "text": "Mais le Seigneur lui dit: Va, car cet homme est un instrument que j'ai choisi, pour porter mon nom devant les nations, devant les rois, et devant les fils d'Israël; Et aussitôt il prêcha dans les synagogues que Jésus est le Fils de Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur n’a pas vu seulement le passé de Saul. Il a vu ce que Paul pouvait devenir. Il voit la même chose en nous."
+     }
+    ],
+    "show": "Actes 9:15, 20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pardonnez-vous une erreur passée dont vous vous êtes déjà repenti. Deuxièmement, remerciez notre Père céleste pour une autre chance. Troisièmement, faites aujourd’hui une bonne chose que l’ancien vous n’aurait pas faite."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu ne se détourne pas quand nous tombons. Je sais que la main du Sauveur est là. Je sais que nous pouvons nous relever et grandir. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un tout-petit qui apprend à marcher",
+   "invitations": [
+    "Je vous invite à vous pardonner une erreur passée dont vous vous êtes déjà repenti.",
+    "Je vous invite à remercier notre Père céleste pour une autre chance.",
+    "Je vous invite à faire aujourd’hui une bonne chose que l’ancien vous n’aurait pas faite."
+   ],
+   "blessings": [
+    "Vous vous sentirez libre.",
+    "Vous ressentirez de la gratitude.",
+    "Vous deviendrez une personne nouvelle."
+   ],
+   "closingVerse": {
+    "ref": "Micah 7:8",
+    "text": "Ne te réjouis pas à mon sujet, mon ennemie! Car si je suis tombée, je me relèverai; Si je suis assise dans les ténèbres, L'Éternel sera ma lumière.",
+    "show": "Michée 7:8"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Patrick Kearon, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ and Your New Beginning » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025 (session du samedi soir)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Patrick Kearon, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ and Your New Beginning » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025 (session du samedi soir)"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Dale G. Renlund, du Collège des douze apôtres",
+    "Talk": "« Repentance: A Joyful Choice » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016 (session du dimanche après-midi)"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Patrick Kearon, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ and Your New Beginning » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025 (session du samedi soir)"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Dale G. Renlund, du Collège des douze apôtres",
+    "Talk": "« Repentance: A Joyful Choice » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016 (session du dimanche après-midi)"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Patrick Kearon, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ and Your New Beginning » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025 (session du samedi soir)"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une page neuve de cahier",
+    "Story": "Le fils qui est rentré à la maison",
+    "Reference": "Luc 15:20–22, 24"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un GPS qui recalcule",
+    "Story": "Pierre est rétabli",
+    "Reference": "Jean 18:27; 21:15"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un bol réparé avec de l’or",
+    "Story": "Jonas reçoit un second appel",
+    "Reference": "Jonas 3:1–3"
+   },
+   {
+    "Version": "4",
+    "Analogy": "La première neige sur la boue",
+    "Story": "Alma trouve la miséricorde",
+    "Reference": "Alma 36:18–20"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un tout-petit qui apprend à marcher",
+    "Story": "Saul devient Paul",
+    "Reference": "Actes 9:15, 20"
+   }
+  ],
+  "verses": "Ésaïe 1:18; Mosiah 26:30; Alma 24:10; Doctrine et Alliances 58:42–43; Alma 7:13; Mosiah 27:25; Luc 15:20–22, 24; Jean 18:27; Jean 21:15; Jonas 3:1–3; Alma 36:18–20; Actes 9:15, 20."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

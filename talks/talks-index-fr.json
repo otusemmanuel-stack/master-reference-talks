@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 23,
- "count": 57,
+ "indexVersion": 24,
+ "count": 59,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -459,6 +459,22 @@
    "order": 3,
    "file": "fr/facing-fear.json",
    "bytes": 50925
+  },
+  {
+   "id": "comfort-in-times-of-loss",
+   "title": "Le réconfort dans les moments de perte",
+   "phase": 9,
+   "order": 4,
+   "file": "fr/comfort-in-times-of-loss.json",
+   "bytes": 47591
+  },
+  {
+   "id": "starting-again-after-mistakes",
+   "title": "Recommencer après des erreurs",
+   "phase": 9,
+   "order": 5,
+   "file": "fr/starting-again-after-mistakes.json",
+   "bytes": 50728
   }
  ]
 }

@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "comfort-in-times-of-loss",
+ "title": "Le réconfort dans les moments de perte",
+ "phase": 9,
+ "order": 4,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Par une nuit froide, une couverture ne fait pas disparaître le froid. Mais elle retient la chaleur, et on peut dormir. Le deuil est une nuit froide. Rien de ce que nous disons ne le fera disparaître. Mais Dieu donne un réconfort qui nous enveloppe et nous tient jusqu’au matin."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le réconfort de Dieu est une couverture par une nuit froide. Il ne met pas fin au deuil. Il nous aide à le supporter."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il connaît notre chagrin** Le Sauveur n’est pas loin de notre douleur. Il l’a portée."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 53:4",
+       "show": "Ésaïe 53:4",
+       "text": "Cependant, ce sont nos souffrances qu'il a portées, C'est de nos douleurs qu'il s'est chargé; Et nous l'avons considéré comme puni, Frappé de Dieu, et humilié."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’une des qualités du Sauveur que nous apprécions le plus est sa compassion infinie."
+      },
+      {
+       "t": "p",
+       "text": "Il connaît notre chagrin."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le réconfort vient par l’Esprit** Le Sauveur a promis que nous ne serions pas laissés seuls. Il envoie le Consolateur."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:18",
+       "show": "Jean 14:18",
+       "text": "Je ne vous laisserai pas orphelins, je viendrai à vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Elle a raconté qu’elle avait compris, ce jour-là, que l’Esprit lui avait donné du réconfort dans un moment difficile."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit console."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une paix que le monde ne peut pas donner** Le monde offre des distractions. Le Sauveur offre la paix."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la paix du Sauveur se manifeste par le pouvoir consolateur du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Sa paix est réelle."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le chagrin reste, la force grandit** Le réconfort ne veut pas dire que la tristesse disparaît. Il veut dire que nous sommes fortifiés pour la porter. D’autres peuvent aussi nous aider à la porter."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8",
+       "show": "Mosiah 18:8",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Le fardeau du deuil n’a pas disparu, mais ils ont été rendus capables de supporter la peine."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons le supporter."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La mort n’est pas la fin** La Résurrection change notre façon de faire face à la perte. Ceux que nous aimons vivent encore."
+      },
+      {
+       "t": "verse",
+       "ref": "John 11:25",
+       "show": "Jean 11:25",
+       "text": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Un témoignage peut être donné que l’esprit d’un frère n’est pas mort, qu’il est vivant."
+      },
+      {
+       "t": "p",
+       "text": "Ils vivent."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’espérance en Jésus-Christ** Le deuil et l’espérance peuvent habiter le même cœur. Notre espérance est en Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de l’espérance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "L’espérance demeure."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a été réconforté après une perte. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus au tombeau de Lazare",
+    "ref": "John 11:35, 43–44",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Lazare était mort. Ses sœurs avaient le cœur brisé. Jésus est venu vers elles."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus pleura. Ayant dit cela, il cria d'une voix forte: Lazare, sors! Et le mort sortit, les pieds et les mains liés de bandes, et le visage enveloppé d'un linge. Jésus leur dit: Déliez-le, et laissez-le aller."
+     },
+     {
+      "t": "p",
+      "text": "Jésus a d’abord pleuré avec elles. Ensuite, Il a montré sa puissance sur la mort. Les deux sont vrais de Lui."
+     }
+    ],
+    "show": "Jean 11:35, 43–44"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui est en deuil. Deuxièmement, demandez à notre Père céleste comment vous pouvez le consoler. Troisièmement, tendez la main cette semaine par une visite, un mot ou un repas."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur pleure avec nous. Je sais que le Saint-Esprit apporte le réconfort quand rien d’autre ne le peut. Je sais que la mort n’est pas la fin. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une couverture par une nuit froide",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui est en deuil.",
+    "Je vous invite à demander à notre Père céleste comment vous pouvez le consoler.",
+    "Je vous invite à tendre la main cette semaine par une visite, un mot ou un repas."
+   ],
+   "blessings": [
+    "Quelqu’un se sentira consolé.",
+    "Vous serez guidé.",
+    "Vous sentirez l’amour du Sauveur."
+   ],
+   "closingVerse": {
+    "ref": "Psalms 147:3",
+    "text": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures.",
+    "show": "Psaumes 147:3"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Tenez-vous sur le rivage et regardez la marée. Elle se retire. Elle revient. Certains jours, l’eau est calme. D’autres jours, une grosse vague vous jette à terre. Le deuil va comme la marée. Ce n’est pas une ligne droite. Et Dieu ne nous demande pas d’arrêter les vagues. Il nous demande de Le laisser se tenir avec nous dedans."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le deuil vient par vagues. Le réconfort de Dieu vient avec chacune."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il a été dans l’eau** Le Sauveur a ressenti les vagues. Il sait comment elles tirent."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 53:4",
+       "show": "Ésaïe 53:4",
+       "text": "Cependant, ce sont nos souffrances qu'il a portées, C'est de nos douleurs qu'il s'est chargé; Et nous l'avons considéré comme puni, Frappé de Dieu, et humilié."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’une des qualités du Sauveur que nous apprécions le plus est sa compassion infinie."
+      },
+      {
+       "t": "p",
+       "text": "Il connaît les vagues."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une voix stable** Quand une vague nous jette à terre, l’Esprit nous aide à nous relever. Nous ne sommes pas laissés seuls."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:18",
+       "show": "Jean 14:18",
+       "text": "Je ne vous laisserai pas orphelins, je viendrai à vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Elle a raconté qu’elle avait compris, ce jour-là, que l’Esprit lui avait donné du réconfort dans un moment difficile."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit nous affermit."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le calme sous la surface** La surface peut être agitée. En dessous, l’eau peut être calme. C’est la paix qu’Il donne."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la paix du Sauveur se manifeste par le pouvoir consolateur du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "La paix sous les vagues."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les vagues ne s’arrêtent pas, mais nous pouvons tenir debout** Les vagues continuent de venir. Nous devenons capables de tenir debout dedans. Et nous tenons mieux ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8",
+       "show": "Mosiah 18:8",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Le fardeau du deuil n’a pas disparu, mais ils ont été rendus capables de supporter la peine."
+      },
+      {
+       "t": "p",
+       "text": "Tenez debout dans les vagues."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’autre rive** Au-delà des vagues, il y a une rive. La mort est une traversée, pas une fin."
+      },
+      {
+       "t": "verse",
+       "ref": "John 11:25",
+       "show": "Jean 11:25",
+       "text": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Un témoignage peut être donné que l’esprit d’un frère n’est pas mort, qu’il est vivant."
+      },
+      {
+       "t": "p",
+       "text": "Il y a une autre rive."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La marée tourne** Chaque marée tourne. En Jésus-Christ, nous avons l’espérance que le chagrin s’adoucira."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de l’espérance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "La marée tourne."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une vague de deuil est venue, et ce qui l’a aidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Marie au tombeau vide",
+    "ref": "John 20:15–16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Marie se tenait en pleurs près du tombeau. Elle pensait que son Seigneur était parti."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus lui dit: Femme, pourquoi pleures-tu? Qui cherches-tu? Elle, pensant que c'était le jardinier, lui dit: Seigneur, si c'est toi qui l'as emporté, dis-moi où tu l'as mis, et je le prendrai. Jésus lui dit: Marie! Elle se retourna, et lui dit en hébreu: Rabbouni! c'est-à-dire, Maître!"
+     },
+     {
+      "t": "p",
+      "text": "Son chagrin était profond. Puis Il a dit son nom. Celui qu’elle pleurait était vivant. Il connaît aussi nos noms."
+     }
+    ],
+    "show": "Jean 20:15–16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, laissez-vous ressentir la vague sans honte. Deuxièmement, priez et demandez à notre Père céleste de se tenir avec vous dedans. Troisièmement, dites à une personne de confiance comment vous allez vraiment."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur nous appelle par notre nom. Je sais qu’Il se tient avec nous dans chaque vague. Je sais que la marée tournera. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La marée",
+   "invitations": [
+    "Je vous invite à vous laisser ressentir la vague sans honte.",
+    "Je vous invite à prier et à demander à notre Père céleste de se tenir avec vous dedans.",
+    "Je vous invite à dire à une personne de confiance comment vous allez vraiment."
+   ],
+   "blessings": [
+    "Vous ne serez pas seul dans votre deuil.",
+    "Vous sentirez sa présence.",
+    "Vous serez soutenu."
+   ],
+   "closingVerse": {
+    "ref": "John 16:33",
+    "text": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde.",
+    "show": "Jean 16:33"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Après une longue tempête en mer, un navire entre péniblement au port. Il est endommagé. Déchiré. Mais dans le port, l’eau est calme, et le navire peut se reposer et être réparé. La perte peut nous donner l’impression d’être ce navire. Nous avons besoin d’un port. Le Sauveur est ce port."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Sauveur est le port où le cœur ballotté par la tempête peut se reposer."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le port connaît la mer** Il n’est pas étranger aux tempêtes. Il a porté nos chagrins."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 53:4",
+       "show": "Ésaïe 53:4",
+       "text": "Cependant, ce sont nos souffrances qu'il a portées, C'est de nos douleurs qu'il s'est chargé; Et nous l'avons considéré comme puni, Frappé de Dieu, et humilié."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’une des qualités du Sauveur que nous apprécions le plus est sa compassion infinie."
+      },
+      {
+       "t": "p",
+       "text": "Il connaît la mer."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lumière sur le rivage** Dans la tempête, nous avons besoin d’une lumière. L’Esprit nous guide vers le réconfort."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:18",
+       "show": "Jean 14:18",
+       "text": "Je ne vous laisserai pas orphelins, je viendrai à vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Elle a raconté qu’elle avait compris, ce jour-là, que l’Esprit lui avait donné du réconfort dans un moment difficile."
+      },
+      {
+       "t": "p",
+       "text": "Suivez la lumière."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’eau calme** À l’intérieur du port, l’eau est calme, même quand la mer au-dehors ne l’est pas. C’est sa paix."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la paix du Sauveur se manifeste par le pouvoir consolateur du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "L’eau calme."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les réparations prennent du temps** Le navire n’est pas réparé en un jour. Notre cœur guérit lentement. La peine ne disparaît pas, mais nous devenons capables de la porter, avec l’aide des autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8",
+       "show": "Mosiah 18:8",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Le fardeau du deuil n’a pas disparu, mais ils ont été rendus capables de supporter la peine."
+      },
+      {
+       "t": "p",
+       "text": "Guérir prend du temps."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’autre côté de la mer** La perte ressemble à une fin. Mais la Résurrection nous dit qu’il y a davantage. Ceux qui sont morts vivent encore."
+      },
+      {
+       "t": "verse",
+       "ref": "John 11:25",
+       "show": "Jean 11:25",
+       "text": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Un témoignage peut être donné que l’esprit d’un frère n’est pas mort, qu’il est vivant."
+      },
+      {
+       "t": "p",
+       "text": "Ils sont vivants."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Reprendre la mer** Un jour, le navire repart. Nous n’oublions pas la tempête. Mais nous avançons avec l’espérance en Jésus-Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de l’espérance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Naviguez avec espérance."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a trouvé du repos après une perte. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La veuve de Naïn",
+    "ref": "Luke 7:13–14",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une veuve enterrait son fils unique. Le Seigneur l’a vue."
+     },
+     {
+      "t": "quote",
+      "text": "Le Seigneur, l'ayant vue, fut ému de compassion pour elle, et lui dit: Ne pleure pas! Il s'approcha, et toucha le cercueil. Ceux qui le portaient s'arrêtèrent. Il dit: Jeune homme, je te le dis, lève-toi!"
+     },
+     {
+      "t": "p",
+      "text": "Elle ne Lui avait rien demandé. Il a vu sa peine et Il est venu. Il voit aussi la nôtre."
+     }
+    ],
+    "show": "Luc 7:13–14"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez un endroit calme cette semaine. Deuxièmement, dites honnêtement à notre Père céleste ce que vous ressentez. Troisièmement, écoutez ce qu’Il met dans votre cœur, et notez-le."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur voit notre peine et vient. Je sais que sa paix est réelle. Je sais que la tempête ne durera pas toujours. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un port après la tempête",
+   "invitations": [
+    "Je vous invite à trouver un endroit calme cette semaine.",
+    "Je vous invite à dire honnêtement à notre Père céleste ce que vous ressentez.",
+    "Je vous invite à écouter ce qu’Il met dans votre cœur, et à le noter."
+   ],
+   "blessings": [
+    "Vous sentirez sa paix.",
+    "Vous serez entendu.",
+    "Vous vous souviendrez de ce qu’Il vous enseigne."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 46:1-2",
+    "text": "Au chef des chantres. Des fils de Koré. Sur alamoth. Cantique. Dieu est pour nous un refuge et un appui, Un secours qui ne manque jamais dans la détresse. C'est pourquoi nous sommes sans crainte quand la terre est bouleversée, Et que les montagnes chancellent au cœur des mers,",
+    "show": "Psaumes 46:1–2"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une bougie à la fenêtre n’éclaire pas toute la rue. Elle fait une seule chose. Elle dit : « Quelqu’un est ici. Tu n’es pas seul dans le noir. » Le réconfort fonctionne souvent ainsi. Il ne règle pas tout. C’est une petite lumière qui dit que nous ne sommes pas seuls."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le réconfort est une bougie à la fenêtre. Il nous dit que nous ne sommes pas seuls."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Sauveur a allumé la première bougie** Il est venu dans ce monde de perte et a pris nos peines sur Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 53:4",
+       "show": "Ésaïe 53:4",
+       "text": "Cependant, ce sont nos souffrances qu'il a portées, C'est de nos douleurs qu'il s'est chargé; Et nous l'avons considéré comme puni, Frappé de Dieu, et humilié."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’une des qualités du Sauveur que nous apprécions le plus est sa compassion infinie."
+      },
+      {
+       "t": "p",
+       "text": "Sa compassion éclaire le chemin."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La flamme, c’est l’Esprit** Le Saint-Esprit est la flamme à la fenêtre. Il ne nous laisse pas dans le noir."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:18",
+       "show": "Jean 14:18",
+       "text": "Je ne vous laisserai pas orphelins, je viendrai à vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Elle a raconté qu’elle avait compris, ce jour-là, que l’Esprit lui avait donné du réconfort dans un moment difficile."
+      },
+      {
+       "t": "p",
+       "text": "La flamme, c’est l’Esprit."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lueur tranquille** Une bougie ne fait pas de bruit. Sa paix est tranquille aussi, et elle remplit la pièce."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la paix du Sauveur se manifeste par le pouvoir consolateur du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Une lueur tranquille."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Allumer les bougies les uns des autres** Une bougie peut en allumer une autre sans perdre sa flamme. Quand nous nous aidons à porter le deuil, le fardeau devient plus léger."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8",
+       "show": "Mosiah 18:8",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Le fardeau du deuil n’a pas disparu, mais ils ont été rendus capables de supporter la peine."
+      },
+      {
+       "t": "p",
+       "text": "Partagez la lumière."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lumière qui dure plus que la nuit** La nuit finit. La mort n’est pas la fin de ceux que nous aimons. Ils vivent, et nous les reverrons."
+      },
+      {
+       "t": "verse",
+       "ref": "John 11:25",
+       "show": "Jean 11:25",
+       "text": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Un témoignage peut être donné que l’esprit d’un frère n’est pas mort, qu’il est vivant."
+      },
+      {
+       "t": "p",
+       "text": "La nuit finit."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’espérance, comme une flamme** L’espérance est petite, mais elle est réelle. Elle grandit quand nous nous tournons vers le Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de l’espérance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Gardez la flamme."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la bonté de quelqu’un a été une lumière dans un temps sombre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Élie et le fils de la veuve",
+    "ref": "1 Kings 17:22–23",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une veuve avait perdu son fils. Élie logeait chez elle. Il a porté l’enfant en haut et a prié."
+     },
+     {
+      "t": "quote",
+      "text": "L'Éternel écouta la voix d'Élie, et l'âme de l'enfant revint au dedans de lui, et il fut rendu à la vie. Élie prit l'enfant, le descendit de la chambre haute dans la maison, et le donna à sa mère. Et Élie dit: Vois, ton fils est vivant."
+     },
+     {
+      "t": "p",
+      "text": "Dieu a entendu une prière dans le noir. La mère a retrouvé son fils. Le ciel écoute quand nous sommes en deuil."
+     }
+    ],
+    "show": "1 Rois 17:22–23"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne en deuil dans votre paroisse ou branche. Deuxièmement, priez pour elle par son nom. Troisièmement, soyez sa bougie par un petit acte de bonté cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le ciel nous entend quand nous sommes en deuil. Je sais que le Saint-Esprit est une lumière dans le noir. Je sais que nous reverrons ceux que nous aimons. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une bougie à la fenêtre",
+   "invitations": [
+    "Je vous invite à penser à une personne en deuil dans votre paroisse ou branche.",
+    "Je vous invite à prier pour elle par son nom.",
+    "Je vous invite à être sa bougie par un petit acte de bonté cette semaine."
+   ],
+   "blessings": [
+    "Elle se sentira pensée.",
+    "Vous serez guidé par l’Esprit.",
+    "La lumière entrera dans son obscurité."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:2",
+    "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.",
+    "show": "Galates 6:2"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un bon ami lors d’une marche difficile n’essaie pas de vous presser. Il ne fait pas de sermon. Il se règle sur votre pas. Si vous vous arrêtez, il s’arrête. Si vous pleurez, il s’assoit à côté de vous. Il reste, simplement. Ce genre de compagnon de marche, c’est à cela que ressemble le réconfort. Et le Sauveur est le meilleur que nous aurons jamais."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le réconfort est un compagnon qui marche à notre pas et qui reste."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il marche sur la même route** Le Sauveur a été là où nous sommes. Il connaît la route du chagrin."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 53:4",
+       "show": "Ésaïe 53:4",
+       "text": "Cependant, ce sont nos souffrances qu'il a portées, C'est de nos douleurs qu'il s'est chargé; Et nous l'avons considéré comme puni, Frappé de Dieu, et humilié."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’une des qualités du Sauveur que nous apprécions le plus est sa compassion infinie."
+      },
+      {
+       "t": "p",
+       "text": "Il connaît la route."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un compagnon par l’Esprit** Nous ne Le voyons peut-être pas. Mais l’Esprit marche avec nous."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:18",
+       "show": "Jean 14:18",
+       "text": "Je ne vous laisserai pas orphelins, je viendrai à vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Elle a raconté qu’elle avait compris, ce jour-là, que l’Esprit lui avait donné du réconfort dans un moment difficile."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit marche avec nous."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La paix pour la marche** Nous n’avons pas à avoir peur sur cette route. Il donne une paix que nous ne pouvons pas fabriquer."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:27",
+       "show": "Jean 14:27",
+       "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la paix du Sauveur se manifeste par le pouvoir consolateur du Saint-Esprit."
+      },
+      {
+       "t": "p",
+       "text": "La paix pour la route."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Porter le sac ensemble** Un bon compagnon prend une partie du poids. Le deuil ne disparaît pas, mais ensemble nous pouvons le supporter."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8",
+       "show": "Mosiah 18:8",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Comforter » (titre original anglais) à la conférence générale d’avril 2015 (session générale des femmes)."
+      },
+      {
+       "t": "p",
+       "text": "Le fardeau du deuil n’a pas disparu, mais ils ont été rendus capables de supporter la peine."
+      },
+      {
+       "t": "p",
+       "text": "Partagez le poids."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La route continue** La route ne s’arrête pas à la tombe. Ceux que nous aimons nous ont devancés, et ils vivent."
+      },
+      {
+       "t": "verse",
+       "ref": "John 11:25",
+       "show": "Jean 11:25",
+       "text": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;"
+      },
+      {
+       "t": "p",
+       "text": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours, a donné cet enseignement dans son discours « The Grave Has No Victory » (titre original anglais) à la conférence générale d’avril 2021."
+      },
+      {
+       "t": "p",
+       "text": "Un témoignage peut être donné que l’esprit d’un frère n’est pas mort, qu’il est vivant."
+      },
+      {
+       "t": "p",
+       "text": "La route continue."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une espérance vers laquelle marcher** Un marcheur a besoin d’un lieu où aller. Notre espérance est en Jésus-Christ, et Il essuiera toute larme."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Matthew J. Eyring, des soixante-dix, a donné cet enseignement dans son discours « Comfort from the Holy Ghost » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de l’espérance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Marchez vers l’espérance."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un est resté à côté de lui dans le deuil. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le Sauveur qui sait comment aider",
+    "ref": "Alma 7:11–12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a enseigné à son peuple ce que le Sauveur ferait pour eux."
+     },
+     {
+      "t": "quote",
+      "text": "Et il ira, subissant des souffrances, et des afflictions, et des tentations de toute espèce; et cela, afin que s’accomplisse la parole qui dit qu’il prendra sur lui les souffrances et les maladies de son peuple. Et il prendra sur lui la mort, afin de détacher les liens de la mort qui lient son peuple; et il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités."
+     },
+     {
+      "t": "p",
+      "text": "Il a pris notre douleur sur Lui afin de savoir comment nous aider. Le compagnon à nos côtés connaît la route parce qu’Il l’a parcourue."
+     }
+    ],
+    "show": "Alma 7:11–12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui marche sur une route difficile de perte. Deuxièmement, demandez à notre Père céleste comment vous pouvez être son compagnon. Troisièmement, asseyez-vous avec lui cette semaine. Vous n’avez pas besoin de beaucoup de mots."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Sauveur sait comment nous aider. Je sais que l’Esprit reste avec nous. Je sais que nous reverrons ceux que nous aimons. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un compagnon de marche",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui marche sur une route difficile de perte.",
+    "Je vous invite à demander à notre Père céleste comment vous pouvez être son compagnon.",
+    "Je vous invite à vous asseoir avec lui cette semaine. Vous n’avez pas besoin de beaucoup de mots."
+   ],
+   "blessings": [
+    "Il se sentira moins seul.",
+    "Vous serez guidé.",
+    "Votre présence sera un réconfort."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 11:28",
+    "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+    "show": "Matthieu 11:28"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence",
+    "Talk": "« The Comforter » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2015 (session générale des femmes)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours",
+    "Talk": "« The Grave Has No Victory » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2021"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Matthew J. Eyring, des soixante-dix",
+    "Talk": "« Comfort from the Holy Ghost » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2026"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Henry B. Eyring, premier conseiller dans la Première Présidence",
+    "Talk": "« The Comforter » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2015 (session générale des femmes)"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Sœur Reyna I. Aburto, deuxième conseillère dans la présidence générale de la Société de Secours",
+    "Talk": "« The Grave Has No Victory » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2021"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Matthew J. Eyring, des soixante-dix",
+    "Talk": "« Comfort from the Holy Ghost » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2026"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une couverture par une nuit froide",
+    "Story": "Jésus au tombeau de Lazare",
+    "Reference": "Jean 11:35, 43–44"
+   },
+   {
+    "Version": "2",
+    "Analogy": "La marée",
+    "Story": "Marie au tombeau vide",
+    "Reference": "Jean 20:15–16"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un port après la tempête",
+    "Story": "La veuve de Naïn",
+    "Reference": "Luc 7:13–14"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une bougie à la fenêtre",
+    "Story": "Élie et le fils de la veuve",
+    "Reference": "1 Rois 17:22–23"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un compagnon de marche",
+    "Story": "Le Sauveur qui sait comment aider",
+    "Reference": "Alma 7:11–12"
+   }
+  ],
+  "verses": "Ésaïe 53:4; Jean 14:18; Jean 14:27; Mosiah 18:8; Jean 11:25; Apocalypse 21:4; Jean 11:35, 43–44; Jean 20:15–16; Luc 7:13–14; 1 Rois 17:22–23; Alma 7:11–12."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
