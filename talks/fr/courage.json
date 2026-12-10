@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "courage",
+ "title": "Le courage",
+ "phase": 8,
+ "order": 9,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Tenez-vous au bout d’un haut plongeoir et regardez en bas. Vos genoux flanchent. Votre cœur bat fort. Tout le monde connaît cette sensation. Le courage n’est pas l’absence de cette sensation. C’est faire le pas malgré tout. Et presque toujours, la chute est plus courte que nous le craignions."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le courage, c’est quitter la planche malgré la peur, en croyant que Dieu est avec nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’appel s’adresse à tous** Chacun de nous se tient sur une planche. La peur vient à tout le monde."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:9",
+       "show": "Josué 1:9",
+       "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’appel au courage nous est lancé constamment, à chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "L’appel s’adresse à tous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi et le courage ensemble** Le courage et la foi se soutiennent l’un l’autre. Les disciples ont besoin des deux."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 31:6",
+       "show": "Deutéronome 31:6",
+       "text": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Éternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi et le courage sont les marques des disciples de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "La foi et le courage vont ensemble."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le bien plutôt que le facile** Le chemin facile est le bassin peu profond. Le chemin juste est le bassin profond."
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 3:17–18",
+       "show": "Daniel 3:17–18",
+       "text": "Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi. Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n'adorerons pas la statue d'or que tu as élevée."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "C’est le courage, et non le compromis, qui apporte le sourire de l’approbation de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez le bien."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque jour, une petite planche** La plupart des jours, nous n’avons pas à sauter du haut d’une falaise. Nous affrontons de petits moments qui demandent un peu de courage."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Ann M. Dibb, deuxième conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Be of a Good Courage » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que nous faisons face chaque jour à des situations qui demandent du courage et de la force."
+      },
+      {
+       "t": "p",
+       "text": "De petites planches, chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Vaincre la peur** Le courage ne saute pas la peur. Il la surmonte, un pas après l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Le courage spirituel est le triomphe sur les obstacles, le doute et la peur quand nous choisissons le bien."
+      },
+      {
+       "t": "p",
+       "text": "Surmontez la peur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Se lever quand les autres restent assis** Parfois, le courage ressemble à se tenir seul debout. Nous défendons ce qui est juste."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 5:29",
+       "show": "Actes 5:29",
+       "text": "Pierre et les apôtres répondirent: Il faut obéir à Dieu plutôt qu'aux hommes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Que chacun de nous ait le courage de s’opposer à l’opinion générale, le courage de défendre un principe."
+      },
+      {
+       "t": "p",
+       "text": "Défendez un principe."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait quelque chose de courageux, même une petite chose. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "David et Goliath",
+    "ref": "1 Samuel 17:37, 45",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un géant avait effrayé toute l’armée. Un jeune berger s’est avancé."
+     },
+     {
+      "t": "quote",
+      "text": "David dit encore: L'Éternel, qui m'a délivré de la griffe du lion et de la patte de l'ours, me délivrera aussi de la main de ce Philistin. Et Saül dit à David: Va, et que l'Éternel soit avec toi! David dit au Philistin: Tu marches contre moi avec l'épée, la lance et le javelot; et moi, je marche contre toi au nom de l'Éternel des armées, du Dieu de l'armée d'Israël, que tu as insultée."
+     },
+     {
+      "t": "p",
+      "text": "David s’est souvenu de ce que Dieu avait déjà fait pour lui. Ce souvenir lui a donné du courage. Nous pouvons nous souvenir de la même façon."
+     }
+    ],
+    "show": "1 Samuel 17:37, 45"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une chose juste que vous avez peur de faire. Deuxièmement, demandez à notre Père céleste le courage de faire le premier pas. Troisièmement, faites-le cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste est avec nous quand nous avons peur. Je sais que Jésus-Christ a été le plus courageux de tous. Je sais que le courage grandit chaque fois que nous choisissons le bien. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un haut plongeoir",
+   "invitations": [
+    "Je vous invite à nommer une chose juste que vous avez peur de faire.",
+    "Je vous invite à demander à notre Père céleste le courage de faire le premier pas.",
+    "Je vous invite à le faire cette semaine."
+   ],
+   "blessings": [
+    "Vous recevrez du courage.",
+    "Votre peur diminuera.",
+    "Vous ferez ce qui est juste."
+   ],
+   "closingVerse": {
+    "ref": "D&C 68:6",
+    "text": "C’est pourquoi, prenez courage et ne craignez pas, car moi, le Seigneur, je suis avec vous et je me tiendrai à vos côtés; et vous rendrez témoignage de moi, Jésus-Christ; vous rendrez témoignage que je suis le Fils du Dieu vivant, que j’étais, que je suis et que je vais venir.",
+    "show": "Doctrine et Alliances 68:6"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un mât de drapeau dans un vent fort ne plie pas pour se cacher. Le drapeau claque et fouette l’air. Mais le mât tient. Il a été planté profondément dans le sol. Le courage ressemble à ce mât. Le vent soufflera. Ce qui compte, c’est la profondeur à laquelle nous sommes plantés."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le courage, c’est tenir ferme dans le vent parce que nous sommes enracinés profondément dans le Seigneur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le vent vient toujours** Personne ne traverse la vie sans vent. L’appel à être courageux est continuel."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:9",
+       "show": "Josué 1:9",
+       "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’appel au courage nous est lancé constamment, à chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "Le vent vient."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Planté dans la foi** Le mât est planté dans le sol. Nous sommes plantés dans la foi, et la foi et le courage grandissent ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 31:6",
+       "show": "Deutéronome 31:6",
+       "text": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Éternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi et le courage sont les marques des disciples de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Restez planté."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ne pas plier devant la rafale** Un mât qui plie à chaque rafale finira par casser. Le courage ne plie pas devant ce qui est populaire."
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 3:17–18",
+       "show": "Daniel 3:17–18",
+       "text": "Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi. Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n'adorerons pas la statue d'or que tu as élevée."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "C’est le courage, et non le compromis, qui apporte le sourire de l’approbation de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Ne pliez pas."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une brise chaque jour** La plupart des vents sont petits. Nous bâtissons le courage dans les petites rafales."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Ann M. Dibb, deuxième conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Be of a Good Courage » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que nous faisons face chaque jour à des situations qui demandent du courage et de la force."
+      },
+      {
+       "t": "p",
+       "text": "Exercez-vous dans les petites rafales."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La peur fait trembler, la foi tient** La corde claque dans le vent. Cela ne veut pas dire que le mât tombe. Le courage l’emporte sur la peur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Le courage spirituel est le triomphe sur les obstacles, le doute et la peur quand nous choisissons le bien."
+      },
+      {
+       "t": "p",
+       "text": "La foi tient."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un drapeau que les autres voient** Un drapeau fait savoir aux autres où nous nous tenons. Notre courage peut montrer aux autres ce qui est juste."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 5:29",
+       "show": "Actes 5:29",
+       "text": "Pierre et les apôtres répondirent: Il faut obéir à Dieu plutôt qu'aux hommes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Que chacun de nous ait le courage de s’opposer à l’opinion générale, le courage de défendre un principe."
+      },
+      {
+       "t": "p",
+       "text": "Montrez où vous vous tenez."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a défendu ce qui était juste. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Esther va chez le roi",
+    "ref": "Esther 4:14, 16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le peuple d’Esther était en danger. Se présenter chez le roi sans y être invitée pouvait lui coûter la vie."
+     },
+     {
+      "t": "quote",
+      "text": "car, si tu te tais maintenant, le secours et la délivrance surgiront d'autre part pour les Juifs, et toi et la maison de ton père vous périrez. Et qui sait si ce n'est pas pour un temps comme celui-ci que tu es parvenue à la royauté? Va, rassemble tous les Juifs qui se trouvent à Suse, et jeûnez pour moi, sans manger ni boire pendant trois jours, ni la nuit ni le jour. Moi aussi, je jeûnerai de même avec mes servantes, puis j'entrerai chez le roi, malgré la loi; et si je dois périr, je périrai."
+     },
+     {
+      "t": "p",
+      "text": "Esther a d’abord jeûné et prié avec son peuple. Ensuite, elle y est allée. Son courage est né de la foi et de la préparation."
+     }
+    ],
+    "show": "Esther 4:14, 16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un endroit où vous êtes resté silencieux sur ce que vous croyez. Deuxièmement, priez pour avoir les mots et le courage de parler avec bonté. Troisièmement, dites une chose honnête et douce."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste nous tient fermes. Je sais que Jésus-Christ est avec nous dans le vent. Je sais que le courage grandit quand nous Lui faisons confiance. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un mât de drapeau dans le vent",
+   "invitations": [
+    "Je vous invite à penser à un endroit où vous êtes resté silencieux sur ce que vous croyez.",
+    "Je vous invite à prier pour avoir les mots et le courage de parler avec bonté.",
+    "Je vous invite à dire une chose honnête et douce."
+   ],
+   "blessings": [
+    "Vous trouverez les mots.",
+    "Vous parlerez avec amour.",
+    "Votre témoignage se fortifiera."
+   ],
+   "closingVerse": {
+    "ref": "1 Peter 3:15",
+    "text": "Mais sanctifiez dans vos cœurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,",
+    "show": "1 Pierre 3:15"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Portez une lanterne dans une maison sombre la nuit. Vous ne voyez pas toute la maison. Vous ne voyez que quelques pas devant vous. Mais ces pas sont éclairés. Et quand vous les faites, les suivants s’illuminent. Le courage fonctionne souvent ainsi. Nous ne voyons pas tout. Nous voyons assez pour le pas suivant."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le courage, c’est faire le pas suivant qui est éclairé, en faisant confiance à Dieu pour le reste."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun marche parfois dans le noir** Personne n’échappe aux pièces sombres. L’appel à être courageux revient sans cesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:9",
+       "show": "Josué 1:9",
+       "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’appel au courage nous est lancé constamment, à chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "Les pièces sombres viennent."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lanterne, c’est la foi** La foi est la lumière que nous portons. Le courage marche à sa clarté."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 31:6",
+       "show": "Deutéronome 31:6",
+       "text": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Éternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi et le courage sont les marques des disciples de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Portez la lumière."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas le couloir plus clair et plus facile** Il peut y avoir un couloir bien éclairé qui mène au mauvais endroit. Le courage prend la bonne porte, même quand elle est sombre."
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 3:17–18",
+       "show": "Daniel 3:17–18",
+       "text": "Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi. Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n'adorerons pas la statue d'or que tu as élevée."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "C’est le courage, et non le compromis, qui apporte le sourire de l’approbation de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Prenez la bonne porte."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des pas dans des pièces ordinaires** Nous marchons surtout dans des pièces ordinaires. C’est là que le courage se construit."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Ann M. Dibb, deuxième conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Be of a Good Courage » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que nous faisons face chaque jour à des situations qui demandent du courage et de la force."
+      },
+      {
+       "t": "p",
+       "text": "Des pièces ordinaires, des pas quotidiens."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les ombres ne sont pas des monstres** Dans le noir, un manteau sur une chaise ressemble à une silhouette. La peur grossit les ombres. Le courage regarde de plus près."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Le courage spirituel est le triomphe sur les obstacles, le doute et la peur quand nous choisissons le bien."
+      },
+      {
+       "t": "p",
+       "text": "Regardez de plus près."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tenir la lumière pour les autres** D’autres marchent dans le noir aussi. Quand nous défendons ce qui est juste, notre lumière les aide."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 5:29",
+       "show": "Actes 5:29",
+       "text": "Pierre et les apôtres répondirent: Il faut obéir à Dieu plutôt qu'aux hommes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Que chacun de nous ait le courage de s’opposer à l’opinion générale, le courage de défendre un principe."
+      },
+      {
+       "t": "p",
+       "text": "Éclairez le chemin."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a avancé sans tout voir. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les jeunes guerriers",
+    "ref": "Alma 53:20–21; 56:47–48",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Deux mille jeunes hommes n’avaient jamais livré de bataille. Ils y sont allés quand même."
+     },
+     {
+      "t": "quote",
+      "text": "Et c’étaient tous de jeunes hommes, et ils étaient extrêmement vaillants dans leur courage, et aussi dans leur force et leur activité; mais voici, ce n’était pas tout: c’étaient des hommes qui étaient fidèles en tout temps dans tout ce qui leur était confié. Oui, c’étaient des hommes pleins de vérité et de sérieux, car on leur avait enseigné à garder les commandements de Dieu et à marcher en droiture devant lui. Or, ils n’avaient jamais combattu; néanmoins ils ne craignaient pas la mort; et ils pensaient plus à la liberté de leurs pères qu’à leur vie; oui, ils avaient appris de leurs mères que, s’ils ne doutaient pas, Dieu les délivrerait. Et ils me répétèrent les paroles de leurs mères, disant: Nous ne doutons pas que nos mères le savaient."
+     },
+     {
+      "t": "p",
+      "text": "Leur courage venait de ce qu’on leur avait enseigné à la maison. Leurs mères avaient allumé la lanterne les premières."
+     }
+    ],
+    "show": "Alma 53:20–21; 56:47–48"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un choix à venir dont vous ne voyez pas tout le chemin. Deuxièmement, priez et demandez quel est le pas suivant. Troisièmement, faites ce pas et faites confiance à la lumière pour le suivant."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste éclaire le pas suivant. Je sais que Jésus-Christ marche avec nous dans les pièces sombres. Je sais que la foi change la peur en courage. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lanterne dans une maison sombre",
+   "invitations": [
+    "Je vous invite à penser à un choix à venir dont vous ne voyez pas tout le chemin.",
+    "Je vous invite à prier et à demander quel est le pas suivant.",
+    "Je vous invite à faire ce pas et à faire confiance à la lumière pour le suivant."
+   ],
+   "blessings": [
+    "Vous recevrez de la lumière pour votre prochain pas.",
+    "Vous marcherez avec foi.",
+    "Vous verrez davantage en avançant."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 119:105",
+    "text": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+    "show": "Psaumes 119:105"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un randonneur sage ne monte pas seul un sentier escarpé. Elle prend un guide qui connaît le chemin. Le guide dit : « Mets le pied ici. Pas là. » La randonneuse doit encore grimper. Mais elle ne devine pas. Le courage, c’est grimper avec Celui qui connaît le chemin."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le courage, c’est gravir le sentier escarpé avec un guide qui y est déjà passé."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sentier est escarpé pour tous** Chacun gravit quelque chose de difficile. L’appel à être courageux ne s’arrête jamais."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:9",
+       "show": "Josué 1:9",
+       "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’appel au courage nous est lancé constamment, à chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "Le sentier est escarpé."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites confiance au guide** Nous faisons confiance au guide parce que nous avons foi en Lui. La foi et le courage grandissent côte à côte."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 31:6",
+       "show": "Deutéronome 31:6",
+       "text": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Éternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi et le courage sont les marques des disciples de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Faites confiance au guide."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le raccourci est une falaise** Il y a souvent un raccourci. Il paraît plus facile. Un bon guide dit non. Le courage suit le guide."
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 3:17–18",
+       "show": "Daniel 3:17–18",
+       "text": "Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi. Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n'adorerons pas la statue d'or que tu as élevée."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "C’est le courage, et non le compromis, qui apporte le sourire de l’approbation de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Évitez le raccourci."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un lacet à la fois** Personne ne gravit une montagne d’un seul bond. Nous la gravissons un lacet à la fois, chaque jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Ann M. Dibb, deuxième conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Be of a Good Courage » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que nous faisons face chaque jour à des situations qui demandent du courage et de la force."
+      },
+      {
+       "t": "p",
+       "text": "Un virage à la fois."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Regarder en bas** Le vertige nous prend quand nous regardons en bas. Le guide dit : « Regarde le pas suivant. » C’est ainsi que le courage l’emporte sur la peur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Le courage spirituel est le triomphe sur les obstacles, le doute et la peur quand nous choisissons le bien."
+      },
+      {
+       "t": "p",
+       "text": "Regardez le pas suivant."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Grimper en groupe** Les autres grimpeurs observent comment nous faisons. Quand l’un tient ferme, les autres trouvent leur appui."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 5:29",
+       "show": "Actes 5:29",
+       "text": "Pierre et les apôtres répondirent: Il faut obéir à Dieu plutôt qu'aux hommes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Que chacun de nous ait le courage de s’opposer à l’opinion générale, le courage de défendre un principe."
+      },
+      {
+       "t": "p",
+       "text": "Donnez un appui aux autres."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait une chose difficile parce qu’il faisait confiance à Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi retourne chercher les plaques",
+    "ref": "1 Nephi 3:7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les frères de Néphi voulaient abandonner. Néphi a choisi de retourner."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que moi, Néphi, je dis à mon père: J’irai et je ferai la chose que le Seigneur a commandée, car je sais que le Seigneur ne donne pas de commandements aux enfants des hommes sans leur préparer la voie pour qu’ils puissent accomplir ce qu’il leur commande."
+     },
+     {
+      "t": "p",
+      "text": "Néphi ne connaissait pas le chemin. Il connaissait le Guide. Cela suffisait pour commencer."
+     }
+    ],
+    "show": "1 Néphi 3:7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une chose difficile que Dieu vous a demandée. Deuxièmement, demandez-Lui de vous montrer le pas suivant, et non tout le chemin. Troisièmement, faites ce pas avant la fin de la semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ connaît le chemin parce qu’Il l’a parcouru. Je sais qu’Il prépare une voie pour ce qu’Il demande. Je sais que nous ne grimpons jamais seuls. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un guide de montagne",
+   "invitations": [
+    "Je vous invite à choisir une chose difficile que Dieu vous a demandée.",
+    "Je vous invite à Lui demander de vous montrer le pas suivant, et non tout le chemin.",
+    "Je vous invite à faire ce pas avant la fin de la semaine."
+   ],
+   "blessings": [
+    "Vous serez guidé.",
+    "Vous sentirez sa force.",
+    "Vous ferez la chose difficile."
+   ],
+   "closingVerse": {
+    "ref": "D&C 98:1",
+    "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses.",
+    "show": "Doctrine et Alliances 98:1"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une graine sous la terre a un travail difficile. Elle doit pousser à travers un sol lourd. Elle ne voit pas le soleil. Elle pousse, simplement. Et un jour, elle perce. Le courage est comme cette graine. Il pousse vers la lumière, même quand la terre semble lourde."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le courage, c’est pousser vers la lumière, un tout petit peu à la fois."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sol est lourd pour tout le monde** Chaque graine rencontre un sol dur. Nous rencontrons tous des choses qui pèsent sur nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 1:9",
+       "show": "Josué 1:9",
+       "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’appel au courage nous est lancé constamment, à chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "L’appel s’adresse à tous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les racines de la foi** Une graine a besoin de racines. Notre courage aussi. La foi le nourrit."
+      },
+      {
+       "t": "verse",
+       "ref": "Deuteronomy 31:6",
+       "show": "Deutéronome 31:6",
+       "text": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Éternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la foi et le courage sont les marques des disciples de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nourrissez les racines."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Grandir vers la bonne lumière** Une plante grandit vers la lumière, pas vers l’ombre facile. Le courage grandit vers ce qui est juste."
+      },
+      {
+       "t": "verse",
+       "ref": "Daniel 3:17–18",
+       "show": "Daniel 3:17–18",
+       "text": "Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi. Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n'adorerons pas la statue d'or que tu as élevée."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "C’est le courage, et non le compromis, qui apporte le sourire de l’approbation de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Grandissez vers la lumière."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une petite croissance chaque jour** On ne peut pas regarder une graine pousser. Mais elle grandit chaque jour. Notre courage grandit dans de petits choix quotidiens."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 41:10",
+       "show": "Ésaïe 41:10",
+       "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Ann M. Dibb, deuxième conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Be of a Good Courage » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que nous faisons face chaque jour à des situations qui demandent du courage et de la force."
+      },
+      {
+       "t": "p",
+       "text": "Grandissez un peu chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**À travers le gel** Le gel vient. Un jeune plant qui reste enraciné y survit. Le courage l’emporte sur la peur en restant enraciné."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Timothy 1:7",
+       "show": "2 Timothée 1:7",
+       "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Courage Born of Our Faith in Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2026."
+      },
+      {
+       "t": "p",
+       "text": "Le courage spirituel est le triomphe sur les obstacles, le doute et la peur quand nous choisissons le bien."
+      },
+      {
+       "t": "p",
+       "text": "Restez enraciné."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un arbre qui donne de l’ombre aux autres** Un jour, le jeune plant est un arbre. Les autres se reposent à son ombre. Notre courage peut devenir un abri pour quelqu’un d’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "Acts 5:29",
+       "show": "Actes 5:29",
+       "text": "Pierre et les apôtres répondirent: Il faut obéir à Dieu plutôt qu'aux hommes."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Be Strong and of a Good Courage » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Que chacun de nous ait le courage de s’opposer à l’opinion générale, le courage de défendre un principe."
+      },
+      {
+       "t": "p",
+       "text": "Soyez un abri."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où son courage a aidé quelqu’un d’autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Caleb dit de monter",
+    "ref": "Numbers 13:30; 14:9",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dix espions sont revenus effrayés. Caleb et Josué ont dit que le pays pouvait être pris."
+     },
+     {
+      "t": "quote",
+      "text": "Caleb fit taire le peuple, qui murmurait contre Moïse. Il dit: Montons, emparons-nous du pays, nous y serons vainqueurs! Seulement, ne soyez point rebelles contre l'Éternel, et ne craignez point les gens de ce pays, car ils nous serviront de pâture, ils n'ont plus d'ombrage pour les couvrir, l'Éternel est avec nous, ne les craignez point!"
+     },
+     {
+      "t": "p",
+      "text": "Caleb se tenait presque seul. Il a dit : « l’Éternel est avec nous. » Une voix ferme peut calmer toute une foule."
+     }
+    ],
+    "show": "Nombres 13:30; 14:9"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, remarquez où la peur vous garde petit. Deuxièmement, demandez au Seigneur de fortifier vos racines par la prière et les Écritures. Troisièmement, faites cette semaine une chose courageuse et juste, et laissez quelqu’un la voir."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste nous donne la puissance, l’amour et un esprit sain. Je sais que Jésus-Christ fait grandir notre courage. Je sais que le Seigneur est avec nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une graine qui perce le sol",
+   "invitations": [
+    "Je vous invite à remarquer où la peur vous garde petit.",
+    "Je vous invite à demander au Seigneur de fortifier vos racines par la prière et les Écritures.",
+    "Je vous invite à faire cette semaine une chose courageuse et juste, et à laisser quelqu’un la voir."
+   ],
+   "blessings": [
+    "Vos racines s’approfondiront.",
+    "Votre courage grandira.",
+    "Quelqu’un sera inspiré."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:31",
+    "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+    "show": "Ésaïe 40:31"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours",
+    "Talk": "« Be Strong and of a Good Courage » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2014"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Courage Born of Our Faith in Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2026"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours",
+    "Talk": "« Be Strong and of a Good Courage » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2014"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Sœur Ann M. Dibb, deuxième conseillère dans la présidence générale des Jeunes Filles",
+    "Talk": "« Be of a Good Courage » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Courage Born of Our Faith in Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2026"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours",
+    "Talk": "« Be Strong and of a Good Courage » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2014"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un haut plongeoir",
+    "Story": "David et Goliath",
+    "Reference": "1 Samuel 17:37, 45"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un mât de drapeau dans le vent",
+    "Story": "Esther va chez le roi",
+    "Reference": "Esther 4:14, 16"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une lanterne dans une maison sombre",
+    "Story": "Les jeunes guerriers",
+    "Reference": "Alma 53:20–21; 56:47–48"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un guide de montagne",
+    "Story": "Néphi retourne chercher les plaques",
+    "Reference": "1 Néphi 3:7"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une graine qui perce le sol",
+    "Story": "Caleb dit de monter",
+    "Reference": "Nombres 13:30; 14:9"
+   }
+  ],
+  "verses": "Josué 1:9; Deutéronome 31:6; Daniel 3:17–18; Ésaïe 41:10; 2 Timothée 1:7; Actes 5:29; 1 Samuel 17:37, 45; Esther 4:14, 16; Alma 53:20–21; Alma 56:47–48; 1 Néphi 3:7; Nombres 13:30; Nombres 14:9."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

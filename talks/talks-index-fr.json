@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 21,
- "count": 53,
+ "indexVersion": 22,
+ "count": 55,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -427,6 +427,22 @@
    "order": 8,
    "file": "fr/joy.json",
    "bytes": 46318
+  },
+  {
+   "id": "courage",
+   "title": "Le courage",
+   "phase": 8,
+   "order": 9,
+   "file": "fr/courage.json",
+   "bytes": 50012
+  },
+  {
+   "id": "trials-and-adversity",
+   "title": "Les épreuves et l’adversité",
+   "phase": 9,
+   "order": 1,
+   "file": "fr/trials-and-adversity.json",
+   "bytes": 49835
   }
  ]
 }

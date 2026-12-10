@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "trials-and-adversity",
+ "title": "Les épreuves et l’adversité",
+ "phase": 9,
+ "order": 1,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un potier façonne un bol dans de l’argile molle. Il paraît terminé. Mais il ne l’est pas. Il doit encore passer au four. La chaleur est féroce. L’argile ne voit pas pourquoi. Mais sans le feu, le bol s’effriterait dès la première fois qu’on s’en servirait. Les épreuves peuvent ressembler à ce four. Et le Potier sait ce qu’Il est en train de faire."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les épreuves sont le four qui nous rend assez forts pour être utilisés."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Personne n’échappe au four** Chaque bol passe par le feu. Chaque vie a ses jours difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 4:12",
+       "show": "1 Pierre 4:12",
+       "text": "Bien-aimés, ne soyez pas surpris, comme d'une chose étrange qui vous arrive, de la fournaise qui est au milieu de vous pour vous éprouver."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous connaîtra l’adversité, où que nous soyons."
+      },
+      {
+       "t": "p",
+       "text": "Personne n’y échappe."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une partie du plan** Le four n’est pas une erreur. Il fait partie de la façon dont le bol est fabriqué."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:28",
+       "show": "Romains 8:28",
+       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les difficultés font partie du plan de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Cela fait partie du plan."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus fort après le feu** Un bol cuit retient l’eau. Un bol non cuit, non. Les choses difficiles peuvent nous rendre forts."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:2",
+       "show": "2 Néphi 2:2",
+       "text": "Néanmoins, Jacob, mon premier-né dans le désert, tu connais la grandeur de Dieu, et il consacrera tes afflictions à ton avantage."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Les difficultés nous rendent plus forts, nous rendent humbles et nous donnent une occasion de faire nos preuves."
+      },
+      {
+       "t": "p",
+       "text": "Les difficultés nous rendent plus forts."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nous ne voyons peut-être pas pourquoi** L’argile ne voit pas le plan du Potier. Nous ne voyons souvent pas le nôtre non plus. Mais la croissance se fait quand même."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne saurons peut-être jamais, dans cette vie, pourquoi nous affrontons ce que nous affrontons, mais nous pouvons être sûrs que nous pouvons grandir grâce à cette expérience."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons quand même grandir."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**À travers l’eau et le feu** Le Seigneur ne dit pas que nous ne traverserons pas de lieux difficiles. Il dit qu’Il sera avec nous. Alors nous avançons avec foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:2",
+       "show": "Ésaïe 43:2",
+       "text": "Si tu traverses les eaux, je serai avec toi; Et les fleuves, ils ne te submergeront point; Si tu marches dans le feu, tu ne te brûleras pas, Et la flamme ne t'embrasera pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "La réponse du Seigneur aux temps difficiles est d’avancer avec foi."
+      },
+      {
+       "t": "p",
+       "text": "Avancez avec foi."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites confiance au Potier** L’argile est le mieux quand elle reste dans les mains du Potier. Nous sommes le mieux quand nous faisons confiance au Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 36:3",
+       "show": "Alma 36:3",
+       "text": "Et maintenant, ô mon fils Hélaman, voici, tu es dans ta jeunesse, et c’est pourquoi je te supplie d’entendre mes paroles et d’apprendre de moi; car je sais que quiconque place sa confiance en Dieu sera soutenu dans ses épreuves, et ses difficultés, et ses afflictions, et sera élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous devons suivre l’exemple du Sauveur et avoir confiance en Lui."
+      },
+      {
+       "t": "p",
+       "text": "Faites-Lui confiance."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une période difficile l’a façonné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph en prison",
+    "ref": "Genesis 39:20–21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph n’avait rien fait de mal. On l’a mis en prison quand même."
+     },
+     {
+      "t": "quote",
+      "text": "Il prit Joseph, et le mit dans la prison, dans le lieu où les prisonniers du roi étaient enfermés: il fut là, en prison. L'Éternel fut avec Joseph, et il étendit sur lui sa bonté. Il le mit en faveur aux yeux du chef de la prison."
+     },
+     {
+      "t": "p",
+      "text": "La prison était le four de Joseph. Mais le Seigneur était avec lui là-bas. Et plus tard, cette période difficile l’a préparé à bénir beaucoup de gens."
+     }
+    ],
+    "show": "Genèse 39:20–21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une chose difficile que vous vivez en ce moment. Deuxièmement, demandez à notre Père céleste ce qu’Il veut que vous en appreniez. Troisièmement, faites un pas de foi cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les temps difficiles ne sont pas un signe que Dieu nous a quittés. Je sais que Jésus-Christ est avec nous dans le feu. Je sais qu’Il fait de nous quelque chose de bon. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "De l’argile au four",
+   "invitations": [
+    "Je vous invite à nommer une chose difficile que vous vivez en ce moment.",
+    "Je vous invite à demander à notre Père céleste ce qu’Il veut que vous en appreniez.",
+    "Je vous invite à faire un pas de foi cette semaine."
+   ],
+   "blessings": [
+    "Vous verrez votre épreuve avec une compréhension nouvelle.",
+    "Vous serez fortifié.",
+    "Votre foi grandira."
+   ],
+   "closingVerse": {
+    "ref": "Romans 5:3-4",
+    "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance.",
+    "show": "Romains 5:3–4"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Personne ne se fait des muscles en ne soulevant rien. Les poids semblent lourds. Les bras tremblent. Ce n’est pas agréable sur le moment. Mais une semaine, un mois, un an plus tard, la personne peut porter ce qui semblait autrefois impossible. Les épreuves ressemblent beaucoup à cette salle de sport. Le poids est réel. La force qu’il bâtit l’est aussi."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les épreuves sont les poids qui bâtissent la force spirituelle."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun soulève quelque chose** Personne n’a une vie sans poids. Chacun de nous porte quelque chose de lourd."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 4:12",
+       "show": "1 Pierre 4:12",
+       "text": "Bien-aimés, ne soyez pas surpris, comme d'une chose étrange qui vous arrive, de la fournaise qui est au milieu de vous pour vous éprouver."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous connaîtra l’adversité, où que nous soyons."
+      },
+      {
+       "t": "p",
+       "text": "Chacun soulève quelque chose."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’entraîneur a planifié la séance** Un bon entraîneur choisit le poids exprès. Dieu sait ce que nous pouvons porter, et Il fait partie du plan."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:28",
+       "show": "Romains 8:28",
+       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les difficultés font partie du plan de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "C’est dans le plan."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les répétitions portent du fruit** La force vient du travail, pas de son évitement. Les choses difficiles nous construisent."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:2",
+       "show": "2 Néphi 2:2",
+       "text": "Néanmoins, Jacob, mon premier-né dans le désert, tu connais la grandeur de Dieu, et il consacrera tes afflictions à ton avantage."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Les difficultés nous rendent plus forts, nous rendent humbles et nous donnent une occasion de faire nos preuves."
+      },
+      {
+       "t": "p",
+       "text": "Les difficultés bâtissent la force."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les courbatures ne sont pas des dégâts** Des muscles endoloris peuvent donner l’impression que quelque chose ne va pas. Souvent, c’est de la croissance. Nous ne savons peut-être pas pourquoi nous avons mal, mais nous pouvons croire que nous grandissons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne saurons peut-être jamais, dans cette vie, pourquoi nous affrontons ce que nous affrontons, mais nous pouvons être sûrs que nous pouvons grandir grâce à cette expérience."
+      },
+      {
+       "t": "p",
+       "text": "La croissance peut ressembler à de la douleur."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une répétition de plus** Quand nous voulons abandonner, la réponse n’est pas de poser le poids. C’est de continuer, avec le Seigneur à nos côtés."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:2",
+       "show": "Ésaïe 43:2",
+       "text": "Si tu traverses les eaux, je serai avec toi; Et les fleuves, ils ne te submergeront point; Si tu marches dans le feu, tu ne te brûleras pas, Et la flamme ne t'embrasera pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "La réponse du Seigneur aux temps difficiles est d’avancer avec foi."
+      },
+      {
+       "t": "p",
+       "text": "Continuez."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un pareur** Les bons haltérophiles ont quelqu’un qui les assure. Nous avons le Sauveur. Il n’enlève pas le poids. Il nous empêche d’être écrasés."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 36:3",
+       "show": "Alma 36:3",
+       "text": "Et maintenant, ô mon fils Hélaman, voici, tu es dans ta jeunesse, et c’est pourquoi je te supplie d’entendre mes paroles et d’apprendre de moi; car je sais que quiconque place sa confiance en Dieu sera soutenu dans ses épreuves, et ses difficultés, et ses afflictions, et sera élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous devons suivre l’exemple du Sauveur et avoir confiance en Lui."
+      },
+      {
+       "t": "p",
+       "text": "Il nous assure."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où porter quelque chose de difficile l’a rendu plus fort. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Job",
+    "ref": "Job 1:21; 19:25",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Job a perdu ses enfants, ses biens et sa santé. Il n’a pourtant pas lâché Dieu."
+     },
+     {
+      "t": "quote",
+      "text": "et dit: Je suis sorti nu du sein de ma mère, et nu je retournerai dans le sein de la terre. L'Éternel a donné, et l'Éternel a ôté; que le nom de l'Éternel soit béni! Mais je sais que mon rédempteur est vivant, Et qu'il se lèvera le dernier sur la terre."
+     },
+     {
+      "t": "p",
+      "text": "Job ne comprenait pas pourquoi. Mais il savait que son Rédempteur est vivant. Cette seule vérité portait tout le poids."
+     }
+    ],
+    "show": "Job 1:21; 19:25"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une épreuve que vous essayez d’éviter. Deuxièmement, demandez au Seigneur de vous aider à la porter, pas seulement à y échapper. Troisièmement, notez une façon dont vous avez grandi grâce à elle."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que mon Rédempteur est vivant. Je sais que Jésus-Christ nous aide à porter ce que nous ne pouvons pas porter seuls. Je sais que les épreuves peuvent nous rendre plus forts. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des poids dans une salle de sport",
+   "invitations": [
+    "Je vous invite à penser à une épreuve que vous essayez d’éviter.",
+    "Je vous invite à demander au Seigneur de vous aider à la porter, pas seulement à y échapper.",
+    "Je vous invite à noter une façon dont vous avez grandi grâce à elle."
+   ],
+   "blessings": [
+    "Vous serez fortifié pour la porter.",
+    "Vous verrez comment le Seigneur aide.",
+    "Vous grandirez."
+   ],
+   "closingVerse": {
+    "ref": "2 Corinthians 12:9",
+    "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi.",
+    "show": "2 Corinthiens 12:9"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "La pâte à pain est poussée, pliée et pressée. On l’écrase. Si la pâte pouvait parler, elle dirait : « Pourquoi cela m’arrive-t-il ? » Mais sans tout ce pétrissage, il n’y aurait pas de pain. Seulement une masse collante. Les temps difficiles peuvent ressembler au pétrissage. Ils ne sont pas la fin de l’histoire."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les épreuves nous pétrissent pour faire de nous quelque chose de mieux que ce que nous étions."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tout le monde est pétri** Aucune pâte n’y échappe. Aucune vie non plus."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 4:12",
+       "show": "1 Pierre 4:12",
+       "text": "Bien-aimés, ne soyez pas surpris, comme d'une chose étrange qui vous arrive, de la fournaise qui est au milieu de vous pour vous éprouver."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous connaîtra l’adversité, où que nous soyons."
+      },
+      {
+       "t": "p",
+       "text": "Chacun est pétri."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Boulanger a un plan** Le boulanger a un pain en tête. Le Seigneur a aussi un plan pour nous, et les parties difficiles en font partie."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:28",
+       "show": "Romains 8:28",
+       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les difficultés font partie du plan de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Le Boulanger a un plan."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Fermes et humbles** Le pétrissage rend la pâte ferme et prête à lever. Les choses difficiles nous rendent plus forts et plus humbles."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:2",
+       "show": "2 Néphi 2:2",
+       "text": "Néanmoins, Jacob, mon premier-né dans le désert, tu connais la grandeur de Dieu, et il consacrera tes afflictions à ton avantage."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Les difficultés nous rendent plus forts, nous rendent humbles et nous donnent une occasion de faire nos preuves."
+      },
+      {
+       "t": "p",
+       "text": "Plus forts et plus humbles."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Du repos avant la levée** Après le pétrissage, la pâte repose sous un linge. On dirait que rien ne se passe. Mais elle lève. Nous ne savons peut-être pas pourquoi nous attendons, mais la croissance se fait."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne saurons peut-être jamais, dans cette vie, pourquoi nous affrontons ce que nous affrontons, mais nous pouvons être sûrs que nous pouvons grandir grâce à cette expérience."
+      },
+      {
+       "t": "p",
+       "text": "Nous grandissons en attendant."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Au four avec foi** Le four est la partie la plus chaude. Nous n’en sortons pas trop tôt. Nous avançons avec foi, et le Seigneur va avec nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:2",
+       "show": "Ésaïe 43:2",
+       "text": "Si tu traverses les eaux, je serai avec toi; Et les fleuves, ils ne te submergeront point; Si tu marches dans le feu, tu ne te brûleras pas, Et la flamme ne t'embrasera pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "La réponse du Seigneur aux temps difficiles est d’avancer avec foi."
+      },
+      {
+       "t": "p",
+       "text": "Restez-y avec foi."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Du pain à partager** Au bout du compte, le pain nourrit les autres. Une vie façonnée par les épreuves peut bénir ceux qui ont des difficultés. Le Sauveur est notre exemple."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 36:3",
+       "show": "Alma 36:3",
+       "text": "Et maintenant, ô mon fils Hélaman, voici, tu es dans ta jeunesse, et c’est pourquoi je te supplie d’entendre mes paroles et d’apprendre de moi; car je sais que quiconque place sa confiance en Dieu sera soutenu dans ses épreuves, et ses difficultés, et ses afflictions, et sera élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous devons suivre l’exemple du Sauveur et avoir confiance en Lui."
+      },
+      {
+       "t": "p",
+       "text": "Suivez-Le et faites-Lui confiance."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une période difficile l’a rendu plus capable d’aider les autres. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Alma et son peuple en servitude",
+    "ref": "Mosiah 24:14–15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le peuple d’Alma était sous des dirigeants cruels. Ils ont prié. Le Seigneur a répondu."
+     },
+     {
+      "t": "quote",
+      "text": "Et j’allégerai aussi les fardeaux qui sont mis sur vos épaules, de sorte que vous ne pourrez plus les sentir sur votre dos pendant que vous êtes en servitude; et cela, je le ferai pour que vous soyez plus tard témoins pour moi, et que vous sachiez avec certitude que moi, le Seigneur Dieu, j’interviens effectivement en faveur de mon peuple dans ses afflictions. Et alors, il arriva que les fardeaux qui étaient imposés à Alma et à ses frères furent rendus légers; oui, le Seigneur les fortifia, de sorte qu’ils purent supporter leurs fardeaux avec facilité, et ils se soumirent de bon cœur et avec patience à toute la volonté du Seigneur."
+     },
+     {
+      "t": "p",
+      "text": "Les fardeaux n’ont pas été ôtés d’abord. Ils ont été allégés. Le Seigneur les a visités dans leur épreuve."
+     }
+    ],
+    "show": "Mosiah 24:14–15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui a traversé quelque chose de difficile et qui en est sorti bon. Deuxièmement, demandez ce qu’il a appris. Troisièmement, partagez quelque chose que vous avez appris avec quelqu’un qui a des difficultés en ce moment."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur visite son peuple dans ses afflictions. Je sais que Jésus-Christ peut alléger les lourds fardeaux. Je sais que les temps difficiles peuvent nous rendre plus bons. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "De la pâte à pain",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui a traversé quelque chose de difficile et qui en est sorti bon.",
+    "Je vous invite à demander ce qu’il a appris.",
+    "Je vous invite à partager quelque chose que vous avez appris avec quelqu’un qui a des difficultés en ce moment."
+   ],
+   "blessings": [
+    "Vous gagnerez en sagesse.",
+    "Quelqu’un trouvera de l’espérance.",
+    "Votre épreuve deviendra une bénédiction pour les autres."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 24:16",
+    "text": "Car sept fois le juste tombe, et il se relève, Mais les méchants sont précipités dans le malheur.",
+    "show": "Proverbes 24:16"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "En hiver, un arbre a l’air mort. Les branches sont nues. Le vent les traverse. Rien de vert nulle part. Mais les racines s’enfoncent plus profondément. Et quand le printemps vient, l’arbre est prêt. Les épreuves peuvent ressembler à l’hiver. Mais quelque chose se passe sous la surface."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les épreuves sont des hivers. Les racines grandissent le plus profondément quand il fait froid."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’hiver vient pour chaque arbre** Aucun arbre n’échappe à l’hiver. Personne n’échappe aux périodes difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 4:12",
+       "show": "1 Pierre 4:12",
+       "text": "Bien-aimés, ne soyez pas surpris, comme d'une chose étrange qui vous arrive, de la fournaise qui est au milieu de vous pour vous éprouver."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous connaîtra l’adversité, où que nous soyons."
+      },
+      {
+       "t": "p",
+       "text": "L’hiver vient pour tous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’hiver est une saison, pas une erreur** Les saisons font partie de la vie d’un arbre. Les temps difficiles font partie de notre vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:28",
+       "show": "Romains 8:28",
+       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les difficultés font partie du plan de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "C’est une saison."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des racines profondes** Un arbre dans la tempête tient par ses racines. Les temps difficiles font descendre les nôtres plus profondément."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:2",
+       "show": "2 Néphi 2:2",
+       "text": "Néanmoins, Jacob, mon premier-né dans le désert, tu connais la grandeur de Dieu, et il consacrera tes afflictions à ton avantage."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Les difficultés nous rendent plus forts, nous rendent humbles et nous donnent une occasion de faire nos preuves."
+      },
+      {
+       "t": "p",
+       "text": "Les racines s’approfondissent."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une croissance que nous ne voyons pas** L’arbre n’explique pas pourquoi il a besoin de l’hiver. Nous ne comprenons peut-être pas non plus nos hivers. Mais nous pouvons croire que nous grandissons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne saurons peut-être jamais, dans cette vie, pourquoi nous affrontons ce que nous affrontons, mais nous pouvons être sûrs que nous pouvons grandir grâce à cette expérience."
+      },
+      {
+       "t": "p",
+       "text": "Une croissance souterraine."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le printemps vient** L’arbre n’abandonne pas en janvier. Il attend, il tient bon. Nous avançons avec foi, et le Seigneur est avec nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:2",
+       "show": "Ésaïe 43:2",
+       "text": "Si tu traverses les eaux, je serai avec toi; Et les fleuves, ils ne te submergeront point; Si tu marches dans le feu, tu ne te brûleras pas, Et la flamme ne t'embrasera pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "La réponse du Seigneur aux temps difficiles est d’avancer avec foi."
+      },
+      {
+       "t": "p",
+       "text": "Tenez bon jusqu’au printemps."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Enracinés dans le Christ** Les racines les plus profondes vont dans un bon sol. Nous nous enracinons dans le Sauveur et nous Lui faisons confiance."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 36:3",
+       "show": "Alma 36:3",
+       "text": "Et maintenant, ô mon fils Hélaman, voici, tu es dans ta jeunesse, et c’est pourquoi je te supplie d’entendre mes paroles et d’apprendre de moi; car je sais que quiconque place sa confiance en Dieu sera soutenu dans ses épreuves, et ses difficultés, et ses afflictions, et sera élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous devons suivre l’exemple du Sauveur et avoir confiance en Lui."
+      },
+      {
+       "t": "p",
+       "text": "Enracinez-vous dans le Christ."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une période difficile s’est révélée avoir un but. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les années difficiles de Paul",
+    "ref": "2 Corinthians 4:8–9",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Paul a été battu, a fait naufrage et a été emprisonné. Pourtant, il a écrit ceci :"
+     },
+     {
+      "t": "quote",
+      "text": "Nous sommes pressés de toute manière, mais non réduits à l'extrémité; dans la détresse, mais non dans le désespoir; persécutés, mais non abandonnés; abattus, mais non perdus;"
+     },
+     {
+      "t": "p",
+      "text": "Paul n’a pas dit que c’était facile. Il a dit que ce n’était pas la fin. Affligés, mais non réduits à l’extrémité. Abattus, mais non perdus."
+     }
+    ],
+    "show": "2 Corinthiens 4:8–9"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous dans quelle saison vous êtes en ce moment. Deuxièmement, nommez une chose que vous pouvez faire pour rester enraciné dans le Christ, comme la prière ou l’étude des Écritures. Troisièmement, faites-la chaque jour cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le printemps suit l’hiver. Je sais que Jésus-Christ est la racine qui nous tient. Je sais que nous sommes abattus mais non perdus. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un arbre en hiver",
+   "invitations": [
+    "Je vous invite à vous demander dans quelle saison vous êtes en ce moment.",
+    "Je vous invite à nommer une chose que vous pouvez faire pour rester enraciné dans le Christ, comme la prière ou l’étude des Écritures.",
+    "Je vous invite à la faire chaque jour cette semaine."
+   ],
+   "blessings": [
+    "Vous resterez enraciné dans le Sauveur.",
+    "Vous trouverez de la force.",
+    "Vous serez prêt pour le printemps."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 46:1-2",
+    "text": "Au chef des chantres. Des fils de Koré. Sur alamoth. Cantique. Dieu est pour nous un refuge et un appui, Un secours qui ne manque jamais dans la détresse. C'est pourquoi nous sommes sans crainte quand la terre est bouleversée, Et que les montagnes chancellent au cœur des mers,",
+    "show": "Psaumes 46:1–2"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand on entre dans un long tunnel de montagne, la lumière derrière vous s’estompe. Devant, c’est sombre. Pendant un moment, on peut se sentir enfermé. Mais on n’arrête pas la voiture au milieu. On continue de rouler, parce qu’on sait que les tunnels ont une fin. Les épreuves peuvent ressembler à un tunnel. La sortie est devant."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les épreuves sont un tunnel. Nous en sortons en avançant avec foi."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Toute route a son tunnel** Personne ne parcourt une longue route sans en rencontrer un. Personne ne vit sans traverser des passages difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 4:12",
+       "show": "1 Pierre 4:12",
+       "text": "Bien-aimés, ne soyez pas surpris, comme d'une chose étrange qui vous arrive, de la fournaise qui est au milieu de vous pour vous éprouver."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que chacun de nous connaîtra l’adversité, où que nous soyons."
+      },
+      {
+       "t": "p",
+       "text": "Chacun en traverse un."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Prévu sur le parcours** Le tunnel fait partie de la route. Les temps difficiles font partie du plan de l’Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:28",
+       "show": "Romains 8:28",
+       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les difficultés font partie du plan de l’Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Il est sur le parcours."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que le noir enseigne** Dans le noir, nous faisons plus attention. Nous nous appuyons sur les phares. Les temps difficiles peuvent nous apprendre à nous appuyer sur le Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:2",
+       "show": "2 Néphi 2:2",
+       "text": "Néanmoins, Jacob, mon premier-né dans le désert, tu connais la grandeur de Dieu, et il consacrera tes afflictions à ton avantage."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "Les difficultés nous rendent plus forts, nous rendent humbles et nous donnent une occasion de faire nos preuves."
+      },
+      {
+       "t": "p",
+       "text": "Le noir nous enseigne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La fin que nous ne voyons pas encore** À l’intérieur du tunnel, nous ne voyons pas la sortie. Nous ne savons peut-être pas pourquoi nous y sommes. Mais nous pouvons croire que la route en sort."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 121:7–8",
+       "show": "Doctrine et Alliances 121:7–8",
+       "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne saurons peut-être jamais, dans cette vie, pourquoi nous affrontons ce que nous affrontons, mais nous pouvons être sûrs que nous pouvons grandir grâce à cette expérience."
+      },
+      {
+       "t": "p",
+       "text": "La route mène dehors."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Continuez à rouler** Le pire serait de s’arrêter au milieu. Nous continuons, avec le Seigneur à nos côtés."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:2",
+       "show": "Ésaïe 43:2",
+       "text": "Si tu traverses les eaux, je serai avec toi; Et les fleuves, ils ne te submergeront point; Si tu marches dans le feu, tu ne te brûleras pas, Et la flamme ne t'embrasera pas."
+      },
+      {
+       "t": "p",
+       "text": "Elder Stanley G. Ellis, membre émérite des soixante-dix, a donné cet enseignement dans son discours « Do We Trust Him? Hard Is Good » (titre original anglais) à la conférence générale d’octobre 2017."
+      },
+      {
+       "t": "p",
+       "text": "La réponse du Seigneur aux temps difficiles est d’avancer avec foi."
+      },
+      {
+       "t": "p",
+       "text": "Continuez."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un conducteur qui connaît la route** Le Sauveur a déjà parcouru cette route avant nous. Nous suivons son exemple et nous Lui faisons confiance."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 36:3",
+       "show": "Alma 36:3",
+       "text": "Et maintenant, ô mon fils Hélaman, voici, tu es dans ta jeunesse, et c’est pourquoi je te supplie d’entendre mes paroles et d’apprendre de moi; car je sais que quiconque place sa confiance en Dieu sera soutenu dans ses épreuves, et ses difficultés, et ses afflictions, et sera élevé au dernier jour."
+      },
+      {
+       "t": "p",
+       "text": "Elder James B. Martino, des soixante-dix, a donné cet enseignement dans son discours « All Things Work Together for Good » (titre original anglais) à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Nous devons suivre l’exemple du Sauveur et avoir confiance en Lui."
+      },
+      {
+       "t": "p",
+       "text": "Suivez son exemple."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il est sorti de l’autre côté d’une chose difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph Smith dans la prison de Liberty",
+    "ref": "Doctrine and Covenants 122:7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph Smith a passé des mois dans une prison froide et bondée. Il a demandé pourquoi. Le Seigneur lui a répondu."
+     },
+     {
+      "t": "quote",
+      "text": "et si tu dois être jeté dans la fosse, ou entre les mains d’assassins, et que la peine de mort soit passée sur toi; si tu es jeté dans l’abîme, si les vagues houleuses conspirent contre toi, si des vents féroces deviennent tes ennemis, si les cieux s’enténèbrent et que tous les éléments s’unissent pour te barrer la route, et par-dessus tout si la gueule même de l’enfer ouvre ses mâchoires béantes pour t’engloutir, sache, mon fils, que toutes ces choses te donneront de l’expérience et seront pour ton bien."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur n’a pas dit que ce serait facile. Il a dit que ce serait pour le bien de Joseph. La prison était un long tunnel, et il y avait une fin."
+     }
+    ],
+    "show": "Doctrine et Alliances 122:7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, souvenez-vous d’un temps difficile que vous avez déjà traversé. Deuxièmement, remerciez notre Père céleste pour ce qu’il vous a appris. Troisièmement, partagez cette espérance avec quelqu’un qui est encore dans le tunnel."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que chaque tunnel a une fin. Je sais que Jésus-Christ marche avec nous dans le noir. Je sais que les choses difficiles peuvent être pour notre bien. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un tunnel",
+   "invitations": [
+    "Je vous invite à vous souvenir d’un temps difficile que vous avez déjà traversé.",
+    "Je vous invite à remercier notre Père céleste pour ce qu’il vous a appris.",
+    "Je vous invite à partager cette espérance avec quelqu’un qui est encore dans le tunnel."
+   ],
+   "blessings": [
+    "Vous verrez que vous avez déjà été porté.",
+    "Votre reconnaissance grandira.",
+    "Quelqu’un trouvera de l’espérance."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:31",
+    "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+    "show": "Ésaïe 40:31"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder James B. Martino, des soixante-dix",
+    "Talk": "« All Things Work Together for Good » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Stanley G. Ellis, membre émérite des soixante-dix",
+    "Talk": "« Do We Trust Him? Hard Is Good » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2017"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Stanley G. Ellis, membre émérite des soixante-dix",
+    "Talk": "« Do We Trust Him? Hard Is Good » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2017"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder James B. Martino, des soixante-dix",
+    "Talk": "« All Things Work Together for Good » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Stanley G. Ellis, membre émérite des soixante-dix",
+    "Talk": "« Do We Trust Him? Hard Is Good » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2017"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder James B. Martino, des soixante-dix",
+    "Talk": "« All Things Work Together for Good » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "De l’argile au four",
+    "Story": "Joseph en prison",
+    "Reference": "Genèse 39:20–21"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Des poids dans une salle de sport",
+    "Story": "Job",
+    "Reference": "Job 1:21; 19:25"
+   },
+   {
+    "Version": "3",
+    "Analogy": "De la pâte à pain",
+    "Story": "Alma et son peuple en servitude",
+    "Reference": "Mosiah 24:14–15"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un arbre en hiver",
+    "Story": "Les années difficiles de Paul",
+    "Reference": "2 Corinthiens 4:8–9"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un tunnel",
+    "Story": "Joseph Smith dans la prison de Liberty",
+    "Reference": "Doctrine et Alliances 122:7"
+   }
+  ],
+  "verses": "1 Pierre 4:12; Romains 8:28; 2 Néphi 2:2; Doctrine et Alliances 121:7–8; Ésaïe 43:2; Alma 36:3; Genèse 39:20–21; Job 1:21; Job 19:25; Mosiah 24:14–15; 2 Corinthiens 4:8–9; Doctrine et Alliances 122:7."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
