@@ -1,0 +1,1305 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "learning-and-education",
+ "title": "Apprendre et s’instruire",
+ "phase": 10,
+ "order": 8,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un menuisier n’attend pas un grand chantier pour acheter ses outils. Il les rassemble un à un. Un marteau d’abord. Puis une scie. Puis un niveau. Des années plus tard, quand arrive un travail difficile, sa caisse à outils est prête."
+    },
+    {
+     "t": "p",
+     "text": "Apprendre fonctionne de la même façon. Chaque compétence et chaque vérité est un outil. Nous les rassemblons lentement, et un jour nous en avons besoin."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Apprendre est un don et une responsabilité. Dieu veut que nous grandissions en connaissance, celle que nous recevons à l’école et celle que nous recevons de Lui. Ce que nous apprenons maintenant nous bénit, nous et les autres, pendant des années."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un don avec un but.** Les outils sont faits pour un travail. Dieu nous a donné la possibilité d’apprendre, et Il a une œuvre à confier à chacun de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:7",
+       "show": "Proverbes 4:7",
+       "text": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que Dieu a donné aux jeunes filles le libre arbitre moral et la possibilité d’apprendre sur terre, et qu’Il a une œuvre pour elles."
+      },
+      {
+       "t": "p",
+       "text": "Apprendre a un but."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Votre propre caisse à outils.** Personne d’autre ne peut remplir votre caisse à outils. Chacun de nous a la responsabilité de rechercher l’instruction pour lui-même."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, pour accomplir cette œuvre, chacune a la responsabilité individuelle de rechercher l’instruction."
+      },
+      {
+       "t": "p",
+       "text": "La caisse à outils est à nous de la remplir."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tous les outils ne sont pas à l’atelier.** Certains des meilleurs outils s’acquièrent dans la vie, dans le service et dans la prière. Toutes les leçons ne viennent pas d’une salle de classe."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:29",
+       "show": "2 Néphi 9:29",
+       "text": "Mais être instruit est une bonne chose si on écoute les recommandations de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que certains des apprentissages les plus importants se feront en dehors de la salle de classe."
+      },
+      {
+       "t": "p",
+       "text": "Apprendre va au-delà de la salle de classe."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Remplissez l’huile goutte à goutte.** La préparation spirituelle ressemble à l’huile d’une lampe. On ne peut pas l’emprunter à la dernière minute. Il faut la rassembler peu à peu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:3–4, 8–9",
+       "show": "Matthieu 25:3–4, 8–9",
+       "text": "Les folles, en prenant leurs lampes, ne prirent point d'huile avec elles; mais les sages prirent, avec leurs lampes, de l'huile dans des vases. Les folles dirent aux sages: Donnez-nous de votre huile, car nos lampes s'éteignent. Les sages répondirent: Non; il n'y en aurait pas assez pour nous et pour vous; allez plutôt chez ceux qui en vendent, et achetez-en pour vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que la préparation spirituelle doit s’acquérir individuellement, goutte à goutte, et qu’on ne peut pas la partager."
+      },
+      {
+       "t": "p",
+       "text": "Nous la rassemblons goutte à goutte."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprendre par la foi.** Un bon outil sert aussi dans le noir. Apprendre par la foi nous donne de l’assurance quand les choses sont incertaines. Le Saint-Esprit nous aide à reconnaître ce qui est vrai."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné qu’apprendre par la foi donnera de l’assurance et aidera à naviguer dans les périodes d’incertitude."
+      },
+      {
+       "t": "p",
+       "text": "La foi éclaire le travail."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Prenez l’outil et servez-vous-en.** Un outil dans une caisse ne sert à rien. Apprendre doit devenir action et devenir ce que nous sommes."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « To Learn, to Do, to Be » (titre original anglais) à la conférence générale d’octobre 2008 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a exprimé le souhait que nous apprenions ce que nous devons apprendre, fassions ce que nous devons faire et soyons ce que nous devons être."
+      },
+      {
+       "t": "p",
+       "text": "Nous apprenons, agissons et devenons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelque chose qu’il avait appris l’a aidé plus tard. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Daniel et ses amis reçoivent la connaissance",
+    "ref": "Daniel 1:17",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Daniel et trois amis étaient de jeunes hommes qui étudiaient dans un pays étranger. Ils ont travaillé dur et sont restés fidèles à Dieu."
+     },
+     {
+      "t": "quote",
+      "text": "Dieu accorda à ces quatre jeunes gens de la science, de l'intelligence dans toutes les lettres, et de la sagesse; et Daniel expliquait toutes les visions et tous les songes."
+     },
+     {
+      "t": "p",
+      "text": "Leur étude et leur foi allaient ensemble. Dieu a béni les deux."
+     }
+    ],
+    "show": "Daniel 1:17"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une chose que vous voulez apprendre ce mois-ci. Ce peut être une compétence, une langue ou un sujet de l’Évangile."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, réservez vingt minutes, trois jours par semaine, pour y travailler."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous avez besoin d’aide pour les études, le travail ou pour trouver une direction, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu veut que ses enfants apprennent. Je sais qu’Il bénit ceux qui étudient et Le recherchent. J’ai ressenti son aide quand j’essayais de comprendre. Je sais que Jésus-Christ est la source de toute vérité. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La caisse à outils d’un menuisier",
+   "invitations": [
+    "Je vous invite à choisir une chose que vous voulez apprendre ce mois-ci.",
+    "Je vous invite à réserver vingt minutes, trois jours par semaine, pour y travailler.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous avez besoin d’aide pour les études, le travail ou une direction."
+   ],
+   "blessings": [
+    "Vous progresserez en compétence.",
+    "Vous serez béni pour vos efforts.",
+    "Vous trouverez une direction."
+   ],
+   "closingVerse": {
+    "ref": "Luke 2:52",
+    "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes.",
+    "show": "Luc 2:52"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Autrefois, les cartographes dessinaient leurs cartes au fil des voyages. Un voyageur revenait d’une rivière, et la rivière entrait sur la carte. Un autre revenait d’une montagne, et la montagne s’ajoutait. Peu à peu, les espaces vides se remplissaient. Au fil des années, la carte devenait utile."
+    },
+    {
+     "t": "p",
+     "text": "Notre esprit ressemble à cette carte. Plus nous explorons, plus nous savons. Et plus nous devenons utiles."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu veut que nous continuions d’explorer. Il nous a donné un esprit, du temps et le désir d’apprendre. Chaque vérité que nous acquérons nous aide à Le servir et à servir les autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La carte a un but.** Une carte est faite pour que quelqu’un trouve son chemin. Dieu nous a donné la possibilité d’apprendre afin que nous accomplissions son œuvre."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:7",
+       "show": "Proverbes 4:7",
+       "text": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que Dieu a donné aux jeunes filles le libre arbitre moral et la possibilité d’apprendre sur terre, et qu’Il a une œuvre pour elles."
+      },
+      {
+       "t": "p",
+       "text": "La carte est faite pour le voyage."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dessinez votre propre carte.** La carte d’un autre aide, mais il faut explorer soi-même. Chacun a le devoir de rechercher l’instruction."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, pour accomplir cette œuvre, chacune a la responsabilité individuelle de rechercher l’instruction."
+      },
+      {
+       "t": "p",
+       "text": "Nous l’explorons nous-mêmes."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Au-delà de la page.** Certains des lieux les plus importants ne sont dessinés dans aucun livre. On les trouve dans le monde, chez les gens et dans la prière."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:29",
+       "show": "2 Néphi 9:29",
+       "text": "Mais être instruit est une bonne chose si on écoute les recommandations de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que certains des apprentissages les plus importants se feront en dehors de la salle de classe."
+      },
+      {
+       "t": "p",
+       "text": "Les meilleurs lieux sont souvent au-delà de la page."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un trait à la fois.** Un cartographe ajoute un trait à la fois. La préparation spirituelle grandit de la même façon, goutte à goutte. Personne ne peut la faire à notre place."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:3–4, 8–9",
+       "show": "Matthieu 25:3–4, 8–9",
+       "text": "Les folles, en prenant leurs lampes, ne prirent point d'huile avec elles; mais les sages prirent, avec leurs lampes, de l'huile dans des vases. Les folles dirent aux sages: Donnez-nous de votre huile, car nos lampes s'éteignent. Les sages répondirent: Non; il n'y en aurait pas assez pour nous et pour vous; allez plutôt chez ceux qui en vendent, et achetez-en pour vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que la préparation spirituelle doit s’acquérir individuellement, goutte à goutte, et qu’on ne peut pas la partager."
+      },
+      {
+       "t": "p",
+       "text": "Un trait à la fois."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Explorer dans le brouillard.** Parfois un voyageur ne voit pas loin devant lui. La foi nous aide à continuer d’explorer malgré tout. Le Saint-Esprit nous montre ce qui est vrai."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné qu’apprendre par la foi donnera de l’assurance et aidera à naviguer dans les périodes d’incertitude."
+      },
+      {
+       "t": "p",
+       "text": "La foi nous guide dans le brouillard."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Parcourez la carte.** Une carte ne vaut pas grand-chose si on ne voyage pas avec. Ce que nous apprenons devient réel quand nous le mettons en pratique et que nous grandissons avec."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « To Learn, to Do, to Be » (titre original anglais) à la conférence générale d’octobre 2008 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a exprimé le souhait que nous apprenions ce que nous devons apprendre, fassions ce que nous devons faire et soyons ce que nous devons être."
+      },
+      {
+       "t": "p",
+       "text": "Nous parcourons ce que nous apprenons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où apprendre quelque chose de nouveau lui a ouvert une porte. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le jeune Jésus au temple",
+    "ref": "Luke 2:46–47",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quand Jésus avait douze ans, ses parents L’ont trouvé dans le temple. Il était assis au milieu des docteurs, les écoutant et leur posant des questions."
+     },
+     {
+      "t": "quote",
+      "text": "Au bout de trois jours, ils le trouvèrent dans le temple, assis au milieu des docteurs, les écoutant et les interrogeant. Tous ceux qui l'entendaient étaient frappés de son intelligence et de ses réponses."
+     },
+     {
+      "t": "p",
+      "text": "Il écoutait et Il posait des questions. Ainsi commence un bon apprentissage."
+     }
+    ],
+    "show": "Luc 2:46–47"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, notez trois questions que vous aimeriez mieux comprendre. Mettez-en au moins une sur l’Évangile."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, trouvez un endroit pour commencer à chercher des réponses. Ce peut être un livre, un instructeur ou les Écritures."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous avez des questions qui vous semblent trop grandes, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais qu’apprendre nous rapproche de Dieu quand nous le faisons avec foi. Je sais qu’Il répond aux questions sincères. J’ai trouvé la paix par l’étude et la prière. Je sais que Jésus-Christ est la Lumière de la vérité. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La carte d’un cartographe",
+   "invitations": [
+    "Je vous invite à noter trois questions que vous aimeriez mieux comprendre, dont au moins une sur l’Évangile.",
+    "Je vous invite à trouver un endroit pour commencer à chercher des réponses, comme un livre, un instructeur ou les Écritures.",
+    "Je vous invite à parler à votre évêque ou président de branche de vos questions qui vous semblent trop grandes."
+   ],
+   "blessings": [
+    "Vous gagnerez en compréhension.",
+    "La lumière viendra à mesure que vous chercherez.",
+    "Vous ne chercherez pas seul."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 7:7-8",
+    "text": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira. Car quiconque demande reçoit, celui qui cherche trouve, et l'on ouvre à celui qui frappe.",
+    "show": "Matthieu 7:7–8"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans beaucoup de fermes, un tonneau est placé sous le bord du toit pour recueillir la pluie. Une seule goutte ne semble pas grand-chose. Mais goutte après goutte, jour après jour, le tonneau se remplit. En temps sec, cette eau est un don."
+    },
+    {
+     "t": "p",
+     "text": "Apprendre ressemble beaucoup à ce tonneau. Chaque petite leçon est une goutte. Avec le temps, elles nous remplissent."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous n’avons pas à tout apprendre d’un coup. Nous apprenons un peu chaque jour, à l’école, dans la vie et auprès de Dieu. Avec le temps, ces gouttes deviennent une pleine réserve."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La pluie est un don.** La pluie vient d’en haut. La possibilité d’apprendre vient de Dieu, et Il a une œuvre pour nous à accomplir avec elle."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:7",
+       "show": "Proverbes 4:7",
+       "text": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que Dieu a donné aux jeunes filles le libre arbitre moral et la possibilité d’apprendre sur terre, et qu’Il a une œuvre pour elles."
+      },
+      {
+       "t": "p",
+       "text": "La pluie est un don."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sortez le tonneau.** La pluie ne remplit pas un tonneau laissé dans la remise. Nous devons sortir le nôtre. Chacun de nous a la responsabilité de rechercher l’instruction."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, pour accomplir cette œuvre, chacune a la responsabilité individuelle de rechercher l’instruction."
+      },
+      {
+       "t": "p",
+       "text": "Nous devons sortir le tonneau."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La pluie tombe partout.** Elle tombe sur le champ, sur la route et sur le toit. On apprend aussi en de nombreux endroits, pas seulement à l’école. Certaines des leçons les plus importantes viennent en dehors de la salle de classe."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:29",
+       "show": "2 Néphi 9:29",
+       "text": "Mais être instruit est une bonne chose si on écoute les recommandations de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que certains des apprentissages les plus importants se feront en dehors de la salle de classe."
+      },
+      {
+       "t": "p",
+       "text": "Les leçons tombent partout."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Goutte à goutte.** Un tonneau se remplit lentement. La préparation spirituelle se remplit lentement elle aussi. Personne ne peut verser la sienne dans la nôtre."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:3–4, 8–9",
+       "show": "Matthieu 25:3–4, 8–9",
+       "text": "Les folles, en prenant leurs lampes, ne prirent point d'huile avec elles; mais les sages prirent, avec leurs lampes, de l'huile dans des vases. Les folles dirent aux sages: Donnez-nous de votre huile, car nos lampes s'éteignent. Les sages répondirent: Non; il n'y en aurait pas assez pour nous et pour vous; allez plutôt chez ceux qui en vendent, et achetez-en pour vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que la préparation spirituelle doit s’acquérir individuellement, goutte à goutte, et qu’on ne peut pas la partager."
+      },
+      {
+       "t": "p",
+       "text": "Il se remplit une goutte à la fois."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’eau en saison sèche.** Quand vient la saison sèche, le tonneau est ce que l’on a. Apprendre par la foi nous donne de l’assurance quand les temps sont incertains."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné qu’apprendre par la foi donnera de l’assurance et aidera à naviguer dans les périodes d’incertitude."
+      },
+      {
+       "t": "p",
+       "text": "Il nous porte à travers les temps secs."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Servez-vous de l’eau.** L’eau d’un tonneau ne sert à rien si personne ne l’utilise. La connaissance n’aide que lorsque nous agissons selon elle et devenons ce que nous avons appris."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « To Learn, to Do, to Be » (titre original anglais) à la conférence générale d’octobre 2008 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a exprimé le souhait que nous apprenions ce que nous devons apprendre, fassions ce que nous devons faire et soyons ce que nous devons être."
+      },
+      {
+       "t": "p",
+       "text": "Nous utilisons ce que nous avons recueilli."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un effort petit mais régulier pour apprendre a porté du fruit. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph Smith lit Jacques",
+    "ref": "Joseph Smith—History 1:11",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph Smith était un jeune homme avec une vraie question. Il s’est tourné vers les Écritures et y a trouvé une promesse qui a changé sa vie."
+     },
+     {
+      "t": "quote",
+      "text": "Tandis que j’étais travaillé par les difficultés extrêmes causées par les disputes de ces partis de zélateurs religieux, je lus, un jour, l’épître de Jacques, chapitre 1, verset 5, qui dit: Si quelqu’un d’entre vous manque de sagesse, qu’il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée."
+     },
+     {
+      "t": "p",
+      "text": "Il a lu, il a demandé et il a agi. C’est cela, apprendre par la foi."
+     }
+    ],
+    "show": "Joseph Smith, Histoire 1:11"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une petite habitude quotidienne, comme lire une page ou un verset des Écritures."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, tenez-la pendant une semaine, et remarquez ce que vous apprenez."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous avez du mal avec une question sur votre foi, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que de petits apprentissages réguliers s’additionnent. Je sais que Dieu répond à ceux qui demandent avec foi. J’ai ressenti son aide pendant que j’étudiais et priais. Je sais que Jésus-Christ est la source de la sagesse. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un tonneau de pluie",
+   "invitations": [
+    "Je vous invite à choisir une petite habitude quotidienne, comme lire une page ou un verset.",
+    "Je vous invite à la tenir pendant une semaine et à remarquer ce que vous apprenez.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous avez du mal avec une question sur votre foi."
+   ],
+   "blessings": [
+    "Vous apprendrez un peu chaque jour.",
+    "Votre compréhension grandira.",
+    "Vous serez soutenu."
+   ],
+   "closingVerse": {
+    "ref": "John 7:17",
+    "text": "Si quelqu'un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu, ou si je parle de mon chef.",
+    "show": "Jean 7:17"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Personne ne se fait des muscles en regardant les autres soulever des poids. Il faut soulever soi-même. Le premier jour est maladroit. Le deuxième est douloureux. Mais peu à peu, le poids devient plus léger et vous devenez plus fort."
+    },
+    {
+     "t": "p",
+     "text": "Apprendre est pareil. Cela demande un effort. Avec le temps, l’effort se transforme en force."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Apprendre est un travail, et il en vaut la peine. Dieu nous a donné la possibilité de grandir en connaissance et en foi. Quand nous faisons l’effort, Il nous aide à devenir plus forts que nous ne l’étions."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une raison de s’entraîner.** Les athlètes s’entraînent pour quelque chose. Nous apprenons nous aussi pour une raison. Dieu nous a donné la possibilité d’apprendre, et Il a une œuvre pour nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:7",
+       "show": "Proverbes 4:7",
+       "text": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que Dieu a donné aux jeunes filles le libre arbitre moral et la possibilité d’apprendre sur terre, et qu’Il a une œuvre pour elles."
+      },
+      {
+       "t": "p",
+       "text": "Nous nous entraînons dans un but."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Personne ne peut soulever à votre place.** Un entraîneur peut vous guider, mais c’est vous qui soulevez. Chacun de nous a la responsabilité de rechercher l’instruction."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, pour accomplir cette œuvre, chacune a la responsabilité individuelle de rechercher l’instruction."
+      },
+      {
+       "t": "p",
+       "text": "C’est nous qui soulevons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Entraînez-vous hors de la salle.** La force grandit aussi dans la vie quotidienne : porter les courses, monter les escaliers. L’apprentissage grandit aussi dans la vie quotidienne, pas seulement à l’école."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:29",
+       "show": "2 Néphi 9:29",
+       "text": "Mais être instruit est une bonne chose si on écoute les recommandations de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que certains des apprentissages les plus importants se feront en dehors de la salle de classe."
+      },
+      {
+       "t": "p",
+       "text": "La force grandit dans la vie quotidienne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une répétition à la fois.** La force se construit une répétition à la fois. La force spirituelle se construit goutte à goutte. On ne peut pas l’emprunter à quelqu’un d’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:3–4, 8–9",
+       "show": "Matthieu 25:3–4, 8–9",
+       "text": "Les folles, en prenant leurs lampes, ne prirent point d'huile avec elles; mais les sages prirent, avec leurs lampes, de l'huile dans des vases. Les folles dirent aux sages: Donnez-nous de votre huile, car nos lampes s'éteignent. Les sages répondirent: Non; il n'y en aurait pas assez pour nous et pour vous; allez plutôt chez ceux qui en vendent, et achetez-en pour vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que la préparation spirituelle doit s’acquérir individuellement, goutte à goutte, et qu’on ne peut pas la partager."
+      },
+      {
+       "t": "p",
+       "text": "La force se construit peu à peu."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De la force pour le jour difficile.** Le jour de la course, on utilise ce que l’on a construit. Quand les temps sont incertains, ce que nous avons appris par la foi nous soutient."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné qu’apprendre par la foi donnera de l’assurance et aidera à naviguer dans les périodes d’incertitude."
+      },
+      {
+       "t": "p",
+       "text": "L’entraînement tient les jours difficiles."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Servez-vous de la force.** La force est faite pour servir. Apprendre doit faire de nous de meilleures personnes, qui ensuite font le bien."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « To Learn, to Do, to Be » (titre original anglais) à la conférence générale d’octobre 2008 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a exprimé le souhait que nous apprenions ce que nous devons apprendre, fassions ce que nous devons faire et soyons ce que nous devons être."
+      },
+      {
+       "t": "p",
+       "text": "Nous utilisons ce que nous construisons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un dur effort d’apprentissage l’a rendu plus fort. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Salomon demande un cœur intelligent",
+    "ref": "1 Kings 3:9",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Salomon est devenu roi alors qu’il était encore jeune. Il n’a pas demandé des richesses. Il a demandé la capacité de bien juger."
+     },
+     {
+      "t": "quote",
+      "text": "Accorde donc à ton serviteur un cœur intelligent pour juger ton peuple, pour discerner le bien du mal! Car qui pourrait juger ton peuple, ce peuple si nombreux?"
+     },
+     {
+      "t": "p",
+      "text": "Il savait qu’il avait besoin de sagesse plus que de tout le reste. C’est un bon point de départ."
+     }
+    ],
+    "show": "1 Rois 3:9"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un domaine dans lequel vous voulez devenir plus fort ce mois-ci."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, fixez-vous un petit objectif hebdomadaire, comme lire, vous exercer ou étudier pendant trente minutes."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous vous sentez bloqué, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’effort d’apprendre construit une vraie force. Je sais que Dieu soutient ceux qui essaient. J’ai senti que je grandissais par l’étude et la prière. Je sais que Jésus-Christ fait de nous plus que nous ne pourrions être seuls. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Se faire des muscles",
+   "invitations": [
+    "Je vous invite à choisir un domaine dans lequel vous voulez devenir plus fort ce mois-ci.",
+    "Je vous invite à vous fixer un petit objectif hebdomadaire, comme trente minutes d’étude ou d’exercice.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous vous sentez bloqué."
+   ],
+   "blessings": [
+    "Vous bâtirez de la force.",
+    "Vous verrez des progrès.",
+    "Vous trouverez de l’aide pour avancer."
+   ],
+   "closingVerse": {
+    "ref": "Joshua 1:8",
+    "text": "Que ce livre de la loi ne s'éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras.",
+    "show": "Josué 1:8"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant l’hiver, une famille avisée remplit son garde-manger. Elle fait des conserves en été et garnit les étagères en automne. C’est beaucoup de travail quand le soleil brille et que personne n’a faim. Mais quand la neige arrive, elle est prête."
+    },
+    {
+     "t": "p",
+     "text": "Apprendre ressemble un peu à remplir un garde-manger. Nous le faisons avant d’en avoir besoin. Et quand la saison difficile arrive, nous sommes contents de l’avoir fait."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous apprenons maintenant pour être prêts plus tard. Dieu nous a donné le temps et la capacité. Quand nous remplissons notre esprit et notre cœur de bonnes choses, nous sommes préparés à tout ce qui vient."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Garnissez le garde-manger avec un but.** On ne remplit pas les étagères pour s’amuser. On le fait parce qu’un travail nous attend. Dieu a une œuvre pour chacun de nous, et apprendre nous y prépare."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:7",
+       "show": "Proverbes 4:7",
+       "text": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que Dieu a donné aux jeunes filles le libre arbitre moral et la possibilité d’apprendre sur terre, et qu’Il a une œuvre pour elles."
+      },
+      {
+       "t": "p",
+       "text": "Le garde-manger a un but."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Vos propres étagères.** Personne d’autre que vous ne peut remplir vos étagères. Chacun de nous doit rechercher l’instruction pour lui-même."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:118",
+       "show": "Doctrine et Alliances 88:118",
+       "text": "Et comme tous n’ont pas la foi, cherchez diligemment et enseignez-vous les uns aux autres des paroles de sagesse; oui, cherchez des paroles de sagesse dans les meilleurs livres; cherchez la connaissance par l’étude et aussi par la foi."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que, pour accomplir cette œuvre, chacune a la responsabilité individuelle de rechercher l’instruction."
+      },
+      {
+       "t": "p",
+       "text": "Les étagères sont à nous de les remplir."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Stockez plus d’une sorte de choses.** Un bon garde-manger contient plus que de la farine. Une bonne vie contient plus que l’école. Certaines des leçons les plus importantes viennent en dehors de la salle de classe."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 9:29",
+       "show": "2 Néphi 9:29",
+       "text": "Mais être instruit est une bonne chose si on écoute les recommandations de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que certains des apprentissages les plus importants se feront en dehors de la salle de classe."
+      },
+      {
+       "t": "p",
+       "text": "Un bon garde-manger contient de nombreuses sortes de choses."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un bocal à la fois.** Un garde-manger se remplit un bocal à la fois. La préparation spirituelle est pareille, goutte à goutte. Elle ne peut pas être transmise à la dernière minute."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 25:3–4, 8–9",
+       "show": "Matthieu 25:3–4, 8–9",
+       "text": "Les folles, en prenant leurs lampes, ne prirent point d'huile avec elles; mais les sages prirent, avec leurs lampes, de l'huile dans des vases. Les folles dirent aux sages: Donnez-nous de votre huile, car nos lampes s'éteignent. Les sages répondirent: Non; il n'y en aurait pas assez pour nous et pour vous; allez plutôt chez ceux qui en vendent, et achetez-en pour vous."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné que la préparation spirituelle doit s’acquérir individuellement, goutte à goutte, et qu’on ne peut pas la partager."
+      },
+      {
+       "t": "p",
+       "text": "Un bocal à la fois."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quand la tempête arrive.** Quand les routes sont fermées, le garde-manger nourrit la famille. Quand la vie devient incertaine, apprendre par la foi nous donne l’assurance de continuer."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles, a donné cet enseignement dans son discours « Seek Learning: You Have a Work to Do » (titre original anglais) à la conférence générale d’avril 2012 (réunion générale des Jeunes Filles)."
+      },
+      {
+       "t": "p",
+       "text": "Elle a enseigné qu’apprendre par la foi donnera de l’assurance et aidera à naviguer dans les périodes d’incertitude."
+      },
+      {
+       "t": "p",
+       "text": "Le garde-manger nous nourrit dans la tempête."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Partagez la récolte.** Un garde-manger plein est fait pour être partagé. Ce que nous apprenons devient une partie de ce que nous sommes, et cela bénit les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "James 1:22",
+       "show": "Jacques 1:22",
+       "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « To Learn, to Do, to Be » (titre original anglais) à la conférence générale d’octobre 2008 (session de la prêtrise)."
+      },
+      {
+       "t": "p",
+       "text": "Il a exprimé le souhait que nous apprenions ce que nous devons apprendre, fassions ce que nous devons faire et soyons ce que nous devons être."
+      },
+      {
+       "t": "p",
+       "text": "Ce que nous apprenons, nous le partageons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où le temps passé à apprendre l’a préparé à quelque chose d’inattendu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Marie s’assied aux pieds du Sauveur",
+    "ref": "Luke 10:39, 42",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Marie de Béthanie a pris le temps de s’asseoir et d’écouter Jésus. Sa sœur était occupée à beaucoup de choses. Le Sauveur a dit que Marie avait bien choisi."
+     },
+     {
+      "t": "quote",
+      "text": "Elle avait une sœur, nommée Marie, qui, s'étant assise aux pieds du Seigneur, écoutait sa parole. Une seule chose est nécessaire. Marie a choisi la bonne part, qui ne lui sera point ôtée."
+     },
+     {
+      "t": "p",
+      "text": "Ce que nous apprenons du Sauveur reste avec nous."
+     }
+    ],
+    "show": "Luc 10:39, 42"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez quinze minutes cette semaine pour vous asseoir tranquillement avec les Écritures."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, notez une chose que vous avez apprise."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous avez besoin d’aide pour trouver du temps, une direction ou un moyen de poursuivre vos études, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que ce que nous apprenons du Sauveur ne peut jamais nous être enlevé. Je sais que Dieu nous aide à nous préparer pour ce qui vient. J’ai ressenti la paix quand j’étais prêt. Je sais que Jésus-Christ est l’Instructeur de toute chose vraie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un garde-manger bien garni",
+   "invitations": [
+    "Je vous invite à trouver quinze minutes cette semaine pour vous asseoir tranquillement avec les Écritures.",
+    "Je vous invite à noter une chose que vous avez apprise.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous avez besoin d’aide pour trouver du temps ou une direction pour vos études."
+   ],
+   "blessings": [
+    "Vous sentirez l’Esprit vous instruire.",
+    "Vous vous souviendrez de ce que vous apprenez.",
+    "Vous trouverez une voie pour avancer."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 119:105",
+    "text": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+    "show": "Psaumes 119:105"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles",
+    "Talk": "« Seek Learning: You Have a Work to Do » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2012, réunion générale des Jeunes Filles"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles",
+    "Talk": "« Seek Learning: You Have a Work to Do » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2012, réunion générale des Jeunes Filles"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles",
+    "Talk": "« Seek Learning: You Have a Work to Do » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2012, réunion générale des Jeunes Filles"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles",
+    "Talk": "« Seek Learning: You Have a Work to Do » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2012, réunion générale des Jeunes Filles"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Sœur Mary N. Cook, première conseillère dans la présidence générale des Jeunes Filles",
+    "Talk": "« Seek Learning: You Have a Work to Do » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2012, réunion générale des Jeunes Filles"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours",
+    "Talk": "« To Learn, to Do, to Be » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2008, session de la prêtrise"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "La caisse à outils d’un menuisier",
+    "Story": "Daniel et ses amis reçoivent la connaissance",
+    "Reference": "Daniel 1:17"
+   },
+   {
+    "Version": "2",
+    "Analogy": "La carte d’un cartographe",
+    "Story": "Le jeune Jésus au temple",
+    "Reference": "Luc 2:46–47"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un tonneau de pluie",
+    "Story": "Joseph Smith lit Jacques",
+    "Reference": "Joseph Smith—History 1:11"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Se faire des muscles",
+    "Story": "Salomon demande un cœur intelligent",
+    "Reference": "1 Rois 3:9"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un garde-manger bien garni",
+    "Story": "Marie s’assied aux pieds du Sauveur",
+    "Reference": "Luc 10:39, 42"
+   }
+  ],
+  "verses": "Proverbes 4:7; Doctrine et Alliances 88:118; 2 Néphi 9:29; Matthieu 25:3–4, 8–9; Moroni 10:5; Jacques 1:22. Versets des récits : Daniel 1:17; Luc 2:46–47; Joseph Smith—History 1:11; 1 Rois 3:9; Luc 10:39, 42."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 29,
- "count": 69,
+ "indexVersion": 30,
+ "count": 71,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -555,6 +555,22 @@
    "order": 6,
    "file": "fr/fathers.json",
    "bytes": 54840
+  },
+  {
+   "id": "youth-and-their-choices",
+   "title": "Les jeunes et leurs choix",
+   "phase": 10,
+   "order": 7,
+   "file": "fr/youth-and-their-choices.json",
+   "bytes": 54015
+  },
+  {
+   "id": "learning-and-education",
+   "title": "Apprendre et s’instruire",
+   "phase": 10,
+   "order": 8,
+   "file": "fr/learning-and-education.json",
+   "bytes": 56557
   }
  ]
 }

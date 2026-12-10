@@ -1,0 +1,1305 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "youth-and-their-choices",
+ "title": "Les jeunes et leurs choix",
+ "phase": 10,
+ "order": 7,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une voiture a un volant pour une raison. Le conducteur ne contrôle pas la route. Mais il choisit où tourner. Un petit coup de volant, tenu pendant un kilomètre, mène la voiture à un tout autre endroit."
+    },
+    {
+     "t": "p",
+     "text": "Les jeunes tiennent eux aussi un volant. Ils ne peuvent pas tout contrôler autour d’eux. Mais leurs choix décident de la direction qu’ils prennent."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le pouvoir de choisir est un don de Dieu. Les jeunes ne sont pas laissés seuls au volant. Jésus-Christ est le meilleur guide qu’ils puissent avoir, et Il est leur force."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Choisissez un guide.** Un bon conducteur consulte la carte. Un jeune sage consulte le Sauveur. Il connaît la route, et Il l’a Lui-même parcourue."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 30:21",
+       "show": "Ésaïe 30:21",
+       "text": "Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné très clairement que le meilleur guide que l’on puisse avoir pour faire des choix est Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il est le meilleur guide."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le volant est à vous.** Personne d’autre ne peut tourner votre volant. Dieu a donné à chacun de nous le pouvoir de choisir. Il est au cœur de son plan pour notre bonheur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:27",
+       "show": "2 Néphi 2:27",
+       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Votre pouvoir de choisir est au cœur du plan de Dieu pour votre bonheur."
+      },
+      {
+       "t": "p",
+       "text": "Le choix vous appartient."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites confiance à Celui qui voit la route.** Un conducteur ne peut pas voir derrière chaque virage. Nous ne pouvons pas voir où mène chaque choix. Mais nous pouvons faire confiance à Celui qui le voit."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Placez votre confiance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous faisons confiance à Celui qui voit devant."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprenez la route tôt.** Un jeune conducteur apprend les règles avant son premier grand voyage. Les jeunes qui apprennent tôt à garder les commandements trouvent la route bien plus facile plus tard."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:35",
+       "show": "Alma 37:35",
+       "text": "Oh! souviens-toi, mon fils, et apprends la sagesse dans ta jeunesse; oui, apprends dans ta jeunesse à garder les commandements de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il vous conduira dans la bonne direction."
+      },
+      {
+       "t": "p",
+       "text": "Il conduit dans la bonne direction."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quand le moteur tousse.** Chaque conducteur a un jour où tout va mal. Les jeunes se sentent faibles parfois, eux aussi. Dans ces moments, le Sauveur est leur force."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Quand vous vous sentez faible, Jésus-Christ est votre force."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous sommes faibles, Il est fort."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas seul au volant.** Les jeunes ne font pas leurs choix dans le vide. Ils ont des amis, une famille et des dirigeants à leurs côtés. Ensemble, ils peuvent aller plus loin."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Frère Steven J. Lund, président général des Jeunes Gens, a donné cet enseignement sur la jeunesse de Sion dans son discours « Lasting Discipleship » (titre original anglais) à la conférence générale d’octobre 2022 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné avec reconnaissance qu’ils n’ont pas à partir seuls au combat."
+      },
+      {
+       "t": "p",
+       "text": "Ils ne sont pas seuls."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait un bon choix quand il était jeune, ou a aidé un jeune à en faire un. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Daniel prend la résolution dans son cœur",
+    "ref": "Daniel 1:8",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Daniel était un jeune homme loin de chez lui, dans un lieu où tous ceux qui l’entouraient faisaient les choses autrement. Il a pris sa décision tôt."
+     },
+     {
+      "t": "quote",
+      "text": "Daniel résolut de ne pas se souiller par les mets du roi et par le vin dont le roi buvait, et il pria le chef des eunuques de ne pas l'obliger à se souiller."
+     },
+     {
+      "t": "p",
+      "text": "Daniel a décidé avant que l’épreuve ne vienne. C’est une manière sage de choisir."
+     }
+    ],
+    "show": "Daniel 1:8"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un choix que vous devrez faire cette semaine. Demandez-vous : « Que voudrait Jésus-Christ que je fasse ? »"
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, décidez dès maintenant, avant que le moment n’arrive. Dites-le à un ami de confiance ou à un membre de votre famille."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si un choix vous semble trop grand pour être fait seul, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous a donné le pouvoir de choisir. Je sais que Jésus-Christ nous guidera si nous Le demandons. J’ai ressenti sa force quand je me sentais faible. Je sais qu’Il aime chaque jeune. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un volant",
+   "invitations": [
+    "Je vous invite à penser à un choix que vous devrez faire cette semaine et à demander : « Que voudrait Jésus-Christ que je fasse ? »",
+    "Je vous invite à décider dès maintenant, avant que le moment n’arrive, et à le dire à un ami de confiance ou à un membre de votre famille.",
+    "Je vous invite à parler à votre évêque ou président de branche si un choix vous semble trop grand pour être fait seul."
+   ],
+   "blessings": [
+    "Vous ferez vos choix avec confiance.",
+    "Vous serez soutenu dans vos objectifs.",
+    "Vous ne serez pas seul."
+   ],
+   "closingVerse": {
+    "ref": "Joshua 1:9",
+    "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
+    "show": "Josué 1:9"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un randonneur arrive à une bifurcation du sentier. Un chemin monte à travers les arbres. L’autre descend vers le ruisseau. Les deux semblent bons. La carte n’est pas claire. Le randonneur doit choisir. Puis, un kilomètre plus loin, le choix se voit."
+    },
+    {
+     "t": "p",
+     "text": "La vie place sans cesse des bifurcations devant les jeunes. La plupart semblent petites. Mais elles s’additionnent."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Chaque jeune a le pouvoir de choisir. Il n’a pas à choisir le chemin sans aide. Jésus-Christ est le guide le plus sûr et la force pour chaque pas."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Demandez au guide.** Un randonneur avisé interroge quelqu’un qui connaît le sentier. Un jeune sage interroge le Sauveur. Il sait où mène chaque chemin."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 30:21",
+       "show": "Ésaïe 30:21",
+       "text": "Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné très clairement que le meilleur guide que l’on puisse avoir pour faire des choix est Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il connaît chaque chemin."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La bifurcation est la vôtre.** Personne ne peut choisir à votre place. Le pouvoir de choisir est un don, et il est au cœur du plan de Dieu pour notre bonheur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:27",
+       "show": "2 Néphi 2:27",
+       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Votre pouvoir de choisir est au cœur du plan de Dieu pour votre bonheur."
+      },
+      {
+       "t": "p",
+       "text": "La bifurcation est à vous de choisir."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Appuyez-vous sur Lui.** Sur un sentier raide, un bon bâton aide. La confiance dans le Seigneur est un appui qui ne fait jamais défaut. Nous n’avons pas à nous appuyer uniquement sur notre propre intelligence."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Placez votre confiance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous nous appuyons sur Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Commencez la randonnée tôt.** Plus tôt un randonneur apprend à lire les signes, plus chaque future randonnée sera sûre. Il en va de même pour l’apprentissage des commandements dans la jeunesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:35",
+       "show": "Alma 37:35",
+       "text": "Oh! souviens-toi, mon fils, et apprends la sagesse dans ta jeunesse; oui, apprends dans ta jeunesse à garder les commandements de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il vous conduira dans la bonne direction."
+      },
+      {
+       "t": "p",
+       "text": "Il nous conduit dans la bonne direction."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des jambes fatiguées.** Chaque randonneur se fatigue. Les jeunes aussi, et ils se sentent faibles parfois. Le Sauveur donne de la force quand la nôtre s’épuise."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Quand vous vous sentez faible, Jésus-Christ est votre force."
+      },
+      {
+       "t": "p",
+       "text": "Sa force dure quand la nôtre prend fin."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une cordée de randonneurs.** Les randonneurs vont en groupe pour la sécurité. Les jeunes ne marchent pas seuls sur leur chemin. Ils ont les uns les autres, et ils ont des dirigeants qui se soucient d’eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Frère Steven J. Lund, président général des Jeunes Gens, a donné cet enseignement sur la jeunesse de Sion dans son discours « Lasting Discipleship » (titre original anglais) à la conférence générale d’octobre 2022 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné avec reconnaissance qu’ils n’ont pas à partir seuls au combat."
+      },
+      {
+       "t": "p",
+       "text": "Ils marchent ensemble."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un choix difficile a façonné le chemin qu’il a pris. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "David fait confiance au Seigneur",
+    "ref": "1 Samuel 17:37",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "David était un jeune berger. Quand un géant a menacé Israël, il n’a pas regardé la taille du géant. Il s’est souvenu de la façon dont le Seigneur l’avait aidé auparavant."
+     },
+     {
+      "t": "quote",
+      "text": "David dit encore: L'Éternel, qui m'a délivré de la griffe du lion et de la patte de l'ours, me délivrera aussi de la main de ce Philistin. Et Saül dit à David: Va, et que l'Éternel soit avec toi!"
+     },
+     {
+      "t": "p",
+      "text": "David a choisi de faire confiance, et le Seigneur était avec lui."
+     }
+    ],
+    "show": "1 Samuel 17:37"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, notez deux choix que vous devrez faire cette semaine. À côté de chacun, écrivez ce que choisirait un disciple de Jésus-Christ."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, partagez-en un avec un ami qui peut vous aider à rester fidèle."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si un choix vous pèse, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ connaît chaque chemin que nous affrontons. Je sais qu’Il donne de la force à ceux qui Le demandent. J’ai ressenti sa direction dans mes propres choix. Je sais que chaque jeune peut trouver son chemin avec Lui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une bifurcation du sentier",
+   "invitations": [
+    "Je vous invite à noter deux choix que vous devrez faire cette semaine et ce que choisirait un disciple de Jésus-Christ.",
+    "Je vous invite à en partager un avec un ami qui peut vous aider à rester fidèle.",
+    "Je vous invite à parler à votre évêque ou président de branche si un choix vous pèse."
+   ],
+   "blessings": [
+    "Vous verrez clairement votre chemin.",
+    "Vous serez soutenu.",
+    "Vous trouverez la paix."
+   ],
+   "closingVerse": {
+    "ref": "2 Timothy 1:7",
+    "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse.",
+    "show": "2 Timothée 1:7"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un grand navire a, à l’arrière, une petite pièce appelée le gouvernail. Elle est minuscule comparée au navire. Mais un petit mouvement du gouvernail, tenu fermement, met tout le navire sur une nouvelle route. Après cent milles, le navire se trouve à un tout autre endroit."
+    },
+    {
+     "t": "p",
+     "text": "Les jeunes ont eux aussi un gouvernail. Leurs choix quotidiens sont petits. Mais ils forment une direction."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Chaque choix est un petit mouvement du gouvernail. Dieu a donné aux jeunes le pouvoir de les faire. Jésus-Christ est le meilleur guide et la force pour tenir le cap."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Qui fixe la route.** Un capitaine lit la carte marine et suit un phare. Un jeune peut suivre le Sauveur. Il est le meilleur guide pour tout choix."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 30:21",
+       "show": "Ésaïe 30:21",
+       "text": "Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné très clairement que le meilleur guide que l’on puisse avoir pour faire des choix est Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il fixe la vraie route."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La main sur le gouvernail.** C’est votre main. Le pouvoir de choisir est un don, et il est au cœur du plan de Dieu pour notre bonheur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:27",
+       "show": "2 Néphi 2:27",
+       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Votre pouvoir de choisir est au cœur du plan de Dieu pour votre bonheur."
+      },
+      {
+       "t": "p",
+       "text": "La main est la vôtre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites confiance à la carte.** Un capitaine fait confiance à une bonne carte même dans le brouillard. La confiance dans le Seigneur fonctionne de la même façon. Quand nous ne voyons pas devant, nous pouvons quand même faire confiance à Celui qui voit."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Placez votre confiance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous faisons confiance à la carte dans le brouillard."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Fixez la route tôt.** Plus tôt un navire est bien orienté, moins il a à corriger. Apprendre à garder les commandements dans la jeunesse est pareil. Cela épargne beaucoup de chagrin plus tard."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:35",
+       "show": "Alma 37:35",
+       "text": "Oh! souviens-toi, mon fils, et apprends la sagesse dans ta jeunesse; oui, apprends dans ta jeunesse à garder les commandements de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il vous conduira dans la bonne direction."
+      },
+      {
+       "t": "p",
+       "text": "Il conduira dans la bonne direction."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Mers agitées.** Même un bon capitaine rencontre des tempêtes. Les jeunes se sentent faibles parfois. Quand cela arrive, le Sauveur est la force sur laquelle ils peuvent s’appuyer."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Quand vous vous sentez faible, Jésus-Christ est votre force."
+      },
+      {
+       "t": "p",
+       "text": "Sa force traverse la tempête."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un équipage.** Aucun capitaine ne navigue seul. Un équipage travaille ensemble. Les jeunes ont les uns les autres et des dirigeants qui se soucient d’eux. Ils ne sont pas seuls en mer."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Frère Steven J. Lund, président général des Jeunes Gens, a donné cet enseignement sur la jeunesse de Sion dans son discours « Lasting Discipleship » (titre original anglais) à la conférence générale d’octobre 2022 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné avec reconnaissance qu’ils n’ont pas à partir seuls au combat."
+      },
+      {
+       "t": "p",
+       "text": "L’équipage navigue ensemble."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un petit choix a mené bien plus loin. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus grandit en sagesse",
+    "ref": "Luke 2:52",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus a grandi comme un jeune parmi d’autres. Les Écritures nous disent comment Il a grandi."
+     },
+     {
+      "t": "quote",
+      "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes."
+     },
+     {
+      "t": "p",
+      "text": "Il a grandi pas à pas, en sagesse, en stature et en bonté. Les jeunes peuvent grandir de la même façon."
+     }
+    ],
+    "show": "Luc 2:52"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez un petit choix que vous faites chaque jour et qui fixe votre direction, comme la façon dont vous employez vos premières minutes du matin."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, tournez-le un peu vers le Sauveur cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous vous sentez hors de route, parlez à votre évêque ou président de branche. Il vous aidera à vous remettre sur la bonne voie."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que de petits choix réguliers peuvent changer une vie. Je sais que Jésus-Christ nous aide à tenir le cap. J’ai vu des jeunes devenir forts en Lui. Je sais qu’Il est la Force de la jeunesse. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Le gouvernail d’un navire",
+   "invitations": [
+    "Je vous invite à nommer un petit choix quotidien qui fixe votre direction.",
+    "Je vous invite à le tourner un peu vers le Sauveur cette semaine.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous vous sentez hors de route."
+   ],
+   "blessings": [
+    "Vous avancerez dans une meilleure direction.",
+    "Vous sentirez le Sauveur proche.",
+    "Vous serez aidé à reprendre le bon cap."
+   ],
+   "closingVerse": {
+    "ref": "Philippians 4:8",
+    "text": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées.",
+    "show": "Philippiens 4:8"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant de s’engager sur une paroi raide, la grimpeuse met son harnais et vérifie la corde. Elle choisit sa voie et c’est elle qui grimpe. Mais elle n’est pas seule. Un partenaire tient l’autre bout et observe chacun de ses mouvements."
+    },
+    {
+     "t": "p",
+     "text": "Les choix peuvent ressembler à de l’escalade. Ils vous appartiennent. Mais vous n’avez pas à les faire sans soutien."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les jeunes font l’ascension. Dieu leur a donné le pouvoir de choisir. Et Jésus-Christ est à la fois la corde, le guide et la force."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La meilleure voie.** Un grimpeur étudie la paroi et interroge un guide expérimenté. Le Sauveur est le meilleur guide qu’un jeune puisse avoir pour faire ses choix."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 30:21",
+       "show": "Ésaïe 30:21",
+       "text": "Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné très clairement que le meilleur guide que l’on puisse avoir pour faire des choix est Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il connaît la meilleure voie."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Vos mains, votre prise.** Personne ne peut grimper la paroi à votre place. Le pouvoir de choisir est le vôtre. Il est au cœur du plan de Dieu pour votre bonheur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:27",
+       "show": "2 Néphi 2:27",
+       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Votre pouvoir de choisir est au cœur du plan de Dieu pour votre bonheur."
+      },
+      {
+       "t": "p",
+       "text": "L’ascension est la vôtre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites confiance à la corde.** Un grimpeur qui ne fait pas confiance à la corde ne peut pas bien grimper. Quand nous plaçons notre confiance en Jésus-Christ, nous pouvons monter plus haut que nous ne le ferions seuls."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Placez votre confiance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "La corde tient quand nous lui faisons confiance."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprenez les techniques tôt.** Les grimpeurs s’exercent d’abord aux bases sur des parois faciles. La jeunesse est un bon moment pour apprendre les commandements. Les compétences sont prêtes quand la paroi difficile arrive."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:35",
+       "show": "Alma 37:35",
+       "text": "Oh! souviens-toi, mon fils, et apprends la sagesse dans ta jeunesse; oui, apprends dans ta jeunesse à garder les commandements de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il vous conduira dans la bonne direction."
+      },
+      {
+       "t": "p",
+       "text": "Il nous conduit vers le haut dans la bonne direction."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des bras qui tremblent.** Les bras de chaque grimpeur tremblent près du sommet. Nous nous sentons tous faibles par moments. La force du Sauveur commence là où la nôtre s’arrête."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Quand vous vous sentez faible, Jésus-Christ est votre force."
+      },
+      {
+       "t": "p",
+       "text": "Il nous tient quand nous tremblons."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le partenaire au sol.** Celui qui tient l’autre bout de la corde fait partie de chaque ascension. Les jeunes ont des amis, une famille et des dirigeants qui tiennent la corde pour eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Frère Steven J. Lund, président général des Jeunes Gens, a donné cet enseignement sur la jeunesse de Sion dans son discours « Lasting Discipleship » (titre original anglais) à la conférence générale d’octobre 2022 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné avec reconnaissance qu’ils n’ont pas à partir seuls au combat."
+      },
+      {
+       "t": "p",
+       "text": "Quelqu’un tient la corde."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un ami, un parent ou un dirigeant l’a aidé à rester fort dans un choix difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les jeunes guerriers",
+    "ref": "Alma 53:20–21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les fils d’Hélaman étaient de jeunes hommes qui affrontaient un danger réel. Ce qui les rendait forts, c’était ce qu’on leur avait enseigné."
+     },
+     {
+      "t": "quote",
+      "text": "Et c’étaient tous de jeunes hommes, et ils étaient extrêmement vaillants dans leur courage, et aussi dans leur force et leur activité; mais voici, ce n’était pas tout: c’étaient des hommes qui étaient fidèles en tout temps dans tout ce qui leur était confié. Oui, c’étaient des hommes pleins de vérité et de sérieux, car on leur avait enseigné à garder les commandements de Dieu et à marcher en droiture devant lui."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont bien choisi parce qu’on les avait bien enseignés, et ils se sont tenus ensemble."
+     }
+    ],
+    "show": "Alma 53:20–21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un ami qui vous aide à bien choisir. Remerciez-le en personne ou par message."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, soyez ce genre d’ami pour quelqu’un d’autre cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous avez besoin d’un adulte de confiance, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les jeunes peuvent faire des choses difficiles avec l’aide du Sauveur. Je sais que de bons amis et de bons dirigeants sont un don de Dieu. J’ai ressenti la force d’être soutenu. Je sais que Jésus-Christ ne lâche jamais ceux qui s’accrochent à Lui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une corde d’escalade",
+   "invitations": [
+    "Je vous invite à remercier un ami qui vous aide à bien choisir.",
+    "Je vous invite à être ce genre d’ami pour quelqu’un d’autre cette semaine.",
+    "Je vous invite à parler à un adulte de confiance, comme votre évêque ou président de branche, quand vous avez besoin d’aide."
+   ],
+   "blessings": [
+    "Vos amitiés seront plus fortes.",
+    "Quelqu’un sera élevé par vous.",
+    "Vous trouverez de bons conseils."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 4:26",
+    "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;",
+    "show": "Proverbes 4:26"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pour traverser un ruisseau, on passe de pierre en pierre. On ne saute pas tout le chemin d’un coup. On choisit une pierre, on la teste et on avance. Puis on choisit la suivante. Les pierres ne sont pas toujours là où on les attend. Mais si on les prend une à une, on arrive de l’autre côté."
+    },
+    {
+     "t": "p",
+     "text": "Les choix de la jeunesse sont ainsi. Un pas à la fois."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un jeune traverse la vie un choix à la fois. Dieu lui a donné le pouvoir de choisir. Et Jésus-Christ est le guide qui montre la pierre suivante et la force de faire le pas."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Demandez quelle pierre.** Un bon guide indique la pierre sûre. Le Sauveur montre le chemin pour chaque choix. Il est le meilleur guide qu’un jeune puisse avoir."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 30:21",
+       "show": "Ésaïe 30:21",
+       "text": "Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné très clairement que le meilleur guide que l’on puisse avoir pour faire des choix est Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il indique la pierre sûre."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le pas est à vous.** Une autre personne peut montrer, mais vous seul pouvez avancer. Le pouvoir de choisir est un don. Il est au cœur du plan de Dieu pour votre bonheur."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:27",
+       "show": "2 Néphi 2:27",
+       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Votre pouvoir de choisir est au cœur du plan de Dieu pour votre bonheur."
+      },
+      {
+       "t": "p",
+       "text": "Le pas est à vous de faire."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Testez votre poids dessus.** On fait confiance à une pierre avant de s’y tenir. On peut faire confiance au Seigneur de la même façon. Il a prouvé qu’Il est digne de confiance."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 3:5–6",
+       "show": "Proverbes 3:5–6",
+       "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Placez votre confiance en Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous mettons notre poids sur Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprenez à lire le ruisseau.** Ceux qui apprennent tôt à lire l’eau qui court traversent plus sûrement. Apprendre les commandements dans la jeunesse aide les jeunes à voir le chemin sûr."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:35",
+       "show": "Alma 37:35",
+       "text": "Oh! souviens-toi, mon fils, et apprends la sagesse dans ta jeunesse; oui, apprends dans ta jeunesse à garder les commandements de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il vous conduira dans la bonne direction."
+      },
+      {
+       "t": "p",
+       "text": "Il conduit de l’autre côté dans la bonne direction."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quand votre pied glisse.** Parfois une pierre est glissante. Un pied glisse. Nous glissons tous. Le Sauveur est là pour nous stabiliser."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ Is the Strength of Youth » (titre original anglais) à la conférence générale d’octobre 2022 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Quand vous vous sentez faible, Jésus-Christ est votre force."
+      },
+      {
+       "t": "p",
+       "text": "Il nous stabilise quand nous glissons."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une main tendue par-dessus le vide.** Traverser est plus facile quand quelqu’un tend la main. Les jeunes ont des amis et des dirigeants qui le font. Ils ne traversent pas seuls."
+      },
+      {
+       "t": "verse",
+       "ref": "Ecclesiastes 4:9–12",
+       "show": "Ecclésiaste 4:9–12",
+       "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement."
+      },
+      {
+       "t": "p",
+       "text": "Frère Steven J. Lund, président général des Jeunes Gens, a donné cet enseignement sur la jeunesse de Sion dans son discours « Lasting Discipleship » (titre original anglais) à la conférence générale d’octobre 2022 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné avec reconnaissance qu’ils n’ont pas à partir seuls au combat."
+      },
+      {
+       "t": "p",
+       "text": "Une main se tend."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un jeune a montré l’exemple. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Paul encourage le jeune Timothée",
+    "ref": "1 Timothy 4:12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Timothée était un jeune dirigeant. Certains ont peut-être pensé qu’il était trop jeune. Paul lui a donné une réponse claire à leur faire."
+     },
+     {
+      "t": "quote",
+      "text": "Que personne ne méprise ta jeunesse; mais sois un modèle pour les fidèles, en parole, en conduite, en charité, en foi, en pureté."
+     },
+     {
+      "t": "p",
+      "text": "La jeunesse n’est pas une raison d’attendre. Les jeunes peuvent diriger par leur façon de vivre."
+     }
+    ],
+    "show": "1 Timothée 4:12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous où vous pouvez être un exemple cette semaine, dans ce que vous dites, dans la façon dont vous traitez les gens ou dans votre pureté."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, choisissez une chose à faire, et faites-la."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous souhaitez de l’aide pour vous fixer de bons objectifs, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les jeunes peuvent faire une grande différence. Je sais que Jésus-Christ les aide à bien choisir. J’ai vu des jeunes montrer l’exemple. Je sais qu’Il est leur force et la mienne. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des pierres de gué",
+   "invitations": [
+    "Je vous invite à penser à l’endroit où vous pouvez être un exemple cette semaine dans ce que vous dites, dans la façon dont vous traitez les autres ou dans votre pureté.",
+    "Je vous invite à choisir une chose à faire, et à la faire.",
+    "Je vous invite à parler à votre évêque ou président de branche pour vous fixer de bons objectifs."
+   ],
+   "blessings": [
+    "D’autres seront bénis par votre exemple.",
+    "Vous grandirez en confiance.",
+    "Vous serez guidé vers vos objectifs."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 5:16",
+    "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
+    "show": "Matthieu 5:16"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ Is the Strength of Youth » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022, session du samedi matin"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ Is the Strength of Youth » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022, session du samedi matin"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ Is the Strength of Youth » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022, session du samedi matin"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ Is the Strength of Youth » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022, session du samedi matin"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Dieter F. Uchtdorf, du Collège des douze apôtres",
+    "Talk": "« Jesus Christ Is the Strength of Youth » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022, session du samedi matin"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Frère Steven J. Lund, président général des Jeunes Gens",
+    "Talk": "« Lasting Discipleship » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2022, session du dimanche matin"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un volant",
+    "Story": "Daniel prend la résolution dans son cœur",
+    "Reference": "Daniel 1:8"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une bifurcation du sentier",
+    "Story": "David fait confiance au Seigneur",
+    "Reference": "1 Samuel 17:37"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Le gouvernail d’un navire",
+    "Story": "Jésus grandit en sagesse",
+    "Reference": "Luc 2:52"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une corde d’escalade",
+    "Story": "Les jeunes guerriers",
+    "Reference": "Alma 53:20–21"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Des pierres de gué",
+    "Story": "Paul encourage le jeune Timothée",
+    "Reference": "1 Timothée 4:12"
+   }
+  ],
+  "verses": "Ésaïe 30:21; 2 Néphi 2:27; Proverbes 3:5–6; Alma 37:35; Philippiens 4:13; Ecclésiaste 4:9–12. Versets des récits : Daniel 1:8; 1 Samuel 17:37; Luc 2:52; Alma 53:20–21; 1 Timothée 4:12."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
