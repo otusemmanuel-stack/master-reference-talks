@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 19,
- "count": 49,
+ "indexVersion": 20,
+ "count": 51,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -395,6 +395,22 @@
    "order": 4,
    "file": "fr/caring-for-the-poor-and-needy.json",
    "bytes": 52838
+  },
+  {
+   "id": "kindness",
+   "title": "La bonté",
+   "phase": 8,
+   "order": 5,
+   "file": "fr/kindness.json",
+   "bytes": 46818
+  },
+  {
+   "id": "unity",
+   "title": "L’unité",
+   "phase": 8,
+   "order": 6,
+   "file": "fr/unity.json",
+   "bytes": 48734
   }
  ]
 }
