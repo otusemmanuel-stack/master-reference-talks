@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 2,
- "count": 6,
+ "indexVersion": 3,
+ "count": 9,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -51,6 +51,30 @@
    "order": 6,
    "file": "fr/trust-in-god.json",
    "bytes": 83729
+  },
+  {
+   "id": "agency",
+   "title": "Le libre arbitre",
+   "phase": 3,
+   "order": 7,
+   "file": "fr/agency.json",
+   "bytes": 92431
+  },
+  {
+   "id": "revelation",
+   "title": "La révélation",
+   "phase": 3,
+   "order": 8,
+   "file": "fr/revelation.json",
+   "bytes": 81109
+  },
+  {
+   "id": "we-are-children-of-god",
+   "title": "Nous sommes enfants de Dieu",
+   "phase": 3,
+   "order": 9,
+   "file": "fr/we-are-children-of-god.json",
+   "bytes": 84137
   }
  ]
 }

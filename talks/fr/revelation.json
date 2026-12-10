@@ -1,0 +1,1565 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "revelation",
+ "title": "La révélation",
+ "phase": 3,
+ "order": 8,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand votre téléphone n’affiche aucune barre, vous ne pouvez appeler personne. Le téléphone fonctionne. La personne est là. Vous n’êtes simplement pas connecté."
+    },
+    {
+     "t": "p",
+     "text": "La révélation ressemble un peu à cela. Dieu parle. La question est de savoir si nous sommes à l’écoute. Aujourd’hui, je veux parler de la manière dont Dieu nous parle et dont nous pouvons écouter."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu parle à ses enfants. Il le fait par le Saint-Esprit, souvent de manière discrète. Nous pouvons nous préparer à L’entendre en étudiant et en méditant. Nous apprenons à distinguer sa voix des autres. Et Il guide toute l’Église par des prophètes. La révélation n’est pas rare. C’est ainsi qu’Il nous conduit à la maison."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dieu nous parle."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Oliver Cowdery qu’Il lui parlerait dans son esprit et dans son cœur, par le Saint-Esprit. Moroni a promis que, par le pouvoir du Saint-Esprit, nous pouvons connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié les membres d’accroître leur capacité spirituelle de recevoir la révélation. Il les a exhortés à choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit et entendre la voix de l’Esprit plus souvent et plus clairement."
+      },
+      {
+       "t": "p",
+       "text": "Le signal est là. Nous pouvons renforcer notre connexion."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Sa voix est souvent discrète."
+      },
+      {
+       "t": "p",
+       "text": "Nous attendons peut-être un grand signe. Mais le prophète Élie a appris que Dieu n’était pas dans le vent, le tremblement de terre ou le feu. Il était dans un murmure doux et léger. Le Seigneur dit que cette voix chuchote et pénètre tout."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Kings 19:11–12",
+       "show": "1 Rois 19:11–12",
+       "text": "L'Éternel dit: Sors, et tiens-toi dans la montagne devant l'Éternel! Et voici, l'Éternel passa. Et devant l'Éternel, il y eut un vent fort et violent qui déchirait les montagnes et brisait les rochers: l'Éternel n'était pas dans le vent. Et après le vent, ce fut un tremblement de terre: l'Éternel n'était pas dans le tremblement de terre. Et après le tremblement de terre, un feu: l'Éternel n'était pas dans le feu. Et après le feu, un murmure doux et léger."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 85:6",
+       "show": "Doctrine et Alliances 85:6",
+       "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Saint-Esprit parle d’une voix que l’on ressent plus qu’on ne l’entend. Elle est décrite comme une petite voix douce. Et bien que nous parlions d’« écouter » les murmures de l’Esprit, le plus souvent on décrit une inspiration spirituelle en disant : « J’ai eu le sentiment que… »"
+      },
+      {
+       "t": "p",
+       "text": "Souvent, nous n’entendons pas de voix. Nous ressentons une douce impulsion."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous nous préparons en méditant."
+      },
+      {
+       "t": "p",
+       "text": "Le président Joseph F. Smith était assis dans sa chambre et méditait les Écritures. Pendant qu’il méditait, les yeux de son intelligence se sont ouverts. Méditer invite l’Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:1–2",
+       "show": "Doctrine et Alliances 138:1–2",
+       "text": "Le 3 octobre de l’an mil neuf cent dix-huit, j’étais dans ma chambre à méditer sur les Écritures. Je réfléchissais au grand sacrifice expiatoire que le Fils de Dieu avait fait pour racheter le monde,"
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:11",
+       "show": "Doctrine et Alliances 138:11",
+       "text": "Tandis que je méditais sur ces choses qui étaient écrites, les yeux de mon intelligence s’ouvrirent, l’Esprit du Seigneur reposa sur moi, et je vis les multitudes des morts, petits et grands."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a donné cet enseignement dans son discours « Serve with the Spirit » (titre original anglais) à la conférence générale d’octobre 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lire, étudier et méditer ne sont pas la même chose. Nous lisons des mots et nous pouvons avoir des idées. Nous étudions et nous pouvons découvrir des schémas et des liens dans les Écritures. Mais quand nous méditons, nous invitons la révélation par l’Esprit. Pour lui, méditer, c’est la réflexion et la prière qui suivent une lecture et une étude attentives des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Méditer prend du temps. Cela en vaut la peine."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les Écritures ouvrent la porte."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a dit que les anges parlent par le pouvoir du Saint-Esprit, et que les paroles du Christ nous diront ce que nous devons faire. Le Seigneur a dit à ses serviteurs d’amasser ses paroles, et que les bonnes paroles viendraient au moment voulu."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 84:85",
+       "show": "Doctrine et Alliances 84:85",
+       "text": "Ne vous souciez pas d’avance de ce que vous direz, mais amassez continuellement dans votre esprit les paroles de vie, et la part qui sera attribuée à tout homme vous sera donnée à l’heure même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit ceci dans son article « Scripture Reading and Revelation » (titre original anglais), paru dans l’Ensign de janvier 1995. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que la lecture des Écritures nous met en harmonie avec l’Esprit du Seigneur. Parce que nous croyons que la lecture des Écritures peut nous aider à recevoir la révélation, nous sommes encouragés à les lire encore et encore. Par ce moyen, nous avons accès à ce que notre Père céleste voudrait que nous sachions et fassions dans notre vie personnelle aujourd’hui. C’est une des raisons pour lesquelles les saints des derniers jours croient à l’étude quotidienne des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous lisons, nous donnons à l’Esprit quelque chose à nous rappeler."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous apprenons à vérifier ce que nous ressentons."
+      },
+      {
+       "t": "p",
+       "text": "Tout sentiment fort ne vient pas de Dieu. Moroni a enseigné que ce qui nous invite et nous incite à faire le bien, à aimer Dieu et à Le servir, est inspiré de Dieu. Le Seigneur a dit à Oliver Cowdery de se fier à l’Esprit qui conduit à faire le bien."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:13",
+       "show": "Moroni 7:13",
+       "text": "Mais voici, ce qui est de Dieu invite et incite continuellement à faire ce qui est bien; c’est pourquoi, tout ce qui invite et incite à faire le bien, et à aimer Dieu, et à le servir, est inspiré de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 11:12–13",
+       "show": "Doctrine et Alliances 11:12–13",
+       "text": "Et maintenant, en vérité, en vérité, je te le dis, place ta confiance en cet Esprit qui conduit à faire le bien, oui, à agir avec justice, à marcher dans l’humilité, à juger avec droiture; et c’est là mon Esprit. En vérité, en vérité, je te le dis, je te donnerai de mon Esprit, ce qui éclairera ton intelligence, ce qui remplira ton âme de joie;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a mis en garde en disant qu’il peut y avoir de fausses révélations, des inspirations qui viennent du diable, des tentations. Aussi longtemps que nous vivrons, d’une manière ou d’une autre, l’adversaire essaiera de nous égarer. Si nous recevons un jour une inspiration à faire quelque chose qui nous met mal à l’aise, quelque chose que nous savons dans notre esprit être mal et contraire aux principes de la justice, il ne faut pas y répondre."
+      },
+      {
+       "t": "p",
+       "text": "Une vraie inspiration mène vers le bien. Si ce n’est pas le cas, nous ne la suivons pas."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dieu parle aussi par des prophètes."
+      },
+      {
+       "t": "p",
+       "text": "Amos a enseigné que le Seigneur révèle ses secrets à ses serviteurs les prophètes. Le Seigneur a dit aussi que ce que ses serviteurs disent, poussés par le Saint-Esprit, est sa parole et sa voix."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:3–4",
+       "show": "Doctrine et Alliances 68:3–4",
+       "text": "et c’est là l’exemple qui leur est donné, qu’ils parleront selon qu’ils seront inspirés par le Saint-Esprit. Et tout ce qu’ils diront sous l’inspiration du Saint-Esprit sera Écriture, sera la volonté du Seigneur, sera l’avis du Seigneur, sera la parole du Seigneur, sera la voix du Seigneur et le pouvoir de Dieu pour le salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, a donné cet enseignement dans son discours « If Thou Wilt Enter into Life, Keep the Commandments » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les prophètes doivent souvent avertir des conséquences de la violation des lois de Dieu. Ils ne prêchent pas ce qui est populaire dans le monde. Pourquoi les prophètes proclament-ils des commandements impopulaires et appellent-ils la société à se repentir de rejeter, de modifier et même d’ignorer les commandements ? La raison est très simple. Quand ils reçoivent la révélation, les prophètes n’ont d’autre choix que de proclamer et de réaffirmer ce que Dieu leur a donné à dire au monde."
+      },
+      {
+       "t": "p",
+       "text": "Dieu guide toute l’Église, et Il guide chacun de nous."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Samuel entend le Seigneur",
+    "ref": "1 Samuel 3:8–10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Samuel était un garçon qui servait dans le temple. Il a entendu une voix la nuit, et il a cru que c’était Éli. Trois fois, il a couru vers Éli. Puis Éli a compris."
+     },
+     {
+      "t": "quote",
+      "text": "L'Éternel appela de nouveau Samuel, pour la troisième fois. Et Samuel se leva, alla vers Éli, et dit: Me voici, car tu m'as appelé. Éli comprit que c'était l'Éternel qui appelait l'enfant, et il dit à Samuel: Va, couche-toi; et si l'on t'appelle, tu diras: Parle, Éternel, car ton serviteur écoute. Et Samuel alla se coucher à sa place. L'Éternel vint et se présenta, et il appela comme les autres fois: Samuel, Samuel! Et Samuel répondit: Parle, car ton serviteur écoute."
+     },
+     {
+      "t": "p",
+      "text": "Au début, Samuel ne reconnaissait pas la voix. Il avait besoin d’aide pour la reconnaître. Beaucoup d’entre nous sont comme lui. Quand nous apprenons comment elle sonne, nous pouvons répondre : « Parle, Éternel, car ton serviteur écoute. »"
+     }
+    ],
+    "show": "1 Samuel 3:8–10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, réservez dix minutes de calme chaque jour cette semaine. Lisez quelques versets, méditez et priez. Deuxièmement, notez toute impression que vous recevez, et agissez en conséquence si elle vous conduit à faire le bien. Troisièmement, dites : « Parle, Éternel, car ton serviteur écoute », au début de votre prière."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu parle à ses enfants. Je sais qu’Il parle souvent doucement, et que je peux apprendre à L’entendre. Je sais que Jésus-Christ conduit son Église par des prophètes vivants. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un signal de téléphone",
+   "invitations": [
+    "Je vous invite à réserver dix minutes de calme chaque jour cette semaine. Lisez quelques versets, méditez et priez.",
+    "Je vous invite à noter toute impression que vous recevez, et à agir en conséquence si elle vous conduit à faire le bien.",
+    "Je vous invite à commencer votre prière par ces mots : « Parle, Éternel, car ton serviteur écoute. »"
+   ],
+   "blessings": [
+    "Vous apprendrez à reconnaître la voix de l’Esprit.",
+    "Vos impressions deviendront un guide.",
+    "Vous ouvrirez votre cœur à Lui."
+   ],
+   "closingVerse": {
+    "ref": "John 14:26",
+    "text": "Mais le consolateur, l'Esprit-Saint, que le Père enverra en mon nom, vous enseignera toutes choses, et vous rappellera tout ce que je vous ai dit.",
+    "show": "Jean 14:26"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez que vous marchiez sur un sentier sombre avec une lampe frontale. Vous ne voyez pas tout le chemin. Vous ne voyez que quelques pas devant vous. Mais à chaque pas, la lumière avance, et les pas suivants apparaissent."
+    },
+    {
+     "t": "p",
+     "text": "La révélation fonctionne souvent ainsi. Dieu nous montre de quoi faire le prochain pas. Aujourd’hui, j’aimerais parler de la manière dont Il nous conduit, un pas à la fois."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu nous parle par le Saint-Esprit. Sa voix est discrète et se ressent le plus souvent. Nous nous préparons à entendre en méditant et en lisant. Nous vérifions ce que nous ressentons à la lumière de ce qui est bon. Et Il conduit toute l’Église par des prophètes. Nous marchons à sa lumière, un pas à la fois."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La lumière est réelle."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a promis de nous parler dans notre esprit et dans notre cœur, par le Saint-Esprit. Moroni a dit que, par le Saint-Esprit, nous pouvons connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié les membres d’accroître leur capacité spirituelle de recevoir la révélation. Il les a exhortés à choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit et entendre la voix de l’Esprit plus souvent et plus clairement."
+      },
+      {
+       "t": "p",
+       "text": "La lumière devient plus brillante quand nous faisons notre part."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La lumière est douce."
+      },
+      {
+       "t": "p",
+       "text": "Ce n’est pas un projecteur. Élie n’a pas trouvé Dieu dans le vent, le tremblement de terre ou le feu. Il L’a trouvé dans un murmure doux et léger. Le Seigneur a dit que cette voix chuchote et pénètre tout."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Kings 19:11–12",
+       "show": "1 Rois 19:11–12",
+       "text": "L'Éternel dit: Sors, et tiens-toi dans la montagne devant l'Éternel! Et voici, l'Éternel passa. Et devant l'Éternel, il y eut un vent fort et violent qui déchirait les montagnes et brisait les rochers: l'Éternel n'était pas dans le vent. Et après le vent, ce fut un tremblement de terre: l'Éternel n'était pas dans le tremblement de terre. Et après le tremblement de terre, un feu: l'Éternel n'était pas dans le feu. Et après le feu, un murmure doux et léger."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 85:6",
+       "show": "Doctrine et Alliances 85:6",
+       "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Saint-Esprit parle d’une voix que l’on ressent plus qu’on ne l’entend. Elle est décrite comme une petite voix douce. Et bien que nous parlions d’« écouter » les murmures de l’Esprit, le plus souvent on décrit une inspiration spirituelle en disant : « J’ai eu le sentiment que… »"
+      },
+      {
+       "t": "p",
+       "text": "Une lumière douce est facile à manquer si nous nous pressons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Ralentissez et méditez."
+      },
+      {
+       "t": "p",
+       "text": "Un randonneur qui se presse peut manquer le virage. Le président Joseph F. Smith était assis et méditait les Écritures. Son intelligence s’est ouverte pendant qu’il méditait."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:1–2",
+       "show": "Doctrine et Alliances 138:1–2",
+       "text": "Le 3 octobre de l’an mil neuf cent dix-huit, j’étais dans ma chambre à méditer sur les Écritures. Je réfléchissais au grand sacrifice expiatoire que le Fils de Dieu avait fait pour racheter le monde,"
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:11",
+       "show": "Doctrine et Alliances 138:11",
+       "text": "Tandis que je méditais sur ces choses qui étaient écrites, les yeux de mon intelligence s’ouvrirent, l’Esprit du Seigneur reposa sur moi, et je vis les multitudes des morts, petits et grands."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a donné cet enseignement dans son discours « Serve with the Spirit » (titre original anglais) à la conférence générale d’octobre 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lire, étudier et méditer ne sont pas la même chose. Nous lisons des mots et nous pouvons avoir des idées. Nous étudions et nous pouvons découvrir des schémas et des liens dans les Écritures. Mais quand nous méditons, nous invitons la révélation par l’Esprit. Pour lui, méditer, c’est la réflexion et la prière qui suivent une lecture et une étude attentives des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Méditer, c’est là où la lecture devient révélation."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Emportez les paroles avec vous."
+      },
+      {
+       "t": "p",
+       "text": "Un randonneur emporte ce dont il a besoin. Néphi nous a dit de nous faire un festin des paroles du Christ, car elles nous diront ce que nous devons faire. Le Seigneur nous a demandé d’amasser ses paroles, et Il nous donnerait ce qu’il fallait dire au moment voulu."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 84:85",
+       "show": "Doctrine et Alliances 84:85",
+       "text": "Ne vous souciez pas d’avance de ce que vous direz, mais amassez continuellement dans votre esprit les paroles de vie, et la part qui sera attribuée à tout homme vous sera donnée à l’heure même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit ceci dans son article « Scripture Reading and Revelation » (titre original anglais), paru dans l’Ensign de janvier 1995. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que la lecture des Écritures nous met en harmonie avec l’Esprit du Seigneur. Parce que nous croyons que la lecture des Écritures peut nous aider à recevoir la révélation, nous sommes encouragés à les lire encore et encore. Par ce moyen, nous avons accès à ce que notre Père céleste voudrait que nous sachions et fassions dans notre vie personnelle aujourd’hui. C’est une des raisons pour lesquelles les saints des derniers jours croient à l’étude quotidienne des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Ce que nous amassons, l’Esprit peut nous le rappeler."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Vérifiez les balises du sentier."
+      },
+      {
+       "t": "p",
+       "text": "Un sentier a des balises. Nous pouvons y comparer ce que nous ressentons. Moroni a dit que ce qui nous invite et nous incite à faire le bien vient de Dieu. Le Seigneur a dit à Oliver Cowdery que l’Esprit conduit à faire le bien, et que cet Esprit remplit l’âme de joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:13",
+       "show": "Moroni 7:13",
+       "text": "Mais voici, ce qui est de Dieu invite et incite continuellement à faire ce qui est bien; c’est pourquoi, tout ce qui invite et incite à faire le bien, et à aimer Dieu, et à le servir, est inspiré de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 11:12–13",
+       "show": "Doctrine et Alliances 11:12–13",
+       "text": "Et maintenant, en vérité, en vérité, je te le dis, place ta confiance en cet Esprit qui conduit à faire le bien, oui, à agir avec justice, à marcher dans l’humilité, à juger avec droiture; et c’est là mon Esprit. En vérité, en vérité, je te le dis, je te donnerai de mon Esprit, ce qui éclairera ton intelligence, ce qui remplira ton âme de joie;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a mis en garde en disant qu’il peut y avoir de fausses révélations, des inspirations qui viennent du diable, des tentations. Aussi longtemps que nous vivrons, d’une manière ou d’une autre, l’adversaire essaiera de nous égarer. Si nous recevons un jour une inspiration à faire quelque chose qui nous met mal à l’aise, quelque chose que nous savons dans notre esprit être mal et contraire aux principes de la justice, il ne faut pas y répondre."
+      },
+      {
+       "t": "p",
+       "text": "La vraie lumière ne mène jamais loin de ce qui est bon."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le guide devant nous."
+      },
+      {
+       "t": "p",
+       "text": "Dieu donne la carte plus large à ses prophètes. Amos a enseigné qu’Il révèle ses secrets à ses serviteurs les prophètes. Le Seigneur a dit que leurs paroles, prononcées par le Saint-Esprit, sont sa voix."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:3–4",
+       "show": "Doctrine et Alliances 68:3–4",
+       "text": "et c’est là l’exemple qui leur est donné, qu’ils parleront selon qu’ils seront inspirés par le Saint-Esprit. Et tout ce qu’ils diront sous l’inspiration du Saint-Esprit sera Écriture, sera la volonté du Seigneur, sera l’avis du Seigneur, sera la parole du Seigneur, sera la voix du Seigneur et le pouvoir de Dieu pour le salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, a donné cet enseignement dans son discours « If Thou Wilt Enter into Life, Keep the Commandments » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les prophètes doivent souvent avertir des conséquences de la violation des lois de Dieu. Ils ne prêchent pas ce qui est populaire dans le monde. Pourquoi les prophètes proclament-ils des commandements impopulaires et appellent-ils la société à se repentir de rejeter, de modifier et même d’ignorer les commandements ? La raison est très simple. Quand ils reçoivent la révélation, les prophètes n’ont d’autre choix que de proclamer et de réaffirmer ce que Dieu leur a donné à dire au monde."
+      },
+      {
+       "t": "p",
+       "text": "Chacun de nous reçoit une lampe frontale. Le prophète tient la carte."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi est conduit par l’Esprit",
+    "ref": "1 Nephi 4:6–7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi est retourné dans Jérusalem de nuit pour obtenir les plaques d’airain. Il n’avait pas de plan."
+     },
+     {
+      "t": "quote",
+      "text": "Et j’étais conduit par l’Esprit, ne sachant pas d’avance ce que j’allais faire. Néanmoins, je m’avançai et, comme j’arrivais près de la maison de Laban, je vis un homme, et il était tombé par terre devant moi, car il était ivre de vin."
+     },
+     {
+      "t": "p",
+      "text": "Il était conduit pas à pas, sans savoir d’avance. Il a avancé, et la lumière a avancé avec lui. C’est ainsi que la révélation fonctionne souvent. Nous avançons, et le pas suivant apparaît."
+     }
+    ],
+    "show": "1 Néphi 4:6–7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une question que vous avez. Étudiez-la, puis interrogez Dieu à ce sujet. Deuxièmement, faites un petit pas, et guettez le suivant. Troisièmement, notez ce que vous apprenez, afin de vous souvenir de la manière dont Il vous a conduit."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu éclaire notre chemin pendant que nous marchons. Je sais qu’Il parle doucement, et que le Saint-Esprit confirme la vérité. Je sais que Jésus-Christ guide son Église aujourd’hui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lampe frontale sur un sentier sombre",
+   "invitations": [
+    "Je vous invite à choisir une question que vous avez, à l’étudier, puis à interroger Dieu à ce sujet.",
+    "Je vous invite à faire un petit pas et à guetter le suivant.",
+    "Je vous invite à noter ce que vous apprenez, afin de vous souvenir de la manière dont Il vous a conduit."
+   ],
+   "blessings": [
+    "Vous recevrez de la lumière pour votre prochain pas.",
+    "La lumière viendra pas à pas.",
+    "Vous vous souviendrez de sa main dans votre vie."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 119:105",
+    "text": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+    "show": "Psaumes 119:105"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans une bibliothèque, les gens chuchotent. Pas parce qu’ils y sont obligés, mais parce que le calme aide à réfléchir. On entend une page se tourner. On entend ses propres pensées."
+    },
+    {
+     "t": "p",
+     "text": "La révélation vit dans un endroit comme celui-là. Pas un endroit silencieux, mais un endroit calme. Aujourd’hui, je veux parler de la manière de faire de la place à la voix de Dieu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu parle à chacun de nous. Sa voix est discrète, et elle vient par le Saint-Esprit. Nous lui faisons de la place en méditant et en lisant sa parole. Nous apprenons à discerner ce qui vient de Lui. Et Il parle à toute l’Église par ses prophètes. L’Esprit n’est pas loin. Nous avons seulement à ralentir."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il veut parler."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Oliver Cowdery qu’Il parlerait à son esprit et à son cœur, par le Saint-Esprit. Moroni a promis que nous pouvons connaître la vérité de toutes choses par le pouvoir du Saint-Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié les membres d’accroître leur capacité spirituelle de recevoir la révélation. Il les a exhortés à choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit et entendre la voix de l’Esprit plus souvent et plus clairement."
+      },
+      {
+       "t": "p",
+       "text": "Dieu est disposé. Le travail d’écoute nous revient."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Calme, pas fort."
+      },
+      {
+       "t": "p",
+       "text": "Élie se tenait sur une montagne. Un vent est venu, puis un tremblement de terre, puis un feu. Le Seigneur n’était dans aucun d’eux. Il est venu dans un murmure doux et léger. Le Seigneur dit qu’il chuchote et pénètre tout."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Kings 19:11–12",
+       "show": "1 Rois 19:11–12",
+       "text": "L'Éternel dit: Sors, et tiens-toi dans la montagne devant l'Éternel! Et voici, l'Éternel passa. Et devant l'Éternel, il y eut un vent fort et violent qui déchirait les montagnes et brisait les rochers: l'Éternel n'était pas dans le vent. Et après le vent, ce fut un tremblement de terre: l'Éternel n'était pas dans le tremblement de terre. Et après le tremblement de terre, un feu: l'Éternel n'était pas dans le feu. Et après le feu, un murmure doux et léger."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 85:6",
+       "show": "Doctrine et Alliances 85:6",
+       "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Saint-Esprit parle d’une voix que l’on ressent plus qu’on ne l’entend. Elle est décrite comme une petite voix douce. Et bien que nous parlions d’« écouter » les murmures de l’Esprit, le plus souvent on décrit une inspiration spirituelle en disant : « J’ai eu le sentiment que… »"
+      },
+      {
+       "t": "p",
+       "text": "Une voix discrète demande un cœur calme."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Prenez le temps d’y réfléchir."
+      },
+      {
+       "t": "p",
+       "text": "Dans une bibliothèque, nous restons un moment avec un livre. Le président Joseph F. Smith était assis dans sa chambre et méditait les Écritures. Pendant qu’il méditait, son intelligence s’est ouverte."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:1–2",
+       "show": "Doctrine et Alliances 138:1–2",
+       "text": "Le 3 octobre de l’an mil neuf cent dix-huit, j’étais dans ma chambre à méditer sur les Écritures. Je réfléchissais au grand sacrifice expiatoire que le Fils de Dieu avait fait pour racheter le monde,"
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:11",
+       "show": "Doctrine et Alliances 138:11",
+       "text": "Tandis que je méditais sur ces choses qui étaient écrites, les yeux de mon intelligence s’ouvrirent, l’Esprit du Seigneur reposa sur moi, et je vis les multitudes des morts, petits et grands."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a donné cet enseignement dans son discours « Serve with the Spirit » (titre original anglais) à la conférence générale d’octobre 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lire, étudier et méditer ne sont pas la même chose. Nous lisons des mots et nous pouvons avoir des idées. Nous étudions et nous pouvons découvrir des schémas et des liens dans les Écritures. Mais quand nous méditons, nous invitons la révélation par l’Esprit. Pour lui, méditer, c’est la réflexion et la prière qui suivent une lecture et une étude attentives des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Pensez lentement, et l’Esprit peut parler."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Lisez, et l’Esprit enseigne."
+      },
+      {
+       "t": "p",
+       "text": "Néphi a dit que les paroles du Christ nous diront ce que nous devons faire. Le Seigneur a dit à ses serviteurs d’amasser ses paroles, afin que les bonnes paroles leur soient données à l’heure où elles seraient nécessaires."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 84:85",
+       "show": "Doctrine et Alliances 84:85",
+       "text": "Ne vous souciez pas d’avance de ce que vous direz, mais amassez continuellement dans votre esprit les paroles de vie, et la part qui sera attribuée à tout homme vous sera donnée à l’heure même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit ceci dans son article « Scripture Reading and Revelation » (titre original anglais), paru dans l’Ensign de janvier 1995. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que la lecture des Écritures nous met en harmonie avec l’Esprit du Seigneur. Parce que nous croyons que la lecture des Écritures peut nous aider à recevoir la révélation, nous sommes encouragés à les lire encore et encore. Par ce moyen, nous avons accès à ce que notre Père céleste voudrait que nous sachions et fassions dans notre vie personnelle aujourd’hui. C’est une des raisons pour lesquelles les saints des derniers jours croient à l’étude quotidienne des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Plus nous lisons, plus l’Esprit peut dire."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Sachez à quoi vous fier."
+      },
+      {
+       "t": "p",
+       "text": "Tout sentiment ne vient pas de Dieu. Moroni a enseigné que ce qui nous invite à faire le bien et à aimer et servir Dieu est inspiré de Lui. Le Seigneur a dit que l’Esprit conduit à faire le bien, et qu’Il remplit l’âme de joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:13",
+       "show": "Moroni 7:13",
+       "text": "Mais voici, ce qui est de Dieu invite et incite continuellement à faire ce qui est bien; c’est pourquoi, tout ce qui invite et incite à faire le bien, et à aimer Dieu, et à le servir, est inspiré de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 11:12–13",
+       "show": "Doctrine et Alliances 11:12–13",
+       "text": "Et maintenant, en vérité, en vérité, je te le dis, place ta confiance en cet Esprit qui conduit à faire le bien, oui, à agir avec justice, à marcher dans l’humilité, à juger avec droiture; et c’est là mon Esprit. En vérité, en vérité, je te le dis, je te donnerai de mon Esprit, ce qui éclairera ton intelligence, ce qui remplira ton âme de joie;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a mis en garde en disant qu’il peut y avoir de fausses révélations, des inspirations qui viennent du diable, des tentations. Aussi longtemps que nous vivrons, d’une manière ou d’une autre, l’adversaire essaiera de nous égarer. Si nous recevons un jour une inspiration à faire quelque chose qui nous met mal à l’aise, quelque chose que nous savons dans notre esprit être mal et contraire aux principes de la justice, il ne faut pas y répondre."
+      },
+      {
+       "t": "p",
+       "text": "La voix de Dieu nous élève, elle ne nous abaisse pas."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une voix pour toute l’Église."
+      },
+      {
+       "t": "p",
+       "text": "Amos a enseigné que le Seigneur révèle son secret à ses serviteurs les prophètes. Et le Seigneur a dit que, quand ils parlent poussés par le Saint-Esprit, c’est sa voix."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:3–4",
+       "show": "Doctrine et Alliances 68:3–4",
+       "text": "et c’est là l’exemple qui leur est donné, qu’ils parleront selon qu’ils seront inspirés par le Saint-Esprit. Et tout ce qu’ils diront sous l’inspiration du Saint-Esprit sera Écriture, sera la volonté du Seigneur, sera l’avis du Seigneur, sera la parole du Seigneur, sera la voix du Seigneur et le pouvoir de Dieu pour le salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, a donné cet enseignement dans son discours « If Thou Wilt Enter into Life, Keep the Commandments » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les prophètes doivent souvent avertir des conséquences de la violation des lois de Dieu. Ils ne prêchent pas ce qui est populaire dans le monde. Pourquoi les prophètes proclament-ils des commandements impopulaires et appellent-ils la société à se repentir de rejeter, de modifier et même d’ignorer les commandements ? La raison est très simple. Quand ils reçoivent la révélation, les prophètes n’ont d’autre choix que de proclamer et de réaffirmer ce que Dieu leur a donné à dire au monde."
+      },
+      {
+       "t": "p",
+       "text": "Ce qu’Il dit aux prophètes protège toute la famille."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Pierre sait par révélation",
+    "ref": "Matthew 16:15–17",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus-Christ a demandé à ses disciples qui, d’après eux, Il était. Pierre a répondu."
+     },
+     {
+      "t": "quote",
+      "text": "Et vous, leur dit-il, qui dites-vous que je suis? Simon Pierre répondit: Tu es le Christ, le Fils du Dieu vivant. Jésus, reprenant la parole, lui dit: Tu es heureux, Simon, fils de Jonas; car ce ne sont pas la chair et le sang qui t'ont révélé cela, mais c'est mon Père qui est dans les cieux."
+     },
+     {
+      "t": "p",
+      "text": "Pierre ne l’a pas appris dans un livre ni par la foule. Cela lui est venu de Dieu. La révélation peut nous donner un témoignage de Jésus-Christ que personne d’autre ne peut nous donner."
+     }
+    ],
+    "show": "Matthieu 16:15–17"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez cette semaine un endroit calme, sans téléphone, et restez assis dix minutes. Deuxièmement, lisez un chapitre et méditez un verset. Troisièmement, demandez à Dieu dans la prière ce qu’Il voudrait que vous fassiez, et écoutez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu parle à ses enfants. Je sais que le Saint-Esprit peut me dire ce qui est vrai. Je sais que Jésus-Christ est le Fils du Dieu vivant, et je le sais par révélation. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une bibliothèque calme",
+   "invitations": [
+    "Je vous invite à trouver cette semaine un endroit calme sans téléphone et à rester assis dix minutes.",
+    "Je vous invite à lire un chapitre et à méditer un verset.",
+    "Je vous invite à demander à Dieu dans la prière ce qu’Il voudrait que vous fassiez, et à écouter."
+   ],
+   "blessings": [
+    "Votre esprit sera assez calme pour entendre.",
+    "Un verset prendra vie pour vous.",
+    "Vous connaîtrez votre prochain pas."
+   ],
+   "closingVerse": {
+    "ref": "D&C 9:8",
+    "text": "Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste.",
+    "show": "Doctrine et Alliances 9:8"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand on règle une vieille radio, on tourne le bouton lentement. Trop vite, et c’est la friture. Trop loin, et l’on manque la station. Mais quand on tombe dessus, le son est clair."
+    },
+    {
+     "t": "p",
+     "text": "La révélation est ainsi. Dieu émet déjà. Nous ne créons pas le signal. Nous nous y accordons. Permettez-moi de dire comment."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu parle à ses enfants par le Saint-Esprit. Nous nous accordons en méditant et en étudiant. Sa voix est discrète, et elle mène toujours vers le bien. Il parle aussi à toute l’Église par des prophètes vivants. Nous continuons à nous accorder. Et nous continuons à écouter."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La station émet."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Oliver Cowdery qu’Il parlerait dans son esprit et son cœur, par le Saint-Esprit. Moroni a enseigné que, par le Saint-Esprit, nous pouvons connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié les membres d’accroître leur capacité spirituelle de recevoir la révélation. Il les a exhortés à choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit et entendre la voix de l’Esprit plus souvent et plus clairement."
+      },
+      {
+       "t": "p",
+       "text": "Notre part est de tourner le bouton."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Baissez le volume du bruit."
+      },
+      {
+       "t": "p",
+       "text": "La voix de Dieu n’est pas un cri. Élie a découvert que le Seigneur n’était pas dans le vent, le tremblement de terre ou le feu. Il était dans un murmure doux et léger. Le Seigneur dit qu’elle chuchote et pénètre tout."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Kings 19:11–12",
+       "show": "1 Rois 19:11–12",
+       "text": "L'Éternel dit: Sors, et tiens-toi dans la montagne devant l'Éternel! Et voici, l'Éternel passa. Et devant l'Éternel, il y eut un vent fort et violent qui déchirait les montagnes et brisait les rochers: l'Éternel n'était pas dans le vent. Et après le vent, ce fut un tremblement de terre: l'Éternel n'était pas dans le tremblement de terre. Et après le tremblement de terre, un feu: l'Éternel n'était pas dans le feu. Et après le feu, un murmure doux et léger."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 85:6",
+       "show": "Doctrine et Alliances 85:6",
+       "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Saint-Esprit parle d’une voix que l’on ressent plus qu’on ne l’entend. Elle est décrite comme une petite voix douce. Et bien que nous parlions d’« écouter » les murmures de l’Esprit, le plus souvent on décrit une inspiration spirituelle en disant : « J’ai eu le sentiment que… »"
+      },
+      {
+       "t": "p",
+       "text": "Nous la ressentons plus que nous ne l’entendons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Restez stable sur le bouton."
+      },
+      {
+       "t": "p",
+       "text": "Un bon signal demande une main ferme. Le président Joseph F. Smith était assis et méditait les Écritures. Pendant qu’il méditait, son intelligence s’est ouverte."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:1–2",
+       "show": "Doctrine et Alliances 138:1–2",
+       "text": "Le 3 octobre de l’an mil neuf cent dix-huit, j’étais dans ma chambre à méditer sur les Écritures. Je réfléchissais au grand sacrifice expiatoire que le Fils de Dieu avait fait pour racheter le monde,"
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:11",
+       "show": "Doctrine et Alliances 138:11",
+       "text": "Tandis que je méditais sur ces choses qui étaient écrites, les yeux de mon intelligence s’ouvrirent, l’Esprit du Seigneur reposa sur moi, et je vis les multitudes des morts, petits et grands."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a donné cet enseignement dans son discours « Serve with the Spirit » (titre original anglais) à la conférence générale d’octobre 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lire, étudier et méditer ne sont pas la même chose. Nous lisons des mots et nous pouvons avoir des idées. Nous étudions et nous pouvons découvrir des schémas et des liens dans les Écritures. Mais quand nous méditons, nous invitons la révélation par l’Esprit. Pour lui, méditer, c’est la réflexion et la prière qui suivent une lecture et une étude attentives des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Méditer nous maintient stable sur le signal."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Remplissez votre esprit de bon contenu."
+      },
+      {
+       "t": "p",
+       "text": "Ce que nous y mettons, l’Esprit peut nous le rappeler. Néphi a dit que les paroles du Christ nous diront tout ce que nous devons faire. Le Seigneur a dit d’amasser continuellement ses paroles."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 84:85",
+       "show": "Doctrine et Alliances 84:85",
+       "text": "Ne vous souciez pas d’avance de ce que vous direz, mais amassez continuellement dans votre esprit les paroles de vie, et la part qui sera attribuée à tout homme vous sera donnée à l’heure même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit ceci dans son article « Scripture Reading and Revelation » (titre original anglais), paru dans l’Ensign de janvier 1995. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que la lecture des Écritures nous met en harmonie avec l’Esprit du Seigneur. Parce que nous croyons que la lecture des Écritures peut nous aider à recevoir la révélation, nous sommes encouragés à les lire encore et encore. Par ce moyen, nous avons accès à ce que notre Père céleste voudrait que nous sachions et fassions dans notre vie personnelle aujourd’hui. C’est une des raisons pour lesquelles les saints des derniers jours croient à l’étude quotidienne des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "La lecture des Écritures nous garde accordés."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Méfiez-vous des fausses stations."
+      },
+      {
+       "t": "p",
+       "text": "Tout signal ne vient pas de Dieu. Moroni a dit que ce qui invite et incite à faire le bien vient de Dieu. Le Seigneur a dit à Oliver Cowdery de se fier à l’Esprit qui conduit à faire le bien et qui remplit l’âme de joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:13",
+       "show": "Moroni 7:13",
+       "text": "Mais voici, ce qui est de Dieu invite et incite continuellement à faire ce qui est bien; c’est pourquoi, tout ce qui invite et incite à faire le bien, et à aimer Dieu, et à le servir, est inspiré de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 11:12–13",
+       "show": "Doctrine et Alliances 11:12–13",
+       "text": "Et maintenant, en vérité, en vérité, je te le dis, place ta confiance en cet Esprit qui conduit à faire le bien, oui, à agir avec justice, à marcher dans l’humilité, à juger avec droiture; et c’est là mon Esprit. En vérité, en vérité, je te le dis, je te donnerai de mon Esprit, ce qui éclairera ton intelligence, ce qui remplira ton âme de joie;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a mis en garde en disant qu’il peut y avoir de fausses révélations, des inspirations qui viennent du diable, des tentations. Aussi longtemps que nous vivrons, d’une manière ou d’une autre, l’adversaire essaiera de nous égarer. Si nous recevons un jour une inspiration à faire quelque chose qui nous met mal à l’aise, quelque chose que nous savons dans notre esprit être mal et contraire aux principes de la justice, il ne faut pas y répondre."
+      },
+      {
+       "t": "p",
+       "text": "Si cela éloigne du bien, changez de station."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une diffusion plus large."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous parle aussi à tous ensemble. Amos a enseigné qu’Il révèle ses secrets à ses prophètes. Le Seigneur a dit que leurs paroles, prononcées par le Saint-Esprit, sont sa voix."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:3–4",
+       "show": "Doctrine et Alliances 68:3–4",
+       "text": "et c’est là l’exemple qui leur est donné, qu’ils parleront selon qu’ils seront inspirés par le Saint-Esprit. Et tout ce qu’ils diront sous l’inspiration du Saint-Esprit sera Écriture, sera la volonté du Seigneur, sera l’avis du Seigneur, sera la parole du Seigneur, sera la voix du Seigneur et le pouvoir de Dieu pour le salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, a donné cet enseignement dans son discours « If Thou Wilt Enter into Life, Keep the Commandments » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les prophètes doivent souvent avertir des conséquences de la violation des lois de Dieu. Ils ne prêchent pas ce qui est populaire dans le monde. Pourquoi les prophètes proclament-ils des commandements impopulaires et appellent-ils la société à se repentir de rejeter, de modifier et même d’ignorer les commandements ? La raison est très simple. Quand ils reçoivent la révélation, les prophètes n’ont d’autre choix que de proclamer et de réaffirmer ce que Dieu leur a donné à dire au monde."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète nous parle à tous en même temps."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ananias reçoit l’ordre d’aller",
+    "ref": "Acts 9:10–12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ananias était un disciple à Damas. Le Seigneur lui a parlé dans une vision et lui a confié une tâche étrange."
+     },
+     {
+      "t": "quote",
+      "text": "Or, il y avait à Damas un disciple nommé Ananias. Le Seigneur lui dit dans une vision: Ananias! Il répondit: Me voici, Seigneur! Et le Seigneur lui dit: Lève-toi, va dans la rue qu'on appelle la droite, et cherche, dans la maison de Judas, un nommé Saul de Tarse. Car il prie, et il a vu en vision un homme du nom d'Ananias, qui entrait, et qui lui imposait les mains, afin qu'il recouvrât la vue."
+     },
+     {
+      "t": "p",
+      "text": "Ananias avait entendu dire que Saul faisait du mal aux croyants. Pourtant, il a répondu : « Me voici, Seigneur ! » Le Seigneur avait œuvré aux deux extrémités. Il avait parlé à Saul aussi. La révélation est souvent ainsi. Dieu prépare les deux personnes avant qu’elles se rencontrent."
+     }
+    ],
+    "show": "Actes 9:10–12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, accordez-vous chaque matin par une courte prière. Demandez : « Que voudrais-Tu que je fasse aujourd’hui ? » Deuxièmement, lisez quelques versets et méditez-les avant de commencer votre journée. Troisièmement, quand vous recevez une bonne inspiration, agissez vite et notez-la."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu parle à ses enfants. Je sais que le Saint-Esprit apporte sa parole à notre cœur. Je sais que Jésus-Christ conduit son Église par des prophètes. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Régler une radio",
+   "invitations": [
+    "Je vous invite à vous accorder chaque matin par une courte prière. Demandez : « Que voudrais-Tu que je fasse aujourd’hui ? »",
+    "Je vous invite à lire quelques versets et à les méditer avant de commencer votre journée.",
+    "Je vous invite à agir vite quand vous recevez une bonne inspiration, et à la noter."
+   ],
+   "blessings": [
+    "Vous commencerez chaque jour guidé.",
+    "Les Écritures vous prépareront à entendre.",
+    "Vos inspirations deviendront plus claires à mesure que vous agirez selon elles."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 30:21",
+    "text": "Tes oreilles entendront derrière toi la voix qui dira: Voici le chemin, marchez-y! Car vous iriez à droite, ou vous iriez à gauche.",
+    "show": "Ésaïe 30:21"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand un enfant est loin de la maison, un bon parent veut avoir de ses nouvelles. Et un bon enfant répond au téléphone. Un appel resté sans réponse ne veut pas dire que le parent a cessé d’appeler."
+    },
+    {
+     "t": "p",
+     "text": "Dieu est comme ce parent. Il tend la main. Aujourd’hui, j’aimerais parler de la révélation et de la manière dont nous pouvons répondre quand Il appelle."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu parle à ses enfants. Il utilise le Saint-Esprit et parle doucement. Nous nous préparons à entendre en méditant et en lisant. Nous apprenons à discerner ce qui vient de Lui. Et Il donne une direction à toute l’Église par des prophètes. Quand Il appelle, nous pouvons répondre."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il appelle."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit à Oliver Cowdery qu’Il lui parlerait dans son esprit et son cœur par le Saint-Esprit. Moroni a promis que, par le pouvoir du Saint-Esprit, nous pouvons connaître la vérité de toutes choses."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 8:2–3",
+       "show": "Doctrine et Alliances 8:2–3",
+       "text": "Oui, voici, je te le dirai dans ton esprit et dans ton cœur par le Saint-Esprit qui viendra sur toi et qui demeurera dans ton cœur. Or, voici, c’est là l’Esprit de révélation; voici, c’est là l’Esprit par lequel Moïse fit traverser aux enfants d’Israël la mer Rouge à pied sec."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:5",
+       "show": "Moroni 10:5",
+       "text": "Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson a donné cet enseignement dans son discours « Revelation for the Church, Revelation for Our Lives » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié les membres d’accroître leur capacité spirituelle de recevoir la révélation. Il les a exhortés à choisir de faire le travail spirituel nécessaire pour jouir du don du Saint-Esprit et entendre la voix de l’Esprit plus souvent et plus clairement."
+      },
+      {
+       "t": "p",
+       "text": "Il veut être entendu. Nous pouvons nous y préparer."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Sa voix est douce."
+      },
+      {
+       "t": "p",
+       "text": "Élie est monté sur la montagne pour rencontrer le Seigneur. Il ne L’a pas trouvé dans le vent, le tremblement de terre ou le feu. Il L’a trouvé dans un murmure doux et léger. Le Seigneur dit qu’elle chuchote et pénètre tout."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Kings 19:11–12",
+       "show": "1 Rois 19:11–12",
+       "text": "L'Éternel dit: Sors, et tiens-toi dans la montagne devant l'Éternel! Et voici, l'Éternel passa. Et devant l'Éternel, il y eut un vent fort et violent qui déchirait les montagnes et brisait les rochers: l'Éternel n'était pas dans le vent. Et après le vent, ce fut un tremblement de terre: l'Éternel n'était pas dans le tremblement de terre. Et après le tremblement de terre, un feu: l'Éternel n'était pas dans le feu. Et après le feu, un murmure doux et léger."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 85:6",
+       "show": "Doctrine et Alliances 85:6",
+       "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Saint-Esprit parle d’une voix que l’on ressent plus qu’on ne l’entend. Elle est décrite comme une petite voix douce. Et bien que nous parlions d’« écouter » les murmures de l’Esprit, le plus souvent on décrit une inspiration spirituelle en disant : « J’ai eu le sentiment que… »"
+      },
+      {
+       "t": "p",
+       "text": "Les voix douces sont entendues de ceux qui écoutent."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Restez avec la question."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne conversation demande du temps. Le président Joseph F. Smith était assis dans sa chambre et méditait les Écritures. Pendant qu’il méditait, son intelligence s’est ouverte."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:1–2",
+       "show": "Doctrine et Alliances 138:1–2",
+       "text": "Le 3 octobre de l’an mil neuf cent dix-huit, j’étais dans ma chambre à méditer sur les Écritures. Je réfléchissais au grand sacrifice expiatoire que le Fils de Dieu avait fait pour racheter le monde,"
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:11",
+       "show": "Doctrine et Alliances 138:11",
+       "text": "Tandis que je méditais sur ces choses qui étaient écrites, les yeux de mon intelligence s’ouvrirent, l’Esprit du Seigneur reposa sur moi, et je vis les multitudes des morts, petits et grands."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a donné cet enseignement dans son discours « Serve with the Spirit » (titre original anglais) à la conférence générale d’octobre 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lire, étudier et méditer ne sont pas la même chose. Nous lisons des mots et nous pouvons avoir des idées. Nous étudions et nous pouvons découvrir des schémas et des liens dans les Écritures. Mais quand nous méditons, nous invitons la révélation par l’Esprit. Pour lui, méditer, c’est la réflexion et la prière qui suivent une lecture et une étude attentives des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Méditer, c’est rester en ligne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Gardez les paroles près de vous."
+      },
+      {
+       "t": "p",
+       "text": "Néphi nous a enseigné à nous faire un festin des paroles du Christ, car elles nous disent ce que nous devons faire. Le Seigneur a dit d’amasser continuellement ses paroles, afin que les bonnes paroles viennent au bon moment."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:3",
+       "show": "2 Néphi 32:3",
+       "text": "Les anges parlent par le pouvoir du Saint-Esprit: c’est pourquoi, ils disent les paroles du Christ. C’est pour cela que je vous ai dit: Faites-vous un festin des paroles du Christ, car voici, les paroles du Christ vous diront tout ce que vous devez faire."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 84:85",
+       "show": "Doctrine et Alliances 84:85",
+       "text": "Ne vous souciez pas d’avance de ce que vous direz, mais amassez continuellement dans votre esprit les paroles de vie, et la part qui sera attribuée à tout homme vous sera donnée à l’heure même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit ceci dans son article « Scripture Reading and Revelation » (titre original anglais), paru dans l’Ensign de janvier 1995. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que la lecture des Écritures nous met en harmonie avec l’Esprit du Seigneur. Parce que nous croyons que la lecture des Écritures peut nous aider à recevoir la révélation, nous sommes encouragés à les lire encore et encore. Par ce moyen, nous avons accès à ce que notre Père céleste voudrait que nous sachions et fassions dans notre vie personnelle aujourd’hui. C’est une des raisons pour lesquelles les saints des derniers jours croient à l’étude quotidienne des Écritures."
+      },
+      {
+       "t": "p",
+       "text": "Les paroles que nous gardons deviennent les paroles que nous entendons."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Soyez sûr de qui appelle."
+      },
+      {
+       "t": "p",
+       "text": "Tout appel ne vient pas de la maison. Moroni a enseigné que tout ce qui nous invite et nous incite à faire le bien, à aimer Dieu et à Le servir, est inspiré de Dieu. Le Seigneur a dit que l’Esprit conduit à faire le bien et remplit l’âme de joie."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:13",
+       "show": "Moroni 7:13",
+       "text": "Mais voici, ce qui est de Dieu invite et incite continuellement à faire ce qui est bien; c’est pourquoi, tout ce qui invite et incite à faire le bien, et à aimer Dieu, et à le servir, est inspiré de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 11:12–13",
+       "show": "Doctrine et Alliances 11:12–13",
+       "text": "Et maintenant, en vérité, en vérité, je te le dis, place ta confiance en cet Esprit qui conduit à faire le bien, oui, à agir avec justice, à marcher dans l’humilité, à juger avec droiture; et c’est là mon Esprit. En vérité, en vérité, je te le dis, je te donnerai de mon Esprit, ce qui éclairera ton intelligence, ce qui remplira ton âme de joie;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais) à la conférence générale d’octobre 1994."
+      },
+      {
+       "t": "p",
+       "text": "Il a mis en garde en disant qu’il peut y avoir de fausses révélations, des inspirations qui viennent du diable, des tentations. Aussi longtemps que nous vivrons, d’une manière ou d’une autre, l’adversaire essaiera de nous égarer. Si nous recevons un jour une inspiration à faire quelque chose qui nous met mal à l’aise, quelque chose que nous savons dans notre esprit être mal et contraire aux principes de la justice, il ne faut pas y répondre."
+      },
+      {
+       "t": "p",
+       "text": "La voix de la maison mène toujours vers la maison."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le message de famille."
+      },
+      {
+       "t": "p",
+       "text": "Certains messages sont pour toute la famille. Amos a enseigné que le Seigneur révèle son secret à ses serviteurs les prophètes. Le Seigneur a dit que, lorsqu’ils parlent poussés par le Saint-Esprit, c’est sa voix."
+      },
+      {
+       "t": "verse",
+       "ref": "Amos 3:7",
+       "show": "Amos 3:7",
+       "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:3–4",
+       "show": "Doctrine et Alliances 68:3–4",
+       "text": "et c’est là l’exemple qui leur est donné, qu’ils parleront selon qu’ils seront inspirés par le Saint-Esprit. Et tout ce qu’ils diront sous l’inspiration du Saint-Esprit sera Écriture, sera la volonté du Seigneur, sera l’avis du Seigneur, sera la parole du Seigneur, sera la voix du Seigneur et le pouvoir de Dieu pour le salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, a donné cet enseignement dans son discours « If Thou Wilt Enter into Life, Keep the Commandments » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que les prophètes doivent souvent avertir des conséquences de la violation des lois de Dieu. Ils ne prêchent pas ce qui est populaire dans le monde. Pourquoi les prophètes proclament-ils des commandements impopulaires et appellent-ils la société à se repentir de rejeter, de modifier et même d’ignorer les commandements ? La raison est très simple. Quand ils reçoivent la révélation, les prophètes n’ont d’autre choix que de proclamer et de réaffirmer ce que Dieu leur a donné à dire au monde."
+      },
+      {
+       "t": "p",
+       "text": "Quand le prophète parle, nous avons des nouvelles de la maison."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a guidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Philippe suit l’Esprit",
+    "ref": "Acts 8:26–29",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "On a dit à Philippe de descendre sur une route du désert. Il ne savait pas pourquoi."
+     },
+     {
+      "t": "quote",
+      "text": "Un ange du Seigneur, s'adressant à Philippe, lui dit: Lève-toi, et va du côté du midi, sur le chemin qui descend de Jérusalem à Gaza, celui qui est désert. Il se leva, et partit. Et voici, un Éthiopien, un eunuque, ministre de Candace, reine d'Éthiopie, et surintendant de tous ses trésors, venu à Jérusalem pour adorer, s'en retournait, assis sur son char, et lisait le prophète Ésaïe. L'Esprit dit à Philippe: Avance, et approche-toi de ce char."
+     },
+     {
+      "t": "p",
+      "text": "Philippe s’est levé et il est parti. Il n’a pas attendu de comprendre d’abord. Et sur cette route, il a rencontré un homme qui lisait les Écritures et qui avait besoin de quelqu’un pour les lui expliquer. Quand nous répondons à l’appel, nous découvrons souvent pourquoi il est venu."
+     }
+    ],
+    "show": "Actes 8:26–29"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, ce soir, demandez dans la prière : « Que voudrais-Tu que je sache ? » Puis restez en silence quelques minutes. Deuxièmement, agissez cette semaine selon une inspiration, même petite. Troisièmement, remerciez Dieu pour les fois où Il vous a déjà guidé."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu entend et exauce ses enfants. Je sais qu’Il parle par le Saint-Esprit. Je sais que Jésus-Christ vit et conduit son Église par la révélation. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un appel de la maison",
+   "invitations": [
+    "Je vous invite à demander dans la prière ce soir : « Que voudrais-Tu que je sache ? » Puis restez en silence quelques minutes.",
+    "Je vous invite à agir cette semaine selon une inspiration, même petite.",
+    "Je vous invite à remercier Dieu pour les fois où Il vous a déjà guidé."
+   ],
+   "blessings": [
+    "Vous Le sentirez proche.",
+    "Les petits actes fortifieront votre confiance en sa voix.",
+    "Votre gratitude vous ouvrira à davantage."
+   ],
+   "closingVerse": {
+    "ref": "John 10:27-28",
+    "text": "Mes brebis entendent ma voix; je les connais, et elles me suivent. Je leur donne la vie éternelle; et elles ne périront jamais, et personne ne les ravira de ma main.",
+    "show": "Jean 10:27–28"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« Revelation for the Church, Revelation for Our Lives » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018 (Ensign ou Liahona, mai 2018, 96)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Président Boyd K. Packer",
+    "Talk": "« Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1994 (Ensign, nov. 1994, 60)"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Président Henry B. Eyring",
+    "Talk": "« Serve with the Spirit » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2010 (Ensign ou Liahona, nov. 2010, 60)"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Scripture Reading and Revelation » (titre original anglais)",
+    "Source": "Ensign, janv. 1995, 8 (article de magazine, et non un discours de conférence)"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Président Boyd K. Packer",
+    "Talk": "« Personal Revelation: The Gift, the Test, and the Promise » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1994 (Ensign, nov. 1994, 61)"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Robert D. Hales",
+    "Talk": "« If Thou Wilt Enter into Life, Keep the Commandments » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1996 (Ensign, mai 1996, 37)"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un signal de téléphone",
+    "Story": "Samuel entend le Seigneur",
+    "Reference": "1 Samuel 3:8–10"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une lampe frontale sur un sentier sombre",
+    "Story": "Néphi est conduit par l’Esprit",
+    "Reference": "1 Néphi 4:6–7"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une bibliothèque calme",
+    "Story": "Pierre sait par révélation",
+    "Reference": "Matthieu 16:15–17"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Régler une radio",
+    "Story": "Ananias reçoit l’ordre d’aller",
+    "Reference": "Actes 9:10–12"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un appel de la maison",
+    "Story": "Philippe suit l’Esprit",
+    "Reference": "Actes 8:26–29"
+   }
+  ],
+  "verses": "Doctrine et Alliances 8:2–3; Moroni 10:5; 1 Rois 19:11–12; Doctrine et Alliances 85:6; Doctrine et Alliances 138:1–2, 11; 2 Néphi 32:3; Doctrine et Alliances 84:85; Moroni 7:13; Doctrine et Alliances 11:12–13; Amos 3:7; Doctrine et Alliances 68:3–4."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
