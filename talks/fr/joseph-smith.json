@@ -1,0 +1,1335 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "joseph-smith",
+ "title": "Joseph Smith",
+ "phase": 5,
+ "order": 4,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un charpentier ne prend pas n’importe quel outil. Il prend celui qui convient au travail. Dieu a fait de même quand Il a eu besoin de quelqu’un pour commencer le Rétablissement. Il a choisi un garçon de ferme de l’État de New York. Pas parce que Joseph Smith était parfait, mais parce qu’il était disposé."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Joseph Smith était un prophète de Dieu. Il a été choisi, il a été éprouvé, et il a tout donné pour rétablir l’Évangile."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Choisi bien avant** Un prophète nommé Joseph, qui vivait dans l’Égypte ancienne, a vu ce Joseph des derniers jours. Il connaissait même le nom de son père."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:6",
+       "show": "2 Néphi 3:6",
+       "text": "Car Joseph a témoigné, en vérité, disant: Le Seigneur, mon Dieu, suscitera un voyant qui sera un voyant de choix pour le fruit de mes reins."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:15",
+       "show": "2 Néphi 3:15",
+       "text": "et il sera appelé du même nom que moi et ce sera le même nom que celui de son père. Et il sera semblable à moi, car ce que le Seigneur fera paraître par sa main, par le pouvoir du Seigneur, amènera mon peuple au salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ a choisi un homme saint, un homme juste, pour diriger le rétablissement de la plénitude de son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Les plans de Dieu sont plus anciens que nous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un garçon obscur** Joseph avait peu d’instruction et peu d’argent. Quand il a raconté ce qu’il avait vu, les gens se sont retournés contre lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:22",
+       "show": "Joseph Smith, Histoire 1:22",
+       "text": "Cependant je m’aperçus bientôt que le fait de raconter mon histoire m’avait beaucoup nui auprès des adeptes des autres confessions et était la cause d’une grande persécution, qui allait croissant; et quoique je fusse un garçon obscur de quatorze à quinze ans à peine, et que ma situation dans la vie fût de nature à faire de moi un garçon sans importance dans le monde, pourtant des hommes haut placés me remarquèrent suffisamment pour exciter l’opinion publique contre moi et provoquer une violente persécution; et ce fut une chose commune chez toutes les confessions: toutes s’unirent pour me persécuter."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:23",
+       "show": "Joseph Smith, Histoire 1:23",
+       "text": "Je me fis sérieusement la réflexion alors, et je l’ai souvent faite depuis, qu’il était bien étrange qu’un garçon obscur, d’un peu plus de quatorze ans, qui, de surcroît, était condamné à la nécessité de gagner maigrement sa vie par son travail journalier, fût jugé assez important pour attirer l’attention des grands des confessions les plus populaires du jour, et ce, au point de susciter chez eux l’esprit de persécution et d’insulte le plus violent. Mais aussi étrange que cela fût, il en était ainsi, et ce fut souvent une cause de grand chagrin pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes paroles sur Joseph Smith sont venues lentement ; les mauvaises ont commencé tout de suite."
+      },
+      {
+       "t": "p",
+       "text": "C’était un garçon sans importance pour le monde. Dieu le voyait autrement."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il a fait paraître un livre** Joseph a reçu les plaques d’or et les a traduites par le don et le pouvoir de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:29",
+       "show": "Doctrine et Alliances 1:29",
+       "text": "et que, après avoir reçu les annales des Néphites, mon serviteur Joseph Smith, fils, ait, grâce à la miséricorde de Dieu et par la puissance de Dieu, le pouvoir de traduire le Livre de Mormon."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "Elder Lawrence E. Corbridge, des soixante-dix, a donné cet enseignement dans son discours « The Prophet Joseph Smith » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que personne ne conteste ce que Joseph Smith a accompli, mais seulement comment et pourquoi il l’a fait."
+      },
+      {
+       "t": "p",
+       "text": "Le livre est réel. La seule question est de savoir d’où il vient."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une voix pour son époque** Joseph a reçu des révélations. Le Seigneur a dit à l’Église d’écouter son prophète."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–6",
+       "show": "Doctrine et Alliances 21:4–6",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche. Car, si vous faites ces choses, les portes de l’enfer ne prévaudront pas contre vous, oui, et le Seigneur Dieu dispersera les pouvoirs des ténèbres devant vous et ébranlera les cieux pour votre bien et pour la gloire de son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parce que Joseph était un prophète, les révélations et les prophètes ne sont plus une chose du passé."
+      },
+      {
+       "t": "p",
+       "text": "Le ciel n’est pas redevenu silencieux."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Éprouvé dans les ténèbres** Joseph a été emprisonné à Liberty, dans le Missouri, pendant l’hiver. Le Seigneur lui a dit que même cela tournerait à son bien."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 122:7",
+       "show": "Doctrine et Alliances 122:7",
+       "text": "et si tu dois être jeté dans la fosse, ou entre les mains d’assassins, et que la peine de mort soit passée sur toi; si tu es jeté dans l’abîme, si les vagues houleuses conspirent contre toi, si des vents féroces deviennent tes ennemis, si les cieux s’enténèbrent et que tous les éléments s’unissent pour te barrer la route, et par-dessus tout si la gueule même de l’enfer ouvre ses mâchoires béantes pour t’engloutir, sache, mon fils, que toutes ces choses te donneront de l’expérience et seront pour ton bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Joseph Smith était un homme honnête et vertueux, un disciple du Seigneur Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Les temps difficiles n’ont pas brisé sa foi."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il a donné sa vie** Joseph et son frère Hyrum ont été tués en 1844. Leur témoignage tient toujours."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 135:3",
+       "show": "Doctrine et Alliances 135:3",
+       "text": "Joseph Smith, le Prophète et Voyant du Seigneur, a fait plus, avec l’exception unique de Jésus, pour le salut des hommes dans ce monde, que n’importe quel autre homme qui y ait jamais vécu. Dans le bref laps de vingt ans, il a fait paraître le Livre de Mormon, qu’il traduisit par le don et le pouvoir de Dieu, et l’a fait publier sur deux continents, a envoyé aux quatre coins de la terre la plénitude de l’Évangile éternel qu’il contenait, a fait paraître les révélations et les commandements qui composent ce livre des Doctrine et Alliances et beaucoup d’autres documents et instructions sages pour le profit des enfants des hommes, a rassemblé des milliers de saints des derniers jours, fondé une grande ville et laissé une renommée et un nom que l’on ne peut faire périr. Il fut grand dans sa vie et dans sa mort aux yeux de Dieu et de son peuple. Et comme la plupart des oints du Seigneur dans les temps anciens, il a scellé sa mission et ses œuvres de son sang, de même que son frère Hyrum. Ils n’étaient pas divisés dans la vie, et ils ne furent pas séparés dans la mort!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Parce que Joseph était un prophète, nous avons plus qu’une fenêtre sur le ciel : la porte même des éternités nous est ouverte."
+      },
+      {
+       "t": "p",
+       "text": "Ce qu’il nous a donné reste ouvert."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu a utilisé une personne petite ou improbable pour accomplir une grande œuvre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Dieu regarde au cœur",
+    "ref": "1 Samuel 16:7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quand Samuel cherchait le prochain roi, il jugeait d’après la taille et l’apparence. Dieu l’a corrigé."
+     },
+     {
+      "t": "quote",
+      "text": "Et l'Éternel dit à Samuel: Ne prends point garde à son apparence et à la hauteur de sa taille, car je l'ai rejeté. L'Éternel ne considère pas ce que l'homme considère; l'homme regarde à ce qui frappe les yeux, mais l'Éternel regarde au cœur."
+     },
+     {
+      "t": "p",
+      "text": "Le monde voyait un pauvre garçon de ferme. Dieu regardait son cœur. Il fait de même avec nous."
+     }
+    ],
+    "show": "1 Samuel 16:7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une façon dont vous vous sentez trop petit pour être utilisé par Dieu. Deuxièmement, faites une prière en offrant ce que vous avez. Troisièmement, faites un petit acte de service cette semaine comme réponse."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Joseph Smith était un prophète de Dieu. Je sais qu’il a traduit le Livre de Mormon par le don et le pouvoir de Dieu. Je suis reconnaissant pour son sacrifice. Je sais que Jésus-Christ dirige son Église aujourd’hui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un charpentier choisit le bon outil",
+   "invitations": [
+    "Je vous invite à penser à une façon dont vous vous sentez trop petit pour être utilisé par Dieu.",
+    "Je vous invite à faire une prière en offrant ce que vous avez.",
+    "Je vous invite à faire un petit acte de service cette semaine comme réponse."
+   ],
+   "blessings": [
+    "Vous verrez que Dieu utilise de humbles serviteurs.",
+    "Votre offrande sera acceptée.",
+    "Vous sentirez sa force dans votre faiblesse."
+   ],
+   "closingVerse": {
+    "ref": "2 Corinthians 12:9",
+    "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi.",
+    "show": "2 Corinthiens 12:9"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand les gens entendent le nom de Joseph Smith, ils posent souvent une seule question : qui était-il ? Certains disent un rêveur. D’autres disent un imposteur. Ceux qui étudient sa vie et lisent ce qu’il a fait paraître arrivent souvent à une autre réponse. C’était un homme appelé de Dieu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Qui était Joseph Smith ? C’était un homme humble qui a vu Dieu, fait paraître des Écritures, rétabli la vérité et donné sa vie comme témoin."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Annoncé par son nom** Des siècles avant sa naissance, un prophète du Livre de Mormon a parlé de lui."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:6",
+       "show": "2 Néphi 3:6",
+       "text": "Car Joseph a témoigné, en vérité, disant: Le Seigneur, mon Dieu, suscitera un voyant qui sera un voyant de choix pour le fruit de mes reins."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:15",
+       "show": "2 Néphi 3:15",
+       "text": "et il sera appelé du même nom que moi et ce sera le même nom que celui de son père. Et il sera semblable à moi, car ce que le Seigneur fera paraître par sa main, par le pouvoir du Seigneur, amènera mon peuple au salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ a choisi un homme saint, un homme juste, pour diriger le rétablissement de la plénitude de son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Il ne s’est pas choisi lui-même. Il a été choisi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rejeté dès le début** Joseph était adolescent quand l’opposition a commencé. Il en a ressenti la peine, et il l’a dit."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:22",
+       "show": "Joseph Smith, Histoire 1:22",
+       "text": "Cependant je m’aperçus bientôt que le fait de raconter mon histoire m’avait beaucoup nui auprès des adeptes des autres confessions et était la cause d’une grande persécution, qui allait croissant; et quoique je fusse un garçon obscur de quatorze à quinze ans à peine, et que ma situation dans la vie fût de nature à faire de moi un garçon sans importance dans le monde, pourtant des hommes haut placés me remarquèrent suffisamment pour exciter l’opinion publique contre moi et provoquer une violente persécution; et ce fut une chose commune chez toutes les confessions: toutes s’unirent pour me persécuter."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:23",
+       "show": "Joseph Smith, Histoire 1:23",
+       "text": "Je me fis sérieusement la réflexion alors, et je l’ai souvent faite depuis, qu’il était bien étrange qu’un garçon obscur, d’un peu plus de quatorze ans, qui, de surcroît, était condamné à la nécessité de gagner maigrement sa vie par son travail journalier, fût jugé assez important pour attirer l’attention des grands des confessions les plus populaires du jour, et ce, au point de susciter chez eux l’esprit de persécution et d’insulte le plus violent. Mais aussi étrange que cela fût, il en était ainsi, et ce fut souvent une cause de grand chagrin pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes paroles sur Joseph Smith sont venues lentement ; les mauvaises ont commencé tout de suite."
+      },
+      {
+       "t": "p",
+       "text": "Il a été honnête sur la douleur que cela lui causait. Cela rend sa foi plus réelle."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les annales qu’il a traduites** Joseph n’a pas écrit le Livre de Mormon. Il l’a traduit, avec l’aide de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:29",
+       "show": "Doctrine et Alliances 1:29",
+       "text": "et que, après avoir reçu les annales des Néphites, mon serviteur Joseph Smith, fils, ait, grâce à la miséricorde de Dieu et par la puissance de Dieu, le pouvoir de traduire le Livre de Mormon."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "Elder Lawrence E. Corbridge, des soixante-dix, a donné cet enseignement dans son discours « The Prophet Joseph Smith » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que personne ne conteste ce que Joseph Smith a accompli, mais seulement comment et pourquoi il l’a fait."
+      },
+      {
+       "t": "p",
+       "text": "Le fruit est sur la table. Goûtez-le."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Révélation après révélation** Le Seigneur a donné à Joseph de nombreuses révélations. Elles ont façonné l’Église et la vie de ses membres."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–6",
+       "show": "Doctrine et Alliances 21:4–6",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche. Car, si vous faites ces choses, les portes de l’enfer ne prévaudront pas contre vous, oui, et le Seigneur Dieu dispersera les pouvoirs des ténèbres devant vous et ébranlera les cieux pour votre bien et pour la gloire de son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parce que Joseph était un prophète, les révélations et les prophètes ne sont plus une chose du passé."
+      },
+      {
+       "t": "p",
+       "text": "L’Église est dirigée par la révélation grâce à lui."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La foi sous pression** À la prison de Liberty, Joseph a souffert. Le Seigneur lui a parlé de paix et lui a dit que cela tournerait à son bien."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 122:7",
+       "show": "Doctrine et Alliances 122:7",
+       "text": "et si tu dois être jeté dans la fosse, ou entre les mains d’assassins, et que la peine de mort soit passée sur toi; si tu es jeté dans l’abîme, si les vagues houleuses conspirent contre toi, si des vents féroces deviennent tes ennemis, si les cieux s’enténèbrent et que tous les éléments s’unissent pour te barrer la route, et par-dessus tout si la gueule même de l’enfer ouvre ses mâchoires béantes pour t’engloutir, sache, mon fils, que toutes ces choses te donneront de l’expérience et seront pour ton bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Joseph Smith était un homme honnête et vertueux, un disciple du Seigneur Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Un disciple reste un disciple dans les pires heures."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sceau de son témoignage** Joseph et Hyrum sont morts pour ce qu’ils enseignaient. Leur vie a été un témoignage."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 135:3",
+       "show": "Doctrine et Alliances 135:3",
+       "text": "Joseph Smith, le Prophète et Voyant du Seigneur, a fait plus, avec l’exception unique de Jésus, pour le salut des hommes dans ce monde, que n’importe quel autre homme qui y ait jamais vécu. Dans le bref laps de vingt ans, il a fait paraître le Livre de Mormon, qu’il traduisit par le don et le pouvoir de Dieu, et l’a fait publier sur deux continents, a envoyé aux quatre coins de la terre la plénitude de l’Évangile éternel qu’il contenait, a fait paraître les révélations et les commandements qui composent ce livre des Doctrine et Alliances et beaucoup d’autres documents et instructions sages pour le profit des enfants des hommes, a rassemblé des milliers de saints des derniers jours, fondé une grande ville et laissé une renommée et un nom que l’on ne peut faire périr. Il fut grand dans sa vie et dans sa mort aux yeux de Dieu et de son peuple. Et comme la plupart des oints du Seigneur dans les temps anciens, il a scellé sa mission et ses œuvres de son sang, de même que son frère Hyrum. Ils n’étaient pas divisés dans la vie, et ils ne furent pas séparés dans la mort!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Parce que Joseph était un prophète, nous avons plus qu’une fenêtre sur le ciel : la porte même des éternités nous est ouverte."
+      },
+      {
+       "t": "p",
+       "text": "Il a ouvert la porte. Nous pouvons la franchir."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu a transformé quelque chose de difficile ou d’injuste en quelque chose de bon. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph d’Égypte pardonne",
+    "ref": "Genesis 50:20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph d’Égypte a été vendu par ses frères. Des années plus tard, il a vu le bien qui en était sorti."
+     },
+     {
+      "t": "quote",
+      "text": "Vous aviez médité de me faire du mal: Dieu l'a changé en bien, pour accomplir ce qui arrive aujourd'hui, pour sauver la vie à un peuple nombreux."
+     },
+     {
+      "t": "p",
+      "text": "Le prophète Joseph Smith a lui aussi subi des traitements injustes. Son histoire, comme celle du Joseph d’autrefois, nous rappelle que Dieu peut tirer du bien de choses difficiles."
+     }
+    ],
+    "show": "Genèse 50:20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, lisez une section de Doctrine et Alliances cette semaine. Deuxièmement, écrivez ce qui vous marque. Troisièmement, dites à quelqu’un une chose que vous avez apprise sur Joseph Smith."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Joseph Smith a vécu et est mort comme témoin de Jésus-Christ. Je suis reconnaissant pour ce qu’il a rétabli. Je sais que le Seigneur parle encore. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Qui était Joseph Smith ?",
+   "invitations": [
+    "Je vous invite à lire une section de Doctrine et Alliances cette semaine.",
+    "Je vous invite à écrire ce qui vous marque.",
+    "Je vous invite à dire à quelqu’un une chose que vous avez apprise sur Joseph Smith."
+   ],
+   "blessings": [
+    "Vous entendrez la voix du Seigneur.",
+    "Vous verrez l’appel divin du prophète.",
+    "Votre témoignage grandira quand vous le partagerez."
+   ],
+   "closingVerse": {
+    "ref": "Amos 3:7",
+    "text": "Car le Seigneur, l'Éternel, ne fait rien Sans avoir révélé son secret à ses serviteurs les prophètes.",
+    "show": "Amos 3:7"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez un procès avec une question simple : cet homme était-il un prophète ? Un bon avocat ne commencerait pas par des opinions. Il exposerait les preuves. Un livre. Des révélations. Une Église qui a grandi. Une vie vécue sous pression. Regardons les preuves pour Joseph Smith."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le récit de la vie de Joseph Smith mène à une seule réponse. Il était un prophète, appelé de Dieu, qui a donné tout ce qu’il avait."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier témoin : un prophète d’autrefois** Le premier témoin est très ancien. Un prophète nommé Joseph a parlé d’un voyant des derniers jours d’une manière très précise."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:6",
+       "show": "2 Néphi 3:6",
+       "text": "Car Joseph a témoigné, en vérité, disant: Le Seigneur, mon Dieu, suscitera un voyant qui sera un voyant de choix pour le fruit de mes reins."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:15",
+       "show": "2 Néphi 3:15",
+       "text": "et il sera appelé du même nom que moi et ce sera le même nom que celui de son père. Et il sera semblable à moi, car ce que le Seigneur fera paraître par sa main, par le pouvoir du Seigneur, amènera mon peuple au salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ a choisi un homme saint, un homme juste, pour diriger le rétablissement de la plénitude de son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "L’appel est venu du ciel."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le deuxième témoin : ses propres paroles** Joseph a écrit simplement qu’il était un garçon sans position. Il n’a jamais prétendu être autre chose."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:22",
+       "show": "Joseph Smith, Histoire 1:22",
+       "text": "Cependant je m’aperçus bientôt que le fait de raconter mon histoire m’avait beaucoup nui auprès des adeptes des autres confessions et était la cause d’une grande persécution, qui allait croissant; et quoique je fusse un garçon obscur de quatorze à quinze ans à peine, et que ma situation dans la vie fût de nature à faire de moi un garçon sans importance dans le monde, pourtant des hommes haut placés me remarquèrent suffisamment pour exciter l’opinion publique contre moi et provoquer une violente persécution; et ce fut une chose commune chez toutes les confessions: toutes s’unirent pour me persécuter."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:23",
+       "show": "Joseph Smith, Histoire 1:23",
+       "text": "Je me fis sérieusement la réflexion alors, et je l’ai souvent faite depuis, qu’il était bien étrange qu’un garçon obscur, d’un peu plus de quatorze ans, qui, de surcroît, était condamné à la nécessité de gagner maigrement sa vie par son travail journalier, fût jugé assez important pour attirer l’attention des grands des confessions les plus populaires du jour, et ce, au point de susciter chez eux l’esprit de persécution et d’insulte le plus violent. Mais aussi étrange que cela fût, il en était ainsi, et ce fut souvent une cause de grand chagrin pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes paroles sur Joseph Smith sont venues lentement ; les mauvaises ont commencé tout de suite."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit la vérité même quand elle ne le flattait pas."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le troisième témoin : le Livre de Mormon** Le livre tient par lui-même. Il enseigne le Christ presque à chaque page."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:29",
+       "show": "Doctrine et Alliances 1:29",
+       "text": "et que, après avoir reçu les annales des Néphites, mon serviteur Joseph Smith, fils, ait, grâce à la miséricorde de Dieu et par la puissance de Dieu, le pouvoir de traduire le Livre de Mormon."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "Elder Lawrence E. Corbridge, des soixante-dix, a donné cet enseignement dans son discours « The Prophet Joseph Smith » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que personne ne conteste ce que Joseph Smith a accompli, mais seulement comment et pourquoi il l’a fait."
+      },
+      {
+       "t": "p",
+       "text": "La preuve, c’est le livre. Lisez-le et décidez."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le quatrième témoin : les révélations** Les révélations que Joseph a reçues sont encore lues et suivies aujourd’hui."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–6",
+       "show": "Doctrine et Alliances 21:4–6",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche. Car, si vous faites ces choses, les portes de l’enfer ne prévaudront pas contre vous, oui, et le Seigneur Dieu dispersera les pouvoirs des ténèbres devant vous et ébranlera les cieux pour votre bien et pour la gloire de son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parce que Joseph était un prophète, les révélations et les prophètes ne sont plus une chose du passé."
+      },
+      {
+       "t": "p",
+       "text": "Elles guident encore des familles aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le cinquième témoin : son caractère** Quand tout lui a été enlevé, Joseph est resté fidèle. Le Seigneur lui a dit que cela tournerait à son bien."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 122:7",
+       "show": "Doctrine et Alliances 122:7",
+       "text": "et si tu dois être jeté dans la fosse, ou entre les mains d’assassins, et que la peine de mort soit passée sur toi; si tu es jeté dans l’abîme, si les vagues houleuses conspirent contre toi, si des vents féroces deviennent tes ennemis, si les cieux s’enténèbrent et que tous les éléments s’unissent pour te barrer la route, et par-dessus tout si la gueule même de l’enfer ouvre ses mâchoires béantes pour t’engloutir, sache, mon fils, que toutes ces choses te donneront de l’expérience et seront pour ton bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Joseph Smith était un homme honnête et vertueux, un disciple du Seigneur Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le caractère se révèle sous la pression."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le dernier témoin : sa vie** Il a scellé son témoignage de sa vie. On meurt rarement pour quelque chose que l’on sait faux."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 135:3",
+       "show": "Doctrine et Alliances 135:3",
+       "text": "Joseph Smith, le Prophète et Voyant du Seigneur, a fait plus, avec l’exception unique de Jésus, pour le salut des hommes dans ce monde, que n’importe quel autre homme qui y ait jamais vécu. Dans le bref laps de vingt ans, il a fait paraître le Livre de Mormon, qu’il traduisit par le don et le pouvoir de Dieu, et l’a fait publier sur deux continents, a envoyé aux quatre coins de la terre la plénitude de l’Évangile éternel qu’il contenait, a fait paraître les révélations et les commandements qui composent ce livre des Doctrine et Alliances et beaucoup d’autres documents et instructions sages pour le profit des enfants des hommes, a rassemblé des milliers de saints des derniers jours, fondé une grande ville et laissé une renommée et un nom que l’on ne peut faire périr. Il fut grand dans sa vie et dans sa mort aux yeux de Dieu et de son peuple. Et comme la plupart des oints du Seigneur dans les temps anciens, il a scellé sa mission et ses œuvres de son sang, de même que son frère Hyrum. Ils n’étaient pas divisés dans la vie, et ils ne furent pas séparés dans la mort!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Parce que Joseph était un prophète, nous avons plus qu’une fenêtre sur le ciel : la porte même des éternités nous est ouverte."
+      },
+      {
+       "t": "p",
+       "text": "Le dossier est solide. Chacun de nous décide pour lui-même."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une personne sans diplôme ni titre a fait quelque chose de grand pour Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Pierre et Jean, des hommes sans instruction",
+    "ref": "Acts 4:13",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Des dirigeants de Jérusalem ont interrogé deux pêcheurs. Ils ont été surpris."
+     },
+     {
+      "t": "quote",
+      "text": "Lorsqu'ils virent l'assurance de Pierre et de Jean, ils furent étonnés, sachant que c'étaient des hommes du peuple sans instruction; et ils les reconnurent pour avoir été avec Jésus."
+     },
+     {
+      "t": "p",
+      "text": "On a vu que ces hommes avaient été avec Jésus. C’était la vraie source de leur pouvoir. Il en était de même pour Joseph Smith."
+     }
+    ],
+    "show": "Actes 4:13"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une preuve concernant Joseph Smith qui vous parle. Deuxièmement, étudiez-la pendant dix minutes cette semaine. Troisièmement, partagez ce que vous avez trouvé avec une personne."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "J’ai pesé ce que Joseph Smith nous a donné. Je sais qu’il était un prophète. Je sais que le Livre de Mormon est vrai. Je sais que Jésus-Christ est le chef de cette Église. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un procès avec des preuves",
+   "invitations": [
+    "Je vous invite à choisir une preuve concernant Joseph Smith qui vous parle.",
+    "Je vous invite à l’étudier pendant dix minutes cette semaine.",
+    "Je vous invite à partager ce que vous avez trouvé avec une personne."
+   ],
+   "blessings": [
+    "Votre compréhension s’approfondira.",
+    "L’Esprit confirmera ce qui est vrai.",
+    "Quelqu’un sera attiré et voudra en savoir plus."
+   ],
+   "closingVerse": {
+    "ref": "John 7:17",
+    "text": "Si quelqu'un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu, ou si je parle de mon chef.",
+    "show": "Jean 7:17"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un facteur n’écrit pas les lettres. Il les distribue. Il parcourt sa tournée sous la pluie et sous la neige, parce que quelqu’un attend ce qu’il porte. D’une certaine manière, un prophète est ainsi. Joseph Smith a porté des paroles de Dieu à des gens qui en avaient besoin."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Joseph Smith était un messager. Il a livré ce que Dieu lui a donné, même quand cela lui a coûté très cher."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La livraison était prévue** Les prophètes d’autrefois savaient qu’un voyant viendrait dans les derniers jours."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:6",
+       "show": "2 Néphi 3:6",
+       "text": "Car Joseph a témoigné, en vérité, disant: Le Seigneur, mon Dieu, suscitera un voyant qui sera un voyant de choix pour le fruit de mes reins."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:15",
+       "show": "2 Néphi 3:15",
+       "text": "et il sera appelé du même nom que moi et ce sera le même nom que celui de son père. Et il sera semblable à moi, car ce que le Seigneur fera paraître par sa main, par le pouvoir du Seigneur, amènera mon peuple au salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ a choisi un homme saint, un homme juste, pour diriger le rétablissement de la plénitude de son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Dieu a choisi celui qui porterait le message."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un jeune facteur** Joseph n’était qu’un garçon. Il portait un message que beaucoup ne voulaient pas."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:22",
+       "show": "Joseph Smith, Histoire 1:22",
+       "text": "Cependant je m’aperçus bientôt que le fait de raconter mon histoire m’avait beaucoup nui auprès des adeptes des autres confessions et était la cause d’une grande persécution, qui allait croissant; et quoique je fusse un garçon obscur de quatorze à quinze ans à peine, et que ma situation dans la vie fût de nature à faire de moi un garçon sans importance dans le monde, pourtant des hommes haut placés me remarquèrent suffisamment pour exciter l’opinion publique contre moi et provoquer une violente persécution; et ce fut une chose commune chez toutes les confessions: toutes s’unirent pour me persécuter."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:23",
+       "show": "Joseph Smith, Histoire 1:23",
+       "text": "Je me fis sérieusement la réflexion alors, et je l’ai souvent faite depuis, qu’il était bien étrange qu’un garçon obscur, d’un peu plus de quatorze ans, qui, de surcroît, était condamné à la nécessité de gagner maigrement sa vie par son travail journalier, fût jugé assez important pour attirer l’attention des grands des confessions les plus populaires du jour, et ce, au point de susciter chez eux l’esprit de persécution et d’insulte le plus violent. Mais aussi étrange que cela fût, il en était ainsi, et ce fut souvent une cause de grand chagrin pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes paroles sur Joseph Smith sont venues lentement ; les mauvaises ont commencé tout de suite."
+      },
+      {
+       "t": "p",
+       "text": "Les messagers ne sont souvent pas bien accueillis. Joseph a continué d’avancer."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier colis : un livre** L’une des plus grandes choses que Joseph a livrées est le Livre de Mormon."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:29",
+       "show": "Doctrine et Alliances 1:29",
+       "text": "et que, après avoir reçu les annales des Néphites, mon serviteur Joseph Smith, fils, ait, grâce à la miséricorde de Dieu et par la puissance de Dieu, le pouvoir de traduire le Livre de Mormon."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "Elder Lawrence E. Corbridge, des soixante-dix, a donné cet enseignement dans son discours « The Prophet Joseph Smith » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que personne ne conteste ce que Joseph Smith a accompli, mais seulement comment et pourquoi il l’a fait."
+      },
+      {
+       "t": "p",
+       "text": "Le colis est arrivé. Il est entre nos mains aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**D’autres livraisons : des révélations** Joseph a apporté de nombreuses révélations. Le Seigneur a demandé à l’Église de les recevoir avec foi et patience."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–6",
+       "show": "Doctrine et Alliances 21:4–6",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche. Car, si vous faites ces choses, les portes de l’enfer ne prévaudront pas contre vous, oui, et le Seigneur Dieu dispersera les pouvoirs des ténèbres devant vous et ébranlera les cieux pour votre bien et pour la gloire de son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parce que Joseph était un prophète, les révélations et les prophètes ne sont plus une chose du passé."
+      },
+      {
+       "t": "p",
+       "text": "Le courrier ne s’est pas arrêté. Dieu l’envoie encore par des prophètes vivants."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**À travers chaque tempête** Un bon facteur continue par mauvais temps. Joseph a continué malgré la prison et les foules hostiles."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 122:7",
+       "show": "Doctrine et Alliances 122:7",
+       "text": "et si tu dois être jeté dans la fosse, ou entre les mains d’assassins, et que la peine de mort soit passée sur toi; si tu es jeté dans l’abîme, si les vagues houleuses conspirent contre toi, si des vents féroces deviennent tes ennemis, si les cieux s’enténèbrent et que tous les éléments s’unissent pour te barrer la route, et par-dessus tout si la gueule même de l’enfer ouvre ses mâchoires béantes pour t’engloutir, sache, mon fils, que toutes ces choses te donneront de l’expérience et seront pour ton bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Joseph Smith était un homme honnête et vertueux, un disciple du Seigneur Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il n’a jamais laissé tomber le colis."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le dernier kilomètre** La tournée s’est terminée à Carthage en 1844. Mais l’œuvre qu’il portait n’a pas pris fin."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 135:3",
+       "show": "Doctrine et Alliances 135:3",
+       "text": "Joseph Smith, le Prophète et Voyant du Seigneur, a fait plus, avec l’exception unique de Jésus, pour le salut des hommes dans ce monde, que n’importe quel autre homme qui y ait jamais vécu. Dans le bref laps de vingt ans, il a fait paraître le Livre de Mormon, qu’il traduisit par le don et le pouvoir de Dieu, et l’a fait publier sur deux continents, a envoyé aux quatre coins de la terre la plénitude de l’Évangile éternel qu’il contenait, a fait paraître les révélations et les commandements qui composent ce livre des Doctrine et Alliances et beaucoup d’autres documents et instructions sages pour le profit des enfants des hommes, a rassemblé des milliers de saints des derniers jours, fondé une grande ville et laissé une renommée et un nom que l’on ne peut faire périr. Il fut grand dans sa vie et dans sa mort aux yeux de Dieu et de son peuple. Et comme la plupart des oints du Seigneur dans les temps anciens, il a scellé sa mission et ses œuvres de son sang, de même que son frère Hyrum. Ils n’étaient pas divisés dans la vie, et ils ne furent pas séparés dans la mort!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Parce que Joseph était un prophète, nous avons plus qu’une fenêtre sur le ciel : la porte même des éternités nous est ouverte."
+      },
+      {
+       "t": "p",
+       "text": "La livraison est terminée. Maintenant, nous l’ouvrons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a trouvé la paix pendant une saison difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La paix dans la prison de Liberty",
+    "ref": "Doctrine and Covenants 121:7–8",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph est resté assis pendant des mois dans une prison froide. Le Seigneur lui a parlé là."
+     },
+     {
+      "t": "quote",
+      "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis."
+     },
+     {
+      "t": "p",
+      "text": "Même un prophète avait besoin de consolation. Le Seigneur la lui a donnée. Il nous la donne dans nos propres saisons difficiles."
+     }
+    ],
+    "show": "Doctrine et Alliances 121:7–8"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une chose difficile que vous portez et portez-la dans la prière. Deuxièmement, lisez lentement Doctrine et Alliances 121. Troisièmement, écrivez le verset qui vous parle."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour le messager et pour le message. Je sais que Joseph Smith a porté la parole de Dieu. Je sais que Jésus-Christ est le Sauveur de tous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un facteur",
+   "invitations": [
+    "Je vous invite à choisir une chose difficile que vous portez et à la porter dans la prière.",
+    "Je vous invite à lire lentement Doctrine et Alliances 121.",
+    "Je vous invite à écrire le verset qui vous parle."
+   ],
+   "blessings": [
+    "Vous trouverez la paix dans les épreuves.",
+    "Vous verrez que Dieu reste proche.",
+    "Vous vous souviendrez du verset quand vous en aurez besoin."
+   ],
+   "closingVerse": {
+    "ref": "D&C 121:7-8",
+    "text": "Mon fils, que la paix soit en ton âme! Ton adversité et tes afflictions ne seront que pour un peu de temps; et alors, si tu les supportes bien, Dieu t’exaltera en haut; tu triompheras de tous tes ennemis.",
+    "show": "Doctrine et Alliances 121:7–8"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pendant une longue randonnée, quelqu’un empile quelques pierres à un tournant du sentier. Le randonneur suivant les voit et connaît le chemin. Joseph Smith a laissé des repères de ce genre. Un livre. Une Église. Un témoignage. Chacun dit : par ici, Dieu est là."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Joseph Smith a balisé le chemin du retour vers Dieu. Les repères qu’il a laissés sont toujours debout."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sentier avait été reconnu d’abord** Un prophète d’autrefois a vu ce voyant et son œuvre bien avant."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:6",
+       "show": "2 Néphi 3:6",
+       "text": "Car Joseph a témoigné, en vérité, disant: Le Seigneur, mon Dieu, suscitera un voyant qui sera un voyant de choix pour le fruit de mes reins."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 3:15",
+       "show": "2 Néphi 3:15",
+       "text": "et il sera appelé du même nom que moi et ce sera le même nom que celui de son père. Et il sera semblable à moi, car ce que le Seigneur fera paraître par sa main, par le pouvoir du Seigneur, amènera mon peuple au salut."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ a choisi un homme saint, un homme juste, pour diriger le rétablissement de la plénitude de son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Le chemin était une idée de Dieu."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un guide sans position** Joseph n’était ni un érudit ni un chef d’hommes. C’était un garçon de ferme."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:22",
+       "show": "Joseph Smith, Histoire 1:22",
+       "text": "Cependant je m’aperçus bientôt que le fait de raconter mon histoire m’avait beaucoup nui auprès des adeptes des autres confessions et était la cause d’une grande persécution, qui allait croissant; et quoique je fusse un garçon obscur de quatorze à quinze ans à peine, et que ma situation dans la vie fût de nature à faire de moi un garçon sans importance dans le monde, pourtant des hommes haut placés me remarquèrent suffisamment pour exciter l’opinion publique contre moi et provoquer une violente persécution; et ce fut une chose commune chez toutes les confessions: toutes s’unirent pour me persécuter."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:23",
+       "show": "Joseph Smith, Histoire 1:23",
+       "text": "Je me fis sérieusement la réflexion alors, et je l’ai souvent faite depuis, qu’il était bien étrange qu’un garçon obscur, d’un peu plus de quatorze ans, qui, de surcroît, était condamné à la nécessité de gagner maigrement sa vie par son travail journalier, fût jugé assez important pour attirer l’attention des grands des confessions les plus populaires du jour, et ce, au point de susciter chez eux l’esprit de persécution et d’insulte le plus violent. Mais aussi étrange que cela fût, il en était ainsi, et ce fut souvent une cause de grand chagrin pour moi."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Les bonnes paroles sur Joseph Smith sont venues lentement ; les mauvaises ont commencé tout de suite."
+      },
+      {
+       "t": "p",
+       "text": "Dieu n’a pas besoin de l’approbation du monde pour choisir."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Premier repère : le Livre de Mormon** Le premier grand repère est un livre qui mène au Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 1:29",
+       "show": "Doctrine et Alliances 1:29",
+       "text": "et que, après avoir reçu les annales des Néphites, mon serviteur Joseph Smith, fils, ait, grâce à la miséricorde de Dieu et par la puissance de Dieu, le pouvoir de traduire le Livre de Mormon."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:34",
+       "show": "Joseph Smith, Histoire 1:34",
+       "text": "Il dit qu’il existait, déposé en lieu sûr, un livre écrit sur des plaques d’or, donnant l’histoire des anciens habitants de ce continent et la source dont ils étaient issus. Il dit aussi qu’il contenait la plénitude de l’Évangile éternel, telle qu’elle avait été donnée par le Sauveur à ces anciens habitants."
+      },
+      {
+       "t": "p",
+       "text": "Elder Lawrence E. Corbridge, des soixante-dix, a donné cet enseignement dans son discours « The Prophet Joseph Smith » (titre original anglais) à la conférence générale d’avril 2014."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que personne ne conteste ce que Joseph Smith a accompli, mais seulement comment et pourquoi il l’a fait."
+      },
+      {
+       "t": "p",
+       "text": "Suivez-le et vous trouverez le Christ."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Deuxième repère : la révélation vivante** Le Seigneur a dit à son peuple d’écouter son serviteur comme Lui-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 21:4–6",
+       "show": "Doctrine et Alliances 21:4–6",
+       "text": "C’est pourquoi, et je parle aux membres de l’Église, vous prêterez l’oreille à toutes ses paroles et à tous les commandements qu’il vous donnera à mesure qu’il les reçoit, marchant en toute sainteté devant moi. Car vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche. Car, si vous faites ces choses, les portes de l’enfer ne prévaudront pas contre vous, oui, et le Seigneur Dieu dispersera les pouvoirs des ténèbres devant vous et ébranlera les cieux pour votre bien et pour la gloire de son nom."
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parce que Joseph était un prophète, les révélations et les prophètes ne sont plus une chose du passé."
+      },
+      {
+       "t": "p",
+       "text": "Les repères sont renouvelés par chaque nouveau prophète."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Troisième repère : la fidélité** Certains repères sont faits de caractère. La foi de Joseph dans la plus sombre des heures en est un."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 122:7",
+       "show": "Doctrine et Alliances 122:7",
+       "text": "et si tu dois être jeté dans la fosse, ou entre les mains d’assassins, et que la peine de mort soit passée sur toi; si tu es jeté dans l’abîme, si les vagues houleuses conspirent contre toi, si des vents féroces deviennent tes ennemis, si les cieux s’enténèbrent et que tous les éléments s’unissent pour te barrer la route, et par-dessus tout si la gueule même de l’enfer ouvre ses mâchoires béantes pour t’engloutir, sache, mon fils, que toutes ces choses te donneront de l’expérience et seront pour ton bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joseph Smith » (titre original anglais) à la conférence générale d’octobre 2014."
+      },
+      {
+       "t": "p",
+       "text": "Joseph Smith était un homme honnête et vertueux, un disciple du Seigneur Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous suivons son exemple quand nous tenons bon dans les temps difficiles."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quatrième repère : son témoignage** Sa vie s’est terminée avec son frère Hyrum à ses côtés. Son témoignage demeure."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 135:3",
+       "show": "Doctrine et Alliances 135:3",
+       "text": "Joseph Smith, le Prophète et Voyant du Seigneur, a fait plus, avec l’exception unique de Jésus, pour le salut des hommes dans ce monde, que n’importe quel autre homme qui y ait jamais vécu. Dans le bref laps de vingt ans, il a fait paraître le Livre de Mormon, qu’il traduisit par le don et le pouvoir de Dieu, et l’a fait publier sur deux continents, a envoyé aux quatre coins de la terre la plénitude de l’Évangile éternel qu’il contenait, a fait paraître les révélations et les commandements qui composent ce livre des Doctrine et Alliances et beaucoup d’autres documents et instructions sages pour le profit des enfants des hommes, a rassemblé des milliers de saints des derniers jours, fondé une grande ville et laissé une renommée et un nom que l’on ne peut faire périr. Il fut grand dans sa vie et dans sa mort aux yeux de Dieu et de son peuple. Et comme la plupart des oints du Seigneur dans les temps anciens, il a scellé sa mission et ses œuvres de son sang, de même que son frère Hyrum. Ils n’étaient pas divisés dans la vie, et ils ne furent pas séparés dans la mort!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Craig C. Christensen, de la présidence des soixante-dix, a donné cet enseignement dans son discours « A Choice Seer Will I Raise Up » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Parce que Joseph était un prophète, nous avons plus qu’une fenêtre sur le ciel : la porte même des éternités nous est ouverte."
+      },
+      {
+       "t": "p",
+       "text": "Le chemin est ouvert. Il nous suffit de le parcourir."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a affronté quelque chose de grand avec très peu de force. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "David et le nom du Seigneur",
+    "ref": "1 Samuel 17:45",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "David était un jeune berger. Il a affronté un géant sans armure."
+     },
+     {
+      "t": "quote",
+      "text": "David dit au Philistin: Tu marches contre moi avec l'épée, la lance et le javelot; et moi, je marche contre toi au nom de l'Éternel des armées, du Dieu de l'armée d'Israël, que tu as insultée."
+     },
+     {
+      "t": "p",
+      "text": "David ne s’est pas appuyé sur la taille ni sur l’habileté. Il s’est appuyé sur Dieu. Joseph Smith a fait de même. Nous le pouvons aussi."
+     }
+    ],
+    "show": "1 Samuel 17:45"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez un pas de foi que vous devez faire. Deuxièmement, demandez à notre Père céleste la force de le faire. Troisièmement, faites ce pas cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Joseph Smith a été appelé de Dieu. Je sais que le sentier qu’il a balisé mène à Jésus-Christ. Je suis reconnaissant de le parcourir. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des repères sur le sentier",
+   "invitations": [
+    "Je vous invite à nommer un pas de foi que vous devez faire.",
+    "Je vous invite à demander à notre Père céleste la force de le faire.",
+    "Je vous invite à faire ce pas cette semaine."
+   ],
+   "blessings": [
+    "Vous serez fortifié.",
+    "Vous avancerez dans la foi.",
+    "Vous suivrez le modèle du prophète."
+   ],
+   "closingVerse": {
+    "ref": "Joshua 1:9",
+    "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
+    "show": "Josué 1:9"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Joseph Smith » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2014"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Joseph Smith » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2014"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Lawrence E. Corbridge, des soixante-dix",
+    "Talk": "« The Prophet Joseph Smith » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2014"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Craig C. Christensen, de la présidence des soixante-dix",
+    "Talk": "« A Choice Seer Will I Raise Up » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Neil L. Andersen, du Collège des douze apôtres",
+    "Talk": "« Joseph Smith » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2014"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Craig C. Christensen, de la présidence des soixante-dix",
+    "Talk": "« A Choice Seer Will I Raise Up » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un charpentier choisit le bon outil",
+    "Story": "Dieu regarde au cœur",
+    "Reference": "1 Samuel 16:7"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Qui était Joseph Smith ?",
+    "Story": "Joseph d’Égypte pardonne",
+    "Reference": "Genèse 50:20"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un procès avec des preuves",
+    "Story": "Pierre et Jean, des hommes sans instruction",
+    "Reference": "Actes 4:13"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un facteur",
+    "Story": "La paix dans la prison de Liberty",
+    "Reference": "Doctrine et Alliances 121:7–8"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Des repères sur le sentier",
+    "Story": "David et le nom du Seigneur",
+    "Reference": "1 Samuel 17:45"
+   }
+  ],
+  "verses": "2 Néphi 3:6, 3:15; Joseph Smith—History 1:22, 1:23, 1:34; Doctrine et Alliances 1:29, 21:4–6, 122:7, 135:3, 121:7–8; 1 Samuel 16:7; Genèse 50:20; Actes 4:13; 1 Samuel 17:45."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

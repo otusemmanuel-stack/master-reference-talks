@@ -1,0 +1,1335 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-priesthood",
+ "title": "La prêtrise",
+ "phase": 5,
+ "order": 5,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un électricien peut avoir tous les bons outils et n’avoir pourtant aucune lumière. Les fils doivent être reliés à la source de courant. La prêtrise est ainsi. Ce n’est ni un titre ni un rôle. C’est le pouvoir et l’autorité de Dieu, donnés à des personnes pour qu’elles bénissent les autres."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La prêtrise est le pouvoir et l’autorité de Dieu. Elle a été rétablie, elle a des clés, et elle sert à bénir tout le monde."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Appelé de Dieu** Personne ne prend cette autorité de lui-même. Dieu appelle, et la personne est ordonnée par ceux qui détiennent l’autorité."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:16",
+       "show": "Jean 15:16",
+       "text": "Ce n'est pas vous qui m'avez choisi; mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit, et que votre fruit demeure, afin que ce que vous demanderez au Père en mon nom, il vous le donne."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsqu’un homme devient détenteur de la prêtrise, il devient un agent du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Un agent agit pour quelqu’un d’autre. C’est tout le point."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Renvoyée du ciel** L’autorité avait été perdue. Puis elle a été rétablie par des messagers célestes, à commencer par Jean-Baptiste."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 13:1",
+       "show": "Doctrine et Alliances 13:1",
+       "text": "À vous, mes compagnons de service, au nom du Messie, je confère la Prêtrise d’Aaron, qui détient les clefs du ministère d’anges, de l’Évangile de repentir et du baptême par immersion pour la rémission des péchés; et cela ne sera plus jamais enlevé de la terre, jusqu’à ce que les fils de Lévi fassent de nouveau une offrande au Seigneur selon la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:72",
+       "show": "Joseph Smith, Histoire 1:72",
+       "text": "Le messager qui nous rendit visite à cette occasion et qui nous conféra cette Prêtrise dit qu’il se nommait Jean, celui-là même qui est appelé Jean-Baptiste dans le Nouveau Testament, qu’il agissait sous la direction de Pierre, Jacques et Jean, lesquels détenaient les clefs de la Prêtrise de Melchisédek, Prêtrise qui, dit-il, nous serait conférée en temps voulu, et que je serais appelé le premier ancien de l’Église, et lui (Oliver Cowdery) le second. C’est le 15 mai 1829 que nous fûmes ordonnés sous la main de ce messager et baptisés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à nous réjouir de ce que les clés de la prêtrise soient de nouveau sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "Cela n’a pas été inventé. Cela a été donné."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les clés** Les clés décident qui peut utiliser l’autorité, et comment. La prêtrise supérieure détient les clés de la connaissance de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:19",
+       "show": "Doctrine et Alliances 84:19",
+       "text": "Et cette plus grande prêtrise administre l’Évangile et détient la clef des mystères du royaume, oui, la clef de la connaissance de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise constituent l’autorité et le pouvoir de présider."
+      },
+      {
+       "t": "p",
+       "text": "Il y a de l’ordre dans la maison de Dieu. Les clés le maintiennent."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le pouvoir dans les ordonnances** Le baptême, la Sainte-Cène, le temple et les bénédictions demandent tous l’autorité de la prêtrise. Par elles, le pouvoir de Dieu nous atteint."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–22",
+       "show": "Doctrine et Alliances 84:20–22",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair; car sans cela, nul ne peut voir la face de Dieu, oui, le Père, et vivre."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise distinguent L’Église de Jésus-Christ des Saints des Derniers Jours de toute autre organisation sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "Les ordonnances ne sont pas une tradition. Ce sont des portes."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Utilisée avec justice** Le pouvoir de la prêtrise n’est pas fait pour l’orgueil ni le contrôle. Le Seigneur a fixé une règle claire."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:36",
+       "show": "Doctrine et Alliances 121:36",
+       "text": "que les droits de la prêtrise sont inséparablement liés aux pouvoirs du ciel et que les pouvoirs du ciel ne peuvent être maîtrisés ou utilisés que selon les principes de la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:41–42",
+       "show": "Doctrine et Alliances 121:41–42",
+       "text": "Aucun pouvoir, aucune influence ne peuvent ou ne devraient être exercés en vertu de la prêtrise autrement que par la persuasion, par la longanimité, par la gentillesse et la douceur, et par l’amour sincère, par la bonté et la connaissance pure qui épanouiront considérablement l’âme sans hypocrisie et sans fausseté —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "C’est un pouvoir divin détenu en dépôt, à utiliser pour le bien de l’œuvre de Dieu en faveur de ses enfants."
+      },
+      {
+       "t": "p",
+       "text": "Détenu en dépôt veut dire que nous n’en sommes pas propriétaires. Nous servons avec elle."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une bénédiction pour tous** La prêtrise est destinée à bénir chaque nation, chaque famille et chaque personne."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 2:9",
+       "show": "Abraham 2:9",
+       "text": "Je ferai de toi une grande nation, je te bénirai au-delà de toute mesure, je rendrai ton nom grand parmi toutes les nations, et tu seras une bénédiction pour ta postérité après toi, en ceci qu’elle portera, de ses mains, ce ministère et cette Prêtrise à toutes les nations,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Melchizedek Priesthood and the Keys » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le pouvoir de la prêtrise existe à la fois dans l’Église et dans la famille."
+      },
+      {
+       "t": "p",
+       "text": "Il a sa place à la maison autant qu’à l’église."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a reçu une bénédiction ou une ordonnance de la prêtrise. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Aaron est appelé",
+    "ref": "Exodus 28:1",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dieu a demandé à Moïse de faire venir Aaron et ses fils pour qu’ils servent comme prêtres."
+     },
+     {
+      "t": "quote",
+      "text": "Fais approcher de toi Aaron, ton frère, et ses fils, et prends-les parmi les enfants d'Israël pour les consacrer à mon service dans le sacerdoce: Aaron et les fils d'Aaron, Nadab, Abihu, Éléazar et Ithamar."
+     },
+     {
+      "t": "p",
+      "text": "Aaron n’a pas choisi ce rôle. Dieu l’a choisi. C’est toujours le modèle de Dieu. Il appelle, et Il donne l’autorité. Et le but est de ministrer, c’est-à-dire de servir."
+     }
+    ],
+    "show": "Exode 28:1"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un moment où une ordonnance ou une bénédiction de la prêtrise vous a aidé. Deuxièmement, remerciez la personne qui l’a donnée. Troisièmement, demandez ce que vous pouvez faire pour servir quelqu’un cette semaine avec l’autorité ou l’aide que vous avez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la prêtrise est le pouvoir de Dieu. Je sais qu’elle a été rétablie par des messagers célestes. Je sais qu’elle bénit les familles et les personnes. Je lui suis reconnaissant. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un électricien et la source de courant",
+   "invitations": [
+    "Je vous invite à penser à un moment où une ordonnance ou une bénédiction de la prêtrise vous a aidé.",
+    "Je vous invite à remercier la personne qui l’a donnée.",
+    "Je vous invite à demander ce que vous pouvez faire pour servir quelqu’un cette semaine."
+   ],
+   "blessings": [
+    "Vous vous souviendrez de la façon dont le Seigneur vous a bénis.",
+    "Un détenteur de la prêtrise sentira votre reconnaissance.",
+    "Vous serez une bénédiction pour quelqu’un d’autre."
+   ],
+   "closingVerse": {
+    "ref": "D&C 84:88",
+    "text": "Et là où quiconque vous reçoit je serai aussi, car j’irai devant votre face, je serai à votre droite et à votre gauche, et mon Esprit sera dans votre cœur, et mes anges seront tout autour de vous pour vous soutenir.",
+    "show": "Doctrine et Alliances 84:88"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans une famille, il faut que quelqu’un ait les clés de la voiture. Ce n’est pas une question de valeur. C’est une question d’ordre et de confiance. La maison de Dieu a aussi des clés, et elles détiennent quelque chose de bien plus grand. Elles ouvrent la voie au pouvoir de Dieu pour tous ses enfants."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La prêtrise n’est pas une question de rang. C’est l’autorité qui vient de Dieu, utilisée avec amour, pour bénir les autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une autorité donnée, non prise** Le Seigneur choisit ses serviteurs. Il en a été ainsi depuis l’époque d’Aaron jusqu’à nos jours."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:16",
+       "show": "Jean 15:16",
+       "text": "Ce n'est pas vous qui m'avez choisi; mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit, et que votre fruit demeure, afin que ce que vous demanderez au Père en mon nom, il vous le donne."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsqu’un homme devient détenteur de la prêtrise, il devient un agent du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Il parle pour Quelqu’un d’autre."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Jean-Baptiste revient** Le 15 mai 1829, un messager céleste a imposé les mains à Joseph Smith et à Oliver Cowdery."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 13:1",
+       "show": "Doctrine et Alliances 13:1",
+       "text": "À vous, mes compagnons de service, au nom du Messie, je confère la Prêtrise d’Aaron, qui détient les clefs du ministère d’anges, de l’Évangile de repentir et du baptême par immersion pour la rémission des péchés; et cela ne sera plus jamais enlevé de la terre, jusqu’à ce que les fils de Lévi fassent de nouveau une offrande au Seigneur selon la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:72",
+       "show": "Joseph Smith, Histoire 1:72",
+       "text": "Le messager qui nous rendit visite à cette occasion et qui nous conféra cette Prêtrise dit qu’il se nommait Jean, celui-là même qui est appelé Jean-Baptiste dans le Nouveau Testament, qu’il agissait sous la direction de Pierre, Jacques et Jean, lesquels détenaient les clefs de la Prêtrise de Melchisédek, Prêtrise qui, dit-il, nous serait conférée en temps voulu, et que je serais appelé le premier ancien de l’Église, et lui (Oliver Cowdery) le second. C’est le 15 mai 1829 que nous fûmes ordonnés sous la main de ce messager et baptisés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à nous réjouir de ce que les clés de la prêtrise soient de nouveau sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "Le ciel s’est penché vers nous, et il le fait encore."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Qui détient les clés** Les clés dirigent la manière dont la prêtrise est utilisée. Elles sont détenues par le prophète et par ceux qu’il autorise."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:19",
+       "show": "Doctrine et Alliances 84:19",
+       "text": "Et cette plus grande prêtrise administre l’Évangile et détient la clef des mystères du royaume, oui, la clef de la connaissance de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise constituent l’autorité et le pouvoir de présider."
+      },
+      {
+       "t": "p",
+       "text": "Un bon ordre permet à chacun de servir en sécurité."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Là où le pouvoir se manifeste** Le pouvoir de Dieu est révélé par les ordonnances. Sans elles, nous ne pouvons pas entrer en sa présence."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–22",
+       "show": "Doctrine et Alliances 84:20–22",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair; car sans cela, nul ne peut voir la face de Dieu, oui, le Père, et vivre."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise distinguent L’Église de Jésus-Christ des Saints des Derniers Jours de toute autre organisation sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "Chaque alliance que nous faisons repose sur ce pouvoir."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Doux, jamais forcé** Le Seigneur dit que cette autorité ne doit jamais être utilisée avec contrainte. Elle est utilisée avec amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:36",
+       "show": "Doctrine et Alliances 121:36",
+       "text": "que les droits de la prêtrise sont inséparablement liés aux pouvoirs du ciel et que les pouvoirs du ciel ne peuvent être maîtrisés ou utilisés que selon les principes de la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:41–42",
+       "show": "Doctrine et Alliances 121:41–42",
+       "text": "Aucun pouvoir, aucune influence ne peuvent ou ne devraient être exercés en vertu de la prêtrise autrement que par la persuasion, par la longanimité, par la gentillesse et la douceur, et par l’amour sincère, par la bonté et la connaissance pure qui épanouiront considérablement l’âme sans hypocrisie et sans fausseté —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "C’est un pouvoir divin détenu en dépôt, à utiliser pour le bien de l’œuvre de Dieu en faveur de ses enfants."
+      },
+      {
+       "t": "p",
+       "text": "Si nous perdons l’amour, nous perdons le pouvoir."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Qui atteint chaque foyer** La bénédiction de la prêtrise a été promise pour bénir toutes les nations. Cela inclut votre famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 2:9",
+       "show": "Abraham 2:9",
+       "text": "Je ferai de toi une grande nation, je te bénirai au-delà de toute mesure, je rendrai ton nom grand parmi toutes les nations, et tu seras une bénédiction pour ta postérité après toi, en ceci qu’elle portera, de ses mains, ce ministère et cette Prêtrise à toutes les nations,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Melchizedek Priesthood and the Keys » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le pouvoir de la prêtrise existe à la fois dans l’Église et dans la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le foyer est un lieu de pouvoir de la prêtrise."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a été mis à part, ordonné ou béni pour servir. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Sept hommes mis à part",
+    "ref": "Acts 6:5–6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "L’Église primitive avait besoin d’aide. Ils ont choisi sept hommes bons. Les apôtres ont prié et leur ont imposé les mains."
+     },
+     {
+      "t": "quote",
+      "text": "Cette proposition plut à toute l'assemblée. Ils élurent Étienne, homme plein de foi et d'Esprit-Saint, Philippe, Prochore, Nicanor, Timon, Parménas, et Nicolas, prosélyte d'Antioche. Ils les présentèrent aux apôtres, qui, après avoir prié, leur imposèrent les mains."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont été choisis, on a prié pour eux et ils ont été mis à part par l’imposition des mains. Ce modèle est encore utilisé aujourd’hui."
+     }
+    ],
+    "show": "Actes 6:5–6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, découvrez comment une personne est mise à part dans votre paroisse ou votre branche. Deuxièmement, apprenez quelles clés vos dirigeants locaux détiennent. Troisièmement, remerciez un dirigeant qui vous a servi."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu a rendu la prêtrise à la terre. Je sais qu’elle sert à bénir, et non à dominer. Je suis reconnaissant envers ceux qui servent. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Les clés de la voiture",
+   "invitations": [
+    "Je vous invite à découvrir comment une personne est mise à part dans votre paroisse ou votre branche.",
+    "Je vous invite à apprendre quelles clés vos dirigeants locaux détiennent.",
+    "Je vous invite à remercier un dirigeant qui vous a servi."
+   ],
+   "blessings": [
+    "Vous comprendrez comment le Seigneur organise son Église.",
+    "Vous soutiendrez vos dirigeants avec plus de foi.",
+    "Un dirigeant sentira votre reconnaissance."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 65:2",
+    "text": "Les clefs du royaume de Dieu sont remises à l’homme sur la terre, et c’est de là que l’Évangile roulera jusqu’aux extrémités de la terre, comme la pierre, détachée de la montagne sans le secours d’aucune main, roulera jusqu’à remplir toute la terre.",
+    "show": "Doctrine et Alliances 65:2"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un soldat n’a pas besoin d’être grand pour arrêter la circulation. S’il se tient sur la route, en uniforme, et tient le signal, les conducteurs s’arrêtent. Pourquoi ? Parce qu’il agit sous autorité. La prêtrise fonctionne de la même manière. Celui qui la détient parle et agit au nom de Jésus-Christ."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La prêtrise est un pouvoir emprunté. Elle appartient à Dieu, et Il la prête à des personnes qu’Il appelle, afin qu’elles bénissent les autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’autorité d’en haut** L’autorité de la prêtrise est donnée par Dieu par l’intermédiaire de ceux qui la détiennent. On ne peut pas la revendiquer."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:16",
+       "show": "Jean 15:16",
+       "text": "Ce n'est pas vous qui m'avez choisi; mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit, et que votre fruit demeure, afin que ce que vous demanderez au Père en mon nom, il vous le donne."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsqu’un homme devient détenteur de la prêtrise, il devient un agent du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "C’est un appel à Le représenter dignement."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La ligne a été rebranchée** Jean-Baptiste est apparu à Joseph Smith et à Oliver Cowdery et leur a donné la Prêtrise d’Aaron. Il leur a dit que Pierre, Jacques et Jean leur donneraient davantage."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 13:1",
+       "show": "Doctrine et Alliances 13:1",
+       "text": "À vous, mes compagnons de service, au nom du Messie, je confère la Prêtrise d’Aaron, qui détient les clefs du ministère d’anges, de l’Évangile de repentir et du baptême par immersion pour la rémission des péchés; et cela ne sera plus jamais enlevé de la terre, jusqu’à ce que les fils de Lévi fassent de nouveau une offrande au Seigneur selon la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:72",
+       "show": "Joseph Smith, Histoire 1:72",
+       "text": "Le messager qui nous rendit visite à cette occasion et qui nous conféra cette Prêtrise dit qu’il se nommait Jean, celui-là même qui est appelé Jean-Baptiste dans le Nouveau Testament, qu’il agissait sous la direction de Pierre, Jacques et Jean, lesquels détenaient les clefs de la Prêtrise de Melchisédek, Prêtrise qui, dit-il, nous serait conférée en temps voulu, et que je serais appelé le premier ancien de l’Église, et lui (Oliver Cowdery) le second. C’est le 15 mai 1829 que nous fûmes ordonnés sous la main de ce messager et baptisés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à nous réjouir de ce que les clés de la prêtrise soient de nouveau sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "La chaîne d’autorité remonte jusqu’au Sauveur."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les clés donnent la direction** Le soldat a besoin d’ordres venus d’en haut. Les clés de la prêtrise sont ces ordres. Elles nous disent comment et quand l’autorité est utilisée."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:19",
+       "show": "Doctrine et Alliances 84:19",
+       "text": "Et cette plus grande prêtrise administre l’Évangile et détient la clef des mystères du royaume, oui, la clef de la connaissance de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise constituent l’autorité et le pouvoir de présider."
+      },
+      {
+       "t": "p",
+       "text": "Les clés gardent l’œuvre sûre et ordonnée."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que l’autorité rend possible** Les ordonnances comme le baptême et les alliances du temple dépendent de l’autorité de la prêtrise. Par elles, nous recevons le pouvoir de Dieu dans notre vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–22",
+       "show": "Doctrine et Alliances 84:20–22",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair; car sans cela, nul ne peut voir la face de Dieu, oui, le Père, et vivre."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise distinguent L’Église de Jésus-Christ des Saints des Derniers Jours de toute autre organisation sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "C’est ce qui distingue l’Église."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La norme pour ceux qui servent** L’uniforme ne signifie rien si celui qui le porte se conduit mal. Le Seigneur demande la patience, la bonté et l’amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:36",
+       "show": "Doctrine et Alliances 121:36",
+       "text": "que les droits de la prêtrise sont inséparablement liés aux pouvoirs du ciel et que les pouvoirs du ciel ne peuvent être maîtrisés ou utilisés que selon les principes de la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:41–42",
+       "show": "Doctrine et Alliances 121:41–42",
+       "text": "Aucun pouvoir, aucune influence ne peuvent ou ne devraient être exercés en vertu de la prêtrise autrement que par la persuasion, par la longanimité, par la gentillesse et la douceur, et par l’amour sincère, par la bonté et la connaissance pure qui épanouiront considérablement l’âme sans hypocrisie et sans fausseté —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "C’est un pouvoir divin détenu en dépôt, à utiliser pour le bien de l’œuvre de Dieu en faveur de ses enfants."
+      },
+      {
+       "t": "p",
+       "text": "La confiance se mérite chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un pouvoir pour une famille et pour un monde** Les bénédictions de la prêtrise atteignent toutes les nations. Elles atteignent chaque foyer qui les recherche."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 2:9",
+       "show": "Abraham 2:9",
+       "text": "Je ferai de toi une grande nation, je te bénirai au-delà de toute mesure, je rendrai ton nom grand parmi toutes les nations, et tu seras une bénédiction pour ta postérité après toi, en ceci qu’elle portera, de ses mains, ce ministère et cette Prêtrise à toutes les nations,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Melchizedek Priesthood and the Keys » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le pouvoir de la prêtrise existe à la fois dans l’Église et dans la famille."
+      },
+      {
+       "t": "p",
+       "text": "Ce pouvoir est pour les cuisines et les chambres, pas seulement pour les chapelles."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un a agi avec autorité et avec bonté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La foi du centurion",
+    "ref": "Matthew 8:8–10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un officier romain a demandé à Jésus de guérir son serviteur. Il comprenait l’autorité mieux que quiconque."
+     },
+     {
+      "t": "quote",
+      "text": "Le centenier répondit: Seigneur, je ne suis pas digne que tu entres sous mon toit; mais dis seulement un mot, et mon serviteur sera guéri. Car, moi qui suis soumis à des supérieurs, j'ai des soldats sous mes ordres; et je dis à l'un: Va! et il va; à l'autre: Viens! et il vient; et à mon serviteur: Fais cela! et il le fait. Après l'avoir entendu, Jésus fut dans l'étonnement, et il dit à ceux qui le suivaient: Je vous le dis en vérité, même en Israël je n'ai pas trouvé une aussi grande foi."
+     },
+     {
+      "t": "p",
+      "text": "Le centurion savait que la vraie autorité vient d’en haut, et qu’elle agit. Il avait pleinement confiance en l’autorité de Jésus-Christ. Nous le pouvons aussi."
+     }
+    ],
+    "show": "Matthieu 8:8–10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à l’autorité sous laquelle vous servez dans votre propre appel ou rôle. Deuxièmement, demandez comment vous pouvez faire ce travail avec plus d’amour. Troisièmement, priez pour ceux qui détiennent des clés sur vous et votre famille."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la prêtrise est réelle. Je sais que c’est l’autorité de Dieu, et qu’Il la donne pour servir les autres. J’ai vu son pouvoir bénir ma vie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un soldat agissant sous autorité",
+   "invitations": [
+    "Je vous invite à penser à l’autorité sous laquelle vous servez dans votre propre appel ou rôle.",
+    "Je vous invite à demander comment vous pouvez faire ce travail avec plus d’amour.",
+    "Je vous invite à prier pour ceux qui détiennent des clés sur vous et votre famille."
+   ],
+   "blessings": [
+    "Vous servirez avec plus d’amour.",
+    "Vous sentirez le soutien du Seigneur.",
+    "Vos dirigeants seront fortifiés."
+   ],
+   "closingVerse": {
+    "ref": "Hebrews 13:17",
+    "text": "Obéissez à vos conducteurs et ayez pour eux de la déférence, car ils veillent sur vos âmes comme devant en rendre compte; qu'il en soit ainsi, afin qu'ils le fassent avec joie, et non en gémissant, ce qui ne vous serait d'aucun avantage.",
+    "show": "Hébreux 13:17"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un fleuve a des rives. Les rives n’affaiblissent pas le fleuve. Elles lui donnent une direction et de la force. Sans rives, l’eau s’étale et ne va nulle part. La prêtrise de Dieu a aussi des rives : l’appel, les clés et la justice. Elles ne limitent pas son pouvoir. Elles le dirigent pour bénir."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La prêtrise a de l’ordre, un but et des limites. Cela en fait un canal sûr et puissant du pouvoir de Dieu."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La source** La prêtrise vient de Dieu. Des personnes sont appelées à la porter plus loin."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:16",
+       "show": "Jean 15:16",
+       "text": "Ce n'est pas vous qui m'avez choisi; mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit, et que votre fruit demeure, afin que ce que vous demanderez au Père en mon nom, il vous le donne."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsqu’un homme devient détenteur de la prêtrise, il devient un agent du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le fleuve naît dans les montagnes du ciel."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La source a été découverte de nouveau** Après un long silence, l’autorité de la prêtrise a de nouveau coulé par l’intermédiaire de messagers célestes."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 13:1",
+       "show": "Doctrine et Alliances 13:1",
+       "text": "À vous, mes compagnons de service, au nom du Messie, je confère la Prêtrise d’Aaron, qui détient les clefs du ministère d’anges, de l’Évangile de repentir et du baptême par immersion pour la rémission des péchés; et cela ne sera plus jamais enlevé de la terre, jusqu’à ce que les fils de Lévi fassent de nouveau une offrande au Seigneur selon la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:72",
+       "show": "Joseph Smith, Histoire 1:72",
+       "text": "Le messager qui nous rendit visite à cette occasion et qui nous conféra cette Prêtrise dit qu’il se nommait Jean, celui-là même qui est appelé Jean-Baptiste dans le Nouveau Testament, qu’il agissait sous la direction de Pierre, Jacques et Jean, lesquels détenaient les clefs de la Prêtrise de Melchisédek, Prêtrise qui, dit-il, nous serait conférée en temps voulu, et que je serais appelé le premier ancien de l’Église, et lui (Oliver Cowdery) le second. C’est le 15 mai 1829 que nous fûmes ordonnés sous la main de ce messager et baptisés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à nous réjouir de ce que les clés de la prêtrise soient de nouveau sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "L’eau coule de nouveau."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La première rive : les clés** Les clés guident le courant. Elles sont détenues par ceux qui sont autorisés à diriger."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:19",
+       "show": "Doctrine et Alliances 84:19",
+       "text": "Et cette plus grande prêtrise administre l’Évangile et détient la clef des mystères du royaume, oui, la clef de la connaissance de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise constituent l’autorité et le pouvoir de présider."
+      },
+      {
+       "t": "p",
+       "text": "Les clés font en sorte que le pouvoir aille là où le Seigneur le veut."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que le fleuve arrose** Les champs qu’il nourrit sont les ordonnances. Chacune est une façon de faire entrer le pouvoir de Dieu dans une vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–22",
+       "show": "Doctrine et Alliances 84:20–22",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair; car sans cela, nul ne peut voir la face de Dieu, oui, le Père, et vivre."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise distinguent L’Église de Jésus-Christ des Saints des Derniers Jours de toute autre organisation sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "Pas d’ordonnances, pas de récolte de bénédictions."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La deuxième rive : la justice** Le Seigneur limite la manière dont le pouvoir peut être utilisé. Il ne coule que par la patience, la bonté et l’amour."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:36",
+       "show": "Doctrine et Alliances 121:36",
+       "text": "que les droits de la prêtrise sont inséparablement liés aux pouvoirs du ciel et que les pouvoirs du ciel ne peuvent être maîtrisés ou utilisés que selon les principes de la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:41–42",
+       "show": "Doctrine et Alliances 121:41–42",
+       "text": "Aucun pouvoir, aucune influence ne peuvent ou ne devraient être exercés en vertu de la prêtrise autrement que par la persuasion, par la longanimité, par la gentillesse et la douceur, et par l’amour sincère, par la bonté et la connaissance pure qui épanouiront considérablement l’âme sans hypocrisie et sans fausseté —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "C’est un pouvoir divin détenu en dépôt, à utiliser pour le bien de l’œuvre de Dieu en faveur de ses enfants."
+      },
+      {
+       "t": "p",
+       "text": "Les rives protègent tous ceux qui sont en aval."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Où le fleuve aboutit** Il atteint les familles, les foyers et les gens partout."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 2:9",
+       "show": "Abraham 2:9",
+       "text": "Je ferai de toi une grande nation, je te bénirai au-delà de toute mesure, je rendrai ton nom grand parmi toutes les nations, et tu seras une bénédiction pour ta postérité après toi, en ceci qu’elle portera, de ses mains, ce ministère et cette Prêtrise à toutes les nations,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Melchizedek Priesthood and the Keys » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le pouvoir de la prêtrise existe à la fois dans l’Église et dans la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le but est un foyer béni."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un a reçu une responsabilité et l’a bien assumée. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Josué reçoit une charge",
+    "ref": "Numbers 27:18–19",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Moïse approchait de la fin de sa vie. Le Seigneur lui a dit de mettre Josué à part."
+     },
+     {
+      "t": "quote",
+      "text": "L'Éternel dit à Moïse: Prends Josué, fils de Nun, homme en qui réside l'esprit; et tu poseras ta main sur lui. Tu le placeras devant le sacrificateur Éléazar et devant toute l'assemblée, et tu lui donneras des ordres sous leurs yeux."
+     },
+     {
+      "t": "p",
+      "text": "L’autorité a été transmise ouvertement, par l’imposition des mains, sous les yeux du peuple. Dieu ne cache pas comment elle est donnée. Il est ouvert sur le modèle."
+     }
+    ],
+    "show": "Nombres 27:18–19"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez à un détenteur de la prêtrise que vous connaissez ce que son rôle représente pour lui. Deuxièmement, écoutez ce qu’il dit. Troisièmement, dites-lui une façon dont son service vous a aidé."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la prêtrise est le pouvoir de Dieu avec l’ordre de Dieu. Je sais qu’elle coule avec amour. Je suis reconnaissant envers les dirigeants, les pères, les fils et les frères qui la portent. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un fleuve et ses rives",
+   "invitations": [
+    "Je vous invite à demander à un détenteur de la prêtrise que vous connaissez ce que son rôle représente pour lui.",
+    "Je vous invite à écouter ce qu’il dit.",
+    "Je vous invite à lui dire une façon dont son service vous a aidé."
+   ],
+   "blessings": [
+    "Vous comprendrez mieux la prêtrise.",
+    "Il sentira votre respect.",
+    "Votre reconnaissance fortifiera votre paroisse ou votre branche."
+   ],
+   "closingVerse": {
+    "ref": "Mark 10:45",
+    "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs.",
+    "show": "Marc 10:45"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un gardien de phare ne possède pas la lumière. Il l’entretient. Il garde la lampe propre, la vitre claire et le faisceau tournant. La prêtrise est la lumière de Dieu, et ceux qui la détiennent en sont les gardiens. Leur tâche est de l’entretenir et de la laisser briller pour les autres."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La prêtrise est la lumière de Dieu. Nous en sommes les gardiens, non les propriétaires. Nous l’entretenons pour que les autres puissent voir leur chemin vers la maison."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le gardien est désigné** Un gardien ne se désigne pas lui-même. Dieu appelle ses serviteurs."
+      },
+      {
+       "t": "verse",
+       "ref": "Hebrews 5:4",
+       "show": "Hébreux 5:4",
+       "text": "Nul ne s'attribue cette dignité, s'il n'est appelé de Dieu, comme le fut Aaron."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:16",
+       "show": "Jean 15:16",
+       "text": "Ce n'est pas vous qui m'avez choisi; mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit, et que votre fruit demeure, afin que ce que vous demanderez au Père en mon nom, il vous le donne."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que lorsqu’un homme devient détenteur de la prêtrise, il devient un agent du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "La lumière est à Lui. Nous sommes ses agents."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La lumière a été rallumée** Pendant un temps, la lampe était éteinte. Puis des messagers célestes l’ont rallumée."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 13:1",
+       "show": "Doctrine et Alliances 13:1",
+       "text": "À vous, mes compagnons de service, au nom du Messie, je confère la Prêtrise d’Aaron, qui détient les clefs du ministère d’anges, de l’Évangile de repentir et du baptême par immersion pour la rémission des péchés; et cela ne sera plus jamais enlevé de la terre, jusqu’à ce que les fils de Lévi fassent de nouveau une offrande au Seigneur selon la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Joseph Smith—History 1:72",
+       "show": "Joseph Smith, Histoire 1:72",
+       "text": "Le messager qui nous rendit visite à cette occasion et qui nous conféra cette Prêtrise dit qu’il se nommait Jean, celui-là même qui est appelé Jean-Baptiste dans le Nouveau Testament, qu’il agissait sous la direction de Pierre, Jacques et Jean, lesquels détenaient les clefs de la Prêtrise de Melchisédek, Prêtrise qui, dit-il, nous serait conférée en temps voulu, et que je serais appelé le premier ancien de l’Église, et lui (Oliver Cowdery) le second. C’est le 15 mai 1829 que nous fûmes ordonnés sous la main de ce messager et baptisés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a invité à nous réjouir de ce que les clés de la prêtrise soient de nouveau sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "La promesse dit qu’elle ne sera plus jamais retirée."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les clés de la tour** Il y a une clé de la salle de la lampe. Les clés de la prêtrise sont détenues par les prophètes et par ceux qu’ils autorisent."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:19",
+       "show": "Doctrine et Alliances 84:19",
+       "text": "Et cette plus grande prêtrise administre l’Évangile et détient la clef des mystères du royaume, oui, la clef de la connaissance de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise constituent l’autorité et le pouvoir de présider."
+      },
+      {
+       "t": "p",
+       "text": "Un gardien sans clés ne peut pas faire le travail."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le faisceau qui guide les navires** Les ordonnances sont la façon dont la lumière de Dieu nous atteint. Elles montrent le chemin de la maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 84:20–22",
+       "show": "Doctrine et Alliances 84:20–22",
+       "text": "C’est pourquoi, le pouvoir de la divinité se manifeste dans ses ordonnances. Et sans ses ordonnances, et l’autorité de la prêtrise, le pouvoir de la divinité ne se manifeste pas aux hommes dans la chair; car sans cela, nul ne peut voir la face de Dieu, oui, le Père, et vivre."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, a donné cet enseignement dans son discours « Rejoice in the Gift of Priesthood Keys » (titre original anglais) à la conférence générale d’avril 2024."
+      },
+      {
+       "t": "p",
+       "text": "Les clés de la prêtrise distinguent L’Église de Jésus-Christ des Saints des Derniers Jours de toute autre organisation sur la terre."
+      },
+      {
+       "t": "p",
+       "text": "Un navire voit la lumière et sait de quel côté tourner."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Garder la vitre propre** Si la vitre est sale, la lumière ne peut pas briller. Si un gardien est orgueilleux ou dur, le pouvoir s’affaiblit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:36",
+       "show": "Doctrine et Alliances 121:36",
+       "text": "que les droits de la prêtrise sont inséparablement liés aux pouvoirs du ciel et que les pouvoirs du ciel ne peuvent être maîtrisés ou utilisés que selon les principes de la justice."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 121:41–42",
+       "show": "Doctrine et Alliances 121:41–42",
+       "text": "Aucun pouvoir, aucune influence ne peuvent ou ne devraient être exercés en vertu de la prêtrise autrement que par la persuasion, par la longanimité, par la gentillesse et la douceur, et par l’amour sincère, par la bonté et la connaissance pure qui épanouiront considérablement l’âme sans hypocrisie et sans fausseté —"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Powers of the Priesthood » (titre original anglais) à la conférence générale d’avril 2018."
+      },
+      {
+       "t": "p",
+       "text": "C’est un pouvoir divin détenu en dépôt, à utiliser pour le bien de l’œuvre de Dieu en faveur de ses enfants."
+      },
+      {
+       "t": "p",
+       "text": "Nous gardons la vitre propre en vivant bien et en aimant les autres."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lumière pour chaque rivage** La lumière est pour chaque nation et chaque famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 2:9",
+       "show": "Abraham 2:9",
+       "text": "Je ferai de toi une grande nation, je te bénirai au-delà de toute mesure, je rendrai ton nom grand parmi toutes les nations, et tu seras une bénédiction pour ta postérité après toi, en ceci qu’elle portera, de ses mains, ce ministère et cette Prêtrise à toutes les nations,"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, a donné cet enseignement dans son discours « The Melchizedek Priesthood and the Keys » (titre original anglais) à la conférence générale d’avril 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le pouvoir de la prêtrise existe à la fois dans l’Église et dans la famille."
+      },
+      {
+       "t": "p",
+       "text": "Elle brille aussi dans le foyer."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un a pris soin de quelque chose pour le bien d’un autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Un modèle pour ceux qui servent",
+    "ref": "Doctrine and Covenants 121:45",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le Seigneur a donné un modèle simple pour détenir son pouvoir."
+     },
+     {
+      "t": "quote",
+      "text": "Que tes entrailles soient également remplies de charité envers tous les hommes et envers les frères en la foi, et que la vertu orne sans cesse tes pensées; alors ton assurance deviendra grande en la présence de Dieu, et la doctrine de la prêtrise se distillera sur ton âme comme la rosée des cieux."
+     },
+     {
+      "t": "p",
+      "text": "La charité et la vertu viennent d’abord. Puis vient la confiance. Puis la doctrine de la prêtrise vient doucement, comme la rosée. C’est ainsi que se forment les gardiens."
+     }
+    ],
+    "show": "Doctrine et Alliances 121:45"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une façon de montrer plus de charité cette semaine. Deuxièmement, surveillez vos pensées et gardez-les pures. Troisièmement, priez pour avoir confiance en la présence de Dieu."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la prêtrise est la lumière de Dieu et qu’Il nous fait confiance pour l’entretenir. Je sais qu’elle a été rétablie. Je sais qu’elle bénit les foyers et les nations. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un gardien de phare",
+   "invitations": [
+    "Je vous invite à choisir une façon de montrer plus de charité cette semaine.",
+    "Je vous invite à surveiller vos pensées et à les garder pures.",
+    "Je vous invite à prier pour avoir confiance en la présence de Dieu."
+   ],
+   "blessings": [
+    "Votre cœur sera rempli de charité.",
+    "Votre confiance deviendra forte.",
+    "Le Saint-Esprit sera votre compagnon constant."
+   ],
+   "closingVerse": {
+    "ref": "Moroni 7:47",
+    "text": "Mais la charité est l’amour pur du Christ, et elle subsiste à jamais; et tout ira bien pour quiconque sera trouvé la possédant au dernier jour.",
+    "show": "Moroni 7:47"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence",
+    "Talk": "« The Powers of the Priesthood » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président Russell M. Nelson, président de l’Église",
+    "Talk": "« Rejoice in the Gift of Priesthood Keys » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Russell M. Nelson, président de l’Église",
+    "Talk": "« Rejoice in the Gift of Priesthood Keys » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Russell M. Nelson, président de l’Église",
+    "Talk": "« Rejoice in the Gift of Priesthood Keys » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2024"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence",
+    "Talk": "« The Powers of the Priesthood » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2018"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence",
+    "Talk": "« The Melchizedek Priesthood and the Keys » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2020"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un électricien et la source de courant",
+    "Story": "Aaron est appelé",
+    "Reference": "Exode 28:1"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Les clés de la voiture",
+    "Story": "Sept hommes mis à part",
+    "Reference": "Actes 6:5–6"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un soldat agissant sous autorité",
+    "Story": "La foi du centurion",
+    "Reference": "Matthieu 8:8–10"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un fleuve et ses rives",
+    "Story": "Josué reçoit une charge",
+    "Reference": "Nombres 27:18–19"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un gardien de phare",
+    "Story": "Un modèle pour ceux qui servent",
+    "Reference": "Doctrine et Alliances 121:45"
+   }
+  ],
+  "verses": "Hébreux 5:4; Jean 15:16; Doctrine et Alliances 13:1, 84:19–22, 121:36, 121:41–42, 121:45; Joseph Smith—History 1:72; Abraham 2:9; Exode 28:1; Actes 6:5–6; Matthieu 8:8–10; Nombres 27:18–19."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

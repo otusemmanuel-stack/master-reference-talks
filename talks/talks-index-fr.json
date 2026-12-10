@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 6,
- "count": 20,
+ "indexVersion": 7,
+ "count": 23,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -163,6 +163,30 @@
    "order": 2,
    "file": "fr/the-restoration.json",
    "bytes": 67281
+  },
+  {
+   "id": "the-first-vision",
+   "title": "La première vision",
+   "phase": 5,
+   "order": 3,
+   "file": "fr/the-first-vision.json",
+   "bytes": 69647
+  },
+  {
+   "id": "joseph-smith",
+   "title": "Joseph Smith",
+   "phase": 5,
+   "order": 4,
+   "file": "fr/joseph-smith.json",
+   "bytes": 68504
+  },
+  {
+   "id": "the-priesthood",
+   "title": "La prêtrise",
+   "phase": 5,
+   "order": 5,
+   "file": "fr/the-priesthood.json",
+   "bytes": 61455
   }
  ]
 }
