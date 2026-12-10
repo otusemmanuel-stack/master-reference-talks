@@ -1,0 +1,1305 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "family",
+ "title": "La famille",
+ "phase": 10,
+ "order": 1,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Regardez de près une vieille courtepointe. Chaque carré est différent. Certains sont vifs. D’autres sont délavés. Quelques-uns sont usés jusqu’à la trame. Seul, chaque carré est petit. Mais cousus ensemble, ils forment une couverture qui garde toute une famille au chaud."
+    },
+    {
+     "t": "p",
+     "text": "Une famille est comme cette courtepointe. Deux membres ne sont jamais pareils, et aucune famille n’est parfaite. Pourtant, Dieu nous a placés ensemble exprès. Voyons pourquoi cela compte."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La famille n’est pas une partie secondaire du plan de Dieu. Elle en est le centre. Nous nous appartenons les uns aux autres, et nous appartenons à Dieu. Avec son aide, nous pouvons être cousus ensemble d’une manière qui dure."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La famille est au centre de la courtepointe.** Une bonne courtepointe a un motif, et tout est cousu autour de lui. Dans l’Évangile, la famille est ce centre. L’œuvre de Dieu est bâtie autour des parents, des enfants et des liens entre eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la doctrine de L’Église de Jésus-Christ des Saints des Derniers Jours est centrée sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "La famille est au cœur du motif."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque carré a sa place.** Aucun carré n’est laissé de côté dans une courtepointe. Chacun de nous appartient à une famille et à la famille de Dieu. Nous étions connus et aimés avant de venir sur la terre. Cela donne à chacun de nous une place."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Notre relation avec Dieu et le but de notre vie mortelle s’expliquent en termes de famille."
+      },
+      {
+       "t": "p",
+       "text": "Nous sommes enfants de Dieu, et cela nous donne une place."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Cousue pour durer.** Une courtepointe peut durer des générations si les coutures sont solides. Dieu nous offre un lien qui dure au-delà de cette vie. Par le temple, les familles peuvent être scellées ensemble pour l’éternité."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:48",
+       "show": "Doctrine et Alliances 138:48",
+       "text": "préfigurant la grande œuvre qui se ferait dans les temples du Seigneur, dans la dispensation de la plénitude des temps, pour la rédemption des morts et le scellement des enfants à leurs parents, de peur que la terre entière ne fût frappée de malédiction et totalement dévastée à sa venue."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est essentiel à notre doctrine sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est la façon de faire durer la couture."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Assemblée par un travail commun.** Une courtepointe se réalise quand de nombreuses mains y travaillent. Les familles s’unissent de la même manière. Quand nous faisons ensemble des choses qui ont du sens, nous apprenons à nous aimer et à nous servir les uns les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:15",
+       "show": "Mosiah 4:15",
+       "text": "Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les familles s’unissent quand elles font ensemble des choses qui ont du sens."
+      },
+      {
+       "t": "p",
+       "text": "Un travail commun fait des coutures solides."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les moments chaleureux tiennent les coutures.** Une courtepointe est faite pour réchauffer quelqu’un. Les souvenirs heureux font de même pour une famille. Un repas, un rire ou une prière tranquille ensemble peuvent garder une famille proche les jours difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:12",
+       "show": "1 Néphi 8:12",
+       "text": "Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les expériences familiales heureuses renforcent les liens familiaux."
+      },
+      {
+       "t": "p",
+       "text": "La joie partagée est une joie qui tient."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une courtepointe stable dans une saison froide.** Quand le monde devient froid, une courtepointe donne une chaleur régulière. Vivre selon les modèles de Dieu apporte de la stabilité à une famille et au monde qui l’entoure. Josué a choisi cette voie pour sa maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family Proclamation: Words from God » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces modèles divins de justice mènent à la stabilité dans notre vie individuelle, dans nos familles et dans la société."
+      },
+      {
+       "t": "p",
+       "text": "Les modèles de Dieu apportent une chaleur régulière."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa famille est restée unie ou s’est rapprochée. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph pardonne à ses frères",
+    "ref": "Genesis 45:5, 15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les frères de Joseph l’avaient vendu. Des années plus tard, ils se tenaient devant lui, effrayés. Joseph ne les a pas repoussés. Il leur a dit que Dieu avait un but, et il les a embrassés."
+     },
+     {
+      "t": "quote",
+      "text": "Maintenant, ne vous affligez pas, et ne soyez pas fâchés de m'avoir vendu pour être conduit ici, car c'est pour vous sauver la vie que Dieu m'a envoyé devant vous. Il embrassa aussi tous ses frères, en pleurant. Après quoi, ses frères s'entretinrent avec lui."
+     },
+     {
+      "t": "p",
+      "text": "Une famille déchirée a été recousue par le pardon."
+     }
+    ],
+    "show": "Genèse 45:5, 15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un membre de votre famille dont vous voulez vous rapprocher. Prévoyez une petite chose à faire avec lui cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, partagez un souvenir heureux avec votre famille. Demandez-leur d’en partager un des leurs."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si un lien familial est déchiré, faites un pas pour le réparer. Si c’est trop lourd, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous place dans des familles exprès. Je sais que nos liens familiaux peuvent durer au-delà de cette vie. J’ai senti son amour à travers les personnes les plus proches de moi. Je sais que Jésus-Christ peut guérir ce qui est déchiré et fortifier ce qui est faible. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une courtepointe",
+   "invitations": [
+    "Je vous invite à penser à un membre de votre famille dont vous voulez vous rapprocher.",
+    "Je vous invite à prévoir une petite chose à faire avec lui cette semaine.",
+    "Je vous invite à faire un pas pour réparer un lien familial s’il a été déchiré."
+   ],
+   "blessings": [
+    "Vous vous rapprocherez.",
+    "Vous sentirez plus d’amour à la maison.",
+    "Vous trouverez la guérison."
+   ],
+   "closingVerse": {
+    "ref": "Colossians 3:12-14",
+    "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience. Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection.",
+    "show": "Colossiens 3:12–14"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un jardin familial fait quelque chose de discret. Il donne à chacun une raison d’être dehors ensemble. L’un arrache les mauvaises herbes. Un autre arrose. Un enfant trouve un ver et tout le monde rit. Des mois plus tard, la famille s’assoit devant un repas qu’elle a fait pousser elle-même."
+    },
+    {
+     "t": "p",
+     "text": "Les familles grandissent de façon semblable. Elles ont besoin de temps, de soin et d’un travail commun. Voyons ce que Dieu enseigne sur le jardin de la famille."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Une famille est quelque chose que nous cultivons, pas seulement quelque chose que nous avons. Dieu a fait des familles le centre de son plan, et Il nous donne ce qu’il faut pour les aider à grandir."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le jardin est le cœur de la cour.** Un jardin n’est pas la partie accessoire d’une cour. Pour beaucoup de foyers, c’en est le centre. Dans l’Évangile, la famille est aussi le centre. Le plan de Dieu est bâti autour d’elle."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la doctrine de L’Église de Jésus-Christ des Saints des Derniers Jours est centrée sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "La famille est au centre."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque plante appartient au Jardinier.** Chaque plante d’un jardin a une place et un but. Chacun de nous est enfant de Dieu, placé dans une famille. Avant de naître dans un foyer sur la terre, nous Lui appartenions."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Notre relation avec Dieu et le but de notre vie mortelle s’expliquent en termes de famille."
+      },
+      {
+       "t": "p",
+       "text": "Nous grandissons dans un jardin que Dieu a planté."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des racines qui vont plus loin qu’aujourd’hui.** La meilleure partie d’une plante est souvent sous la terre. Nos racines familiales vont au-delà de cette vie. Dans le temple, les familles peuvent être scellées ensemble pour toujours."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:48",
+       "show": "Doctrine et Alliances 138:48",
+       "text": "préfigurant la grande œuvre qui se ferait dans les temples du Seigneur, dans la dispensation de la plénitude des temps, pour la rédemption des morts et le scellement des enfants à leurs parents, de peur que la terre entière ne fût frappée de malédiction et totalement dévastée à sa venue."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est essentiel à notre doctrine sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "Les racines sont profondes."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Travaillez côte à côte.** Un jardin est plus facile quand tout le monde aide. Une tâche partagée rapproche les gens. Se servir les uns les autres à la maison aussi. Faire des choses ensemble transforme des personnes séparées en équipe."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:15",
+       "show": "Mosiah 4:15",
+       "text": "Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les familles s’unissent quand elles font ensemble des choses qui ont du sens."
+      },
+      {
+       "t": "p",
+       "text": "Un travail commun nous rapproche."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Savourez la récolte ensemble.** Une famille qui fait pousser une tomate ensemble savoure la première bouchée. De la même façon, les moments heureux partagés nourrissent une famille. Léhi voulait que sa famille partage la joie qu’il avait trouvée."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:12",
+       "show": "1 Néphi 8:12",
+       "text": "Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les expériences familiales heureuses renforcent les liens familiaux."
+      },
+      {
+       "t": "p",
+       "text": "Les bons souvenirs nourrissent une famille."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un jardin avec un bon sol reste stable.** Un bon sol maintient les plantes debout dans le vent et la pluie. Les voies de Dieu sont comme un bon sol pour une famille. Quand nous les suivons, nos foyers deviennent des lieux stables. Josué a fait ce choix pour sa maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family Proclamation: Words from God » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces modèles divins de justice mènent à la stabilité dans notre vie individuelle, dans nos familles et dans la société."
+      },
+      {
+       "t": "p",
+       "text": "Un bon sol garde une famille debout."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa famille s’est rapprochée. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Un père court accueillir son fils",
+    "ref": "Luke 15:20, 22, 24",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un jeune homme avait quitté la maison et fait beaucoup d’erreurs. Quand il est revenu, son père n’a pas attendu. Il a couru à sa rencontre et l’a accueilli de nouveau dans la famille."
+     },
+     {
+      "t": "quote",
+      "text": "Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa. Mais le père dit à ses serviteurs: Apportez vite la plus belle robe, et l'en revêtez; mettez-lui un anneau au doigt, et des souliers aux pieds. car mon fils que voici était mort, et il est revenu à la vie; il était perdu, et il est retrouvé. Et ils commencèrent à se réjouir."
+     },
+     {
+      "t": "p",
+      "text": "La famille est un lieu où nous pouvons rentrer à la maison."
+     }
+    ],
+    "show": "Luc 15:20, 22, 24"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une activité familiale cette semaine, comme un repas partagé ou une courte promenade. Mettez-la dans le calendrier."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, trouvez un petit travail que vous pouvez faire ensemble, comme cuisiner, nettoyer ou planter. Travaillez côte à côte."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si quelqu’un de votre famille se sent loin, tendez la main avec une parole aimable. Si vous avez besoin de soutien, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous a plantés dans des familles pour nous aider à grandir. Je sais qu’Il veut que nos foyers soient des lieux d’amour. J’ai vu comment du temps passé ensemble peut guérir et fortifier. Je sais que Jésus-Christ bénit les familles qui se tournent vers Lui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un jardin familial",
+   "invitations": [
+    "Je vous invite à choisir une activité familiale cette semaine, comme un repas partagé ou une promenade.",
+    "Je vous invite à trouver un petit travail que vous pouvez faire ensemble.",
+    "Je vous invite à tendre la main avec une parole aimable à quelqu’un qui se sent loin."
+   ],
+   "blessings": [
+    "Vous ferez de bons souvenirs.",
+    "Vous travaillerez en équipe.",
+    "Quelqu’un se sentira pensé."
+   ],
+   "closingVerse": {
+    "ref": "Ephesians 4:32",
+    "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ.",
+    "show": "Éphésiens 4:32"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un seul brin de fil casse facilement. Tordez-en trois ensemble et vous avez un cordon qui peut tenir une lourde charge. Rien n’a changé dans les fils eux-mêmes. Ils sont simplement enroulés ensemble."
+    },
+    {
+     "t": "p",
+     "text": "Une famille peut ressembler à ce cordon. Une personne seule peut se sentir fine. Ensemble, avec Dieu tissé dedans, une famille peut tenir à travers presque tout."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La famille est centrale dans le plan de Dieu. Chaque personne compte, le lien peut durer pour toujours, et le travail de le tisser ensemble vaut la peine."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tout est enroulé autour de la famille.** Un cordon est tenu par ce autour de quoi il est enroulé. Dans le plan de Dieu, ce centre est la famille. Elle façonne la manière dont Il nous enseigne, dont Il nous bénit et ce qu’Il nous demande."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la doctrine de L’Église de Jésus-Christ des Saints des Derniers Jours est centrée sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le cordon est enroulé autour de la famille."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque brin est connu.** Aucun brin d’un cordon n’est anonyme. Chacun de nous est enfant de Dieu. Cette vérité explique qui nous sommes et pourquoi nous sommes ici. Elle explique aussi pourquoi les familles comptent tant."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Notre relation avec Dieu et le but de notre vie mortelle s’expliquent en termes de famille."
+      },
+      {
+       "t": "p",
+       "text": "Nous nous comprenons à travers la famille."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un cordon noué.** Quand une corde est finie, l’extrémité est nouée pour qu’elle ne s’effiloche pas. Le temple fait cela pour les familles. Il les scelle pour que le lien dure au-delà de la mort."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:48",
+       "show": "Doctrine et Alliances 138:48",
+       "text": "préfigurant la grande œuvre qui se ferait dans les temples du Seigneur, dans la dispensation de la plénitude des temps, pour la rédemption des morts et le scellement des enfants à leurs parents, de peur que la terre entière ne fût frappée de malédiction et totalement dévastée à sa venue."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est essentiel à notre doctrine sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le temple noue le cordon."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Enrouler demande des efforts.** Les brins ne s’enroulent pas tout seuls. Quelqu’un doit les tordre ensemble. Les familles se rapprochent quand elles font ensemble des choses qui ont du sens. Cela demande du temps donné exprès."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:15",
+       "show": "Mosiah 4:15",
+       "text": "Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les familles s’unissent quand elles font ensemble des choses qui ont du sens."
+      },
+      {
+       "t": "p",
+       "text": "Nous tordons les brins ensemble."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les bons jours font une tresse lisse.** Une tresse enroulée avec soin reste lisse et solide. Les moments familiaux heureux font cela pour une famille. Ils ne sont pas perdus. Ils bâtissent des liens qui durent."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:12",
+       "show": "1 Néphi 8:12",
+       "text": "Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les expériences familiales heureuses renforcent les liens familiaux."
+      },
+      {
+       "t": "p",
+       "text": "Les jours heureux rendent les liens forts."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un cordon qui tient dans la tempête.** L’épreuve d’un cordon n’est pas un jour calme. C’est sous la charge. Une famille qui suit les modèles de Dieu tient ferme quand les difficultés viennent. Josué a fait ce choix pour sa maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family Proclamation: Words from God » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces modèles divins de justice mènent à la stabilité dans notre vie individuelle, dans nos familles et dans la société."
+      },
+      {
+       "t": "p",
+       "text": "Des modèles stables tiennent sous la tension."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa famille est restée forte sous la pression. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les jeunes guerriers et leurs mères",
+    "ref": "Alma 56:47–48",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un groupe de jeunes hommes n’avait jamais livré de bataille. Pourtant, ils sont allés de l’avant sans crainte. Leurs mères leur avaient appris à avoir confiance en Dieu."
+     },
+     {
+      "t": "quote",
+      "text": "Or, ils n’avaient jamais combattu; néanmoins ils ne craignaient pas la mort; et ils pensaient plus à la liberté de leurs pères qu’à leur vie; oui, ils avaient appris de leurs mères que, s’ils ne doutaient pas, Dieu les délivrerait. Et ils me répétèrent les paroles de leurs mères, disant: Nous ne doutons pas que nos mères le savaient."
+     },
+     {
+      "t": "p",
+      "text": "Leur courage était tissé de ce qu’ils avaient appris à la maison."
+     }
+    ],
+    "show": "Alma 56:47–48"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez un « brin » de votre famille qui a besoin de soin. Dites à cette personne une chose que vous appréciez chez elle."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, prévoyez une chose significative à faire ensemble cette semaine. Restez simple."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, demandez à Dieu comment vous pouvez aider votre famille à rester forte dans les moments difficiles. Si vous avez besoin de soutien, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les familles sont centrales dans le plan de Dieu. Je sais que les liens formés avec son aide peuvent durer pour toujours. J’ai senti de la force de ma famille quand j’en avais le plus besoin. Je sais que Jésus-Christ peut renforcer nos foyers. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un cordon tressé",
+   "invitations": [
+    "Je vous invite à nommer un « brin » de votre famille qui a besoin de soin.",
+    "Je vous invite à dire à cette personne une chose que vous appréciez chez elle.",
+    "Je vous invite à demander à Dieu comment vous pouvez aider votre famille à rester forte dans les moments difficiles."
+   ],
+   "blessings": [
+    "Votre famille sera plus forte.",
+    "Vous serez guidé.",
+    "L’amour grandira."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 6:7",
+    "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
+    "show": "Deutéronome 6:7"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant un grand match, une bonne équipe se rassemble en cercle serré. Les bras autour des épaules. Les têtes proches. Ils se rappellent le plan. À ce moment-là, personne ne joue seul. Chacun sait qu’il appartient à l’équipe."
+    },
+    {
+     "t": "p",
+     "text": "Une famille peut être ce cercle. C’est le lieu où nous nous rappelons qui nous sommes et vers quoi nous travaillons. Voyons comment Dieu voit ce cercle."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu a bâti son plan autour des familles. Chacun de nous fait partie de l’équipe, et l’équipe peut durer au-delà de cette vie. Le travail pour rester ensemble vaut tous les efforts."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le cercle est au centre.** Dans un match, tout commence dans le cercle. Dans l’Évangile, tout est bâti autour de la famille. Le plan de Dieu pour ses enfants est centré là."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la doctrine de L’Église de Jésus-Christ des Saints des Derniers Jours est centrée sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le plan commence dans le cercle."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chacun est sur la liste par son nom.** Un entraîneur connaît chaque joueur. Dieu connaît chacun de nous. Nous sommes ses enfants, et Il nous a placés dans des familles. C’est ce que nous sommes avant d’être quoi que ce soit d’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Notre relation avec Dieu et le but de notre vie mortelle s’expliquent en termes de famille."
+      },
+      {
+       "t": "p",
+       "text": "Nous savons qui nous sommes et à qui nous appartenons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une équipe qui dure au-delà de la saison.** La plupart des équipes se séparent à la fin de la saison. Les familles n’y sont pas obligées. Par le temple, les familles peuvent être scellées ensemble au-delà de cette vie."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:48",
+       "show": "Doctrine et Alliances 138:48",
+       "text": "préfigurant la grande œuvre qui se ferait dans les temples du Seigneur, dans la dispensation de la plénitude des temps, pour la rédemption des morts et le scellement des enfants à leurs parents, de peur que la terre entière ne fût frappée de malédiction et totalement dévastée à sa venue."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est essentiel à notre doctrine sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "L’équipe peut rester ensemble pour toujours."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Entraînez-vous ensemble.** Une équipe progresse en s’entraînant ensemble. Les exercices, les rires et les erreurs la rapprochent. Les familles s’unissent de la même manière. Nous apprenons à nous aimer et à nous servir les uns les autres en faisant des choses ensemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:15",
+       "show": "Mosiah 4:15",
+       "text": "Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les familles s’unissent quand elles font ensemble des choses qui ont du sens."
+      },
+      {
+       "t": "p",
+       "text": "Un effort commun bâtit une équipe."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Célébrez les victoires.** Une bonne équipe célèbre les petites victoires. Une famille le peut aussi. Les moments heureux ne sont pas superflus. Ils nous lient. Léhi voulait partager sa joie avec sa famille."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:12",
+       "show": "1 Néphi 8:12",
+       "text": "Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les expériences familiales heureuses renforcent les liens familiaux."
+      },
+      {
+       "t": "p",
+       "text": "La joie fait partie de l’entraînement."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le livre de jeu donne de la stabilité.** Une équipe qui suit son plan reste stable sous la pression. Une famille qui suit les modèles de Dieu fait de même. Josué a dit que lui et sa maison serviraient le Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family Proclamation: Words from God » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces modèles divins de justice mènent à la stabilité dans notre vie individuelle, dans nos familles et dans la société."
+      },
+      {
+       "t": "p",
+       "text": "Le plan de Dieu nous garde stables."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa famille s’est retrouvée après une période difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ésaü court à la rencontre de Jacob",
+    "ref": "Genesis 33:4",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jacob et Ésaü étaient séparés depuis de nombreuses années. Il y avait eu de la colère entre eux. Quand ils se sont retrouvés, Ésaü ne s’est pas retenu."
+     },
+     {
+      "t": "quote",
+      "text": "Ésaü courut à sa rencontre; il l'embrassa, se jeta à son cou, et le baisa. Et ils pleurèrent."
+     },
+     {
+      "t": "p",
+      "text": "Des années de distance ont cédé en une seule étreinte."
+     }
+    ],
+    "show": "Genèse 33:4"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un membre de votre famille à qui vous n’avez pas parlé depuis un moment. Envoyez-lui un court message aimable aujourd’hui."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, trouvez une petite façon de vous « entraîner » ensemble cette semaine, comme préparer un repas ou faire une promenade."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, remerciez quelqu’un de votre famille pour quelque chose de précis. Si une relation familiale est difficile, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous a mis dans des familles pour nous aider à revenir à Lui. Je sais que les liens que nous bâtissons peuvent durer pour toujours. J’ai ressenti la joie de faire partie d’une équipe familiale. Je sais que Jésus-Christ guérit et unit. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un cercle d’équipe",
+   "invitations": [
+    "Je vous invite à envoyer aujourd’hui un message aimable à un membre de votre famille à qui vous n’avez pas parlé depuis un moment.",
+    "Je vous invite à trouver une petite façon de faire quelque chose ensemble cette semaine.",
+    "Je vous invite à remercier quelqu’un de votre famille pour quelque chose de précis."
+   ],
+   "blessings": [
+    "La distance diminuera.",
+    "Vous vous sentirez plus relié.",
+    "La gratitude grandira dans votre foyer."
+   ],
+   "closingVerse": {
+    "ref": "Ecclesiastes 4:9-12",
+    "text": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever! De même, si deux couchent ensemble, ils auront chaud; mais celui qui est seul, comment aura-t-il chaud? Et si quelqu'un est plus fort qu'un seul, les deux peuvent lui résister; et la corde à trois fils ne se rompt pas facilement.",
+    "show": "Ecclésiaste 4:9–12"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Dans une course de relais, aucun coureur ne gagne seul. La course se gagne par les passages de témoin. Un coureur tend la main et le suivant prend le témoin. Les meilleures équipes s’exercent à ce moment encore et encore, parce qu’il compte tellement."
+    },
+    {
+     "t": "p",
+     "text": "Les familles se passent aussi un témoin. La foi, l’amour, les histoires et les valeurs passent d’une génération à l’autre. Voyons pourquoi Dieu tient à ce passage."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu a fait de la famille le lieu où nous recevons ce qui compte le plus et le transmettons. Chacun de nous porte le témoin un moment. Et le lien entre nous peut durer bien après la fin de la course."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La course est bâtie autour de la famille.** Un relais ne concerne pas un seul coureur. Il concerne l’équipe. Dans l’Évangile, la famille est l’équipe autour de laquelle le plan de Dieu est bâti. C’est là qu’Il nous apprend à aimer."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:5–6",
+       "show": "Malachie 4:5–6",
+       "text": "Voici, je vous enverrai Élie, le prophète, Avant que le jour de l'Éternel arrive, Ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la doctrine de L’Église de Jésus-Christ des Saints des Derniers Jours est centrée sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "L’équipe passe en premier."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque coureur a un nom.** Une équipe de relais est faite de personnes précises. Chacun de nous est enfant de Dieu, avec une place dans l’équipe. Savoir que nous appartenons nous aide à courir avec un but."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Notre relation avec Dieu et le but de notre vie mortelle s’expliquent en termes de famille."
+      },
+      {
+       "t": "p",
+       "text": "Nous courons en tant qu’enfants de Dieu."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le témoin passe au-delà de notre tronçon.** Notre part de la course est courte. Mais le lien entre nous peut continuer. Par le temple, les familles peuvent être scellées ensemble au-delà de cette vie."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 138:48",
+       "show": "Doctrine et Alliances 138:48",
+       "text": "préfigurant la grande œuvre qui se ferait dans les temples du Seigneur, dans la dispensation de la plénitude des temps, pour la rédemption des morts et le scellement des enfants à leurs parents, de peur que la terre entière ne fût frappée de malédiction et totalement dévastée à sa venue."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Le temple est essentiel à notre doctrine sur la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le passage dure pour toujours."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Exercez le passage.** Les équipes s’exercent à passer le témoin encore et encore. Les familles font de même. Quand nous faisons ensemble des choses qui ont du sens, nous exerçons l’amour, le service et la confiance. Le passage devient plus fluide chaque fois."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:15",
+       "show": "Mosiah 4:15",
+       "text": "Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les familles s’unissent quand elles font ensemble des choses qui ont du sens."
+      },
+      {
+       "t": "p",
+       "text": "L’exercice rend le passage solide."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Encouragez depuis le bord.** Une équipe qui s’encourage court mieux. Les moments familiaux heureux sont une forme d’encouragement. Ils rappellent à chacun qu’il ne court pas seul. Léhi voulait que sa famille partage ce qui lui donnait de la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 8:12",
+       "show": "1 Néphi 8:12",
+       "text": "Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, président du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family-Centered Gospel of Jesus Christ » (titre original anglais) à la conférence générale d’octobre 2025 (session du dimanche après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Les expériences familiales heureuses renforcent les liens familiaux."
+      },
+      {
+       "t": "p",
+       "text": "Les encouragements nous aident à courir."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Restez dans le couloir marqué.** Un coureur qui reste dans son couloir court une course régulière. Suivre les modèles de Dieu, c’est rester dans le couloir. Cela apporte de la stabilité à chaque personne, à la famille et au monde. Josué a choisi cette voie pour sa maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Family Proclamation: Words from God » (titre original anglais) à la conférence générale d’octobre 2025 (session du samedi après-midi)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que ces modèles divins de justice mènent à la stabilité dans notre vie individuelle, dans nos familles et dans la société."
+      },
+      {
+       "t": "p",
+       "text": "Le couloir nous garde stables."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un de sa famille a pris soin de lui, ou où il a pris soin de quelqu’un. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus pourvoit aux besoins de sa mère",
+    "ref": "John 19:26–27",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dans ses dernières heures, Jésus pensait à sa famille. Il a vu sa mère près de la croix. Il a veillé à ce qu’elle soit prise en charge."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus, voyant sa mère, et auprès d'elle le disciple qu'il aimait, dit à sa mère: Femme, voilà ton fils. Puis il dit au disciple: Voilà ta mère. Et, dès ce moment, le disciple la prit chez lui."
+     },
+     {
+      "t": "p",
+      "text": "Même dans sa souffrance, le Sauveur a pris soin de sa famille. Il nous montre ce qu’il faut faire."
+     }
+    ],
+    "show": "Jean 19:26–27"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une chose qu’un membre de votre famille vous a donnée et que vous voulez transmettre, comme une histoire, une valeur ou une tradition. Partagez-la avec quelqu’un cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, exercez un passage de témoin. Enseignez à quelqu’un de plus jeune ou de plus âgé quelque chose qui compte pour vous."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, remerciez un membre de votre famille pour ce qu’il vous a transmis. Si vous avez besoin d’aide dans votre famille, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les familles font partie du plan de Dieu pour ses enfants. Je sais que la foi et l’amour passent d’une génération à l’autre. J’ai ressenti l’amour de ceux qui m’ont précédé. Je sais que Jésus-Christ prend soin de chaque famille. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une course de relais",
+   "invitations": [
+    "Je vous invite à penser à quelque chose qu’un membre de votre famille vous a donné et que vous voulez transmettre.",
+    "Je vous invite à le partager avec quelqu’un cette semaine.",
+    "Je vous invite à remercier la personne qui vous l’a transmis."
+   ],
+   "blessings": [
+    "Vous porterez de bonnes choses en avant.",
+    "Vous sentirez un lien plus fort à travers les générations.",
+    "Quelqu’un ressentira votre gratitude."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 32:7",
+    "text": "Rappelle à ton souvenir les anciens jours, Passe en revue les années, génération par génération, Interroge ton père, et il te l'apprendra, Tes vieillards, et ils te le diront.",
+    "show": "Deutéronome 32:7"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Dallin H. Oaks, président du Collège des douze apôtres",
+    "Talk": "« The Family-Centered Gospel of Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025, session du dimanche après-midi"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président Dallin H. Oaks, président du Collège des douze apôtres",
+    "Talk": "« The Family-Centered Gospel of Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025, session du dimanche après-midi"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Dallin H. Oaks, président du Collège des douze apôtres",
+    "Talk": "« The Family-Centered Gospel of Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025, session du dimanche après-midi"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président Dallin H. Oaks, président du Collège des douze apôtres",
+    "Talk": "« The Family-Centered Gospel of Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025, session du dimanche après-midi"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Dallin H. Oaks, président du Collège des douze apôtres",
+    "Talk": "« The Family-Centered Gospel of Jesus Christ » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025, session du dimanche après-midi"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Ronald A. Rasband, du Collège des douze apôtres",
+    "Talk": "« The Family Proclamation: Words from God » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025, session du samedi après-midi"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une courtepointe",
+    "Story": "Joseph pardonne à ses frères",
+    "Reference": "Genèse 45:5, 15"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un jardin familial",
+    "Story": "Un père court accueillir son fils",
+    "Reference": "Luc 15:20, 22, 24"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un cordon tressé",
+    "Story": "Les jeunes guerriers et leurs mères",
+    "Reference": "Alma 56:47–48"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un cercle d’équipe",
+    "Story": "Ésaü court à la rencontre de Jacob",
+    "Reference": "Genèse 33:4"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une course de relais",
+    "Story": "Jésus pourvoit aux besoins de sa mère",
+    "Reference": "Jean 19:26–27"
+   }
+  ],
+  "verses": "Malachie 4:5–6; Romains 8:16–17; Doctrine et Alliances 138:48; Mosiah 4:15; 1 Néphi 8:12; Josué 24:15. Versets des récits : Genèse 45:5, 15; Luc 15:20, 22, 24; Alma 56:47–48; Genèse 33:4; Jean 19:26–27."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

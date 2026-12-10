@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 26,
- "count": 63,
+ "indexVersion": 27,
+ "count": 65,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -507,6 +507,22 @@
    "order": 9,
    "file": "fr/patience.json",
    "bytes": 56551
+  },
+  {
+   "id": "family",
+   "title": "La famille",
+   "phase": 10,
+   "order": 1,
+   "file": "fr/family.json",
+   "bytes": 60573
+  },
+  {
+   "id": "the-home-as-a-place-of-faith",
+   "title": "Le foyer comme lieu de foi",
+   "phase": 10,
+   "order": 2,
+   "file": "fr/the-home-as-a-place-of-faith.json",
+   "bytes": 58568
   }
  ]
 }
