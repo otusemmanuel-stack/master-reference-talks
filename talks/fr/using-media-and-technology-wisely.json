@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "using-media-and-technology-wisely",
+ "title": "Bien utiliser les médias et la technologie",
+ "phase": 7,
+ "order": 8,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Ce que nous mangeons façonne notre corps. Ce que nous regardons, lisons et faisons défiler façonne notre esprit et notre âme. La plupart d’entre nous réfléchiraient à deux fois avant de manger de la malbouffe à chaque repas. Mais nous donnons souvent à notre esprit ce genre de régime sans y penser. Les médias et la technologie sont de bons outils. Ils ont simplement besoin d’une assiette sensée."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les médias et la technologie peuvent nous bénir. Des choix sages les gardent à leur place et gardent notre esprit et notre cœur purs."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Remplissez l’assiette de bonnes choses** Il y a beaucoup de bien à regarder, à lire et à apprendre. Paul nous a dit où placer nos pensées."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:8",
+       "show": "Philippiens 4:8",
+       "text": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il est évidemment bon de regarder des divertissements sains ou d’obtenir des informations intéressantes."
+      },
+      {
+       "t": "p",
+       "text": "Le bien est réel."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les portions comptent** Même une bonne nourriture peut être de trop. Le temps aussi. Nous ne pouvons pas donner des heures illimitées à une seule chose."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Mais tout ce qui est de cet ordre ne vaut pas la part de notre vie que nous donnons pour l’obtenir."
+      },
+      {
+       "t": "p",
+       "text": "Surveillez la portion."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qui vient en premier** Un repas a un plat principal. La vie aussi. Le Seigneur nous a dit ce que nous devons chercher en premier."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Naviguer sur Internet n’est pas mieux que servir le Seigneur ou fortifier la famille."
+      },
+      {
+       "t": "p",
+       "text": "Mettez les premières choses en premier."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bon ne suffit pas toujours** Une collation peut être bonne et ne pas être ce dont nous avons besoin. Nous pouvons choisir mieux. Nous pouvons choisir le meilleur."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:19",
+       "show": "Moroni 7:19",
+       "text": "C’est pourquoi, je vous supplie, frères, de rechercher diligemment dans la lumière du Christ afin de discerner le bien du mal; et si vous vous saisissez de toute bonne chose, et ne la condamnez pas, vous serez certainement enfants du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous considérons divers choix, nous devons nous rappeler qu’il ne suffit pas que quelque chose soit bon."
+      },
+      {
+       "t": "p",
+       "text": "Cherchez le meilleur."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Protégez ce qui entre** Certaines choses sont nuisibles. Nous n’avons pas besoin d’y goûter pour le savoir. Nous pouvons dire non tôt."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:23",
+       "show": "Proverbes 4:23",
+       "text": "Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de ne faire aucune concession à la tentation, quel qu’en soit le degré."
+      },
+      {
+       "t": "p",
+       "text": "Protégez le cœur."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Si nous avons glissé** Beaucoup d’entre nous ont mangé dans la mauvaise assiette. Le Sauveur peut nous purifier et nous aider à repartir à zéro."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Par le repentir, on peut être purifié."
+      },
+      {
+       "t": "p",
+       "text": "On peut être purifié."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fixé une limite à l’usage des écrans ou des médias et où cela a aidé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Marie choisit la bonne part",
+    "ref": "Luke 10:39, 41–42",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Marthe était occupée à beaucoup de choses. Sa sœur Marie s’est assise aux pieds de Jésus-Christ et L’a écouté."
+     },
+     {
+      "t": "quote",
+      "text": "Elle avait une sœur, nommée Marie, qui, s'étant assise aux pieds du Seigneur, écoutait sa parole. Le Seigneur lui répondit: Marthe, Marthe, tu t'inquiètes et tu t'agites pour beaucoup de choses. Une seule chose est nécessaire. Marie a choisi la bonne part, qui ne lui sera point ôtée."
+     },
+     {
+      "t": "p",
+      "text": "Marthe ne faisait pas de mal. Mais Marie a choisi la meilleure chose. Dans un monde occupé et bruyant, choisir l’unique chose nécessaire est un bon plan."
+     }
+    ],
+    "show": "Luc 10:39, 41–42"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, vérifiez combien de temps vous passez sur les écrans cette semaine. Deuxièmement, échangez une heure contre quelque chose de mieux, comme la famille, le service ou les Écritures. Troisièmement, rangez votre téléphone pendant les repas et la prière."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu veut que j’utilise bien mon temps. Je sais que de bons choix mènent à un esprit clair et à un cœur léger. Je sais que Jésus-Christ est l’unique chose nécessaire. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une assiette de nourriture",
+   "invitations": [
+    "Je vous invite à vérifier combien de temps vous passez sur les écrans cette semaine.",
+    "Je vous invite à échanger une heure contre quelque chose de mieux, comme la famille, le service ou les Écritures.",
+    "Je vous invite à ranger votre téléphone pendant les repas et la prière."
+   ],
+   "blessings": [
+    "Vous aurez plus de temps pour ce qui compte.",
+    "Votre famille se sentira plus proche.",
+    "Vous sentirez davantage l’Esprit."
+   ],
+   "closingVerse": {
+    "ref": "Ephesians 5:15-16",
+    "text": "Prenez donc garde de vous conduire avec circonspection, non comme des insensés, mais comme des sages; rachetez le temps, car les jours sont mauvais.",
+    "show": "Éphésiens 5:15–16"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Vous choisissez qui entre par votre porte d’entrée. Vous ne laisseriez pas n’importe qui entrer dans votre salon et parler à vos enfants. Pourtant, chaque téléphone, chaque tablette et chaque télévision est une porte d’entrée. La question est de savoir qui nous laissons entrer, et pour combien de temps. Les gens sages gardent la porte."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Chaque écran est une porte d’entrée de notre maison. Une famille sage décide qui entre."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Accueillez les bons invités** Une bonne maison est pleine de bonne compagnie. Il y a beaucoup de contenus sains à accueillir."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:8",
+       "show": "Philippiens 4:8",
+       "text": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il est évidemment bon de regarder des divertissements sains ou d’obtenir des informations intéressantes."
+      },
+      {
+       "t": "p",
+       "text": "Accueillez le bien."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Même les bons invités peuvent rester trop longtemps** Un invité sympathique qui ne part jamais prend le contrôle de la maison. Le temps passé sur les écrans peut faire de même."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Mais tout ce qui est de cet ordre ne vaut pas la part de notre vie que nous donnons pour l’obtenir."
+      },
+      {
+       "t": "p",
+       "text": "Fixez une heure pour rentrer chez soi."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le vrai but du foyer** Un foyer existe pour la famille et la foi. Un écran ne doit remplacer ni l’une ni l’autre."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Naviguer sur Internet n’est pas mieux que servir le Seigneur ou fortifier la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le foyer passe en premier."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Choisir la meilleure compagnie** La bonne compagnie, c’est bien. La meilleure compagnie nous élève. La toute meilleure compagnie nous attire vers le Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:19",
+       "show": "Moroni 7:19",
+       "text": "C’est pourquoi, je vous supplie, frères, de rechercher diligemment dans la lumière du Christ afin de discerner le bien du mal; et si vous vous saisissez de toute bonne chose, et ne la condamnez pas, vous serez certainement enfants du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous considérons divers choix, nous devons nous rappeler qu’il ne suffit pas que quelque chose soit bon."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez la meilleure compagnie."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Fermer la porte à clé contre le mal** Certains visiteurs ne devraient jamais entrer. Une serrure sur la porte est sage, tout comme les filtres, les limites et les discussions ouvertes en famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:23",
+       "show": "Proverbes 4:23",
+       "text": "Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de ne faire aucune concession à la tentation, quel qu’en soit le degré."
+      },
+      {
+       "t": "p",
+       "text": "Fermez la porte à clé."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Si la porte a été laissée ouverte** Beaucoup d’entre nous ont laissé entrer ce qu’ils n’auraient pas dû. Le Seigneur nous aide à nettoyer la maison."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Par le repentir, on peut être purifié."
+      },
+      {
+       "t": "p",
+       "text": "La maison peut être nettoyée."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fermé la porte à quelque chose de nuisible. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "David regarde depuis le toit",
+    "ref": "2 Samuel 11:2",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "David était un bon roi. Un soir, il se tenait sur son toit et a regardé quelque chose qu’il n’aurait pas dû regarder."
+     },
+     {
+      "t": "quote",
+      "text": "Un soir, David se leva de sa couche; et, comme il se promenait sur le toit de la maison royale, il aperçut de là une femme qui se baignait, et qui était très belle de figure."
+     },
+     {
+      "t": "p",
+      "text": "Un regard est devenu une pensée, et une pensée est devenue un choix qui a fait du mal à beaucoup de gens. L’histoire de David nous avertit de la rapidité avec laquelle les choses avancent. Elle montre aussi pourquoi nous détournons tôt le regard."
+     }
+    ],
+    "show": "2 Samuel 11:2"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, fixez une règle de maison pour les écrans, comme aucun appareil dans les chambres la nuit. Deuxièmement, parlez-en ensemble. Troisièmement, demandez à chaque membre de la famille de partager une bonne chose qu’il a vue en ligne cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais qu’une maison avec de bonnes limites est une maison heureuse. Je sais que Dieu nous aide quand nous essayons. Je sais que Jésus-Christ se tient à la porte et frappe. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une porte d’entrée",
+   "invitations": [
+    "Je vous invite à fixer une règle de maison pour les écrans, comme aucun appareil dans les chambres la nuit.",
+    "Je vous invite à en parler ensemble.",
+    "Je vous invite à demander à chaque membre de la famille de partager une bonne chose qu’il a vue en ligne cette semaine."
+   ],
+   "blessings": [
+    "Votre foyer sera paisible.",
+    "Votre famille comprendra et soutiendra la règle.",
+    "Votre famille se concentrera sur ce qui est bon."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 6:7",
+    "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
+    "show": "Deutéronome 6:7"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un marteau peut bâtir une maison ou casser une vitre. Le marteau n’est ni bon ni mauvais. Cela dépend de la main qui le tient. Les téléphones, les applications et les écrans sont ainsi. Ils peuvent relier une famille à travers le monde. Ils peuvent aussi voler des heures et remplir l’esprit de mal. Le choix est dans la main."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les médias et la technologie sont des outils. Entre des mains sages, ils bâtissent. Entre des mains négligentes, ils cassent."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un outil pour le bien** Les bâtisseurs aiment leurs outils. Un écran peut faire beaucoup de bien. Les choses saines valent notre temps."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:8",
+       "show": "Philippiens 4:8",
+       "text": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il est évidemment bon de regarder des divertissements sains ou d’obtenir des informations intéressantes."
+      },
+      {
+       "t": "p",
+       "text": "Un outil pour le bien."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ne le brandissez pas toute la journée** Un bâtisseur pose le marteau quand le travail est fini. Nous devons faire de même avec les écrans."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Mais tout ce qui est de cet ordre ne vaut pas la part de notre vie que nous donnons pour l’obtenir."
+      },
+      {
+       "t": "p",
+       "text": "Posez l’outil."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce que nous bâtissons** L’outil sert le projet. Notre projet est une famille et une foi. Un outil ne doit jamais remplacer ce que nous bâtissons."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Naviguer sur Internet n’est pas mieux que servir le Seigneur ou fortifier la famille."
+      },
+      {
+       "t": "p",
+       "text": "Gardez le projet en premier."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Utiliser le bon outil** Un bon bâtisseur choisit le bon outil pour le travail. Certains outils sont bons. D’autres conviennent mieux à ce que nous bâtissons."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:19",
+       "show": "Moroni 7:19",
+       "text": "C’est pourquoi, je vous supplie, frères, de rechercher diligemment dans la lumière du Christ afin de discerner le bien du mal; et si vous vous saisissez de toute bonne chose, et ne la condamnez pas, vous serez certainement enfants du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous considérons divers choix, nous devons nous rappeler qu’il ne suffit pas que quelque chose soit bon."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez le bon outil."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des outils à laisser dans la remise** Certains outils font du mal dans n’importe quelles mains. Un bâtisseur avisé les garde loin du chantier et loin des enfants."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:23",
+       "show": "Proverbes 4:23",
+       "text": "Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de ne faire aucune concession à la tentation, quel qu’en soit le degré."
+      },
+      {
+       "t": "p",
+       "text": "Laissez-le dans la remise."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Réparer ce qui a été endommagé** Les bâtisseurs réparent des choses. Le Sauveur répare les personnes. Aucun dégât n’est trop grand pour Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Par le repentir, on peut être purifié."
+      },
+      {
+       "t": "p",
+       "text": "Il répare les personnes."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a utilisé la technologie pour bénir quelqu’un. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Alma instruit son fils",
+    "ref": "Alma 37:35",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a donné à son fils Hélaman des annales à garder et des conseils sacrés à suivre. Il lui a dit quoi faire pendant qu’il était jeune."
+     },
+     {
+      "t": "quote",
+      "text": "Oh! souviens-toi, mon fils, et apprends la sagesse dans ta jeunesse; oui, apprends dans ta jeunesse à garder les commandements de Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Alma a confié à son fils quelque chose de puissant. Il lui a aussi donné un plan clair pour l’utiliser. Nous pouvons enseigner nos propres enfants de la même façon, avec confiance et avec un plan clair."
+     }
+    ],
+    "show": "Alma 37:35"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une façon dont la technologie aide votre famille. Deuxièmement, nommez une façon dont elle gêne. Troisièmement, faites un changement qui garde la première et corrige la seconde."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que de bons outils bénissent de bonnes vies. Je sais que Dieu nous aide à choisir sagement. Je sais que Jésus-Christ est le Maître Bâtisseur. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un marteau",
+   "invitations": [
+    "Je vous invite à nommer une façon dont la technologie aide votre famille.",
+    "Je vous invite à nommer une façon dont elle gêne.",
+    "Je vous invite à faire un changement qui garde la première et corrige la seconde."
+   ],
+   "blessings": [
+    "Vous utiliserez la technologie pour le bien.",
+    "Vous protégerez ce qui compte le plus.",
+    "Votre famille sera bénie."
+   ],
+   "closingVerse": {
+    "ref": "Moroni 7:13",
+    "text": "Mais voici, ce qui est de Dieu invite et incite continuellement à faire ce qui est bien; c’est pourquoi, tout ce qui invite et incite à faire le bien, et à aimer Dieu, et à le servir, est inspiré de Dieu.",
+    "show": "Moroni 7:13"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un filtre à eau ne rend pas l’eau moins agréable. Il la rend potable. Sans lui, on ne voit pas ce qu’il y a dans la tasse. Le monde nous donne un fleuve de médias. Une partie est propre. Une autre ne l’est pas. Une personne sage met un filtre en place avant de boire."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Des choix sages agissent comme un filtre. Ils laissent passer le bien et retiennent le mal."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Beaucoup d’eau propre** Un filtre ne sert pas à éviter l’eau. La plus grande partie du fleuve est bonne, et nous pouvons la boire."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:8",
+       "show": "Philippiens 4:8",
+       "text": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il est évidemment bon de regarder des divertissements sains ou d’obtenir des informations intéressantes."
+      },
+      {
+       "t": "p",
+       "text": "La plus grande partie du fleuve est propre."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas trop à la fois** Même une eau propre, avalée sans fin, noie. Il nous faut de la mesure."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Mais tout ce qui est de cet ordre ne vaut pas la part de notre vie que nous donnons pour l’obtenir."
+      },
+      {
+       "t": "p",
+       "text": "Buvez avec mesure."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**À quoi sert l’eau** Nous buvons pour vivre, nous ne vivons pas pour boire. Les écrans servent la vie. Ils ne sont pas la vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Naviguer sur Internet n’est pas mieux que servir le Seigneur ou fortifier la famille."
+      },
+      {
+       "t": "p",
+       "text": "Les écrans servent la vie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Filtrer pour le meilleur** Le rôle du filtre n’est pas seulement d’arrêter le poison. Il nous aide aussi à choisir la meilleure source."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:19",
+       "show": "Moroni 7:19",
+       "text": "C’est pourquoi, je vous supplie, frères, de rechercher diligemment dans la lumière du Christ afin de discerner le bien du mal; et si vous vous saisissez de toute bonne chose, et ne la condamnez pas, vous serez certainement enfants du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous considérons divers choix, nous devons nous rappeler qu’il ne suffit pas que quelque chose soit bon."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez la meilleure source."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Tenez le poison à l’écart** Certaines eaux ne peuvent pas être rendues sûres. Nous n’en buvons pas du tout."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:23",
+       "show": "Proverbes 4:23",
+       "text": "Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de ne faire aucune concession à la tentation, quel qu’en soit le degré."
+      },
+      {
+       "t": "p",
+       "text": "Ne goûtez pas au poison."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une eau pure peut être rétablie** Un puits pollué peut être nettoyé. Par le Sauveur, notre cœur peut être purifié à nouveau."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Par le repentir, on peut être purifié."
+      },
+      {
+       "t": "p",
+       "text": "Le puits peut être nettoyé."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a choisi de se détourner de quelque chose, et a ressenti la paix. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ève voit le fruit",
+    "ref": "Genesis 3:6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ève était dans un bel endroit avec de bonnes choses. Puis elle a regardé la seule chose qu’on lui avait dit de ne pas prendre."
+     },
+     {
+      "t": "quote",
+      "text": "La femme vit que l'arbre était bon à manger et agréable à la vue, et qu'il était précieux pour ouvrir l'intelligence; elle prit de son fruit, et en mangea; elle en donna aussi à son mari, qui était auprès d'elle, et il en mangea."
+     },
+     {
+      "t": "p",
+      "text": "Les choses qui paraissent agréables peuvent quand même nous coûter. Il est utile de décider à l’avance ce que nous ferons et ne ferons pas. Et si nous tombons, le Sauveur nous relève."
+     }
+    ],
+    "show": "Genèse 3:6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, installez un filtre sur vos appareils, ou aidez votre famille à le faire. Deuxièmement, choisissez une application ou une émission à réduire. Troisièmement, parlez avec un ami ou un membre de la famille de ce que vous avez constaté."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous a donné de bonnes choses à apprécier et un moyen de les garder en sécurité. Je sais qu’Il pardonne et purifie. Je sais que Jésus-Christ est l’eau vive. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un filtre à eau",
+   "invitations": [
+    "Je vous invite à installer un filtre sur vos appareils, ou à aider votre famille à le faire.",
+    "Je vous invite à choisir une application ou une émission à réduire.",
+    "Je vous invite à parler avec un ami ou un membre de la famille de ce que vous avez constaté."
+   ],
+   "blessings": [
+    "Votre foyer sera plus sûr.",
+    "Vous vous sentirez plus en paix.",
+    "Vous serez soutenu."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 4:26",
+    "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;",
+    "show": "Proverbes 4:26"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Sur une vieille radio, on tourne le cadran. Grésillement, grésillement, puis une voix claire. On ne peut pas entendre toutes les stations en même temps. On choisit laquelle on écoute. Nos vies ont maintenant beaucoup de stations. Musique, informations, vidéos, messages. La voix de l’Esprit est douce. Si nous voulons l’entendre, il faut régler le cadran."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous choisissons la station. Une utilisation sage des médias et de la technologie garde le cadran réglé là où l’Esprit peut être entendu."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il existe de bonnes stations** Il y a beaucoup de bons signaux clairs. Nous n’avons pas à éteindre la radio. Nous avons simplement à la régler."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:8",
+       "show": "Philippiens 4:8",
+       "text": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il est évidemment bon de regarder des divertissements sains ou d’obtenir des informations intéressantes."
+      },
+      {
+       "t": "p",
+       "text": "Il existe de bonnes stations."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ne la laissez pas allumée toute la journée** Une radio laissée allumée toute la journée couvre le calme. Notre temps est limité, et chaque heure a un prix."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Mais tout ce qui est de cet ordre ne vaut pas la part de notre vie que nous donnons pour l’obtenir."
+      },
+      {
+       "t": "p",
+       "text": "Baissez-la parfois."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La station qui compte le plus** La voix du Seigneur est celle qui compte le plus. Tout le reste vient après."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:33",
+       "show": "Matthieu 6:33",
+       "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Naviguer sur Internet n’est pas mieux que servir le Seigneur ou fortifier la famille."
+      },
+      {
+       "t": "p",
+       "text": "Réglez-vous d’abord sur Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Choisir un signal plus clair** Certaines stations sont correctes. D’autres sont meilleures. Quelques-unes sont les meilleures. Un auditeur avisé continue de tourner le cadran vers la clarté."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 7:19",
+       "show": "Moroni 7:19",
+       "text": "C’est pourquoi, je vous supplie, frères, de rechercher diligemment dans la lumière du Christ afin de discerner le bien du mal; et si vous vous saisissez de toute bonne chose, et ne la condamnez pas, vous serez certainement enfants du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Good, Better, Best » (titre original anglais) à la conférence générale d’octobre 2007."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous considérons divers choix, nous devons nous rappeler qu’il ne suffit pas que quelque chose soit bon."
+      },
+      {
+       "t": "p",
+       "text": "Tournez-vous vers la clarté."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le grésillement dont nous pouvons nous passer** Certains signaux n’apportent que du bruit et du mal. Nous n’avons pas du tout à les écouter."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 4:23",
+       "show": "Proverbes 4:23",
+       "text": "Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné de ne faire aucune concession à la tentation, quel qu’en soit le degré."
+      },
+      {
+       "t": "p",
+       "text": "Éteignez le grésillement."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Retrouver le signal** Parfois nous perdons le signal. Le Sauveur nous aide à le retrouver. Le repentir règle de nouveau le cadran."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pornography » (titre original anglais) à la conférence générale d’avril 2005."
+      },
+      {
+       "t": "p",
+       "text": "Par le repentir, on peut être purifié."
+      },
+      {
+       "t": "p",
+       "text": "Le signal revient."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a éteint le bruit et entendu plus clairement l’Esprit. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus va dans un lieu tranquille",
+    "ref": "Mark 1:35",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le Sauveur avait des foules autour de Lui toute la journée. Pourtant, Il prenait le temps d’être seul avec son Père."
+     },
+     {
+      "t": "quote",
+      "text": "Vers le matin, pendant qu'il faisait encore très sombre, il se leva, et sortit pour aller dans un lieu désert, où il pria."
+     },
+     {
+      "t": "p",
+      "text": "Jésus-Christ avait toutes les raisons de rester occupé. Il est allé dans un lieu tranquille. S’Il avait besoin de ce temps, nous en avons besoin aussi."
+     }
+    ],
+    "show": "Marc 1:35"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un moment calme chaque jour où votre téléphone est éteint. Deuxièmement, utilisez-le pour la prière ou les Écritures. Troisièmement, remarquez ce que vous entendez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’Esprit parle d’une voix douce et subtile. Je sais que le temps calme lui fait de la place. Je sais que Jésus-Christ est toujours prêt à dire la paix à notre cœur. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un cadran de radio",
+   "invitations": [
+    "Je vous invite à choisir un moment calme chaque jour où votre téléphone est éteint.",
+    "Je vous invite à l’utiliser pour la prière ou les Écritures.",
+    "Je vous invite à remarquer ce que vous entendez."
+   ],
+   "blessings": [
+    "Vous entendrez la voix douce et subtile.",
+    "Votre esprit sera clair.",
+    "Vous vous sentirez plus proche de Dieu."
+   ],
+   "closingVerse": {
+    "ref": "D&C 85:6",
+    "text": "Oui, ainsi dit la petite voix douce, qui chuchote et pénètre tout et qui fait souvent trembler mes os tandis qu’elle se manifeste:",
+    "show": "Doctrine et Alliances 85:6"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Good, Better, Best » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2007"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Good, Better, Best » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2007"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Good, Better, Best » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2007"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Good, Better, Best » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2007"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Pornography » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2005"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Pornography » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2005"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une assiette de nourriture",
+    "Story": "Marie choisit la bonne part",
+    "Reference": "Luc 10:39, 41–42"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une porte d’entrée",
+    "Story": "David regarde depuis le toit",
+    "Reference": "2 Samuel 11:2"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un marteau",
+    "Story": "Alma instruit son fils",
+    "Reference": "Alma 37:35"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un filtre à eau",
+    "Story": "Ève voit le fruit",
+    "Reference": "Genèse 3:6"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un cadran de radio",
+    "Story": "Jésus va dans un lieu tranquille",
+    "Reference": "Marc 1:35"
+   }
+  ],
+  "verses": "Philippiens 4:8; Mosiah 4:27; Matthieu 6:33; Moroni 7:19; Proverbes 4:23; 1 Jean 1:9; Luc 10:39, 41–42; 2 Samuel 11:2; Alma 37:35; Genèse 3:6; Marc 1:35."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

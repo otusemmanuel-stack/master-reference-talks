@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 16,
- "count": 43,
+ "indexVersion": 17,
+ "count": 45,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -347,6 +347,22 @@
    "order": 7,
    "file": "fr/keeping-the-commandments.json",
    "bytes": 51736
+  },
+  {
+   "id": "using-media-and-technology-wisely",
+   "title": "Bien utiliser les médias et la technologie",
+   "phase": 7,
+   "order": 8,
+   "file": "fr/using-media-and-technology-wisely.json",
+   "bytes": 48422
+  },
+  {
+   "id": "standing-for-truth",
+   "title": "Défendre la vérité",
+   "phase": 7,
+   "order": 9,
+   "file": "fr/standing-for-truth.json",
+   "bytes": 50067
   }
  ]
 }
