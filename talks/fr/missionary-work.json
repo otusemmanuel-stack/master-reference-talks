@@ -1,0 +1,1275 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "missionary-work",
+ "title": "L’œuvre missionnaire",
+ "phase": 5,
+ "order": 9,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand vous mangez quelque chose de merveilleux, que faites-vous ? Vous le dites à quelqu’un. Vous dites : « Il faut que tu goûtes ça. » Vous ne le planifiez pas. Cela sort tout seul. L’œuvre missionnaire fonctionne de la même façon. Nous avons trouvé quelque chose de bon. Nous voulons que d’autres le goûtent aussi."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’œuvre missionnaire, c’est partager ce qui est bon avec les personnes que nous aimons. Elle commence par un cœur heureux, pas par un discours."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Seigneur nous demande de partager** Le Sauveur a envoyé ses disciples dans toutes les parties du monde. Il nous demande encore de partager ce que nous avons reçu."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 16:15",
+       "show": "Marc 16:15",
+       "text": "Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvelle à toute la création."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:81",
+       "show": "Doctrine et Alliances 88:81",
+       "text": "Voici, je vous envoie témoigner et avertir le peuple, et il convient que quiconque a été averti avertisse son prochain."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il s’ensuit que, pour rassembler Israël, nous avons besoin de missionnaires, beaucoup plus que ceux qui servent actuellement."
+      },
+      {
+       "t": "p",
+       "text": "L’invitation est ouverte à chacun de nous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La joie est la récompense** Un bon repas est meilleur quand il est partagé. Le Seigneur dit la même chose des âmes."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:15–16",
+       "show": "Doctrine et Alliances 18:15–16",
+       "text": "Et si vous travaillez toute votre vie à appeler ce peuple au repentir et que vous m’amenez ne fût-ce qu’une seule âme, comme votre joie sera grande avec elle dans le royaume de mon Père! Or, si votre joie est grande avec cette seule âme que vous m’aurez amenée dans le royaume de mon Père, comme elle sera grande si vous m’en amenez beaucoup!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, plus que les chiffres, l’esprit du rassemblement consiste à amener des âmes à Jésus-Christ et à son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Le but est une personne, pas un chiffre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Laissez-les sentir la cuisine** Les gens sont curieux quand quelque chose sent bon. Notre vie peut faire cet effet. Elle montre ce que l’Évangile fait pour nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:14–16",
+       "show": "Matthieu 5:14–16",
+       "text": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée; et on n'allume pas une lampe pour la mettre sous le boisseau, mais on la met sur le chandelier, et elle éclaire tous ceux qui sont dans la maison. Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safely Gathered Home » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une partie essentielle de cet effort missionnaire est que chaque membre devienne un exemple lumineux là où il vit."
+      },
+      {
+       "t": "p",
+       "text": "Vivez d’une façon qui pousse les gens à poser des questions."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dites ce que vous savez** Quand quelqu’un demande, nous pouvons répondre avec des mots simples. Nous n’avons pas besoin d’être des experts. Nous avons seulement besoin d’être honnêtes."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 3:15",
+       "show": "1 Pierre 3:15",
+       "text": "Mais sanctifiez dans vos cœurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendons témoignage de Lui, de son Église, de ses voies et de son chemin de l’alliance."
+      },
+      {
+       "t": "p",
+       "text": "Un témoignage simple suffit."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une place à la table** Un repas n’est pas complet si l’invité se sent étranger. Les nouveaux membres ont besoin d’amis qui leur font de la place."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Lord Is Hastening His Work » (titre original anglais) à la conférence générale d’octobre 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons être parmi les amis qui assurent à ces nouveaux convertis qu’ils ont leur place et ne sont pas seulement des invités."
+      },
+      {
+       "t": "p",
+       "text": "Le partage se termine par l’appartenance."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Dites oui à l’appel** Si vous voulez aider, le Seigneur dit que vous êtes déjà appelé à l’œuvre. Vous avez seulement besoin de compter sur Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 4:3–4",
+       "show": "Doctrine et Alliances 4:3–4",
+       "text": "C’est pourquoi, si vous éprouvez le désir de servir Dieu, vous êtes appelés à l’œuvre; car voici, le champ blanchit déjà pour la moisson, et voici, celui qui lance sa faucille de toutes ses forces amasse des provisions afin de ne pas périr, mais apporte le salut à son âme;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Des champs de mission dans le monde entier réclament votre aide."
+      },
+      {
+       "t": "p",
+       "text": "Si vous en avez le désir, vous êtes appelé."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a partagé l’Évangile ou a été invité par quelqu’un. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Philippe et l’homme d’Éthiopie",
+    "ref": "Acts 8:30–31",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un homme lisait les Écritures sur la route. Il ne les comprenait pas. Philippe a couru vers lui."
+     },
+     {
+      "t": "quote",
+      "text": "Philippe accourut, et entendit l'Éthiopien qui lisait le prophète Ésaïe. Il lui dit: Comprends-tu ce que tu lis? Il répondit: Comment le pourrais-je, si quelqu'un ne me guide? Et il invita Philippe à monter et à s'asseoir avec lui."
+     },
+     {
+      "t": "p",
+      "text": "Philippe n’a pas discuté. Il a posé une question, puis il s’est assis à côté de lui. Partager commence par s’asseoir à côté de quelqu’un."
+     }
+    ],
+    "show": "Actes 8:30–31"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne que vous pourriez inviter à quelque chose de simple. Deuxièmement, priez pour avoir le courage de demander. Troisièmement, demandez cette semaine, puis laissez-la choisir."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que l’Évangile apporte une vraie joie. Je veux que d’autres ressentent ce que j’ai ressenti. Je sais que Dieu aime chacun de ses enfants. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Partager un bon repas",
+   "invitations": [
+    "Je vous invite à penser à une personne que vous pourriez inviter à quelque chose de simple.",
+    "Je vous invite à prier pour avoir le courage de demander.",
+    "Je vous invite à demander cette semaine, puis à la laisser choisir."
+   ],
+   "blessings": [
+    "Vous trouverez du courage en priant.",
+    "La personne sentira que vous vous souciez d’elle.",
+    "Vous ressentirez de la joie à partager."
+   ],
+   "closingVerse": {
+    "ref": "D&C 18:10",
+    "text": "Souvenez-vous que les âmes ont une grande valeur aux yeux de Dieu.",
+    "show": "Doctrine et Alliances 18:10"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un pont n’oblige personne à traverser. Il rend simplement la traversée possible. Les gens d’un côté voient ce qu’il y a de l’autre, mais ils ne peuvent pas toujours y arriver. L’œuvre missionnaire, c’est construire des ponts. Nous aidons les gens à aller de là où ils sont jusqu’à là où Jésus-Christ les attend."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous construisons des ponts avec de la bonté, de l’honnêteté et notre propre foi. Le Seigneur fait le reste."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Seigneur a dessiné les plans** Le pont était son idée. Il a dit à ses disciples de porter l’Évangile partout."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 16:15",
+       "show": "Marc 16:15",
+       "text": "Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvelle à toute la création."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:81",
+       "show": "Doctrine et Alliances 88:81",
+       "text": "Voici, je vous envoie témoigner et avertir le peuple, et il convient que quiconque a été averti avertisse son prochain."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il s’ensuit que, pour rassembler Israël, nous avons besoin de missionnaires, beaucoup plus que ceux qui servent actuellement."
+      },
+      {
+       "t": "p",
+       "text": "Il demande des bâtisseurs."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qui attend de l’autre côté** Un pont vaut la peine d’être construit à cause de là où il mène. Le Seigneur nous dit ce qu’Il ressent pour chaque personne qui traverse."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:15–16",
+       "show": "Doctrine et Alliances 18:15–16",
+       "text": "Et si vous travaillez toute votre vie à appeler ce peuple au repentir et que vous m’amenez ne fût-ce qu’une seule âme, comme votre joie sera grande avec elle dans le royaume de mon Père! Or, si votre joie est grande avec cette seule âme que vous m’aurez amenée dans le royaume de mon Père, comme elle sera grande si vous m’en amenez beaucoup!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, plus que les chiffres, l’esprit du rassemblement consiste à amener des âmes à Jésus-Christ et à son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Chaque traversée mène à Lui."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un pont que les gens peuvent voir** Les gens font confiance à un pont dont ils voient qu’il est solide. Ils font confiance à un ami dont la vie est stable et bonne."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:14–16",
+       "show": "Matthieu 5:14–16",
+       "text": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée; et on n'allume pas une lampe pour la mettre sous le boisseau, mais on la met sur le chandelier, et elle éclaire tous ceux qui sont dans la maison. Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safely Gathered Home » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une partie essentielle de cet effort missionnaire est que chaque membre devienne un exemple lumineux là où il vit."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne vie est un pont solide."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La première planche** Chaque pont commence par une planche. Souvent, cette planche est une réponse simple à une question sincère."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 3:15",
+       "show": "1 Pierre 3:15",
+       "text": "Mais sanctifiez dans vos cœurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendons témoignage de Lui, de son Église, de ses voies et de son chemin de l’alliance."
+      },
+      {
+       "t": "p",
+       "text": "Le témoignage pose la première planche."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Restez sur le pont** Certains traversent puis se sentent seuls de l’autre côté. Des amis qui restent avec eux les aident à se sentir chez eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Lord Is Hastening His Work » (titre original anglais) à la conférence générale d’octobre 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons être parmi les amis qui assurent à ces nouveaux convertis qu’ils ont leur place et ne sont pas seulement des invités."
+      },
+      {
+       "t": "p",
+       "text": "Ne laissez pas un nouvel ami à mi-chemin."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Prenez un outil** Vous n’avez pas besoin d’un titre pour aider à construire. Le Seigneur dit que le désir de servir suffit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 4:3–4",
+       "show": "Doctrine et Alliances 4:3–4",
+       "text": "C’est pourquoi, si vous éprouvez le désir de servir Dieu, vous êtes appelés à l’œuvre; car voici, le champ blanchit déjà pour la moisson, et voici, celui qui lance sa faucille de toutes ses forces amasse des provisions afin de ne pas périr, mais apporte le salut à son âme;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Des champs de mission dans le monde entier réclament votre aide."
+      },
+      {
+       "t": "p",
+       "text": "L’œuvre a besoin de plus de mains."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un ami l’a aidé à trouver l’Évangile, ou un moment où il a aidé quelqu’un d’autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Viens et vois",
+    "ref": "John 1:45–46",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Philippe a trouvé Nathanaël et lui a parlé de Jésus. Nathanaël doutait."
+     },
+     {
+      "t": "quote",
+      "text": "Philippe rencontra Nathanaël, et lui dit: Nous avons trouvé celui de qui Moïse a écrit dans la loi et dont les prophètes ont parlé, Jésus de Nazareth, fils de Joseph. Nathanaël lui dit: Peut-il venir de Nazareth quelque chose de bon? Philippe lui répondit: Viens, et vois."
+     },
+     {
+      "t": "p",
+      "text": "Philippe n’a pas gagné le débat. Il a dit : « Viens et vois. » C’est encore la meilleure invitation que nous ayons."
+     }
+    ],
+    "show": "Jean 1:45–46"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelqu’un qui semble loin de l’Évangile. Deuxièmement, choisissez une chose gentille à faire pour lui cette semaine. Troisièmement, quand le moment est bon, dites : « Venez et voyez. »"
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est le pont entre nous et Dieu. Je suis reconnaissant envers ceux qui m’ont aidé à traverser. Je veux aider quelqu’un d’autre. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Construire un pont",
+   "invitations": [
+    "Je vous invite à penser à quelqu’un qui semble loin de l’Évangile.",
+    "Je vous invite à choisir une chose gentille à faire pour lui cette semaine.",
+    "Je vous invite à dire : « Venez et voyez », quand le moment est bon."
+   ],
+   "blessings": [
+    "Il sentira votre amitié.",
+    "Votre bonté ouvrira une porte.",
+    "Vous serez guidé par l’Esprit."
+   ],
+   "closingVerse": {
+    "ref": "John 13:35",
+    "text": "A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l'amour les uns pour les autres.",
+    "show": "Jean 13:35"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à une lumière de porche. Quelqu’un la laisse allumée pour que celui qui rentre dans le noir trouve la porte. Elle n’appelle pas. Elle ne poursuit personne. Elle brille, c’est tout. C’est une façon discrète de faire de l’œuvre missionnaire. Nous laissons la lumière allumée, et les gens savent où venir."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’œuvre missionnaire commence par une lumière que nous gardons allumée dans notre propre vie. Quand les gens sont prêts, ils trouvent la porte."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le Seigneur a allumé la première lampe** La lumière venait de Lui. Il a envoyé ses disciples la porter à tous."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 16:15",
+       "show": "Marc 16:15",
+       "text": "Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvelle à toute la création."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:81",
+       "show": "Doctrine et Alliances 88:81",
+       "text": "Voici, je vous envoie témoigner et avertir le peuple, et il convient que quiconque a été averti avertisse son prochain."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il s’ensuit que, pour rassembler Israël, nous avons besoin de missionnaires, beaucoup plus que ceux qui servent actuellement."
+      },
+      {
+       "t": "p",
+       "text": "Il faut beaucoup d’autres lampes."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bienvenue à la maison** Il y a une grande joie dans la maison quand un voyageur entre en sortant de la nuit. Le Seigneur ressent cette joie pour chaque âme."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:15–16",
+       "show": "Doctrine et Alliances 18:15–16",
+       "text": "Et si vous travaillez toute votre vie à appeler ce peuple au repentir et que vous m’amenez ne fût-ce qu’une seule âme, comme votre joie sera grande avec elle dans le royaume de mon Père! Or, si votre joie est grande avec cette seule âme que vous m’aurez amenée dans le royaume de mon Père, comme elle sera grande si vous m’en amenez beaucoup!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, plus que les chiffres, l’esprit du rassemblement consiste à amener des âmes à Jésus-Christ et à son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Chaque lumière conduit quelqu’un chez lui."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ne cachez pas la lampe** Le Sauveur l’a dit clairement. Une lumière sous le boisseau n’aide personne. Qu’elle soit vue."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:14–16",
+       "show": "Matthieu 5:14–16",
+       "text": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée; et on n'allume pas une lampe pour la mettre sous le boisseau, mais on la met sur le chandelier, et elle éclaire tous ceux qui sont dans la maison. Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safely Gathered Home » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une partie essentielle de cet effort missionnaire est que chaque membre devienne un exemple lumineux là où il vit."
+      },
+      {
+       "t": "p",
+       "text": "Brillez là où vous vous tenez déjà."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ouvrez la porte quand on frappe** Quand quelqu’un nous interroge sur notre espérance, nous ouvrons la porte. Nous lui disons ce qu’il y a à l’intérieur. Nous le faisons avec douceur."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 3:15",
+       "show": "1 Pierre 3:15",
+       "text": "Mais sanctifiez dans vos cœurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendons témoignage de Lui, de son Église, de ses voies et de son chemin de l’alliance."
+      },
+      {
+       "t": "p",
+       "text": "Partagez ce qui est vrai pour vous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Gardez la lumière allumée** Un nouveau membre peut se sentir comme un invité. Des amis qui gardent la lumière allumée font que la maison ressemble à un foyer."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Lord Is Hastening His Work » (titre original anglais) à la conférence générale d’octobre 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons être parmi les amis qui assurent à ces nouveaux convertis qu’ils ont leur place et ne sont pas seulement des invités."
+      },
+      {
+       "t": "p",
+       "text": "Une lumière qui reste allumée dit qu’on vous désire."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ajoutez votre lumière** Vous pouvez commencer là où vous êtes. Le désir de servir suffit au Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 4:3–4",
+       "show": "Doctrine et Alliances 4:3–4",
+       "text": "C’est pourquoi, si vous éprouvez le désir de servir Dieu, vous êtes appelés à l’œuvre; car voici, le champ blanchit déjà pour la moisson, et voici, celui qui lance sa faucille de toutes ses forces amasse des provisions afin de ne pas périr, mais apporte le salut à son âme;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Des champs de mission dans le monde entier réclament votre aide."
+      },
+      {
+       "t": "p",
+       "text": "Le monde est sombre par endroits. Apportez votre lumière."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où la vie d’une personne l’a rendu curieux de l’Évangile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La femme au puits",
+    "ref": "John 4:28–29",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une femme a rencontré Jésus à un puits. Elle a laissé sa cruche et est retournée en courant à la ville."
+     },
+     {
+      "t": "quote",
+      "text": "Alors la femme, ayant laissé sa cruche, s'en alla dans la ville, et dit aux gens: Venez voir un homme qui m'a dit tout ce que j'ai fait; ne serait-ce point le Christ?"
+     },
+     {
+      "t": "p",
+      "text": "Elle n’a pas attendu de tout savoir. Elle a partagé ce qu’elle venait de ressentir. Cela a suffi pour faire sortir toute une ville à sa rencontre."
+     }
+    ],
+    "show": "Jean 4:28–29"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à ce que les gens voient dans votre vie. Deuxièmement, choisissez une habitude qui montre votre foi, comme la bonté ou l’honnêteté. Troisièmement, pratiquez-la cette semaine et voyez qui le remarque."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est la lumière du monde. Je veux que ma vie Le montre. Je sais qu’Il aime chaque personne qui marche dans l’obscurité. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lumière de porche",
+   "invitations": [
+    "Je vous invite à penser à ce que les gens voient dans votre vie.",
+    "Je vous invite à choisir une habitude qui montre votre foi, comme la bonté ou l’honnêteté.",
+    "Je vous invite à la pratiquer cette semaine et à voir qui le remarque."
+   ],
+   "blessings": [
+    "Votre exemple parlera plus fort que les mots.",
+    "Quelqu’un sera attiré par votre lumière.",
+    "Vous sentirez davantage l’Esprit."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 115:5",
+    "text": "En vérité, je vous le dis à tous: Levez-vous, brillez, afin que votre lumière soit une bannière pour les nations.",
+    "show": "Doctrine et Alliances 115:5"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez un voyageur perdu dans une ville inconnue. Un inconnu s’arrête et lui tend une carte. Pas un discours. Pas un sermon. Juste une carte. Le voyageur trouve son chemin. C’est souvent à cela que ressemble l’œuvre missionnaire. Quelqu’un tend quelque chose qui l’a aidé."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous avons une carte qui a fonctionné pour nous. L’œuvre missionnaire consiste à la tendre à quelqu’un qui cherche."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La carte venait de Lui** Le Sauveur a dessiné le chemin. Puis Il a demandé à ses disciples de le transmettre."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 16:15",
+       "show": "Marc 16:15",
+       "text": "Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvelle à toute la création."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:81",
+       "show": "Doctrine et Alliances 88:81",
+       "text": "Voici, je vous envoie témoigner et avertir le peuple, et il convient que quiconque a été averti avertisse son prochain."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il s’ensuit que, pour rassembler Israël, nous avons besoin de missionnaires, beaucoup plus que ceux qui servent actuellement."
+      },
+      {
+       "t": "p",
+       "text": "La carte est faite pour être partagée."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le voyageur arrive** La joie d’un guide est de voir le voyageur arriver chez lui. Le Seigneur dit que cette joie est grande."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:15–16",
+       "show": "Doctrine et Alliances 18:15–16",
+       "text": "Et si vous travaillez toute votre vie à appeler ce peuple au repentir et que vous m’amenez ne fût-ce qu’une seule âme, comme votre joie sera grande avec elle dans le royaume de mon Père! Or, si votre joie est grande avec cette seule âme que vous m’aurez amenée dans le royaume de mon Père, comme elle sera grande si vous m’en amenez beaucoup!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, plus que les chiffres, l’esprit du rassemblement consiste à amener des âmes à Jésus-Christ et à son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "Ramener quelqu’un chez lui, voilà le but."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un guide facile à suivre** Les gens suivent un guide qui a l’air de connaître le chemin. Notre vie montre si la carte fonctionne."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:14–16",
+       "show": "Matthieu 5:14–16",
+       "text": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée; et on n'allume pas une lampe pour la mettre sous le boisseau, mais on la met sur le chandelier, et elle éclaire tous ceux qui sont dans la maison. Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safely Gathered Home » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une partie essentielle de cet effort missionnaire est que chaque membre devienne un exemple lumineux là où il vit."
+      },
+      {
+       "t": "p",
+       "text": "Laissez les gens voir la carte fonctionner en vous."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Indiquez le chemin** Un bon guide explique l’itinéraire avec des mots simples. Nous pouvons faire de même avec l’Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 3:15",
+       "show": "1 Pierre 3:15",
+       "text": "Mais sanctifiez dans vos cœurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendons témoignage de Lui, de son Église, de ses voies et de son chemin de l’alliance."
+      },
+      {
+       "t": "p",
+       "text": "Dites-leur où vous avez marché."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites le premier kilomètre ensemble** Une carte est plus facile à suivre avec un compagnon. Les nouveaux membres ont besoin d’amis pour marcher avec eux au début."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Lord Is Hastening His Work » (titre original anglais) à la conférence générale d’octobre 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons être parmi les amis qui assurent à ces nouveaux convertis qu’ils ont leur place et ne sont pas seulement des invités."
+      },
+      {
+       "t": "p",
+       "text": "Personne ne devrait faire le premier kilomètre seul."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soyez prêt à ce qu’on vous demande** Vous n’avez pas besoin d’être un guide professionnel. Si vous voulez aider, le Seigneur dit que vous êtes appelé."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 4:3–4",
+       "show": "Doctrine et Alliances 4:3–4",
+       "text": "C’est pourquoi, si vous éprouvez le désir de servir Dieu, vous êtes appelés à l’œuvre; car voici, le champ blanchit déjà pour la moisson, et voici, celui qui lance sa faucille de toutes ses forces amasse des provisions afin de ne pas périr, mais apporte le salut à son âme;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Des champs de mission dans le monde entier réclament votre aide."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup de voyageurs cherchent encore."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où quelqu’un lui a tendu l’Évangile au moment où il en avait besoin. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "André amène son frère",
+    "ref": "John 1:40–42",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "André a rencontré Jésus. La première chose qu’il a faite a été d’aller trouver son frère."
+     },
+     {
+      "t": "quote",
+      "text": "André, frère de Simon Pierre, était l'un des deux qui avaient entendu les paroles de Jean, et qui avaient suivi Jésus. Ce fut lui qui rencontra le premier son frère Simon, et il lui dit: Nous avons trouvé le Messie (ce qui signifie Christ). Et il le conduisit vers Jésus. Jésus, l'ayant regardé, dit: Tu es Simon, fils de Jonas; tu seras appelé Céphas (ce qui signifie Pierre)."
+     },
+     {
+      "t": "p",
+      "text": "André a commencé par sa famille. Son frère Simon est devenu Pierre. Une invitation a mené à un grand apôtre."
+     }
+    ],
+    "show": "Jean 1:40–42"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un membre de votre famille ou à un ami qui cherche peut-être une direction. Deuxièmement, dites-lui une chose que l’Évangile a faite pour vous. Troisièmement, invitez-le à faire un petit pas."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour la carte qui m’a été donnée. Je sais qu’elle mène à la maison. Je sais que Jésus-Christ est la voie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une carte pour un voyageur perdu",
+   "invitations": [
+    "Je vous invite à penser à un membre de votre famille ou à un ami qui cherche peut-être une direction.",
+    "Je vous invite à lui dire une chose que l’Évangile a faite pour vous.",
+    "Je vous invite à l’inviter à faire un petit pas."
+   ],
+   "blessings": [
+    "Votre histoire touchera son cœur.",
+    "Il fera un pas vers le Sauveur.",
+    "Vous serez un instrument entre ses mains."
+   ],
+   "closingVerse": {
+    "ref": "Luke 15:4-5",
+    "text": "Quel homme d'entre vous, s'il a cent brebis, et qu'il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu'à ce qu'il la retrouve? Lorsqu'il l'a retrouvée, il la met avec joie sur ses épaules,",
+    "show": "Luc 15:4–5"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quelqu’un est coincé devant une étagère haute. Il ne peut pas atteindre ce dont il a besoin. Vous ne montez pas le chercher à sa place. Vous tenez l’échelle. Il fait la montée. C’est ce que ressent le bon travail missionnaire. Nous tenons l’échelle. La personne grimpe. Le Seigneur attend en haut."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous ne forçons personne à monter. Nous stabilisons l’échelle avec de l’amour, de l’exemple et un témoignage simple."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’échelle a été dressée par Lui** Le Seigneur a mis l’échelle en place. Puis Il nous a demandé de nous tenir à côté et d’aider."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 16:15",
+       "show": "Marc 16:15",
+       "text": "Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvelle à toute la création."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 88:81",
+       "show": "Doctrine et Alliances 88:81",
+       "text": "Voici, je vous envoie témoigner et avertir le peuple, et il convient que quiconque a été averti avertisse son prochain."
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’il s’ensuit que, pour rassembler Israël, nous avons besoin de missionnaires, beaucoup plus que ceux qui servent actuellement."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup d’échelles ont besoin de mains fermes."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La vue d’en haut** Quand une personne arrive en haut, la joie est partagée par tous ceux qui ont aidé. Le Seigneur dit que cette joie est grande."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 18:15–16",
+       "show": "Doctrine et Alliances 18:15–16",
+       "text": "Et si vous travaillez toute votre vie à appeler ce peuple au repentir et que vous m’amenez ne fût-ce qu’une seule âme, comme votre joie sera grande avec elle dans le royaume de mon Père! Or, si votre joie est grande avec cette seule âme que vous m’aurez amenée dans le royaume de mon Père, comme elle sera grande si vous m’en amenez beaucoup!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, plus que les chiffres, l’esprit du rassemblement consiste à amener des âmes à Jésus-Christ et à son Évangile."
+      },
+      {
+       "t": "p",
+       "text": "La joie est dans la personne."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une posture ferme** Celui qui tient l’échelle doit rester ferme. On s’appuie sur ceux qui paraissent stables. Notre vie montre ce que l’Évangile fait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:14–16",
+       "show": "Matthieu 5:14–16",
+       "text": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée; et on n'allume pas une lampe pour la mettre sous le boisseau, mais on la met sur le chandelier, et elle éclaire tous ceux qui sont dans la maison. Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Safely Gathered Home » (titre original anglais) à la conférence générale d’avril 2023."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une partie essentielle de cet effort missionnaire est que chaque membre devienne un exemple lumineux là où il vit."
+      },
+      {
+       "t": "p",
+       "text": "Restez fermes pour que les autres se sentent en sécurité."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Parlez à celui qui monte** Celui qui tient l’échelle parle au grimpeur. Dites ce que vous voyez d’où vous êtes. Dites ce que vous savez."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 3:15",
+       "show": "1 Pierre 3:15",
+       "text": "Mais sanctifiez dans vos cœurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « Right Before Our Eyes » (titre original anglais) à la conférence générale d’avril 2025."
+      },
+      {
+       "t": "p",
+       "text": "Nous rendons témoignage de Lui, de son Église, de ses voies et de son chemin de l’alliance."
+      },
+      {
+       "t": "p",
+       "text": "Une voix calme aide un grimpeur."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soyez là sur le palier** Quand quelqu’un arrive en haut, il a besoin d’un ami qui l’attend. Les nouveaux membres ont besoin de personnes qui disent : « Vous avez votre place ici. »"
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:19",
+       "show": "Éphésiens 2:19",
+       "text": "Ainsi donc, vous n'êtes plus des étrangers, ni des gens du dehors; mais vous êtes concitoyens des saints, gens de la maison de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Lord Is Hastening His Work » (titre original anglais) à la conférence générale d’octobre 2025."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons être parmi les amis qui assurent à ces nouveaux convertis qu’ils ont leur place et ne sont pas seulement des invités."
+      },
+      {
+       "t": "p",
+       "text": "Soyez l’ami sur le palier."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Avancez pour tenir** N’importe qui peut tenir une échelle. Le Seigneur dit que si vous en avez le désir, vous êtes appelé."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 4:3–4",
+       "show": "Doctrine et Alliances 4:3–4",
+       "text": "C’est pourquoi, si vous éprouvez le désir de servir Dieu, vous êtes appelés à l’œuvre; car voici, le champ blanchit déjà pour la moisson, et voici, celui qui lance sa faucille de toutes ses forces amasse des provisions afin de ne pas périr, mais apporte le salut à son âme;"
+      },
+      {
+       "t": "p",
+       "text": "Elder Ronald A. Rasband, du Collège des douze apôtres, a donné cet enseignement dans son discours « How Great Will Be Your Joy » (titre original anglais) à la conférence générale d’octobre 2023."
+      },
+      {
+       "t": "p",
+       "text": "Des champs de mission dans le monde entier réclament votre aide."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur demande des mains disposées."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est préparé à partager l’Évangile, ou bien où quelqu’un s’est préparé avant de l’aider. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les fils de Mosiah se préparent",
+    "ref": "Alma 17:2–3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les fils de Mosiah sont partis enseigner des gens qui ne connaissaient pas l’Évangile. Avant de partir, ils se sont préparés."
+     },
+     {
+      "t": "quote",
+      "text": "Or, ces fils de Mosiah étaient avec Alma au moment où l’ange lui apparut pour la première fois; c’est pourquoi Alma se réjouit extrêmement de voir ses frères; et ce qui ajouta encore à sa joie, c’est qu’ils étaient toujours ses frères dans le Seigneur; oui, et ils étaient devenus forts dans la connaissance de la vérité, car ils étaient des hommes d’une saine intelligence et ils avaient sondé diligemment les Écritures afin de connaître la parole de Dieu. Mais ce n’est pas tout: ils s’étaient beaucoup livrés à la prière et au jeûne; c’est pourquoi ils avaient l’esprit de prophétie, et l’esprit de révélation, et lorsqu’ils enseignaient, ils enseignaient avec une puissance et une autorité venant de Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Ils ont lu, prié et jeûné. Leur force est venue de la préparation. Nous pouvons nous préparer nous aussi."
+     }
+    ],
+    "show": "Alma 17:2–3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, lisez un chapitre des Écritures cette semaine en pensant à un ami. Deuxièmement, priez pour cet ami en le nommant. Troisièmement, demandez comment vous pouvez l’aider pour quelque chose qui lui tient à cœur."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur tient l’échelle d’en haut. Je sais qu’Il veut que chaque personne Le rejoigne. Je suis prêt à aider. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Tenir une échelle",
+   "invitations": [
+    "Je vous invite à lire un chapitre des Écritures cette semaine en pensant à un ami.",
+    "Je vous invite à prier pour cet ami en le nommant.",
+    "Je vous invite à demander comment vous pouvez l’aider pour quelque chose qui lui tient à cœur."
+   ],
+   "blessings": [
+    "Vous ressentirez de l’amour pour lui comme le Sauveur.",
+    "Vos prières seront entendues.",
+    "Votre service ouvrira son cœur."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:2",
+    "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ.",
+    "show": "Galates 6:2"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Ronald A. Rasband, du Collège des douze apôtres",
+    "Talk": "« How Great Will Be Your Joy » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2023"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Ronald A. Rasband",
+    "Talk": "« Right Before Our Eyes » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2025"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Quentin L. Cook, du Collège des douze apôtres",
+    "Talk": "« Safely Gathered Home » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2023"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Ronald A. Rasband",
+    "Talk": "« Right Before Our Eyes » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2025"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Quentin L. Cook",
+    "Talk": "« The Lord Is Hastening His Work » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2025"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Ronald A. Rasband",
+    "Talk": "« How Great Will Be Your Joy » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2023"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Partager un bon repas",
+    "Story": "Philippe et l’homme d’Éthiopie",
+    "Reference": "Actes 8:30–31"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Construire un pont",
+    "Story": "Viens et vois",
+    "Reference": "Jean 1:45–46"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une lumière de porche",
+    "Story": "La femme au puits",
+    "Reference": "Jean 4:28–29"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une carte pour un voyageur perdu",
+    "Story": "André amène son frère",
+    "Reference": "Jean 1:40–42"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Tenir une échelle",
+    "Story": "Les fils de Mosiah se préparent",
+    "Reference": "Alma 17:2–3"
+   }
+  ],
+  "verses": "Marc 16:15; Doctrine et Alliances 88:81; Doctrine et Alliances 18:15–16; Matthieu 5:14–16; 1 Pierre 3:15; Éphésiens 2:19; Doctrine et Alliances 4:3–4; Actes 8:30–31; Jean 1:45–46; Jean 4:28–29; Jean 1:40–42; Alma 17:2–3."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

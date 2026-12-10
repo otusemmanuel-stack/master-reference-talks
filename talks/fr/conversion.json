@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "conversion",
+ "title": "La conversion",
+ "phase": 6,
+ "order": 1,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant de construire une maison, on coule des fondations. Ce n’est pas joli. La plus grande partie finit sous terre. Mais tout le reste repose dessus. La conversion fonctionne ainsi. Elle commence par un petit début discret. Puis, au fil des années, toute la vie est bâtie dessus."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La conversion n’est pas un seul moment. C’est un fondement sur lequel nous continuons de bâtir, avec l’aide de Dieu."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Couler les fondations** Un témoignage est le point de départ. Il commence par un petit désir de croire."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le témoignage est le commencement de la conversion continue et une condition préalable à celle-ci."
+      },
+      {
+       "t": "p",
+       "text": "Commencez par ce que vous pouvez croire aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Monter les murs** Les murs montent une planche à la fois. La conversion se voit dans ce que nous faisons encore et encore."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 23:6",
+       "show": "Alma 23:6",
+       "text": "Et aussi sûr que le Seigneur vit, aussi sûr que cela, tous ceux qui crurent, ou tous ceux qui furent amenés à la connaissance de la vérité par la prédication d’Ammon et de ses frères, selon l’esprit de révélation et de prophétie, et le pouvoir de Dieu accomplissant des miracles en eux — oui, je vous le dis, comme le Seigneur vit, tous ceux des Lamanites qui crurent en la prédication et furent convertis au Seigneur n’apostasièrent jamais."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Rester constamment fidèle à l’Évangile est l’essence de la conversion."
+      },
+      {
+       "t": "p",
+       "text": "Des habitudes régulières soutiennent une maison."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bâtir selon le plan** Un bâtisseur suit les plans. Une personne convertie apprend à suivre la volonté de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 3:35",
+       "show": "Hélaman 3:35",
+       "text": "Néanmoins, ils jeûnaient et priaient souvent, et devenaient de plus en plus forts dans leur humilité, et de plus en plus fermes dans la foi au Christ, au point que cela leur remplissait l’âme de joie et de consolation, oui, au point que cela leur purifiait et leur sanctifiait le cœur, sanctification qui venait de ce qu’ils avaient livré leur cœur à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la vraie conversion résulte de l’acceptation consciente de la volonté de Dieu et de l’engagement à la suivre."
+      },
+      {
+       "t": "p",
+       "text": "La conversion est le choix de suivre son plan."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Travailler avec le Maître bâtisseur** Nous ne pouvons pas le faire seuls. Le Saint-Esprit nous aide à connaître ce qui est vrai. Et cela prend du temps."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Mark L. Pace, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Conversion Is Our Goal » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la conversion durable est un processus qui dure toute la vie."
+      },
+      {
+       "t": "p",
+       "text": "Donnez du temps à l’œuvre."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un cœur nouveau pour la maison** Quelque chose change à l’intérieur de la maison, pas seulement à l’extérieur. Le peuple du roi Benjamin a dit que le Seigneur avait changé son cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:2",
+       "show": "Mosiah 5:2",
+       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Burying Our Weapons of Rebellion » (titre original anglais) à la conférence générale d’octobre 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’enterrer nos armes de rébellion mène à une joie unique."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur changé est un cœur heureux."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ouvrir les portes** Une maison terminée est faite pour recevoir des invités. Une personne convertie veut aider les autres à trouver le même abri."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:32",
+       "show": "Luc 22:32",
+       "text": "Mais j'ai prié pour toi, afin que ta foi ne défaille point; et toi, quand tu seras converti, affermis tes frères."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Notre conversion personnelle comprend la responsabilité de partager l’Évangile de Jésus-Christ avec le monde."
+      },
+      {
+       "t": "p",
+       "text": "La conversion nous donne envie de partager."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa foi s’est approfondie. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Alma se souvient de Jésus-Christ",
+    "ref": "Alma 36:18–20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma s’était détourné de Dieu. À sa pire heure, il s’est souvenu de ce que son père lui avait enseigné sur le Sauveur. Il a crié."
+     },
+     {
+      "t": "quote",
+      "text": "Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur: Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort. Et alors, voici, lorsque je pensai cela, je ne pus plus me souvenir de mes souffrances; oui, je n’étais plus déchiré par le souvenir de mes péchés. Et oh quelle joie, et quelle lumière merveilleuse je vis! Oui, mon âme était remplie d’une joie aussi extrême que l’avait été ma souffrance."
+     },
+     {
+      "t": "p",
+      "text": "Son changement a commencé par un cri vers Jésus-Christ. Il a duré toute sa vie."
+     }
+    ],
+    "show": "Alma 36:18–20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une croyance que vous avez aujourd’hui. Deuxièmement, faites cette semaine une chose qui lui correspond. Troisièmement, demandez à Dieu de vous aider à tenir cette croyance un peu plus fermement."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la conversion est un don. Je sais que Dieu change les cœurs. Je sais que Jésus-Christ est mon fondement. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une maison bâtie sur un fondement",
+   "invitations": [
+    "Je vous invite à nommer une croyance que vous avez aujourd’hui.",
+    "Je vous invite à faire cette semaine une chose qui lui correspond.",
+    "Je vous invite à demander à Dieu de vous aider à tenir cette croyance un peu plus fermement."
+   ],
+   "blessings": [
+    "Votre croyance deviendra plus forte.",
+    "Vos actes correspondront à votre foi.",
+    "Votre témoignage reposera sur un fondement solide."
+   ],
+   "closingVerse": {
+    "ref": "Ephesians 2:20",
+    "text": "Vous avez été édifiés sur le fondement des apôtres et des prophètes, Jésus-Christ lui-même étant la pierre angulaire.",
+    "show": "Éphésiens 2:20"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Le Grand Canyon n’a pas été creusé en un jour. Un fleuve l’a fait. Il a coulé sur la même roche, encore et encore, pendant très longtemps. Aucune goutte n’a fait le canyon. Mais chaque goutte a compté. La conversion ressemble beaucoup à cela. De petits actes de foi réguliers creusent quelque chose de profond en nous."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La conversion est le travail lent et régulier de l’Esprit dans notre cœur. De petits choix s’additionnent pour donner une vie changée."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier filet d’eau** Chaque fleuve commence par un filet d’eau. La conversion commence par un petit désir de croire."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le témoignage est le commencement de la conversion continue et une condition préalable à celle-ci."
+      },
+      {
+       "t": "p",
+       "text": "Un filet d’eau suffit pour commencer."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le même chemin, encore et encore** Le fleuve garde son cours. Les personnes converties restent sur le chemin de l’Évangile dans les jours faciles et les jours difficiles."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 23:6",
+       "show": "Alma 23:6",
+       "text": "Et aussi sûr que le Seigneur vit, aussi sûr que cela, tous ceux qui crurent, ou tous ceux qui furent amenés à la connaissance de la vérité par la prédication d’Ammon et de ses frères, selon l’esprit de révélation et de prophétie, et le pouvoir de Dieu accomplissant des miracles en eux — oui, je vous le dis, comme le Seigneur vit, tous ceux des Lamanites qui crurent en la prédication et furent convertis au Seigneur n’apostasièrent jamais."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Rester constamment fidèle à l’Évangile est l’essence de la conversion."
+      },
+      {
+       "t": "p",
+       "text": "La régularité creuse le canyon."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Couler là où Il conduit** Un fleuve suit le terrain. Une personne convertie suit la volonté de Dieu, même quand un autre chemin paraît plus facile."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 3:35",
+       "show": "Hélaman 3:35",
+       "text": "Néanmoins, ils jeûnaient et priaient souvent, et devenaient de plus en plus forts dans leur humilité, et de plus en plus fermes dans la foi au Christ, au point que cela leur remplissait l’âme de joie et de consolation, oui, au point que cela leur purifiait et leur sanctifiait le cœur, sanctification qui venait de ce qu’ils avaient livré leur cœur à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la vraie conversion résulte de l’acceptation consciente de la volonté de Dieu et de l’engagement à la suivre."
+      },
+      {
+       "t": "p",
+       "text": "Se soumettre à Dieu, c’est ainsi que nous coulons avec Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’eau au fil du temps** Personne ne presse un fleuve. Le Saint-Esprit nous enseigne ce qui est vrai, et cela prend de nombreuses saisons."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Mark L. Pace, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Conversion Is Our Goal » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la conversion durable est un processus qui dure toute la vie."
+      },
+      {
+       "t": "p",
+       "text": "Soyez patient avec votre propre croissance."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un paysage transformé** Avec le temps, tout le paysage change. Le peuple du roi Benjamin a dit qu’il n’avait plus le désir de faire le mal."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:2",
+       "show": "Mosiah 5:2",
+       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Burying Our Weapons of Rebellion » (titre original anglais) à la conférence générale d’octobre 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’enterrer nos armes de rébellion mène à une joie unique."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur changé apporte une joie nouvelle."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De l’eau pour les autres** Un fleuve nourrit les terres en aval. Une personne convertie fortifie ceux qui sont près d’elle."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:32",
+       "show": "Luc 22:32",
+       "text": "Mais j'ai prié pour toi, afin que ta foi ne défaille point; et toi, quand tu seras converti, affermis tes frères."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Notre conversion personnelle comprend la responsabilité de partager l’Évangile de Jésus-Christ avec le monde."
+      },
+      {
+       "t": "p",
+       "text": "Ce que nous recevons, nous le transmettons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un moment difficile l’a changé pour de bon. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Saul recouvre la vue",
+    "ref": "Acts 9:17–18",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Saul avait combattu l’Église. Puis il a rencontré le Seigneur sur le chemin de Damas. Un disciple nommé Ananias a été envoyé pour l’aider."
+     },
+     {
+      "t": "quote",
+      "text": "Ananias sortit; et, lorsqu'il fut arrivé dans la maison, il imposa les mains à Saul, en disant: Saul, mon frère, le Seigneur Jésus, qui t'est apparu sur le chemin par lequel tu venais, m'a envoyé pour que tu recouvres la vue et que tu sois rempli du Saint-Esprit. Au même instant, il tomba de ses yeux comme des écailles, et il recouvra la vue. Il se leva, et fut baptisé;"
+     },
+     {
+      "t": "p",
+      "text": "Saul est devenu Paul, et il a donné sa vie à l’œuvre. Un grand changement est venu, et il s’est poursuivi pendant de nombreuses années."
+     }
+    ],
+    "show": "Actes 9:17–18"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une petite habitude de l’Évangile que vous pouvez garder chaque jour, comme une courte prière ou un verset. Deuxièmement, gardez-la pendant sept jours. Troisièmement, remarquez ce qui change en vous."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu peut changer un cœur. J’ai vu de petits choix faire une grande différence. Je sais que Jésus-Christ est patient avec nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un fleuve qui creuse un canyon",
+   "invitations": [
+    "Je vous invite à choisir une petite habitude de l’Évangile que vous pouvez garder chaque jour, comme une courte prière ou un verset.",
+    "Je vous invite à la garder pendant sept jours.",
+    "Je vous invite à remarquer ce qui change en vous."
+   ],
+   "blessings": [
+    "De petites habitudes approfondiront votre foi.",
+    "Vos désirs commenceront à changer.",
+    "Vous verrez la main du Seigneur."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:9",
+    "text": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+    "show": "Galates 6:9"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quiconque a fait du pain sait qu’on ne peut pas le presser. On mélange la pâte. Puis on attend. Si on ouvre le four trop tôt, elle retombe. Mais avec du temps et de la chaleur, elle lève. La conversion est ainsi. Elle se fait discrètement, avec le temps, dans la chaleur attentive de l’Esprit."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La conversion ne peut pas être pressée, et elle ne peut pas être feinte. Elle grandit quand nous la nourrissons et que l’Esprit la réchauffe."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier ingrédient** Le pain commence par quelques choses simples. La conversion commence par un petit désir de croire."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le témoignage est le commencement de la conversion continue et une condition préalable à celle-ci."
+      },
+      {
+       "t": "p",
+       "text": "Un peu de foi suffit pour lancer la pâte."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le pain quotidien** Un boulanger travaille tous les jours. Les personnes converties restent fidèles à l’Évangile chaque jour, pas seulement le dimanche."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 23:6",
+       "show": "Alma 23:6",
+       "text": "Et aussi sûr que le Seigneur vit, aussi sûr que cela, tous ceux qui crurent, ou tous ceux qui furent amenés à la connaissance de la vérité par la prédication d’Ammon et de ses frères, selon l’esprit de révélation et de prophétie, et le pouvoir de Dieu accomplissant des miracles en eux — oui, je vous le dis, comme le Seigneur vit, tous ceux des Lamanites qui crurent en la prédication et furent convertis au Seigneur n’apostasièrent jamais."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Rester constamment fidèle à l’Évangile est l’essence de la conversion."
+      },
+      {
+       "t": "p",
+       "text": "De petits actes quotidiens nourrissent un grand changement."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pétrir dans la volonté de Dieu** Le pétrissage travaille la pâte jusqu’à ce qu’elle soit lisse. Se soumettre à Dieu nous travaille jusqu’à ce que nous soyons prêts."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 3:35",
+       "show": "Hélaman 3:35",
+       "text": "Néanmoins, ils jeûnaient et priaient souvent, et devenaient de plus en plus forts dans leur humilité, et de plus en plus fermes dans la foi au Christ, au point que cela leur remplissait l’âme de joie et de consolation, oui, au point que cela leur purifiait et leur sanctifiait le cœur, sanctification qui venait de ce qu’ils avaient livré leur cœur à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la vraie conversion résulte de l’acceptation consciente de la volonté de Dieu et de l’engagement à la suivre."
+      },
+      {
+       "t": "p",
+       "text": "Dieu façonne ceux qui se soumettent."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Attendre au chaud** La pâte a besoin de chaleur et de temps. Le Saint-Esprit est cette chaleur. Cela prend un moment."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Mark L. Pace, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Conversion Is Our Goal » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la conversion durable est un processus qui dure toute la vie."
+      },
+      {
+       "t": "p",
+       "text": "N’ouvrez pas le four trop tôt."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La levée** Quand la pâte lève, elle est devenue autre chose. Le peuple du roi Benjamin a dit que son cœur avait changé."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:2",
+       "show": "Mosiah 5:2",
+       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Burying Our Weapons of Rebellion » (titre original anglais) à la conférence générale d’octobre 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’enterrer nos armes de rébellion mène à une joie unique."
+      },
+      {
+       "t": "p",
+       "text": "Le changement est réel, et il apporte la joie."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rompre le pain** Le pain est fait pour être partagé. Une personne convertie partage ce qui l’a nourrie."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:32",
+       "show": "Luc 22:32",
+       "text": "Mais j'ai prié pour toi, afin que ta foi ne défaille point; et toi, quand tu seras converti, affermis tes frères."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Notre conversion personnelle comprend la responsabilité de partager l’Évangile de Jésus-Christ avec le monde."
+      },
+      {
+       "t": "p",
+       "text": "Le pain frais est fait pour la table."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a renoncé à quelque chose pour suivre Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le roi se prosterne",
+    "ref": "Alma 22:17–18",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un roi lamanite voulait ce qu’Aaron enseignait. Il était prêt à tout abandonner pour l’avoir."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que lorsqu’Aaron eut dit ces paroles, le roi se prosterna devant le Seigneur, à genoux; oui, il se jeta même sur le sol, et cria avec force, disant: Ô Dieu, Aaron m’a dit qu’il y a un Dieu; et s’il y a un Dieu, et si tu es Dieu, veuille te faire connaître à moi, et je délaisserai tous mes péchés pour te connaître, et pour être ressuscité des morts, et pour être sauvé au dernier jour. Et alors, quand il eut dit ces paroles, le roi fut frappé comme s’il était mort."
+     },
+     {
+      "t": "p",
+      "text": "Il a demandé à Dieu de lui montrer. Dieu a répondu. Il a abandonné ce qui le retenait afin de connaître Dieu."
+     }
+    ],
+    "show": "Alma 22:17–18"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous ce qui vous retient loin de Dieu. Deuxièmement, priez à ce sujet honnêtement. Troisièmement, choisissez un petit pas pour le laisser aller."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu répond quand nous demandons. Je sais qu’Il est patient pendant que nous grandissons. Je sais que Jésus-Christ nous donne une vie nouvelle. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Du pain qui lève lentement",
+   "invitations": [
+    "Je vous invite à vous demander ce qui vous retient loin de Dieu.",
+    "Je vous invite à prier à ce sujet honnêtement.",
+    "Je vous invite à choisir un petit pas pour le laisser aller."
+   ],
+   "blessings": [
+    "Dieu entendra votre prière sincère.",
+    "Votre cœur commencera à s’adoucir.",
+    "Vous vous sentirez plus léger."
+   ],
+   "closingVerse": {
+    "ref": "Ezekiel 36:26",
+    "text": "Je vous donnerai un cœur nouveau, et je mettrai en vous un esprit nouveau; j'ôterai de votre corps le cœur de pierre, et je vous donnerai un cœur de chair.",
+    "show": "Ézéchiel 36:26"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "L’aiguille d’une boussole vacille un moment. Puis elle se stabilise et indique le nord. Elle n’indique pas le nord parce qu’on le lui ordonne. Elle l’indique à cause de ce qui l’a touchée. Un cœur converti est ainsi. Il a été touché par quelque chose, et maintenant il se tourne vers Dieu."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La conversion tourne le cœur vers Dieu et l’y maintient. C’est l’Esprit qui fait que l’aiguille se stabilise."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier vacillement** L’aiguille commence à bouger. La conversion commence quand nous voulons croire pour la première fois."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le témoignage est le commencement de la conversion continue et une condition préalable à celle-ci."
+      },
+      {
+       "t": "p",
+       "text": "Un petit mouvement compte."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rester orienté** Les tempêtes et les chocs secouent une boussole. Une personne convertie revient au vrai nord encore et encore."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 23:6",
+       "show": "Alma 23:6",
+       "text": "Et aussi sûr que le Seigneur vit, aussi sûr que cela, tous ceux qui crurent, ou tous ceux qui furent amenés à la connaissance de la vérité par la prédication d’Ammon et de ses frères, selon l’esprit de révélation et de prophétie, et le pouvoir de Dieu accomplissant des miracles en eux — oui, je vous le dis, comme le Seigneur vit, tous ceux des Lamanites qui crurent en la prédication et furent convertis au Seigneur n’apostasièrent jamais."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Rester constamment fidèle à l’Évangile est l’essence de la conversion."
+      },
+      {
+       "t": "p",
+       "text": "Revenez toujours au vrai nord."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le nord, c’est la volonté de Dieu** L’aiguille ne choisit pas sa direction. Une personne convertie choisit de se tourner vers la volonté de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 3:35",
+       "show": "Hélaman 3:35",
+       "text": "Néanmoins, ils jeûnaient et priaient souvent, et devenaient de plus en plus forts dans leur humilité, et de plus en plus fermes dans la foi au Christ, au point que cela leur remplissait l’âme de joie et de consolation, oui, au point que cela leur purifiait et leur sanctifiait le cœur, sanctification qui venait de ce qu’ils avaient livré leur cœur à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la vraie conversion résulte de l’acceptation consciente de la volonté de Dieu et de l’engagement à la suivre."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez de vous tourner vers Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**L’attraction qui guide** Une boussole a besoin d’une attraction pour s’orienter. Le Saint-Esprit est cette attraction. Il faut du temps pour apprendre à la suivre."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Mark L. Pace, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Conversion Is Our Goal » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la conversion durable est un processus qui dure toute la vie."
+      },
+      {
+       "t": "p",
+       "text": "Apprenez à suivre l’attraction discrète."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un cœur qui indique la maison** Le peuple du roi Benjamin a dit que le Seigneur avait changé son cœur. Il n’avait plus le désir de faire le mal."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:2",
+       "show": "Mosiah 5:2",
+       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Burying Our Weapons of Rebellion » (titre original anglais) à la conférence générale d’octobre 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’enterrer nos armes de rébellion mène à une joie unique."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur tourné vers la maison est un cœur joyeux."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Aidez les autres à trouver le nord** Une personne qui connaît le chemin peut aider quelqu’un qui est perdu. Les personnes converties fortifient les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:32",
+       "show": "Luc 22:32",
+       "text": "Mais j'ai prié pour toi, afin que ta foi ne défaille point; et toi, quand tu seras converti, affermis tes frères."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Notre conversion personnelle comprend la responsabilité de partager l’Évangile de Jésus-Christ avec le monde."
+      },
+      {
+       "t": "p",
+       "text": "Montrez à quelqu’un de quel côté se trouve le nord."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a su avec certitude où Dieu voulait qu’il aille. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Thomas dit : Mon Seigneur et mon Dieu",
+    "ref": "John 20:27–28",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Thomas avait des doutes. Quand le Sauveur s’est tenu devant lui, ses doutes se sont apaisés."
+     },
+     {
+      "t": "quote",
+      "text": "Puis il dit à Thomas: Avance ici ton doigt, et regarde mes mains; avance aussi ta main, et mets-la dans mon côté; et ne sois pas incrédule, mais crois. Thomas lui répondit: Mon Seigneur et mon Dieu!"
+     },
+     {
+      "t": "p",
+      "text": "L’aiguille s’est stabilisée. Le doute de Thomas est devenu un témoignage clair. Le doute peut être le premier pas vers la conversion."
+     }
+    ],
+    "show": "Jean 20:27–28"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous vers où votre cœur est tourné cette semaine. Deuxièmement, nommez une chose que vous pouvez faire pour le tourner vers Dieu. Troisièmement, faites-la aujourd’hui."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que mon cœur peut se tourner vers Dieu. Je sais qu’Il m’aide à garder le cap. Je sais que Jésus-Christ est mon vrai nord. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une aiguille de boussole qui se stabilise",
+   "invitations": [
+    "Je vous invite à vous demander vers où votre cœur est tourné cette semaine.",
+    "Je vous invite à nommer une chose que vous pouvez faire pour le tourner vers Dieu.",
+    "Je vous invite à la faire aujourd’hui."
+   ],
+   "blessings": [
+    "Votre cœur se tournera vers Lui.",
+    "Vous trouverez une direction.",
+    "Vous sentirez sa paix."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Traversez un champ une fois, et vous ne laissez aucune trace. Traversez-le chaque jour, et un sentier apparaît. L’herbe s’use. Le sol se tasse. Bientôt, tout le monde peut voir où vous allez. La conversion fonctionne ainsi. Nous marchons vers le Seigneur encore et encore, jusqu’à ce que le sentier soit clair."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La conversion est un sentier usé par des pas réguliers vers Jésus-Christ. Chaque pas compte, et chacun rend le suivant plus facile."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le premier pas dans l’herbe** Aucun sentier n’existe encore. Il commence par un pas, et par le désir de le faire."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:27",
+       "show": "Alma 32:27",
+       "text": "Mais voici, si vous voulez vous éveiller et donner de l’essor à vos facultés, jusqu’à faire l’expérience de mes paroles, et faire preuve d’un tout petit peu de foi, oui, même si vous ne pouvez faire plus que désirer croire, laissez ce désir agir en vous jusqu’à ce que vous croyiez de manière à pouvoir faire place à une partie de mes paroles."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le témoignage est le commencement de la conversion continue et une condition préalable à celle-ci."
+      },
+      {
+       "t": "p",
+       "text": "Faites le premier pas."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le même trajet chaque jour** Un sentier se forme quand nous marchons dans le même sens, encore et encore. Les personnes converties continuent de marcher."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 23:6",
+       "show": "Alma 23:6",
+       "text": "Et aussi sûr que le Seigneur vit, aussi sûr que cela, tous ceux qui crurent, ou tous ceux qui furent amenés à la connaissance de la vérité par la prédication d’Ammon et de ses frères, selon l’esprit de révélation et de prophétie, et le pouvoir de Dieu accomplissant des miracles en eux — oui, je vous le dis, comme le Seigneur vit, tous ceux des Lamanites qui crurent en la prédication et furent convertis au Seigneur n’apostasièrent jamais."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Converted unto the Lord » (titre original anglais) à la conférence générale d’octobre 2012."
+      },
+      {
+       "t": "p",
+       "text": "Rester constamment fidèle à l’Évangile est l’essence de la conversion."
+      },
+      {
+       "t": "p",
+       "text": "Parcourez-le encore aujourd’hui."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Choisir la direction** Un sentier va là où le marcheur choisit d’aller. Une personne convertie choisit la volonté de Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Helaman 3:35",
+       "show": "Hélaman 3:35",
+       "text": "Néanmoins, ils jeûnaient et priaient souvent, et devenaient de plus en plus forts dans leur humilité, et de plus en plus fermes dans la foi au Christ, au point que cela leur remplissait l’âme de joie et de consolation, oui, au point que cela leur purifiait et leur sanctifiait le cœur, sanctification qui venait de ce qu’ils avaient livré leur cœur à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la vraie conversion résulte de l’acceptation consciente de la volonté de Dieu et de l’engagement à la suivre."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez la direction, puis continuez de marcher."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un guide sur le sentier** Nous ne marchons pas seuls. Le Saint-Esprit marche avec nous. Un sentier met toute une vie à se former."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Mark L. Pace, président général de l’École du Dimanche, a donné cet enseignement dans son discours « Conversion Is Our Goal » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la conversion durable est un processus qui dure toute la vie."
+      },
+      {
+       "t": "p",
+       "text": "Le sentier n’est jamais terminé, et ce n’est pas grave."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le sol change** Un sentier bien usé change le sol lui-même. Le peuple du roi Benjamin a dit que son cœur avait été changé."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 5:2",
+       "show": "Mosiah 5:2",
+       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Burying Our Weapons of Rebellion » (titre original anglais) à la conférence générale d’octobre 2024."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’enterrer nos armes de rébellion mène à une joie unique."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur changé trouve la joie sur le sentier."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**D’autres suivent le sentier** Les gens voient un sentier et le prennent aussi. Une personne convertie laisse une voie claire aux autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:32",
+       "show": "Luc 22:32",
+       "text": "Mais j'ai prié pour toi, afin que ta foi ne défaille point; et toi, quand tu seras converti, affermis tes frères."
+      },
+      {
+       "t": "p",
+       "text": "Elder Quentin L. Cook, du Collège des douze apôtres, a donné cet enseignement dans son discours « Conversion to the Will of God » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Notre conversion personnelle comprend la responsabilité de partager l’Évangile de Jésus-Christ avec le monde."
+      },
+      {
+       "t": "p",
+       "text": "Vos pas ouvrent un chemin pour les autres."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait à Dieu une promesse durable. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le peuple enterre ses armes",
+    "ref": "Alma 24:17–18",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Tout un peuple s’est converti. Il a décidé de ne plus jamais combattre. Il a fait une alliance avec Dieu."
+     },
+     {
+      "t": "quote",
+      "text": "Et alors, il arriva que lorsque le roi eut fini ces paroles et que tout le peuple fut assemblé, ils prirent leurs épées, et toutes les armes qui étaient utilisées pour l’effusion du sang de l’homme, et ils les enterrèrent profondément dans la terre. Et cela, ils le firent parce que c’était à leurs yeux un témoignage à Dieu, et aussi aux hommes, qu’ils n’utiliseraient plus jamais d’armes pour l’effusion du sang de l’homme; et cela, ils le firent, attestant et faisant alliance avec Dieu que plutôt que de verser le sang de leurs frères, ils donneraient leur vie; et plutôt que d’ôter à un frère, ils lui donneraient; et plutôt que de passer leurs jours dans l’indolence, ils travailleraient abondamment de leurs mains."
+     },
+     {
+      "t": "p",
+      "text": "Leur changement a été complet, et ils ont tenu leur promesse. Le sentier qu’ils ont parcouru était clair aux yeux de tous."
+     }
+    ],
+    "show": "Alma 24:17–18"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une promesse que vous avez faite à Dieu. Deuxièmement, demandez-vous comment vous la tenez. Troisièmement, faites cette semaine un pas pour mieux la tenir."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je suis reconnaissant pour le sentier que d’autres ont parcouru avant moi. Je sais que chaque pas vers Dieu compte. Je sais que Jésus-Christ le parcourt avec nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un sentier usé dans l’herbe",
+   "invitations": [
+    "Je vous invite à penser à une promesse que vous avez faite à Dieu.",
+    "Je vous invite à vous demander comment vous la tenez.",
+    "Je vous invite à faire cette semaine un pas pour mieux la tenir."
+   ],
+   "blessings": [
+    "Vous verrez où vous pouvez grandir.",
+    "Vous sentirez l’aide du Seigneur.",
+    "Vous serez béni en tenant vos promesses."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 14:7",
+    "text": "Et si tu gardes mes commandements et persévères jusqu’à la fin, tu auras la vie éternelle, don qui est le plus grand de tous les dons de Dieu.",
+    "show": "Doctrine et Alliances 14:7"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder David A. Bednar, du Collège des douze apôtres",
+    "Talk": "« Converted unto the Lord » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2012"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder David A. Bednar",
+    "Talk": "« Converted unto the Lord » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2012"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Quentin L. Cook, du Collège des douze apôtres",
+    "Talk": "« Conversion to the Will of God » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2022"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Mark L. Pace, président général de l’École du Dimanche",
+    "Talk": "« Conversion Is Our Goal » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2022"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« Burying Our Weapons of Rebellion » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2024"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Quentin L. Cook",
+    "Talk": "« Conversion to the Will of God » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2022"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une maison bâtie sur un fondement",
+    "Story": "Alma se souvient de Jésus-Christ",
+    "Reference": "Alma 36:18–20"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un fleuve qui creuse un canyon",
+    "Story": "Saul recouvre la vue",
+    "Reference": "Actes 9:17–18"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Du pain qui lève lentement",
+    "Story": "Le roi se prosterne",
+    "Reference": "Alma 22:17–18"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une aiguille de boussole qui se stabilise",
+    "Story": "Thomas dit : Mon Seigneur et mon Dieu",
+    "Reference": "Jean 20:27–28"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un sentier usé dans l’herbe",
+    "Story": "Le peuple enterre ses armes",
+    "Reference": "Alma 24:17–18"
+   }
+  ],
+  "verses": "Alma 32:27; Alma 23:6; Hélaman 3:35; Moroni 10:4–5; Mosiah 5:2; Luc 22:32; Alma 36:18–20; Actes 9:17–18; Alma 22:17–18; Jean 20:27–28; Alma 24:17–18."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

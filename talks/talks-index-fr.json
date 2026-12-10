@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 8,
- "count": 26,
+ "indexVersion": 9,
+ "count": 28,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -211,6 +211,22 @@
    "order": 8,
    "file": "fr/the-pioneers.json",
    "bytes": 57653
+  },
+  {
+   "id": "missionary-work",
+   "title": "L’œuvre missionnaire",
+   "phase": 5,
+   "order": 9,
+   "file": "fr/missionary-work.json",
+   "bytes": 53952
+  },
+  {
+   "id": "conversion",
+   "title": "La conversion",
+   "phase": 6,
+   "order": 1,
+   "file": "fr/conversion.json",
+   "bytes": 54840
   }
  ]
 }
