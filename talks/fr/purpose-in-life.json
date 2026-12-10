@@ -1,0 +1,1565 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "purpose-in-life",
+ "title": "Le but de la vie",
+ "phase": 4,
+ "order": 1,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez le plan d’un grand centre commercial. Il porte une étoile qui dit « Vous êtes ici ». Le plan ne sert à rien tant que vous ne savez pas où vous êtes et où vous voulez aller."
+    },
+    {
+     "t": "p",
+     "text": "La vie fonctionne de la même façon. Aujourd’hui, je veux parler de la raison pour laquelle nous sommes ici."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu nous a envoyés ici avec un but. Nous sommes ici pour apprendre, pour être mis à l’épreuve, pour trouver la joie et pour devenir plus semblables à Jésus-Christ. Chacun de nous a aussi du bon travail à accomplir. Quand nous savons cela, la vie de tous les jours prend plus de sens."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Vous êtes ici pour une raison."
+      },
+      {
+       "t": "p",
+       "text": "Avant cette vie, Dieu a dit qu’Il nous mettrait à l’épreuve pour voir si nous Le suivrions. Cette vie est le temps de nous préparer à Le rencontrer."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 3:25–26",
+       "show": "Abraham 3:25–26",
+       "text": "nous les mettrons ainsi à l’épreuve, pour voir s’ils feront tout ce que le Seigneur, leur Dieu, leur commandera; ceux qui gardent leur premier état recevront davantage; ceux qui ne gardent pas leur premier état n’auront pas de gloire dans le même royaume que ceux qui gardent leur premier état; et ceux qui gardent leur second état recevront plus de gloire sur leur tête pour toujours et à jamais."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile glorieux du Seigneur répond aux plus grandes questions de la vie : D’où venons-nous ? Pourquoi sommes-nous ici ?"
+      },
+      {
+       "t": "p",
+       "text": "L’Évangile répond à la question, et nous pouvons faire confiance à la réponse."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Dieu veut que vous soyez heureux."
+      },
+      {
+       "t": "p",
+       "text": "Léhi a enseigné que nous sommes ici pour avoir la joie. Jésus-Christ a dit qu’Il est venu afin que nous ayons la vie, et que nous l’ayons en abondance."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:10",
+       "show": "Jean 10:10",
+       "text": "Le voleur ne vient que pour dérober, égorger et détruire; moi, je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a donné cet enseignement dans son discours « Happiness, Your Heritage » (titre original anglais) à la réunion générale de la Société de Secours de septembre 2008. Il a été prononcé lors de cette réunion, et non lors d’une session ordinaire de la conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre droit d’aînesse, et le but de notre grand voyage sur cette terre, est de chercher et de connaître le bonheur éternel."
+      },
+      {
+       "t": "p",
+       "text": "La joie n’est pas un effet secondaire. Elle fait partie du plan."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La joie a une source."
+      },
+      {
+       "t": "p",
+       "text": "L’œuvre de Dieu Lui-même nous concerne. Il veut que nous vivions éternellement avec Lui. Et Il promet d’achever ce qu’Il commence en nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 138:8",
+       "show": "Psaumes 138:8",
+       "text": "L'Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N'abandonne pas les œuvres de tes mains!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre vie est centrée sur le plan du salut de Dieu, sur Jésus-Christ et sur son Évangile, nous pouvons ressentir de la joie quelle que soit la situation de notre vie. La joie vient de Lui et à cause de Lui. Il est la source de toute joie."
+      },
+      {
+       "t": "p",
+       "text": "La joie vient de Jésus-Christ, elle peut donc nous atteindre même les jours difficiles."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Votre vie peut ressembler à la sienne."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons été faits pour faire le bien. Paul a dit que nous avons été créés pour de bonnes œuvres. Jésus-Christ nous a demandé de laisser briller notre lumière."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:10",
+       "show": "Éphésiens 2:10",
+       "text": "Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d'avance, afin que nous les pratiquions."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:16",
+       "show": "Matthieu 5:16",
+       "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « Jesus Christ: Gifts and Expectations » (titre original anglais), paru dans l’Ensign de décembre 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que l’homme le plus grand, le plus béni et le plus joyeux est celui dont la vie se rapproche le plus du modèle du Christ. Cela n’a rien à voir avec la richesse, le pouvoir ou le prestige terrestres. Le seul vrai critère de grandeur, de bénédiction et de joie est la mesure dans laquelle une vie peut ressembler à celle du Maître, Jésus-Christ. Il est le chemin juste, la pleine vérité et la vie abondante."
+      },
+      {
+       "t": "p",
+       "text": "La grandeur se mesure à la proximité de notre vie avec celle de Jésus-Christ."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’amour est le travail."
+      },
+      {
+       "t": "p",
+       "text": "Le premier grand commandement est d’aimer Dieu. Le second est d’aimer les autres. Quand nous servons les gens, nous servons Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–39",
+       "show": "Matthieu 22:37–39",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder M. Russell Ballard, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Joy through Loving Service » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’amour décrit par le Sauveur est un amour actif. Il ne se manifeste pas par de grandes actions héroïques, mais par de simples actes de bonté et de service."
+      },
+      {
+       "t": "p",
+       "text": "Une simple bonté est un vrai but."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les petites choses comptent."
+      },
+      {
+       "t": "p",
+       "text": "Nous n’avons pas besoin d’une grande scène. Nous avons besoin de nous engager avec zèle, un peu à la fois."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27",
+       "show": "Doctrine et Alliances 58:27",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Savourons la vie à mesure que nous la vivons, trouvons la joie dans le voyage et partageons notre amour avec nos amis et notre famille."
+      },
+      {
+       "t": "p",
+       "text": "Faites un peu de bien aujourd’hui, et profitez de la route."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a senti que sa vie avait un but. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Esther, pour un temps comme celui-ci",
+    "ref": "Esther 4:14",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Esther était reine, et elle avait peur de parler en faveur de son peuple. Son cousin Mardochée lui a envoyé ce message."
+     },
+     {
+      "t": "quote",
+      "text": "car, si tu te tais maintenant, le secours et la délivrance surgiront d'autre part pour les Juifs, et toi et la maison de ton père vous périrez. Et qui sait si ce n'est pas pour un temps comme celui-ci que tu es parvenue à la royauté?"
+     },
+     {
+      "t": "p",
+      "text": "Esther ne connaissait pas son but avant que le moment arrive. Alors elle a parlé, et son peuple a été sauvé. Notre but se révèle souvent de la même façon, dans le moment qui est juste devant nous."
+     }
+    ],
+    "show": "Esther 4:14"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, écrivez une phrase sur la raison pour laquelle vous pensez être ici. Deuxièmement, demandez à Dieu dans la prière ce qu’Il voudrait que vous fassiez cette semaine. Troisièmement, faites un petit acte de bonté avant la fin de la journée."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous a envoyés ici avec un but. Je sais qu’Il nous aime et veut que nous ayons la joie. Je sais que Jésus-Christ est la source de cette joie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un plan de centre commercial avec une étoile",
+   "invitations": [
+    "Je vous invite à écrire une phrase sur la raison pour laquelle vous pensez être ici.",
+    "Je vous invite à demander à Dieu dans la prière ce qu’Il voudrait que vous fassiez cette semaine.",
+    "Je vous invite à faire un petit acte de bonté avant la fin de la journée."
+   ],
+   "blessings": [
+    "Vous verrez votre vie avec une direction.",
+    "Vous serez guidé vers ce qui compte.",
+    "La bonté donnera du sens à votre journée."
+   ],
+   "closingVerse": {
+    "ref": "Jeremiah 29:11",
+    "text": "Car je connais les projets que j'ai formés sur vous, dit l'Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance.",
+    "show": "Jérémie 29:11"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un sachet de graines vous montre ce que deviendra la graine. Une graine de tomate ne donnera pas une citrouille. Le but est inscrit en elle."
+    },
+    {
+     "t": "p",
+     "text": "Nous ne recevons pas de sachet avec notre propre image. Mais Dieu sait ce que nous pouvons devenir. Parlons-en."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nos vies ont un dessein. Dieu nous a faits pour grandir, pour ressentir de la joie et pour faire le bien. Cette vie est une courte saison pour cette croissance. Jésus-Christ nous montre comment faire."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "C’est la saison de croissance."
+      },
+      {
+       "t": "p",
+       "text": "Dieu nous a dit qu’il y aurait une épreuve. Il nous a donné cette vie pour nous préparer. Les jours sont pour notre travail."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 3:25–26",
+       "show": "Abraham 3:25–26",
+       "text": "nous les mettrons ainsi à l’épreuve, pour voir s’ils feront tout ce que le Seigneur, leur Dieu, leur commandera; ceux qui gardent leur premier état recevront davantage; ceux qui ne gardent pas leur premier état n’auront pas de gloire dans le même royaume que ceux qui gardent leur premier état; et ceux qui gardent leur second état recevront plus de gloire sur leur tête pour toujours et à jamais."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile glorieux du Seigneur répond aux plus grandes questions de la vie : D’où venons-nous ? Pourquoi sommes-nous ici ?"
+      },
+      {
+       "t": "p",
+       "text": "Nous ne sommes pas ici par accident."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La joie est ce qui pousse."
+      },
+      {
+       "t": "p",
+       "text": "Le fruit de cette vie est la joie. Léhi l’a dit. Et Jésus-Christ a dit qu’Il est venu pour nous donner une vie pleine."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:10",
+       "show": "Jean 10:10",
+       "text": "Le voleur ne vient que pour dérober, égorger et détruire; moi, je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a donné cet enseignement dans son discours « Happiness, Your Heritage » (titre original anglais) à la réunion générale de la Société de Secours de septembre 2008. Il a été prononcé lors de cette réunion, et non lors d’une session ordinaire de la conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre droit d’aînesse, et le but de notre grand voyage sur cette terre, est de chercher et de connaître le bonheur éternel."
+      },
+      {
+       "t": "p",
+       "text": "Dieu veut cela pour nous."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le jardinier est de notre côté."
+      },
+      {
+       "t": "p",
+       "text": "Un bon jardinier veut que chaque plante se porte bien. Dieu est ainsi. Son œuvre est notre croissance, et Il promet de continuer à œuvrer en nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 138:8",
+       "show": "Psaumes 138:8",
+       "text": "L'Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N'abandonne pas les œuvres de tes mains!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre vie est centrée sur le plan du salut de Dieu, sur Jésus-Christ et sur son Évangile, nous pouvons ressentir de la joie quelle que soit la situation de notre vie. La joie vient de Lui et à cause de Lui. Il est la source de toute joie."
+      },
+      {
+       "t": "p",
+       "text": "La joie ne dépend pas de la météo."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Poussez vers la lumière."
+      },
+      {
+       "t": "p",
+       "text": "Les plantes se tournent vers le soleil. Nous pouvons nous tourner vers Jésus-Christ. Paul a dit que nous avons été faits pour de bonnes œuvres, et le Sauveur a dit que notre lumière peut aider les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:10",
+       "show": "Éphésiens 2:10",
+       "text": "Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d'avance, afin que nous les pratiquions."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:16",
+       "show": "Matthieu 5:16",
+       "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « Jesus Christ: Gifts and Expectations » (titre original anglais), paru dans l’Ensign de décembre 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que l’homme le plus grand, le plus béni et le plus joyeux est celui dont la vie se rapproche le plus du modèle du Christ. Cela n’a rien à voir avec la richesse, le pouvoir ou le prestige terrestres. Le seul vrai critère de grandeur, de bénédiction et de joie est la mesure dans laquelle une vie peut ressembler à celle du Maître, Jésus-Christ. Il est le chemin juste, la pleine vérité et la vie abondante."
+      },
+      {
+       "t": "p",
+       "text": "Nous grandissons le mieux quand nous nous tournons vers Lui."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les bons fruits se partagent."
+      },
+      {
+       "t": "p",
+       "text": "Un jardin n’est pas pour une seule personne. Les deux grands commandements nous disent d’aimer Dieu et d’aimer les gens. Servir les autres est une manière de servir Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–39",
+       "show": "Matthieu 22:37–39",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder M. Russell Ballard, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Joy through Loving Service » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’amour décrit par le Sauveur est un amour actif. Il ne se manifeste pas par de grandes actions héroïques, mais par de simples actes de bonté et de service."
+      },
+      {
+       "t": "p",
+       "text": "Vous pouvez partager quelque chose de petit, et cela compte quand même."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les graines commencent petites."
+      },
+      {
+       "t": "p",
+       "text": "Les grandes choses commencent petites. Le Seigneur nous a dit de ne pas nous lasser de faire le bien. Un peu chaque jour devient quelque chose de grand."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27",
+       "show": "Doctrine et Alliances 58:27",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Savourons la vie à mesure que nous la vivons, trouvons la joie dans le voyage et partageons notre amour avec nos amis et notre famille."
+      },
+      {
+       "t": "p",
+       "text": "Arrosez les petites choses, et prenez plaisir à les voir grandir."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a grandi en servant. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Bien, bon et fidèle serviteur",
+    "ref": "Matthew 25:21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dans une parabole, un maître a confié de l’argent à ses serviteurs. Un serviteur l’a bien utilisé. Le maître lui a dit ceci."
+     },
+     {
+      "t": "quote",
+      "text": "Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître."
+     },
+     {
+      "t": "p",
+      "text": "Le serviteur a été loué pour avoir été fidèle en peu de chose. Il n’a pas été loué pour avoir été célèbre. Et la récompense était la joie. C’est à la fois le but et le prix."
+     }
+    ],
+    "show": "Matthieu 25:21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une petite habitude qui vous rapproche de Jésus-Christ, comme une courte prière chaque matin. Deuxièmement, faites-la chaque jour pendant une semaine. Troisièmement, partagez une chose que vous avez apprise avec quelqu’un que vous aimez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous a conçus pour la joie. Je sais qu’Il est patient avec notre croissance. Je sais que Jésus-Christ nous montre le chemin. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un sachet de graines",
+   "invitations": [
+    "Je vous invite à choisir une petite habitude qui vous rapproche de Jésus-Christ, comme une courte prière chaque matin.",
+    "Je vous invite à la faire chaque jour pendant une semaine.",
+    "Je vous invite à partager une chose que vous avez apprise avec quelqu’un que vous aimez."
+   ],
+   "blessings": [
+    "De petites habitudes vous rapprocheront de Lui.",
+    "Un effort quotidien fidèle deviendra une force.",
+    "La personne avec qui vous partagez sera encouragée."
+   ],
+   "closingVerse": {
+    "ref": "Luke 2:52",
+    "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes.",
+    "show": "Luc 2:52"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une clé est taillée pour une serrure. Elle peut être brillante et lourde, mais si elle n’est pas taillée pour la serrure, elle ne tournera pas."
+    },
+    {
+     "t": "p",
+     "text": "Vous avez été fait avec une forme et une place. Parlons de ce que cela signifie pour votre vie."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Dieu vous a fait pour une raison. Vous êtes ici pour être mis à l’épreuve, pour trouver la joie et pour devenir plus semblable à son Fils, Jésus-Christ. Vous n’avez pas à attendre pour commencer. Le travail qui est devant vous aujourd’hui fait partie de votre but."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pourquoi nous sommes venus."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons accepté de venir ici et d’être mis à l’épreuve. Alma a dit que cette vie est le temps de nous préparer. Nous n’avons qu’un nombre limité de jours pour faire notre travail."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 3:25–26",
+       "show": "Abraham 3:25–26",
+       "text": "nous les mettrons ainsi à l’épreuve, pour voir s’ils feront tout ce que le Seigneur, leur Dieu, leur commandera; ceux qui gardent leur premier état recevront davantage; ceux qui ne gardent pas leur premier état n’auront pas de gloire dans le même royaume que ceux qui gardent leur premier état; et ceux qui gardent leur second état recevront plus de gloire sur leur tête pour toujours et à jamais."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile glorieux du Seigneur répond aux plus grandes questions de la vie : D’où venons-nous ? Pourquoi sommes-nous ici ?"
+      },
+      {
+       "t": "p",
+       "text": "Les réponses sont là pour qui cherche."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Faits pour la joie."
+      },
+      {
+       "t": "p",
+       "text": "Léhi a donné la réponse la plus courte : les hommes sont afin d’avoir la joie. Jésus-Christ a dit qu’Il est venu pour que nous ayons une vie pleine."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:10",
+       "show": "Jean 10:10",
+       "text": "Le voleur ne vient que pour dérober, égorger et détruire; moi, je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a donné cet enseignement dans son discours « Happiness, Your Heritage » (titre original anglais) à la réunion générale de la Société de Secours de septembre 2008. Il a été prononcé lors de cette réunion, et non lors d’une session ordinaire de la conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre droit d’aînesse, et le but de notre grand voyage sur cette terre, est de chercher et de connaître le bonheur éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le bonheur est notre droit d’aînesse, et non un prix réservé aux chanceux."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il œuvre en vous."
+      },
+      {
+       "t": "p",
+       "text": "Dieu n’en a pas fini avec vous. Son œuvre est de réaliser votre vie éternelle. Et Il dit qu’Il achèvera ce qu’Il a commencé en vous."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 138:8",
+       "show": "Psaumes 138:8",
+       "text": "L'Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N'abandonne pas les œuvres de tes mains!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre vie est centrée sur le plan du salut de Dieu, sur Jésus-Christ et sur son Évangile, nous pouvons ressentir de la joie quelle que soit la situation de notre vie. La joie vient de Lui et à cause de Lui. Il est la source de toute joie."
+      },
+      {
+       "t": "p",
+       "text": "Gardez les yeux sur Lui, et la joie suivra."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Taillé selon un modèle."
+      },
+      {
+       "t": "p",
+       "text": "Une clé est taillée d’après un modèle. Le nôtre est Jésus-Christ. Paul a dit que nous avons été faits pour de bonnes œuvres, et le Sauveur a dit de laisser briller notre lumière."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:10",
+       "show": "Éphésiens 2:10",
+       "text": "Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d'avance, afin que nous les pratiquions."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:16",
+       "show": "Matthieu 5:16",
+       "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « Jesus Christ: Gifts and Expectations » (titre original anglais), paru dans l’Ensign de décembre 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que l’homme le plus grand, le plus béni et le plus joyeux est celui dont la vie se rapproche le plus du modèle du Christ. Cela n’a rien à voir avec la richesse, le pouvoir ou le prestige terrestres. Le seul vrai critère de grandeur, de bénédiction et de joie est la mesure dans laquelle une vie peut ressembler à celle du Maître, Jésus-Christ. Il est le chemin juste, la pleine vérité et la vie abondante."
+      },
+      {
+       "t": "p",
+       "text": "Plus nous correspondons à son modèle, mieux nous nous ajustons."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Tournez-la vers les autres."
+      },
+      {
+       "t": "p",
+       "text": "Une clé n’est utile que si elle ouvre quelque chose. Nos vies ouvrent des portes quand nous aimons Dieu et que nous aimons les gens. Servir les autres, c’est servir Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–39",
+       "show": "Matthieu 22:37–39",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder M. Russell Ballard, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Joy through Loving Service » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’amour décrit par le Sauveur est un amour actif. Il ne se manifeste pas par de grandes actions héroïques, mais par de simples actes de bonté et de service."
+      },
+      {
+       "t": "p",
+       "text": "Une parole aimable peut ouvrir plus que nous ne le pensons."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un tour à la fois."
+      },
+      {
+       "t": "p",
+       "text": "Vous n’avez pas besoin de voir tout le plan. Il vous suffit de faire le pas suivant. Le Seigneur dit que les petites choses mènent aux grandes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27",
+       "show": "Doctrine et Alliances 58:27",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Savourons la vie à mesure que nous la vivons, trouvons la joie dans le voyage et partageons notre amour avec nos amis et notre famille."
+      },
+      {
+       "t": "p",
+       "text": "Faites le pas suivant, et profitez de la marche."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a su ce qu’il devait faire. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Aux affaires de mon Père",
+    "ref": "Luke 2:49",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quand Jésus avait douze ans, ses parents l’ont retrouvé dans le temple après l’avoir cherché pendant trois jours. Il leur a dit ceci."
+     },
+     {
+      "t": "quote",
+      "text": "Il leur dit: Pourquoi me cherchiez-vous? Ne saviez-vous pas qu'il faut que je m'occupe des affaires de mon Père?"
+     },
+     {
+      "t": "p",
+      "text": "Même enfant, Jésus connaissait son but. Nous ne voyons peut-être pas le nôtre aussi clairement. Mais nous pouvons demander à Dieu, et nous pouvons commencer par le travail qui est devant nous."
+     }
+    ],
+    "show": "Luc 2:49"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, posez aujourd’hui une question claire à Dieu : « Que voudrais-Tu que je fasse ? » Deuxièmement, notez toute pensée qui vient. Troisièmement, agissez en conséquence avant la fin de la journée."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu a fait chacun de nous pour une raison. Je sais qu’Il œuvre encore en nous. Je sais que Jésus-Christ est le modèle de notre vie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une clé taillée pour une serrure",
+   "invitations": [
+    "Je vous invite à poser aujourd’hui une question claire à Dieu : « Que voudrais-Tu que je fasse ? »",
+    "Je vous invite à noter toute pensée qui vient.",
+    "Je vous invite à agir en conséquence avant la fin de la journée."
+   ],
+   "blessings": [
+    "Vous recevrez une direction.",
+    "Vous apprendrez à reconnaître sa voix.",
+    "Agir apportera la confirmation."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 58:11",
+    "text": "L'Éternel sera toujours ton guide, Il rassasiera ton âme dans les lieux arides, Et il redonnera de la vigueur à tes membres; Tu seras comme un jardin arrosé, Comme une source dont les eaux ne tarissent pas.",
+    "show": "Ésaïe 58:11"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Tout bon sentier a des balises. Sans elles, les randonneurs s’égarent et se perdent. Avec elles, même un long sentier paraît sûr."
+    },
+    {
+     "t": "p",
+     "text": "L’Évangile nous donne des balises pour le sentier de la vie. Aujourd’hui, je veux parler de l’endroit où ce sentier mène."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le sentier de la vie a un but. Dieu nous a envoyés ici pour grandir, trouver la joie et devenir semblables à Jésus-Christ. En chemin, nous servons les autres. Même les passages difficiles ont une raison."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le départ du sentier."
+      },
+      {
+       "t": "p",
+       "text": "Avant de venir, Dieu nous a dit que nous serions mis à l’épreuve. Cette vie est le temps de nous préparer à Le rencontrer."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 3:25–26",
+       "show": "Abraham 3:25–26",
+       "text": "nous les mettrons ainsi à l’épreuve, pour voir s’ils feront tout ce que le Seigneur, leur Dieu, leur commandera; ceux qui gardent leur premier état recevront davantage; ceux qui ne gardent pas leur premier état n’auront pas de gloire dans le même royaume que ceux qui gardent leur premier état; et ceux qui gardent leur second état recevront plus de gloire sur leur tête pour toujours et à jamais."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile glorieux du Seigneur répond aux plus grandes questions de la vie : D’où venons-nous ? Pourquoi sommes-nous ici ?"
+      },
+      {
+       "t": "p",
+       "text": "Nous ne sommes pas partis de nulle part, et nous n’allons pas nulle part."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La vue en vaut la peine."
+      },
+      {
+       "t": "p",
+       "text": "Les randonneurs montent pour la vue. Nous montons pour la joie. Léhi l’a enseigné, et Jésus-Christ a promis une vie pleine."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:10",
+       "show": "Jean 10:10",
+       "text": "Le voleur ne vient que pour dérober, égorger et détruire; moi, je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a donné cet enseignement dans son discours « Happiness, Your Heritage » (titre original anglais) à la réunion générale de la Société de Secours de septembre 2008. Il a été prononcé lors de cette réunion, et non lors d’une session ordinaire de la conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre droit d’aînesse, et le but de notre grand voyage sur cette terre, est de chercher et de connaître le bonheur éternel."
+      },
+      {
+       "t": "p",
+       "text": "Le but est un bonheur qui dure."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un guide est sur le sentier."
+      },
+      {
+       "t": "p",
+       "text": "Nous ne marchons pas seuls. L’œuvre de Dieu est de nous ramener à la maison. Il promet d’achever ce qui nous concerne."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 138:8",
+       "show": "Psaumes 138:8",
+       "text": "L'Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N'abandonne pas les œuvres de tes mains!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre vie est centrée sur le plan du salut de Dieu, sur Jésus-Christ et sur son Évangile, nous pouvons ressentir de la joie quelle que soit la situation de notre vie. La joie vient de Lui et à cause de Lui. Il est la source de toute joie."
+      },
+      {
+       "t": "p",
+       "text": "Avec un guide, même les passages raides sont joyeux."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Suivez les empreintes."
+      },
+      {
+       "t": "p",
+       "text": "Sur un sentier, on peut suivre les empreintes de ceux qui sont passés avant nous. Jésus-Christ est passé le premier. Paul a dit que nous avons été faits pour de bonnes œuvres, et le Sauveur a dit que notre lumière peut guider les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:10",
+       "show": "Éphésiens 2:10",
+       "text": "Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d'avance, afin que nous les pratiquions."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:16",
+       "show": "Matthieu 5:16",
+       "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « Jesus Christ: Gifts and Expectations » (titre original anglais), paru dans l’Ensign de décembre 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que l’homme le plus grand, le plus béni et le plus joyeux est celui dont la vie se rapproche le plus du modèle du Christ. Cela n’a rien à voir avec la richesse, le pouvoir ou le prestige terrestres. Le seul vrai critère de grandeur, de bénédiction et de joie est la mesure dans laquelle une vie peut ressembler à celle du Maître, Jésus-Christ. Il est le chemin juste, la pleine vérité et la vie abondante."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a parcouru le premier, nous savons donc que c’est possible."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Aidez celui qui vient derrière vous."
+      },
+      {
+       "t": "p",
+       "text": "Les bons randonneurs tendent la main à la personne suivante. Les deux grands commandements disent la même chose. Aimez Dieu, et aimez les personnes qui sont près de vous."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–39",
+       "show": "Matthieu 22:37–39",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder M. Russell Ballard, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Joy through Loving Service » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’amour décrit par le Sauveur est un amour actif. Il ne se manifeste pas par de grandes actions héroïques, mais par de simples actes de bonté et de service."
+      },
+      {
+       "t": "p",
+       "text": "Une main tendue est un geste simple qui a un grand sens."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Continuez à marcher."
+      },
+      {
+       "t": "p",
+       "text": "Personne ne gravit une montagne d’un seul bond. Nous la prenons pas à pas. Le Seigneur dit de continuer à faire le bien et de ne pas nous lasser."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27",
+       "show": "Doctrine et Alliances 58:27",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Savourons la vie à mesure que nous la vivons, trouvons la joie dans le voyage et partageons notre amour avec nos amis et notre famille."
+      },
+      {
+       "t": "p",
+       "text": "C’est pas à pas que tout sentier s’achève."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un passage difficile avait un but. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Dieu l’a changé en bien",
+    "ref": "Genesis 50:20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph a été vendu par ses frères et a passé des années en Égypte. Bien des années plus tard, il leur a parlé avec bonté."
+     },
+     {
+      "t": "quote",
+      "text": "Vous aviez médité de me faire du mal: Dieu l'a changé en bien, pour accomplir ce qui arrive aujourd'hui, pour sauver la vie à un peuple nombreux."
+     },
+     {
+      "t": "p",
+      "text": "Joseph ne pouvait pas voir le but de ses années difficiles pendant qu’il les vivait. En regardant en arrière, il a pu voir la main de Dieu. Nos jours difficiles ont peut-être aussi un but, même si nous ne le voyons pas encore."
+     }
+    ],
+    "show": "Genèse 50:20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une période difficile et écrivez ce qu’elle vous a appris. Deuxièmement, remerciez Dieu pour une chose qu’elle vous a apportée. Troisièmement, partagez cette leçon avec quelqu’un qui est en difficulté en ce moment."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la vie a un but. Je sais que Dieu marche avec nous et nous guide. Je sais que Jésus-Christ est passé le premier et nous montre le chemin. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un sentier avec des balises",
+   "invitations": [
+    "Je vous invite à penser à une période difficile et à écrire ce qu’elle vous a appris.",
+    "Je vous invite à remercier Dieu pour une chose qu’elle vous a apportée.",
+    "Je vous invite à partager cette leçon avec quelqu’un qui est en difficulté en ce moment."
+   ],
+   "blessings": [
+    "Vous verrez un but dans les moments difficiles.",
+    "La gratitude vous élèvera.",
+    "Le fardeau de quelqu’un paraîtra plus léger."
+   ],
+   "closingVerse": {
+    "ref": "Romans 8:28",
+    "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
+    "show": "Romains 8:28"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pendant un long voyage en voiture, les enfants demandent : « On est bientôt arrivés ? » Le trajet est plus facile quand tout le monde sait où va la voiture."
+    },
+    {
+     "t": "p",
+     "text": "La vie est aussi un long voyage. Parlons de l’endroit où nous allons et de la raison."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous sommes dans ce voyage pour une raison. Dieu veut que nous apprenions, que nous trouvions la joie et que nous devenions plus semblables à Jésus-Christ. Il nous donne aussi du travail à faire en chemin. Quand nous connaissons la destination, la route a plus de sens."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La raison du voyage."
+      },
+      {
+       "t": "p",
+       "text": "Nous vivions auprès de Dieu avant cette vie. Nous avons accepté de venir et d’être mis à l’épreuve. Cette vie est le temps de nous préparer à retourner à Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Abraham 3:25–26",
+       "show": "Abraham 3:25–26",
+       "text": "nous les mettrons ainsi à l’épreuve, pour voir s’ils feront tout ce que le Seigneur, leur Dieu, leur commandera; ceux qui gardent leur premier état recevront davantage; ceux qui ne gardent pas leur premier état n’auront pas de gloire dans le même royaume que ceux qui gardent leur premier état; et ceux qui gardent leur second état recevront plus de gloire sur leur tête pour toujours et à jamais."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:32",
+       "show": "Alma 34:32",
+       "text": "Car voici, cette vie est le moment où les hommes doivent se préparer à rencontrer Dieu; oui, voici, le jour de cette vie est le jour où les hommes doivent accomplir leurs œuvres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile glorieux du Seigneur répond aux plus grandes questions de la vie : D’où venons-nous ? Pourquoi sommes-nous ici ?"
+      },
+      {
+       "t": "p",
+       "text": "L’Évangile nous dit d’où nous venons et où nous allons."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "De bons arrêts en chemin."
+      },
+      {
+       "t": "p",
+       "text": "Un bon voyage a de bons arrêts. Léhi a dit que nous sommes ici pour avoir la joie, et Jésus-Christ a dit qu’Il est venu pour nous donner une vie pleine."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 2:25",
+       "show": "2 Néphi 2:25",
+       "text": "Adam tomba pour que les hommes fussent, et les hommes sont pour avoir la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 10:10",
+       "show": "Jean 10:10",
+       "text": "Le voleur ne vient que pour dérober, égorger et détruire; moi, je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a donné cet enseignement dans son discours « Happiness, Your Heritage » (titre original anglais) à la réunion générale de la Société de Secours de septembre 2008. Il a été prononcé lors de cette réunion, et non lors d’une session ordinaire de la conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que notre droit d’aînesse, et le but de notre grand voyage sur cette terre, est de chercher et de connaître le bonheur éternel."
+      },
+      {
+       "t": "p",
+       "text": "La joie est faite pour tout le voyage, et pas seulement pour la fin."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Celui qui a planifié le voyage."
+      },
+      {
+       "t": "p",
+       "text": "Dieu a planifié cela pour nous. Son œuvre est de nous ramener à la maison. Il dit qu’Il ne renoncera pas à nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Moses 1:39",
+       "show": "Moïse 1:39",
+       "text": "Car voici mon œuvre et ma gloire: réaliser l’immortalité et la vie éternelle de l’homme."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 138:8",
+       "show": "Psaumes 138:8",
+       "text": "L'Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N'abandonne pas les œuvres de tes mains!"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Joy and Spiritual Survival » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre vie est centrée sur le plan du salut de Dieu, sur Jésus-Christ et sur son Évangile, nous pouvons ressentir de la joie quelle que soit la situation de notre vie. La joie vient de Lui et à cause de Lui. Il est la source de toute joie."
+      },
+      {
+       "t": "p",
+       "text": "Quand la route devient rude, la joie vient encore de Lui."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le conducteur que nous suivons."
+      },
+      {
+       "t": "p",
+       "text": "Tout voyage a besoin de quelqu’un à suivre quand la carte s’arrête. Nous suivons Jésus-Christ. Paul a dit que nous avons été faits pour de bonnes œuvres, et le Sauveur a dit que notre lumière peut aider les autres à trouver le chemin."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 2:10",
+       "show": "Éphésiens 2:10",
+       "text": "Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d'avance, afin que nous les pratiquions."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 5:16",
+       "show": "Matthieu 5:16",
+       "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes œuvres, et qu'ils glorifient votre Père qui est dans les cieux."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a écrit ceci dans son article « Jesus Christ: Gifts and Expectations » (titre original anglais), paru dans l’Ensign de décembre 1988. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que l’homme le plus grand, le plus béni et le plus joyeux est celui dont la vie se rapproche le plus du modèle du Christ. Cela n’a rien à voir avec la richesse, le pouvoir ou le prestige terrestres. Le seul vrai critère de grandeur, de bénédiction et de joie est la mesure dans laquelle une vie peut ressembler à celle du Maître, Jésus-Christ. Il est le chemin juste, la pleine vérité et la vie abondante."
+      },
+      {
+       "t": "p",
+       "text": "Il est le chemin juste, et Il connaît la route."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Voyager avec les autres."
+      },
+      {
+       "t": "p",
+       "text": "Personne ne fait ce voyage seul. Nous voyageons avec la famille, les amis et des inconnus. Les deux grands commandements nous disent comment traiter nos compagnons de voyage."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 22:37–39",
+       "show": "Matthieu 22:37–39",
+       "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, et de toute ta pensée. C'est le premier et le plus grand commandement. Et voici le second, qui lui est semblable: Tu aimeras ton prochain comme toi-même."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:17",
+       "show": "Mosiah 2:17",
+       "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder M. Russell Ballard, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Joy through Loving Service » (titre original anglais) à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’amour décrit par le Sauveur est un amour actif. Il ne se manifeste pas par de grandes actions héroïques, mais par de simples actes de bonté et de service."
+      },
+      {
+       "t": "p",
+       "text": "Passez les en-cas, et partagez la route."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Profitez du trajet."
+      },
+      {
+       "t": "p",
+       "text": "Nous n’avons pas à nous précipiter vers la fin. Faire le bien un peu à la fois suffit. Le Seigneur dit que les petites choses en construisent de grandes."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27",
+       "show": "Doctrine et Alliances 58:27",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 64:33",
+       "show": "Doctrine et Alliances 64:33",
+       "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson a donné cet enseignement dans son discours « Finding Joy in the Journey » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Savourons la vie à mesure que nous la vivons, trouvons la joie dans le voyage et partageons notre amour avec nos amis et notre famille."
+      },
+      {
+       "t": "p",
+       "text": "Le voyage fait partie du don."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a achevé quelque chose qui comptait. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "J’ai achevé l’œuvre",
+    "ref": "John 17:4",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Vers la fin de sa vie mortelle, Jésus-Christ a prié son Père."
+     },
+     {
+      "t": "quote",
+      "text": "Je t'ai glorifié sur la terre, j'ai achevé l'œuvre que tu m'as donnée à faire."
+     },
+     {
+      "t": "p",
+      "text": "Jésus-Christ a connu son but tout au long du chemin. Il a fait ce que Dieu demandait, et Il a pu dire que c’était achevé. Notre travail est plus petit, mais c’est le nôtre. Nous pouvons l’achever un jour à la fois."
+     }
+    ],
+    "show": "Jean 17:4"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une chose que Dieu vous demande peut-être de faire. Deuxièmement, faites un pas dans ce sens cette semaine. Troisièmement, remerciez Dieu à la fin de la journée pour ce que vous avez achevé."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu a planifié ce voyage pour nous. Je sais qu’Il veut que nous arrivions à la maison avec joie. Je sais que Jésus-Christ a ouvert la voie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un voyage en voiture",
+   "invitations": [
+    "Je vous invite à nommer une chose que Dieu vous demande peut-être de faire.",
+    "Je vous invite à faire un pas dans ce sens cette semaine.",
+    "Je vous invite à remercier Dieu à la fin de la journée pour ce que vous avez achevé."
+   ],
+   "blessings": [
+    "Vous passerez de la question à l’action.",
+    "Chaque pas apportera plus de lumière.",
+    "Vous terminerez votre journée dans la paix."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 25:21",
+    "text": "Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te confierai beaucoup; entre dans la joie de ton maître.",
+    "show": "Matthieu 25:21"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Président Thomas S. Monson",
+    "Talk": "« Finding Joy in the Journey » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2008 (Ensign, nov. 2008, 85)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Président Dieter F. Uchtdorf",
+    "Talk": "« Happiness, Your Heritage » (titre original anglais)",
+    "Source": "Réunion générale de la Société de Secours, sept. 2008 (Ensign, nov. 2008, 117–120) (et non une session ordinaire de la conférence)"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Président Russell M. Nelson",
+    "Talk": "« Joy and Spiritual Survival » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016 (Ensign ou Liahona, nov. 2016)"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Président Ezra Taft Benson",
+    "Talk": "« Jesus Christ: Gifts and Expectations » (titre original anglais)",
+    "Source": "Ensign, déc. 1988, 2 (article de magazine, et non un discours de conférence)"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder M. Russell Ballard",
+    "Talk": "« Finding Joy through Loving Service » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2011 (Ensign ou Liahona, mai 2011)"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Président Thomas S. Monson",
+    "Talk": "« Finding Joy in the Journey » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2008 (Ensign, nov. 2008, 85)"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un plan de centre commercial avec une étoile",
+    "Story": "Esther, pour un temps comme celui-ci",
+    "Reference": "Esther 4:14"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un sachet de graines",
+    "Story": "Bien, bon et fidèle serviteur",
+    "Reference": "Matthieu 25:21"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une clé taillée pour une serrure",
+    "Story": "Aux affaires de mon Père",
+    "Reference": "Luc 2:49"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un sentier avec des balises",
+    "Story": "Dieu l’a changé en bien",
+    "Reference": "Genèse 50:20"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un voyage en voiture",
+    "Story": "J’ai achevé l’œuvre",
+    "Reference": "Jean 17:4"
+   }
+  ],
+  "verses": "Abraham 3:25–26; Alma 34:32; 2 Néphi 2:25; Jean 10:10; Moïse 1:39; Psaumes 138:8; Éphésiens 2:10; Matthieu 5:16; Matthieu 22:37–39; Mosiah 2:17; Doctrine et Alliances 58:27; Doctrine et Alliances 64:33."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

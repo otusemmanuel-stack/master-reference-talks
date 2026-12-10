@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 3,
- "count": 9,
+ "indexVersion": 4,
+ "count": 13,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -75,6 +75,38 @@
    "order": 9,
    "file": "fr/we-are-children-of-god.json",
    "bytes": 84137
+  },
+  {
+   "id": "purpose-in-life",
+   "title": "Le but de la vie",
+   "phase": 4,
+   "order": 1,
+   "file": "fr/purpose-in-life.json",
+   "bytes": 66059
+  },
+  {
+   "id": "the-love-of-god",
+   "title": "L’amour de Dieu",
+   "phase": 4,
+   "order": 2,
+   "file": "fr/the-love-of-god.json",
+   "bytes": 64081
+  },
+  {
+   "id": "life-after-death",
+   "title": "La vie après la mort",
+   "phase": 4,
+   "order": 3,
+   "file": "fr/life-after-death.json",
+   "bytes": 70262
+  },
+  {
+   "id": "studying-the-scriptures",
+   "title": "L’étude des Écritures",
+   "phase": 4,
+   "order": 4,
+   "file": "fr/studying-the-scriptures.json",
+   "bytes": 72540
   }
  ]
 }
