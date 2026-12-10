@@ -1,0 +1,1565 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "prayer",
+ "title": "La prière",
+ "phase": 3,
+ "order": 4,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez que vous puissiez appeler un parent à toute heure, de n’importe où. Et chaque fois, il décroche. Il n’est jamais trop occupé. Il écoute chacune de vos paroles. Il veut avoir de vos nouvelles."
+    },
+    {
+     "t": "p",
+     "text": "C’est cela, la prière. Notre Père céleste est toujours là. J’aimerais parler de la prière."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La prière est la manière dont nous parlons à notre Père céleste. Nous Le prions au nom de Jésus-Christ. Il entend chaque prière et Il répond à sa façon et en son temps. Il nous demande de prier avec un réel désir, et pas seulement avec des mots. Il nous invite à prier toujours, à travailler en priant et à prier ensemble en famille. La prière nous rapproche de Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous prions notre Père céleste au nom de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur nous a enseigné comment prier. Nous parlons à notre Père qui est aux cieux et qui sait ce dont nous avons besoin avant que nous le demandions. Nous terminons au nom de son Fils, car c’est par Jésus-Christ que nous pouvons venir au Père."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:8–9",
+       "show": "Matthieu 6:8–9",
+       "text": "Ne leur ressemblez pas; car votre Père sait de quoi vous avez besoin, avant que vous le lui demandiez. Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;"
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:19–20",
+       "show": "3 Néphi 18:19–20",
+       "text": "C’est pourquoi vous devez toujours prier le Père en mon nom. Et tout ce que vous demanderez de juste au Père, en mon nom, croyant le recevoir, voici, cela vous sera donné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Do Not Delay » (titre original anglais) à la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une des questions que nous devons poser à notre Père céleste dans la prière personnelle est : qu’ai-je fait aujourd’hui, ou qu’ai-je négligé de faire, qui Te déplaît ? Si je peux seulement le savoir, je me repentirai de tout mon cœur, sans attendre. Cette prière humble recevra une réponse."
+      },
+      {
+       "t": "p",
+       "text": "La prière est personnelle. Nous pouvons Lui demander n’importe quoi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il nous entend et Il répond."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a fait une promesse. Demandez, et l’on vous donnera. Cherchez, et vous trouverez. Frappez, et l’on vous ouvrira. À notre époque, Il l’a répété : « Approchez-vous de moi, et je m’approcherai de vous »."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 7:7–8",
+       "show": "Matthieu 7:7–8",
+       "text": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira. Car quiconque demande reçoit, celui qui cherche trouve, et l'on ouvre à celui qui frappe."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ: the Master Healer » (titre original anglais) à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parfois, certaines de nos prières les plus ferventes peuvent sembler rester sans réponse. Nous nous demandons pourquoi. Il connaît ce sentiment, ainsi que les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais méconnue. Il sait que le point de vue d’un Père céleste infiniment sage est beaucoup plus large que le nôtre. Nous connaissons nos problèmes et nos souffrances mortels, mais Lui connaît notre progrès et notre potentiel immortels."
+      },
+      {
+       "t": "p",
+       "text": "Parfois, la réponse est « attends ». Mais aucune prière n’est jamais perdue."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous prions avec une intention réelle."
+      },
+      {
+       "t": "p",
+       "text": "La prière ne consiste pas à dire beaucoup de mots. Jésus a enseigné que les païens s’imaginent qu’à force de paroles ils seront exaucés. Nous demandons du fond du cœur. Moroni a enseigné que si nous demandons avec un cœur sincère, avec une intention réelle, ayant foi au Christ, la vérité nous sera manifestée par le pouvoir du Saint-Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:7",
+       "show": "Matthieu 6:7",
+       "text": "En priant, ne multipliez pas de vaines paroles, comme les païens, qui s'imaginent qu'à force de paroles ils seront exaucés."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous prions avec sincérité, nous commençons à voir les réponses."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous prions toujours."
+      },
+      {
+       "t": "p",
+       "text": "La prière n’est pas seulement pour le dimanche ou pour les moments difficiles. Néphi a enseigné que nous devons toujours prier et ne pas nous relâcher. Le Seigneur a dit la même chose à notre époque. Prier souvent nous garde proches de Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:8–9",
+       "show": "2 Néphi 32:8–9",
+       "text": "Et maintenant, mes frères bien-aimés, je vois que vous méditez encore dans votre cœur; et cela me peine de devoir parler à ce sujet. Car si vous écoutiez l’Esprit, qui enseigne à l’homme à prier, vous sauriez que vous devez prier; car l’esprit malin n’enseigne pas à l’homme à prier, mais lui enseigne qu’il ne doit pas prier. Mais voici, je vous dis que vous devez toujours prier, et ne pas vous relâcher; que vous ne devez rien faire pour le Seigneur sans tout d’abord prier le Père, au nom du Christ, qu’il consacre votre œuvre à vous-mêmes, afin que votre œuvre soit pour le bien-être de votre âme."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:49",
+       "show": "Doctrine et Alliances 93:49",
+       "text": "Ce que je dis à l’un, je le dis à tous; priez toujours de peur que le Malin n’ait pouvoir sur vous et ne vous enlève de votre place."
+      },
+      {
+       "t": "p",
+       "text": "Le président Brigham Young a enseigné ceci. C’est imprimé dans Enseignements des présidents de l’Église : Brigham Young, page 45. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que peu importe que nous ayons envie ou non de prier : quand le moment de prier arrive, il faut prier. Si nous n’en avons pas envie, nous devrions prier jusqu’à ce que l’envie vienne."
+      },
+      {
+       "t": "p",
+       "text": "Priez même les jours où vous n’en avez pas envie. Ce sont souvent les jours où vous en avez le plus besoin."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous prions, et nous travaillons."
+      },
+      {
+       "t": "p",
+       "text": "La prière n’est pas une façon d’éviter l’effort. Alma a dit à son fils de prendre conseil du Seigneur dans toutes ses actions, matin et soir. Et il a dit au peuple de crier pour obtenir miséricorde et de continuer à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:17–19",
+       "show": "Alma 34:17–19",
+       "text": "C’est pourquoi, que Dieu vous accorde, mes frères, de commencer à exercer votre foi qui produit le repentir, afin de commencer à implorer son saint nom, afin qu’il soit miséricordieux envers vous; oui, invoquez-le pour avoir la miséricorde, car il est puissant à sauver. Oui, humiliez-vous et persévérez dans la prière vers lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+      },
+      {
+       "t": "p",
+       "text": "Nous faisons notre part. Il la confirme."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous prions ensemble en famille."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur nous a demandé de prier dans nos familles, afin que les épouses et les enfants soient bénis. Il a aussi demandé aux parents d’enseigner à leurs enfants à prier. Un foyer où l’on prie est un foyer où règne l’Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:21",
+       "show": "3 Néphi 18:21",
+       "text": "Priez le Père dans vos familles, toujours en mon nom, afin que vos épouses et vos enfants soient bénis."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Gordon B. Hinckley a écrit ceci dans son article « Four Simple Things to Help Our Families and Our Nations » (titre original anglais), paru dans l’Ensign de septembre 1996. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit : priez ensemble. La prière est-elle une chose si difficile ? Serait-il si dur d’encourager pères et mères à se mettre à genoux avec leurs petits enfants et à s’adresser au trône de la Divinité pour exprimer leur gratitude pour les bénédictions et prier pour ceux qui sont dans la détresse ? Quelle chose puissante que la prière."
+      },
+      {
+       "t": "p",
+       "text": "Les enfants qui entendent leurs parents prier apprennent à prier."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une prière a reçu une réponse. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Daniel prie trois fois par jour",
+    "ref": "Daniel 6:10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le roi avait signé une loi. Quiconque prierait un autre que le roi serait jeté aux lions. Daniel connaissait la loi."
+     },
+     {
+      "t": "quote",
+      "text": "Lorsque Daniel sut que le décret était écrit, il se retira dans sa maison, où les fenêtres de la chambre supérieure étaient ouvertes dans la direction de Jérusalem; et trois fois le jour il se mettait à genoux, il priait, et il louait son Dieu, comme il le faisait auparavant."
+     },
+     {
+      "t": "p",
+      "text": "Daniel n’a pas changé son habitude. Il avait toujours prié, alors il a continué de prier. Remarquez aussi qu’il rendait grâces. Une vie de prière quotidienne nous donne de la force quand vient le jour difficile."
+     }
+    ],
+    "show": "Daniel 6:10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, fixez une heure pour prier chaque matin et chaque soir cette semaine. Commencez en vous adressant à notre Père céleste. Terminez au nom de Jésus-Christ. Dites Amen une seule fois, à la fin. Deuxièmement, écoutez après avoir prié. Restez assis une minute et laissez venir les pensées. Troisièmement, priez avec votre famille au moins une fois par jour. Faites court et sincère."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste entend et exauce nos prières. Je sais que nous pouvons Le prier au nom de Jésus-Christ. Je sais que la prière apporte la paix et la force. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un parent qui répond toujours au téléphone",
+   "invitations": [
+    "Je vous invite à fixer une heure pour prier chaque matin et chaque soir cette semaine.",
+    "Je vous invite à rester assis une minute après avoir prié et à écouter.",
+    "Je vous invite à prier avec votre famille au moins une fois par jour, en restant bref et sincère."
+   ],
+   "blessings": [
+    "Vous vous rapprocherez de notre Père céleste.",
+    "Vous commencerez à reconnaître ses réponses.",
+    "Votre famille ressentira son Esprit."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 90:24",
+    "text": "Cherchez diligemment, priez toujours et croyez, et tout concourra à votre bien, si vous marchez en droiture et vous souvenez de l’alliance que vous avez faite les uns envers les autres.",
+    "show": "Doctrine et Alliances 90:24"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Il y a une grande différence entre lire des choses sur un ami et parler avec un ami. L’un vous donne des faits. L’autre crée un lien."
+    },
+    {
+     "t": "p",
+     "text": "La prière est la manière dont nous parlons avec Dieu. Pas lire sur Lui. Parler avec Lui. J’aimerais parler de la prière."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous pouvons parler à notre Père céleste à tout moment. Nous prions au nom de Jésus-Christ. Il écoute et Il répond. Ce qui compte, c’est la sincérité, et non la longueur ni les belles formules. On nous demande de prier toujours, de faire notre part et de prier avec nos familles. Quand nous prions, nous nous rapprochons de Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "À qui nous prions, et comment."
+      },
+      {
+       "t": "p",
+       "text": "Jésus a donné un modèle. Commencez par « Notre Père ». Il sait déjà ce dont nous avons besoin. Et nous terminons en son nom. Le Sauveur a dit aux Néphites de toujours prier le Père en son nom."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:8–9",
+       "show": "Matthieu 6:8–9",
+       "text": "Ne leur ressemblez pas; car votre Père sait de quoi vous avez besoin, avant que vous le lui demandiez. Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;"
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:19–20",
+       "show": "3 Néphi 18:19–20",
+       "text": "C’est pourquoi vous devez toujours prier le Père en mon nom. Et tout ce que vous demanderez de juste au Père, en mon nom, croyant le recevoir, voici, cela vous sera donné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Do Not Delay » (titre original anglais) à la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une des questions que nous devons poser à notre Père céleste dans la prière personnelle est : qu’ai-je fait aujourd’hui, ou qu’ai-je négligé de faire, qui Te déplaît ? Si je peux seulement le savoir, je me repentirai de tout mon cœur, sans attendre. Cette prière humble recevra une réponse."
+      },
+      {
+       "t": "p",
+       "text": "Une bonne prière peut être une seule question honnête."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il répond."
+      },
+      {
+       "t": "p",
+       "text": "La promesse est simple. Demandez et recevez. Cherchez et trouvez. Frappez et l’on ouvre. Et à notre époque, le Seigneur a ajouté : « Approchez-vous de moi, et je m’approcherai de vous »."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 7:7–8",
+       "show": "Matthieu 7:7–8",
+       "text": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira. Car quiconque demande reçoit, celui qui cherche trouve, et l'on ouvre à celui qui frappe."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ: the Master Healer » (titre original anglais) à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parfois, certaines de nos prières les plus ferventes peuvent sembler rester sans réponse. Nous nous demandons pourquoi. Il connaît ce sentiment, ainsi que les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais méconnue. Il sait que le point de vue d’un Père céleste infiniment sage est beaucoup plus large que le nôtre. Nous connaissons nos problèmes et nos souffrances mortels, mais Lui connaît notre progrès et notre potentiel immortels."
+      },
+      {
+       "t": "p",
+       "text": "Il voit plus que nous. C’est pourquoi ses réponses sont sages."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La sincérité vaut mieux que la longueur."
+      },
+      {
+       "t": "p",
+       "text": "Jésus a dit de ne pas multiplier de vaines paroles. Une longue prière n’est pas une meilleure prière. Moroni a dit de demander d’un cœur sincère et avec une intention réelle, avec foi au Christ, et que le Saint-Esprit manifestera la vérité."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:7",
+       "show": "Matthieu 6:7",
+       "text": "En priant, ne multipliez pas de vaines paroles, comme les païens, qui s'imaginent qu'à force de paroles ils seront exaucés."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+      },
+      {
+       "t": "p",
+       "text": "Les réponses viennent souvent de façon discrète. Il nous faut les remarquer."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Chaque jour, même quand c’est difficile."
+      },
+      {
+       "t": "p",
+       "text": "Une amitié meurt si nous ne parlons qu’une fois de temps en temps. Néphi a enseigné que nous devons toujours prier. Le Seigneur a dit : « Ce que je dis à l’un, je le dis à tous; priez toujours »."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:8–9",
+       "show": "2 Néphi 32:8–9",
+       "text": "Et maintenant, mes frères bien-aimés, je vois que vous méditez encore dans votre cœur; et cela me peine de devoir parler à ce sujet. Car si vous écoutiez l’Esprit, qui enseigne à l’homme à prier, vous sauriez que vous devez prier; car l’esprit malin n’enseigne pas à l’homme à prier, mais lui enseigne qu’il ne doit pas prier. Mais voici, je vous dis que vous devez toujours prier, et ne pas vous relâcher; que vous ne devez rien faire pour le Seigneur sans tout d’abord prier le Père, au nom du Christ, qu’il consacre votre œuvre à vous-mêmes, afin que votre œuvre soit pour le bien-être de votre âme."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:49",
+       "show": "Doctrine et Alliances 93:49",
+       "text": "Ce que je dis à l’un, je le dis à tous; priez toujours de peur que le Malin n’ait pouvoir sur vous et ne vous enlève de votre place."
+      },
+      {
+       "t": "p",
+       "text": "Le président Brigham Young a enseigné ceci. C’est imprimé dans Enseignements des présidents de l’Église : Brigham Young, page 45. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que peu importe que nous ayons envie ou non de prier : quand le moment de prier arrive, il faut prier. Si nous n’en avons pas envie, nous devrions prier jusqu’à ce que l’envie vienne."
+      },
+      {
+       "t": "p",
+       "text": "Les sentiments suivent l’action. Priez, et le désir vient souvent."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous faisons aussi notre part."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur entend nos prières, puis Il attend de nous que nous agissions. Alma a dit à son fils de prendre conseil du Seigneur en toutes choses, soir et matin. Il a dit au peuple de continuer à prier et de s’humilier."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:17–19",
+       "show": "Alma 34:17–19",
+       "text": "C’est pourquoi, que Dieu vous accorde, mes frères, de commencer à exercer votre foi qui produit le repentir, afin de commencer à implorer son saint nom, afin qu’il soit miséricordieux envers vous; oui, invoquez-le pour avoir la miséricorde, car il est puissant à sauver. Oui, humiliez-vous et persévérez dans la prière vers lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+      },
+      {
+       "t": "p",
+       "text": "La prière et l’effort vont de pair."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La prière construit le foyer."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a demandé aux familles de prier ensemble afin que les épouses et les enfants soient bénis. On dit aussi aux parents d’enseigner à leurs enfants à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:21",
+       "show": "3 Néphi 18:21",
+       "text": "Priez le Père dans vos familles, toujours en mon nom, afin que vos épouses et vos enfants soient bénis."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Gordon B. Hinckley a écrit ceci dans son article « Four Simple Things to Help Our Families and Our Nations » (titre original anglais), paru dans l’Ensign de septembre 1996. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit : priez ensemble. La prière est-elle une chose si difficile ? Serait-il si dur d’encourager pères et mères à se mettre à genoux avec leurs petits enfants et à s’adresser au trône de la Divinité pour exprimer leur gratitude pour les bénédictions et prier pour ceux qui sont dans la détresse ? Quelle chose puissante que la prière."
+      },
+      {
+       "t": "p",
+       "text": "Une famille qui s’agenouille ensemble reste unie."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une prière a reçu une réponse. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph Smith prie dans le bosquet",
+    "ref": "Joseph Smith—History 1:14–17",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Joseph avait quatorze ans. Il avait lu Jacques 1:5, qui nous dit de demander à Dieu. Il a décidé d’essayer. C’était la première fois qu’il priait à voix haute."
+     },
+     {
+      "t": "quote",
+      "text": "Ainsi donc, mettant à exécution ma détermination de demander à Dieu, je me retirai dans les bois pour tenter l’expérience. C’était le matin d’une belle et claire journée du début du printemps de mil huit cent vingt. C’était la première fois de ma vie que je tentais une chose pareille, car au milieu de toutes mes anxiétés, je n’avais encore jamais essayé de prier à haute voix. Après m’être retiré à l’endroit où je m’étais proposé, au préalable, de me rendre, ayant regardé autour de moi et me voyant seul, je m’agenouillai et me mis à exprimer à Dieu les désirs de mon cœur. À peine avais-je commencé que je fus saisi par une puissance qui me domina entièrement et qui eut sur moi une influence si étonnante que ma langue fut liée, de sorte que je ne pouvais pas parler. Des ténèbres épaisses m’environnèrent, et il me sembla un moment que j’étais condamné à une destruction soudaine. Mais comme je luttais de toutes mes forces pour implorer Dieu de me délivrer de la puissance de cet ennemi qui m’avait saisi et au moment même où j’étais prêt à sombrer dans le désespoir et à m’abandonner à la destruction — non à un anéantissement imaginaire, mais à la puissance d’un être réel du monde invisible qui possédait une puissance étonnante comme je n’en avais encore senti de pareille en aucun être — juste à cet instant de grande alarme, je vis, exactement au-dessus de ma tête, une colonne de lumière, plus brillante que le soleil, descendre peu à peu jusqu’à tomber sur moi. À peine était-elle apparue que je me sentis délivré de l’ennemi qui m’enserrait. Quand la lumière se posa sur moi, je vis deux Personnages dont l’éclat et la gloire défient toute description, et qui se tenaient au-dessus de moi dans les airs. L’un d’eux me parla, m’appelant par mon nom, et dit, en me montrant l’autre: Celui-ci est mon Fils bien-aimé. Écoute-le!"
+     },
+     {
+      "t": "p",
+      "text": "Il a prié avec un réel désir, et il a été entendu. Sa prière n’avait pas de belles formules. C’était le désir de son cœur. C’est ainsi que Dieu veut que nous priions."
+     }
+    ],
+    "show": "Joseph Smith, Histoire 1:14–17"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez une question que vous avez. Priez à ce sujet, puis écrivez ce que vous ressentez. Deuxièmement, priez cette semaine sans liste. Parlez simplement de votre journée à notre Père céleste. Troisièmement, terminez chaque prière au nom de Jésus-Christ, puis dites Amen."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu est notre Père céleste et qu’Il nous entend. Je sais qu’Il répond à sa façon et en son temps. Je sais que Jésus-Christ nous permet de venir à Lui dans la prière. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Parler avec un ami, et non lire sur lui",
+   "invitations": [
+    "Je vous invite à choisir une question, à prier à ce sujet et à écrire ce que vous ressentez.",
+    "Je vous invite à prier sans liste et à parler simplement de votre journée à notre Père céleste.",
+    "Je vous invite à terminer chaque prière au nom de Jésus-Christ, puis à dire Amen."
+   ],
+   "blessings": [
+    "Vous ressentirez sa réponse.",
+    "Vos prières ressembleront à une conversation.",
+    "Vos prières seront offertes au nom qui vous amène à Lui."
+   ],
+   "closingVerse": {
+    "ref": "John 14:26",
+    "text": "Mais le consolateur, l'Esprit-Saint, que le Père enverra en mon nom, vous enseignera toutes choses, et vous rappellera tout ce que je vous ai dit.",
+    "show": "Jean 14:26"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Sur une vieille radio, on tourne le bouton jusqu’à ce que les parasites disparaissent. La musique jouait depuis le début. Il fallait seulement se mettre à l’écoute."
+    },
+    {
+     "t": "p",
+     "text": "La prière ressemble un peu à cela. Notre Père céleste parle toujours et écoute toujours. Quand nous prions, nous nous accordons à Lui. J’aimerais parler de la prière."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous prions notre Père céleste au nom de Jésus-Christ. Il nous entend et Il répond. Il ne faut pas beaucoup de mots, seulement un cœur honnête. Nous sommes invités à prier tout le temps, à faire notre part et à prier avec nos familles. Plus nous nous accordons, plus Il devient clair."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La bonne station : notre Père qui est aux cieux."
+      },
+      {
+       "t": "p",
+       "text": "Jésus a commencé son modèle par les mots « Notre Père ». Il nous a dit que notre Père sait ce dont nous avons besoin avant que nous le demandions. Et Il nous a demandé de prier en son nom, car c’est par Lui que nous venons au Père."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:8–9",
+       "show": "Matthieu 6:8–9",
+       "text": "Ne leur ressemblez pas; car votre Père sait de quoi vous avez besoin, avant que vous le lui demandiez. Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;"
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:19–20",
+       "show": "3 Néphi 18:19–20",
+       "text": "C’est pourquoi vous devez toujours prier le Père en mon nom. Et tout ce que vous demanderez de juste au Père, en mon nom, croyant le recevoir, voici, cela vous sera donné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Do Not Delay » (titre original anglais) à la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une des questions que nous devons poser à notre Père céleste dans la prière personnelle est : qu’ai-je fait aujourd’hui, ou qu’ai-je négligé de faire, qui Te déplaît ? Si je peux seulement le savoir, je me repentirai de tout mon cœur, sans attendre. Cette prière humble recevra une réponse."
+      },
+      {
+       "t": "p",
+       "text": "La ligne est ouverte. Il suffit d’appeler."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le signal est toujours là."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a promis que ceux qui demandent recevront et que ceux qui frappent trouveront une porte ouverte. Il a aussi dit : « Approchez-vous de moi, et je m’approcherai de vous »."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 7:7–8",
+       "show": "Matthieu 7:7–8",
+       "text": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira. Car quiconque demande reçoit, celui qui cherche trouve, et l'on ouvre à celui qui frappe."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ: the Master Healer » (titre original anglais) à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parfois, certaines de nos prières les plus ferventes peuvent sembler rester sans réponse. Nous nous demandons pourquoi. Il connaît ce sentiment, ainsi que les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais méconnue. Il sait que le point de vue d’un Père céleste infiniment sage est beaucoup plus large que le nôtre. Nous connaissons nos problèmes et nos souffrances mortels, mais Lui connaît notre progrès et notre potentiel immortels."
+      },
+      {
+       "t": "p",
+       "text": "Des parasites sur la ligne ne veulent pas dire qu’il n’y a personne."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous nous accordons avec un cœur sincère."
+      },
+      {
+       "t": "p",
+       "text": "Bien s’accorder demande du soin et de l’attention. Jésus a mis en garde contre les vaines paroles. Moroni nous a dit comment demander : d’un cœur sincère, avec une intention réelle, ayant foi au Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:7",
+       "show": "Matthieu 6:7",
+       "text": "En priant, ne multipliez pas de vaines paroles, comme les païens, qui s'imaginent qu'à force de paroles ils seront exaucés."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+      },
+      {
+       "t": "p",
+       "text": "Plus nous nous accordons, plus nous remarquons ce qu’Il envoie déjà."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Gardez le bouton réglé."
+      },
+      {
+       "t": "p",
+       "text": "Une radio éteinte ne peut rien diffuser. Néphi a enseigné que nous devons toujours prier. Le Seigneur a dit la même chose à notre époque. L’habitude de la prière nous garde à l’écoute."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:8–9",
+       "show": "2 Néphi 32:8–9",
+       "text": "Et maintenant, mes frères bien-aimés, je vois que vous méditez encore dans votre cœur; et cela me peine de devoir parler à ce sujet. Car si vous écoutiez l’Esprit, qui enseigne à l’homme à prier, vous sauriez que vous devez prier; car l’esprit malin n’enseigne pas à l’homme à prier, mais lui enseigne qu’il ne doit pas prier. Mais voici, je vous dis que vous devez toujours prier, et ne pas vous relâcher; que vous ne devez rien faire pour le Seigneur sans tout d’abord prier le Père, au nom du Christ, qu’il consacre votre œuvre à vous-mêmes, afin que votre œuvre soit pour le bien-être de votre âme."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:49",
+       "show": "Doctrine et Alliances 93:49",
+       "text": "Ce que je dis à l’un, je le dis à tous; priez toujours de peur que le Malin n’ait pouvoir sur vous et ne vous enlève de votre place."
+      },
+      {
+       "t": "p",
+       "text": "Le président Brigham Young a enseigné ceci. C’est imprimé dans Enseignements des présidents de l’Église : Brigham Young, page 45. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que peu importe que nous ayons envie ou non de prier : quand le moment de prier arrive, il faut prier. Si nous n’en avons pas envie, nous devrions prier jusqu’à ce que l’envie vienne."
+      },
+      {
+       "t": "p",
+       "text": "Continuez à prier jusqu’à ce que le signal arrive clairement."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous agissons selon ce que nous entendons."
+      },
+      {
+       "t": "p",
+       "text": "Une chanson à la radio ne sert à rien si l’on ne bouge jamais. Alma a dit à son fils de prendre conseil du Seigneur dans toutes ses actions. Il a enseigné au peuple à invoquer Dieu pour obtenir miséricorde et à continuer à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:17–19",
+       "show": "Alma 34:17–19",
+       "text": "C’est pourquoi, que Dieu vous accorde, mes frères, de commencer à exercer votre foi qui produit le repentir, afin de commencer à implorer son saint nom, afin qu’il soit miséricordieux envers vous; oui, invoquez-le pour avoir la miséricorde, car il est puissant à sauver. Oui, humiliez-vous et persévérez dans la prière vers lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+      },
+      {
+       "t": "p",
+       "text": "Nous écoutons, puis nous agissons."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous nous accordons ensemble."
+      },
+      {
+       "t": "p",
+       "text": "Une famille peut prier d’une seule voix. Le Sauveur a demandé aux familles de prier le Père en son nom afin que les épouses et les enfants soient bénis. Les parents doivent enseigner à leurs enfants à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:21",
+       "show": "3 Néphi 18:21",
+       "text": "Priez le Père dans vos familles, toujours en mon nom, afin que vos épouses et vos enfants soient bénis."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Gordon B. Hinckley a écrit ceci dans son article « Four Simple Things to Help Our Families and Our Nations » (titre original anglais), paru dans l’Ensign de septembre 1996. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit : priez ensemble. La prière est-elle une chose si difficile ? Serait-il si dur d’encourager pères et mères à se mettre à genoux avec leurs petits enfants et à s’adresser au trône de la Divinité pour exprimer leur gratitude pour les bénédictions et prier pour ceux qui sont dans la détresse ? Quelle chose puissante que la prière."
+      },
+      {
+       "t": "p",
+       "text": "Une famille qui prie ensemble entend la même chanson."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une prière a reçu une réponse. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "L’Église prie pour Pierre",
+    "ref": "Acts 12:5–7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Pierre était en prison, enchaîné entre deux soldats. Le roi avait l’intention de le faire comparaître le lendemain. Ses amis ne pouvaient rien faire d’autre que prier."
+     },
+     {
+      "t": "quote",
+      "text": "Pierre donc était gardé dans la prison; et l'Église ne cessait d'adresser pour lui des prières à Dieu. La nuit qui précéda le jour où Hérode allait le faire comparaître, Pierre, lié de deux chaînes, dormait entre deux soldats; et des sentinelles devant la porte gardaient la prison. Et voici, un ange du Seigneur survint, et une lumière brilla dans la prison. L'ange réveilla Pierre, en le frappant au côté, et en disant: Lève-toi promptement! Les chaînes tombèrent de ses mains."
+     },
+     {
+      "t": "p",
+      "text": "L’Église n’avait aucun pouvoir sur la prison. Mais elle avait la prière. Et cela a suffi pour faire venir du secours du ciel. Nos prières les uns pour les autres comptent."
+     }
+    ],
+    "show": "Actes 12:5–7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez chaque jour un moment où vous pouvez prier sans bruit. Commencez par « notre Père céleste » et terminez au nom de Jésus-Christ. Deuxièmement, priez pour une personne par son nom. Puis faites une chose pour l’aider. Troisièmement, après avoir prié, faites une pause. Écoutez si une pensée ou un sentiment vient, et notez-le."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste entend chaque prière. Je sais qu’Il n’est jamais loin. Je sais que Jésus-Christ nous a ouvert le chemin pour prier. Je sais que la prière peut nous changer. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Régler une radio",
+   "invitations": [
+    "Je vous invite à trouver chaque jour un moment où vous pouvez prier sans bruit.",
+    "Je vous invite à prier pour une personne par son nom, puis à faire une chose pour l’aider.",
+    "Je vous invite à faire une pause après avoir prié et à noter toute pensée ou tout sentiment."
+   ],
+   "blessings": [
+    "Vous L’entendrez plus clairement.",
+    "Cette personne sera bénie par votre prière et par votre aide.",
+    "Vous apprendrez à reconnaître les inspirations."
+   ],
+   "closingVerse": {
+    "ref": "D&C 6:23",
+    "text": "N’ai-je pas apaisé ton esprit à ce sujet? Quel témoignage plus grand peux-tu avoir que celui de Dieu?",
+    "show": "Doctrine et Alliances 6:23"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "La plupart d’entre nous mangent plusieurs fois par jour. Personne ne dirait : « J’ai mangé le mois dernier, donc tout va bien. » Le corps a besoin de nourriture encore et encore."
+    },
+    {
+     "t": "p",
+     "text": "Il en va de même pour l’esprit. Il a besoin d’être nourri chaque jour. L’un des meilleurs moyens de le nourrir est la prière. J’aimerais parler de la prière."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La prière est la manière dont nous parlons à notre Père céleste. Nous venons à Lui au nom de Jésus-Christ. Il nous entend et Il répond. Nous prions du fond du cœur, et non pour la forme. Nous prions chaque jour et nous joignons nos propres efforts à nos prières. Et nous prions avec nos familles. La prière nourrit l’âme."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous venons au Père par le Fils."
+      },
+      {
+       "t": "p",
+       "text": "Jésus nous a enseigné à dire « Notre Père ». Il nous a dit que le Père sait déjà ce dont nous avons besoin. Et Il nous a dit de toujours prier le Père en son nom."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:8–9",
+       "show": "Matthieu 6:8–9",
+       "text": "Ne leur ressemblez pas; car votre Père sait de quoi vous avez besoin, avant que vous le lui demandiez. Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;"
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:19–20",
+       "show": "3 Néphi 18:19–20",
+       "text": "C’est pourquoi vous devez toujours prier le Père en mon nom. Et tout ce que vous demanderez de juste au Père, en mon nom, croyant le recevoir, voici, cela vous sera donné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Do Not Delay » (titre original anglais) à la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une des questions que nous devons poser à notre Père céleste dans la prière personnelle est : qu’ai-je fait aujourd’hui, ou qu’ai-je négligé de faire, qui Te déplaît ? Si je peux seulement le savoir, je me repentirai de tout mon cœur, sans attendre. Cette prière humble recevra une réponse."
+      },
+      {
+       "t": "p",
+       "text": "La table est toujours mise. Il suffit de venir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il nourrit ceux qui demandent."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a dit que quiconque demande reçoit. Et à notre époque, Il a dit : « Approchez-vous de moi, et je m’approcherai de vous »."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 7:7–8",
+       "show": "Matthieu 7:7–8",
+       "text": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira. Car quiconque demande reçoit, celui qui cherche trouve, et l'on ouvre à celui qui frappe."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ: the Master Healer » (titre original anglais) à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parfois, certaines de nos prières les plus ferventes peuvent sembler rester sans réponse. Nous nous demandons pourquoi. Il connaît ce sentiment, ainsi que les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais méconnue. Il sait que le point de vue d’un Père céleste infiniment sage est beaucoup plus large que le nôtre. Nous connaissons nos problèmes et nos souffrances mortels, mais Lui connaît notre progrès et notre potentiel immortels."
+      },
+      {
+       "t": "p",
+       "text": "Il donne ce dont nous avons besoin, même si ce n’est pas ce que nous avions demandé."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La qualité plutôt que la quantité."
+      },
+      {
+       "t": "p",
+       "text": "Un petit repas sain vaut mieux qu’un festin de mauvaise nourriture. Jésus a mis en garde contre les vaines paroles. Moroni a dit de demander d’un cœur sincère et avec une intention réelle."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:7",
+       "show": "Matthieu 6:7",
+       "text": "En priant, ne multipliez pas de vaines paroles, comme les païens, qui s'imaginent qu'à force de paroles ils seront exaucés."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+      },
+      {
+       "t": "p",
+       "text": "Une prière honnête nourrit l’âme. Des mots vides, non."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pain quotidien, prière quotidienne."
+      },
+      {
+       "t": "p",
+       "text": "Nous mangeons chaque jour. Nous devrions prier chaque jour. Néphi a enseigné que nous devons toujours prier et ne pas nous relâcher. Le Seigneur a dit : « Ce que je dis à l’un, je le dis à tous; priez toujours »."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:8–9",
+       "show": "2 Néphi 32:8–9",
+       "text": "Et maintenant, mes frères bien-aimés, je vois que vous méditez encore dans votre cœur; et cela me peine de devoir parler à ce sujet. Car si vous écoutiez l’Esprit, qui enseigne à l’homme à prier, vous sauriez que vous devez prier; car l’esprit malin n’enseigne pas à l’homme à prier, mais lui enseigne qu’il ne doit pas prier. Mais voici, je vous dis que vous devez toujours prier, et ne pas vous relâcher; que vous ne devez rien faire pour le Seigneur sans tout d’abord prier le Père, au nom du Christ, qu’il consacre votre œuvre à vous-mêmes, afin que votre œuvre soit pour le bien-être de votre âme."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:49",
+       "show": "Doctrine et Alliances 93:49",
+       "text": "Ce que je dis à l’un, je le dis à tous; priez toujours de peur que le Malin n’ait pouvoir sur vous et ne vous enlève de votre place."
+      },
+      {
+       "t": "p",
+       "text": "Le président Brigham Young a enseigné ceci. C’est imprimé dans Enseignements des présidents de l’Église : Brigham Young, page 45. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que peu importe que nous ayons envie ou non de prier : quand le moment de prier arrive, il faut prier. Si nous n’en avons pas envie, nous devrions prier jusqu’à ce que l’envie vienne."
+      },
+      {
+       "t": "p",
+       "text": "Nous n’attendons pas d’avoir faim pour manger. Nous mangeons à heure fixe."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous travaillons aussi pour notre pain."
+      },
+      {
+       "t": "p",
+       "text": "Celui qui prie pour sa nourriture sème et récolte tout de même. Alma a enseigné à son fils de prendre conseil du Seigneur dans toutes ses actions. Il a enseigné au peuple à crier pour obtenir miséricorde et à continuer à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:17–19",
+       "show": "Alma 34:17–19",
+       "text": "C’est pourquoi, que Dieu vous accorde, mes frères, de commencer à exercer votre foi qui produit le repentir, afin de commencer à implorer son saint nom, afin qu’il soit miséricordieux envers vous; oui, invoquez-le pour avoir la miséricorde, car il est puissant à sauver. Oui, humiliez-vous et persévérez dans la prière vers lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+      },
+      {
+       "t": "p",
+       "text": "La prière nous nourrit, mais nous devons quand même faire le travail."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous partageons la table."
+      },
+      {
+       "t": "p",
+       "text": "Les familles mangent ensemble, et elles peuvent prier ensemble. Le Sauveur nous a demandé de prier dans nos familles afin que les épouses et les enfants soient bénis. Les parents enseignent à leurs enfants à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:21",
+       "show": "3 Néphi 18:21",
+       "text": "Priez le Père dans vos familles, toujours en mon nom, afin que vos épouses et vos enfants soient bénis."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Gordon B. Hinckley a écrit ceci dans son article « Four Simple Things to Help Our Families and Our Nations » (titre original anglais), paru dans l’Ensign de septembre 1996. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit : priez ensemble. La prière est-elle une chose si difficile ? Serait-il si dur d’encourager pères et mères à se mettre à genoux avec leurs petits enfants et à s’adresser au trône de la Divinité pour exprimer leur gratitude pour les bénédictions et prier pour ceux qui sont dans la détresse ? Quelle chose puissante que la prière."
+      },
+      {
+       "t": "p",
+       "text": "Une prière autour de la table nourrit toute la famille."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une prière a reçu une réponse. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus prie avant l’aube",
+    "ref": "Mark 1:35",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus avait une vie bien remplie. Des foules Le suivaient. On avait besoin de Lui. Pourtant, Il prenait le temps d’être seul avec son Père."
+     },
+     {
+      "t": "quote",
+      "text": "Vers le matin, pendant qu'il faisait encore très sombre, il se leva, et sortit pour aller dans un lieu désert, où il pria."
+     },
+     {
+      "t": "p",
+      "text": "Si le Fils de Dieu commençait sa journée par la prière, nous le pouvons aussi. Quelques minutes de calme tôt dans la journée peuvent nourrir l’âme pour tout ce qui suit."
+     }
+    ],
+    "show": "Marc 1:35"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, priez avant de prendre votre premier repas demain. Dites quelques mots simples à notre Père céleste. Deuxièmement, faites une courte liste de trois personnes pour lesquelles prier chaque matin cette semaine. Troisièmement, priez avec votre famille à table. Restez bref et chaleureux."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la prière nourrit l’âme. Je sais que notre Père céleste nous entend. Je sais que Jésus-Christ nous a ouvert le chemin pour venir à Lui. Je sais que la prière quotidienne apporte une force quotidienne. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des repas quotidiens",
+   "invitations": [
+    "Je vous invite à prier avant votre premier repas demain.",
+    "Je vous invite à faire une courte liste de trois personnes pour lesquelles prier chaque matin cette semaine.",
+    "Je vous invite à prier avec votre famille à table, en restant bref et chaleureux."
+   ],
+   "blessings": [
+    "Vous serez reconnaissant tout au long de la journée.",
+    "Les personnes pour lesquelles vous priez seront bénies.",
+    "Votre foyer sera plus chaleureux."
+   ],
+   "closingVerse": {
+    "ref": "1 Timothy 2:1-2",
+    "text": "J'exhorte donc, avant toutes choses, à faire des prières, des supplications, des requêtes, des actions de grâces, pour tous les hommes, pour les rois et pour tous ceux qui sont élevés en dignité, afin que nous menions une vie paisible et tranquille, en toute piété et honnêteté.",
+    "show": "1 Timothée 2:1–2"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Certains amis sont si proches que l’on peut entrer chez eux sans frapper. Ils vous ont donné une clé. Ils ont dit : « Entre quand tu veux. »"
+    },
+    {
+     "t": "p",
+     "text": "Notre Père céleste nous a fait ce genre d’invitation. Nous pouvons venir à Lui à toute heure, avec n’importe quoi. J’aimerais parler de la prière."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La porte est toujours ouverte. Nous venons à notre Père céleste au nom de Jésus-Christ. Il écoute et Il répond en son temps. Il n’a pas besoin de longs mots, seulement de mots honnêtes. Nous prions chaque jour, nous agissons selon ce que nous ressentons et nous prions en famille. Plus nous venons, plus nous nous sentons chez nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’invitation : venir au Père, au nom du Fils."
+      },
+      {
+       "t": "p",
+       "text": "Jésus nous a enseigné à commencer par « Notre Père ». Il a dit que le Père sait déjà ce dont nous avons besoin. Et Il nous a dit de toujours prier le Père en son nom."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:8–9",
+       "show": "Matthieu 6:8–9",
+       "text": "Ne leur ressemblez pas; car votre Père sait de quoi vous avez besoin, avant que vous le lui demandiez. Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;"
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:19–20",
+       "show": "3 Néphi 18:19–20",
+       "text": "C’est pourquoi vous devez toujours prier le Père en mon nom. Et tout ce que vous demanderez de juste au Père, en mon nom, croyant le recevoir, voici, cela vous sera donné."
+      },
+      {
+       "t": "p",
+       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Do Not Delay » (titre original anglais) à la conférence générale d’octobre 1999."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’une des questions que nous devons poser à notre Père céleste dans la prière personnelle est : qu’ai-je fait aujourd’hui, ou qu’ai-je négligé de faire, qui Te déplaît ? Si je peux seulement le savoir, je me repentirai de tout mon cœur, sans attendre. Cette prière humble recevra une réponse."
+      },
+      {
+       "t": "p",
+       "text": "Nous n’avons pas besoin de rendez-vous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il ouvre la porte."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit que quiconque frappe trouvera la porte ouverte. À notre époque, Il a dit : « Approchez-vous de moi, et je m’approcherai de vous »."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 7:7–8",
+       "show": "Matthieu 7:7–8",
+       "text": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira. Car quiconque demande reçoit, celui qui cherche trouve, et l'on ouvre à celui qui frappe."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 88:63",
+       "show": "Doctrine et Alliances 88:63",
+       "text": "approchez-vous de moi, et je m’approcherai de vous; cherchez-moi avec diligence et vous me trouverez, demandez et vous recevrez, frappez et l’on vous ouvrira."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Jesus Christ: the Master Healer » (titre original anglais) à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, parfois, certaines de nos prières les plus ferventes peuvent sembler rester sans réponse. Nous nous demandons pourquoi. Il connaît ce sentiment, ainsi que les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais méconnue. Il sait que le point de vue d’un Père céleste infiniment sage est beaucoup plus large que le nôtre. Nous connaissons nos problèmes et nos souffrances mortels, mais Lui connaît notre progrès et notre potentiel immortels."
+      },
+      {
+       "t": "p",
+       "text": "Quand tout semble silencieux, Il est toujours là."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous venons tels que nous sommes, avec sincérité."
+      },
+      {
+       "t": "p",
+       "text": "Un ami n’a pas besoin d’un discours. Jésus a dit de ne pas multiplier de vaines paroles. Moroni a dit de demander d’un cœur sincère, avec une intention réelle et foi au Christ."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:7",
+       "show": "Matthieu 6:7",
+       "text": "En priant, ne multipliez pas de vaines paroles, comme les païens, qui s'imaginent qu'à force de paroles ils seront exaucés."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 10:4–5",
+       "show": "Moroni 10:4–5",
+       "text": "Et lorsque vous recevrez ces choses, je vous exhorte à demander à Dieu, le Père éternel, au nom du Christ, si ces choses ne sont pas vraies; et si vous demandez d’un cœur sincère, avec une intention réelle, ayant foi au Christ, il vous en manifestera la vérité par le pouvoir du Saint-Esprit. Et par le pouvoir du Saint-Esprit, vous pouvez connaître la vérité de toutes choses."
+      },
+      {
+       "t": "p",
+       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+      },
+      {
+       "t": "p",
+       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+      },
+      {
+       "t": "p",
+       "text": "Un mot honnête suffit."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous venons souvent."
+      },
+      {
+       "t": "p",
+       "text": "Les gens qui habitent près les uns des autres passent souvent se voir. Néphi a enseigné que nous devons toujours prier. Le Seigneur a dit : « Ce que je dis à l’un, je le dis à tous; priez toujours »."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 32:8–9",
+       "show": "2 Néphi 32:8–9",
+       "text": "Et maintenant, mes frères bien-aimés, je vois que vous méditez encore dans votre cœur; et cela me peine de devoir parler à ce sujet. Car si vous écoutiez l’Esprit, qui enseigne à l’homme à prier, vous sauriez que vous devez prier; car l’esprit malin n’enseigne pas à l’homme à prier, mais lui enseigne qu’il ne doit pas prier. Mais voici, je vous dis que vous devez toujours prier, et ne pas vous relâcher; que vous ne devez rien faire pour le Seigneur sans tout d’abord prier le Père, au nom du Christ, qu’il consacre votre œuvre à vous-mêmes, afin que votre œuvre soit pour le bien-être de votre âme."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 93:49",
+       "show": "Doctrine et Alliances 93:49",
+       "text": "Ce que je dis à l’un, je le dis à tous; priez toujours de peur que le Malin n’ait pouvoir sur vous et ne vous enlève de votre place."
+      },
+      {
+       "t": "p",
+       "text": "Le président Brigham Young a enseigné ceci. C’est imprimé dans Enseignements des présidents de l’Église : Brigham Young, page 45. C’est un livre, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que peu importe que nous ayons envie ou non de prier : quand le moment de prier arrive, il faut prier. Si nous n’en avons pas envie, nous devrions prier jusqu’à ce que l’envie vienne."
+      },
+      {
+       "t": "p",
+       "text": "L’habitude de rendre visite construit l’amitié."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous apportons notre propre effort."
+      },
+      {
+       "t": "p",
+       "text": "Un bon ami ne vous demande pas de tout faire. Alma a dit à son fils de prendre conseil du Seigneur dans toutes ses actions. Il a aussi enseigné au peuple à s’humilier et à continuer à prier."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:37",
+       "show": "Alma 37:37",
+       "text": "Consulte le Seigneur dans toutes tes actions, et il te dirigera dans le bien; oui, lorsque tu te couches le soir, couche-toi dans le Seigneur, afin qu’il veille sur toi dans ton sommeil; et lorsque tu te lèves le matin, que ton cœur soit plein d’actions de grâces envers Dieu; et si tu fais ces choses, tu seras élevé au dernier jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 34:17–19",
+       "show": "Alma 34:17–19",
+       "text": "C’est pourquoi, que Dieu vous accorde, mes frères, de commencer à exercer votre foi qui produit le repentir, afin de commencer à implorer son saint nom, afin qu’il soit miséricordieux envers vous; oui, invoquez-le pour avoir la miséricorde, car il est puissant à sauver. Oui, humiliez-vous et persévérez dans la prière vers lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+      },
+      {
+       "t": "p",
+       "text": "Nous travaillons, et nous nous confions à Lui."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous amenons la famille."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur a demandé aux familles de prier ensemble afin que les épouses et les enfants soient bénis. Les parents enseignent à leurs enfants à prier. Ils les présentent au Père."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:21",
+       "show": "3 Néphi 18:21",
+       "text": "Priez le Père dans vos familles, toujours en mon nom, afin que vos épouses et vos enfants soient bénis."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 68:28",
+       "show": "Doctrine et Alliances 68:28",
+       "text": "Et ils enseigneront aussi à leurs enfants à prier et à marcher en droiture devant le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Gordon B. Hinckley a écrit ceci dans son article « Four Simple Things to Help Our Families and Our Nations » (titre original anglais), paru dans l’Ensign de septembre 1996. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit : priez ensemble. La prière est-elle une chose si difficile ? Serait-il si dur d’encourager pères et mères à se mettre à genoux avec leurs petits enfants et à s’adresser au trône de la Divinité pour exprimer leur gratitude pour les bénédictions et prier pour ceux qui sont dans la détresse ? Quelle chose puissante que la prière."
+      },
+      {
+       "t": "p",
+       "text": "Quand les enfants entendent leurs parents prier, ils apprennent que cette porte est aussi ouverte pour eux."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où une prière a reçu une réponse. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi crie vers le Seigneur",
+    "ref": "1 Nephi 2:16",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi était jeune. Ses frères doutaient des paroles de leur père. Néphi ne savait que penser. Alors il a prié."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que moi, Néphi, étant extrêmement jeune, étant néanmoins d’une haute stature, et ayant aussi le grand désir de connaître les mystères de Dieu, c’est pourquoi, j’invoquai le Seigneur; et voici, il me visita et adoucit mon cœur, de sorte que je crus toutes les paroles qui avaient été dites par mon père; c’est pourquoi je ne me rebellai pas contre lui comme mes frères."
+     },
+     {
+      "t": "p",
+      "text": "Néphi avait un désir, alors il a demandé. Et le Seigneur a adouci son cœur. La prière n’a pas changé les faits. Elle a changé Néphi. C’est souvent ce que fait la prière."
+     }
+    ],
+    "show": "1 Néphi 2:16"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, allez dans un endroit calme. Mettez-vous à genoux si vous le pouvez. Commencez par « notre Père céleste », dites-Lui ce qui vous préoccupe et terminez au nom de Jésus-Christ. Deuxièmement, posez une question, et soyez prêt à agir selon ce que vous ressentez. Troisièmement, parlez à une personne proche d’une prière qui a reçu une réponse."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste est réel et qu’Il m’aime. Je sais qu’Il entend et exauce les prières. Je sais que la porte est toujours ouverte. Je sais que Jésus-Christ le rend possible. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une clé de la maison d’un ami",
+   "invitations": [
+    "Je vous invite à aller dans un endroit calme et à vous mettre à genoux si vous le pouvez. Commencez par « notre Père céleste », dites-Lui ce qui vous préoccupe et terminez au nom de Jésus-Christ.",
+    "Je vous invite à poser une question et à être prêt à agir selon ce que vous ressentez.",
+    "Je vous invite à parler à une personne proche d’une prière qui a reçu une réponse."
+   ],
+   "blessings": [
+    "Vous trouverez la paix en ouvrant votre cœur.",
+    "Vous saurez quoi faire ensuite.",
+    "Votre témoignage fortifiera la foi d’une autre personne."
+   ],
+   "closingVerse": {
+    "ref": "Revelation 3:20",
+    "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi.",
+    "show": "Apocalypse 3:20"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder Henry B. Eyring",
+    "Talk": "« Do Not Delay » (titre original anglais), conférence générale d’octobre 1999",
+    "Source": "Ensign, nov. 1999, 34"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Russell M. Nelson",
+    "Talk": "« Jesus Christ: the Master Healer » (titre original anglais), conférence générale d’octobre 2005",
+    "Source": "Ensign ou Liahona, nov. 2005, 86"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder David A. Bednar",
+    "Talk": "« Pray Always » (titre original anglais), conférence générale d’octobre 2008",
+    "Source": "Ensign ou Liahona, nov. 2008, 41–42"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Président Brigham Young",
+    "Talk": "Teachings of Presidents of the Church: Brigham Young (livre, et non un discours de conférence)",
+    "Source": "Teachings of Presidents of the Church: Brigham Young [1997], 45"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Bruce R. McConkie",
+    "Talk": "« Why the Lord Ordained Prayer » (article de magazine, titre original anglais, et non un discours de conférence)",
+    "Source": "Ensign, janv. 1976, 11"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Président Gordon B. Hinckley",
+    "Talk": "« Four Simple Things to Help Our Families and Our Nations » (article de magazine, titre original anglais, et non un discours de conférence)",
+    "Source": "Ensign, sept. 1996, 8"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un parent qui répond toujours au téléphone",
+    "Story": "Daniel prie trois fois par jour",
+    "Reference": "Daniel 6:10"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Parler avec un ami, et non lire sur lui",
+    "Story": "Joseph Smith prie dans le bosquet",
+    "Reference": "Joseph Smith—History 1:14–17"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Régler une radio",
+    "Story": "L’Église prie pour Pierre",
+    "Reference": "Actes 12:5–7"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Des repas quotidiens",
+    "Story": "Jésus prie avant l’aube",
+    "Reference": "Marc 1:35"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une clé de la maison d’un ami",
+    "Story": "Néphi crie vers le Seigneur",
+    "Reference": "1 Néphi 2:16"
+   }
+  ],
+  "verses": "Matthieu 6:7; Matthieu 6:8–9; 3 Néphi 18:19–20; Matthieu 7:7–8; Doctrine et Alliances 88:63; Moroni 10:4–5; 2 Néphi 32:8–9; Doctrine et Alliances 93:49; Alma 37:37; Alma 34:17–19; 3 Néphi 18:21; Doctrine et Alliances 68:28. Versets des récits : Daniel 6:10; Joseph Smith—History 1:14–17; Actes 12:5–7; Marc 1:35; 1 Néphi 2:16."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

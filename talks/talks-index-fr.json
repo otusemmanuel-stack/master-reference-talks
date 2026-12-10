@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 1,
- "count": 3,
+ "indexVersion": 2,
+ "count": 6,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -27,6 +27,30 @@
    "order": 3,
    "file": "fr/the-plan-of-happiness.json",
    "bytes": 84535
+  },
+  {
+   "id": "prayer",
+   "title": "La prière",
+   "phase": 3,
+   "order": 4,
+   "file": "fr/prayer.json",
+   "bytes": 83497
+  },
+  {
+   "id": "gratitude",
+   "title": "La gratitude",
+   "phase": 3,
+   "order": 5,
+   "file": "fr/gratitude.json",
+   "bytes": 82097
+  },
+  {
+   "id": "trust-in-god",
+   "title": "La confiance en Dieu",
+   "phase": 3,
+   "order": 6,
+   "file": "fr/trust-in-god.json",
+   "bytes": 83729
   }
  ]
 }
