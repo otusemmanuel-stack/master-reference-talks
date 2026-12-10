@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-word-of-wisdom",
+ "title": "La Parole de Sagesse",
+ "phase": 7,
+ "order": 4,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand on achète une voiture neuve, il y a un manuel dans la boîte à gants. Il dit quel carburant utiliser et lequel éviter. Si on l’ignore, le moteur en souffre. Le constructeur connaît la machine. Dieu a fait notre corps, et Il nous a donné un manuel. Il s’appelle la Parole de Sagesse. Il nous dit ce qui aide le corps et ce qui lui nuit."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La Parole de Sagesse est le soin que Dieu porte à notre corps et à notre esprit. Elle s’accompagne de vraies promesses."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un plan pour une vie saine** Dieu a donné ce conseil en 1833. Il l’a donné par amour, comme un principe accompagné d’une promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:2–3",
+       "show": "Doctrine et Alliances 89:2–3",
+       "text": "pour être envoyée avec salutations; non par commandement ou par contrainte, mais par révélation et parole de sagesse, montrant l’ordre et la volonté de Dieu dans le salut temporel de tous les saints dans les derniers jours; donnée comme principe accompagné d’une promesse, adaptée à la capacité des faibles et des plus faibles de tous les saints, qui sont ou peuvent être appelés saints."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Principles and Promises » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en 1833, le Seigneur a révélé au prophète Joseph Smith un plan pour une vie saine."
+      },
+      {
+       "t": "p",
+       "text": "C’est un plan pour une vie saine."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les promesses sont réelles** Le Seigneur a attaché de grandes bénédictions à ce conseil. Elles concernent le corps, l’intelligence et l’esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:18–19",
+       "show": "Doctrine et Alliances 89:18–19",
+       "text": "Et tous les saints qui se souviennent de garder et de pratiquer ces paroles, marchant dans l’obéissance aux commandements, recevront la santé en leur nombril et de la moelle pour leurs os. Et ils trouveront de la sagesse et de grands trésors de connaissance, oui, des trésors cachés;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que si nous honorons le principe de la Parole de Sagesse, nous recevrons les bénédictions promises."
+      },
+      {
+       "t": "p",
+       "text": "Honorez-la, et les bénédictions suivent."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une loi pour l’esprit aussi** La Parole de Sagesse concerne plus que la nourriture et la boisson. Paul a dit que notre corps est le temple du Saint-Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 6:19–20",
+       "show": "1 Corinthiens 6:19–20",
+       "text": "Ne savez-vous pas que votre corps est le temple du Saint-Esprit qui est en vous, que vous avez reçu de Dieu, et que vous ne vous appartenez point à vous-mêmes? Car vous avez été rachetés à un grand prix. Glorifiez donc Dieu dans votre corps et dans votre esprit, qui appartiennent à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la Parole de Sagesse est une loi spirituelle."
+      },
+      {
+       "t": "p",
+       "text": "Elle bénit l’esprit."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La liberté, pas des chaînes** Certaines habitudes commencent comme un choix et finissent comme une chaîne. Le conseil du Seigneur nous garde libres."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:16",
+       "show": "Romains 6:16",
+       "text": "Ne savez-vous pas qu'en vous livrant à quelqu'un comme esclaves pour lui obéir, vous êtes esclaves de celui à qui vous obéissez, soit du péché qui conduit à la mort, soit de l'obéissance qui conduit à la justice?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "La dépendance à n’importe quelle substance asservit non seulement le corps physique, mais aussi l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elle nous garde libres."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**De bonnes choses, bien utilisées** Dieu nous a donné des herbes et des fruits à utiliser avec prudence et action de grâces. Le bon sens compte en matière de santé et de médicaments."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:10–11",
+       "show": "Doctrine et Alliances 89:10–11",
+       "text": "Et de plus, en vérité, je vous le dis, toutes les herbes salutaires ont été prévues par Dieu pour la constitution, la nature et l’usage de l’homme, chaque herbe en sa saison et chaque fruit en sa saison; tous ceux-ci doivent être utilisés avec prudence et actions de grâces."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Jeunes, apprenez à faire preuve de modération et de bon sens en matière de santé et d’alimentation, et en particulier de médicaments."
+      },
+      {
+       "t": "p",
+       "text": "Utilisez les bonnes choses avec sagesse."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Choisissez d’être différent** Vivre la Parole de Sagesse peut nous distinguer. Le Seigneur a promis la force et la protection à ceux qui la vivent."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:20–21",
+       "show": "Doctrine et Alliances 89:20–21",
+       "text": "et ils courront et ne se fatigueront pas, et ils marcheront et ne faibliront pas. Et moi, le Seigneur, je leur fais la promesse que l’ange destructeur passera à côté d’eux, comme pour les enfants d’Israël, et ne les frappera pas. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez d’être différents ; vous serez bénis physiquement et spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Soyez différents, et soyez bénis."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a choisi de suivre la Parole de Sagesse et a été béni. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le choix de Daniel",
+    "ref": "Daniel 1:8, 15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Daniel a été emmené pour servir à la cour d’un roi étranger. On lui a offert la nourriture riche et le vin du roi."
+     },
+     {
+      "t": "quote",
+      "text": "Daniel résolut de ne pas se souiller par les mets du roi et par le vin dont le roi buvait, et il pria le chef des eunuques de ne pas l'obliger à se souiller. Au bout de dix jours, ils avaient meilleur visage et plus d'embonpoint que tous les jeunes gens qui mangeaient les mets du roi."
+     },
+     {
+      "t": "p",
+      "text": "Daniel a pris sa décision dans son cœur avant que l’épreuve vienne. C’est pourquoi il est resté ferme. Son choix était discret, et les résultats se sont vus."
+     }
+    ],
+    "show": "Daniel 1:8, 15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, décidez dès maintenant, avant que l’épreuve vienne, ce que vous ferez. Deuxièmement, notez une habitude qui aide votre corps, comme le repos, l’eau ou une bonne alimentation. Troisièmement, commencez-la cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la Parole de Sagesse vient de Dieu. Je sais qu’Il bénit ceux qui l’observent. Je sais que Jésus-Christ a donné son corps pour nous guérir. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une voiture et son manuel",
+   "invitations": [
+    "Je vous invite à décider dès maintenant, avant que l’épreuve vienne, ce que vous ferez.",
+    "Je vous invite à noter une habitude qui aide votre corps, comme le repos, l’eau ou une bonne alimentation.",
+    "Je vous invite à la commencer cette semaine."
+   ],
+   "blessings": [
+    "Vous serez prêt quand la tentation viendra.",
+    "Votre corps sera fortifié.",
+    "Vous sentirez le soutien du Seigneur."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 4:23",
+    "text": "Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie.",
+    "show": "Proverbes 4:23"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Sur une route de montagne escarpée, il y a une glissière de sécurité au bord. Elle n’arrête pas le trajet. Elle le rend sûr. Personne ne se plaint de la glissière quand il regarde le précipice. La Parole de Sagesse est une glissière de sécurité. Elle nous garde sur la route et nous permet d’aller plus loin avec confiance."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La Parole de Sagesse est une glissière de sécurité donnée par un Dieu aimant. Elle nous protège pour que nous puissions voyager avec confiance."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Construite par quelqu’un qui se soucie de nous** Les glissières sont construites par des gens qui connaissent la route. Le Seigneur a donné ce conseil pour notre bien."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:2–3",
+       "show": "Doctrine et Alliances 89:2–3",
+       "text": "pour être envoyée avec salutations; non par commandement ou par contrainte, mais par révélation et parole de sagesse, montrant l’ordre et la volonté de Dieu dans le salut temporel de tous les saints dans les derniers jours; donnée comme principe accompagné d’une promesse, adaptée à la capacité des faibles et des plus faibles de tous les saints, qui sont ou peuvent être appelés saints."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Principles and Promises » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en 1833, le Seigneur a révélé au prophète Joseph Smith un plan pour une vie saine."
+      },
+      {
+       "t": "p",
+       "text": "Elle a été construite avec soin."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La vue tout en haut** La glissière nous permet d’atteindre les plus beaux panoramas. Le Seigneur a promis la sagesse et la santé à ceux qui observent son conseil."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:18–19",
+       "show": "Doctrine et Alliances 89:18–19",
+       "text": "Et tous les saints qui se souviennent de garder et de pratiquer ces paroles, marchant dans l’obéissance aux commandements, recevront la santé en leur nombril et de la moelle pour leurs os. Et ils trouveront de la sagesse et de grands trésors de connaissance, oui, des trésors cachés;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que si nous honorons le principe de la Parole de Sagesse, nous recevrons les bénédictions promises."
+      },
+      {
+       "t": "p",
+       "text": "La vue en vaut la peine."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Protéger plus que le corps** La glissière protège tout le voyageur, corps et esprit. Notre corps est un temple du Saint-Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 6:19–20",
+       "show": "1 Corinthiens 6:19–20",
+       "text": "Ne savez-vous pas que votre corps est le temple du Saint-Esprit qui est en vous, que vous avez reçu de Dieu, et que vous ne vous appartenez point à vous-mêmes? Car vous avez été rachetés à un grand prix. Glorifiez donc Dieu dans votre corps et dans votre esprit, qui appartiennent à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la Parole de Sagesse est une loi spirituelle."
+      },
+      {
+       "t": "p",
+       "text": "Elle protège le corps et l’esprit."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Libres de continuer** Une voiture qui passe par-dessus le bord n’est pas libre. Elle est perdue. La glissière nous garde libres de continuer à rouler."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:16",
+       "show": "Romains 6:16",
+       "text": "Ne savez-vous pas qu'en vous livrant à quelqu'un comme esclaves pour lui obéir, vous êtes esclaves de celui à qui vous obéissez, soit du péché qui conduit à la mort, soit de l'obéissance qui conduit à la justice?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "La dépendance à n’importe quelle substance asservit non seulement le corps physique, mais aussi l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Elle nous garde libres de continuer."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une route faite pour être utilisée** La route n’est pas seulement faite pour éviter des choses. Dieu nous a donné de bons aliments pour en profiter avec reconnaissance et bon sens."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:10–11",
+       "show": "Doctrine et Alliances 89:10–11",
+       "text": "Et de plus, en vérité, je vous le dis, toutes les herbes salutaires ont été prévues par Dieu pour la constitution, la nature et l’usage de l’homme, chaque herbe en sa saison et chaque fruit en sa saison; tous ceux-ci doivent être utilisés avec prudence et actions de grâces."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Jeunes, apprenez à faire preuve de modération et de bon sens en matière de santé et d’alimentation, et en particulier de médicaments."
+      },
+      {
+       "t": "p",
+       "text": "Utilisez bien la route."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Roulez sans vous lasser** Le Seigneur a promis à ceux qui observent son conseil qu’ils courraient sans se lasser. Il a aussi promis la protection."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:20–21",
+       "show": "Doctrine et Alliances 89:20–21",
+       "text": "et ils courront et ne se fatigueront pas, et ils marcheront et ne faibliront pas. Et moi, le Seigneur, je leur fais la promesse que l’ange destructeur passera à côté d’eux, comme pour les enfants d’Israël, et ne les frappera pas. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez d’être différents ; vous serez bénis physiquement et spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Pas de lassitude sur cette route."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où sa famille a tenu une norme que d’autres ne tenaient pas. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les Récabites refusent le vin",
+    "ref": "Jeremiah 35:5–6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le prophète Jérémie a placé du vin devant la famille des Récabites et les a invités à boire. Ils ont dit non."
+     },
+     {
+      "t": "quote",
+      "text": "Je mis devant les fils de la maison des Récabites des coupes pleines de vin, et des calices, et je leur dis: Buvez du vin! Mais ils répondirent: Nous ne buvons pas de vin; car Jonadab, fils de Récab, notre père, nous a donné cet ordre: Vous ne boirez jamais de vin, ni vous, ni vos fils;"
+     },
+     {
+      "t": "p",
+      "text": "Ils sont restés fermes même quand on le leur offrait sur-le-champ. Beaucoup de générations ont gardé la même promesse. Une norme familiale ferme peut durer."
+     }
+    ],
+    "show": "Jérémie 35:5–6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à l’endroit où se trouvent vos glissières. Deuxièmement, parlez avec votre famille d’une norme que vous tenez tous. Troisièmement, dites-la à voix haute, pour que tout le monde soit au clair."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la Parole de Sagesse me protège et me bénit. Je sais que Dieu l’a donnée par amour. Je sais que Jésus-Christ est le Bon Berger qui veille sur la route. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une glissière sur une route de montagne",
+   "invitations": [
+    "Je vous invite à penser à l’endroit où se trouvent vos glissières.",
+    "Je vous invite à parler avec votre famille d’une norme que vous tenez tous.",
+    "Je vous invite à la dire à voix haute, pour que tout le monde soit au clair."
+   ],
+   "blessings": [
+    "Votre famille sera protégée.",
+    "Chacun saura à quoi s’attendre.",
+    "Vous serez plus forts ensemble."
+   ],
+   "closingVerse": {
+    "ref": "Ephesians 6:11",
+    "text": "Revêtez-vous de toutes les armes de Dieu, afin de pouvoir tenir ferme contre les ruses du diable.",
+    "show": "Éphésiens 6:11"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un bon jardinier ne plante pas tout partout. Certaines plantes nourrissent le sol. D’autres l’étouffent. Le jardinier apprend à les distinguer et soigne son jardin. Notre corps est une sorte de jardin. La Parole de Sagesse nous dit ce qui l’aide à grandir et ce qui l’étouffe."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La Parole de Sagesse nous aide à soigner le jardin de notre corps et de notre esprit. Le Seigneur promet une bonne récolte."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un plan pour le jardin** Un jardin réussit mieux avec un plan. Le Seigneur nous en a donné un en 1833."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:2–3",
+       "show": "Doctrine et Alliances 89:2–3",
+       "text": "pour être envoyée avec salutations; non par commandement ou par contrainte, mais par révélation et parole de sagesse, montrant l’ordre et la volonté de Dieu dans le salut temporel de tous les saints dans les derniers jours; donnée comme principe accompagné d’une promesse, adaptée à la capacité des faibles et des plus faibles de tous les saints, qui sont ou peuvent être appelés saints."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Principles and Promises » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en 1833, le Seigneur a révélé au prophète Joseph Smith un plan pour une vie saine."
+      },
+      {
+       "t": "p",
+       "text": "Le plan est un don."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La récolte** Soigner prend du temps. Mais la récolte vient. Le Seigneur a promis la santé, la sagesse et des trésors cachés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:18–19",
+       "show": "Doctrine et Alliances 89:18–19",
+       "text": "Et tous les saints qui se souviennent de garder et de pratiquer ces paroles, marchant dans l’obéissance aux commandements, recevront la santé en leur nombril et de la moelle pour leurs os. Et ils trouveront de la sagesse et de grands trésors de connaissance, oui, des trésors cachés;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que si nous honorons le principe de la Parole de Sagesse, nous recevrons les bénédictions promises."
+      },
+      {
+       "t": "p",
+       "text": "La récolte est sûre."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Soigner l’esprit** Un jardin a besoin de plus qu’un bon sol. Il lui faut de la lumière. L’Esprit demeure dans un corps dont on prend soin."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 6:19–20",
+       "show": "1 Corinthiens 6:19–20",
+       "text": "Ne savez-vous pas que votre corps est le temple du Saint-Esprit qui est en vous, que vous avez reçu de Dieu, et que vous ne vous appartenez point à vous-mêmes? Car vous avez été rachetés à un grand prix. Glorifiez donc Dieu dans votre corps et dans votre esprit, qui appartiennent à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la Parole de Sagesse est une loi spirituelle."
+      },
+      {
+       "t": "p",
+       "text": "Le jardin est aussi spirituel."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les mauvaises herbes qui étouffent** Les mauvaises herbes commencent petites. Puis elles envahissent le jardin. Les habitudes nuisibles grandissent de la même façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:16",
+       "show": "Romains 6:16",
+       "text": "Ne savez-vous pas qu'en vous livrant à quelqu'un comme esclaves pour lui obéir, vous êtes esclaves de celui à qui vous obéissez, soit du péché qui conduit à la mort, soit de l'obéissance qui conduit à la justice?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "La dépendance à n’importe quelle substance asservit non seulement le corps physique, mais aussi l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Arrachez les mauvaises herbes tôt."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ce qui pousse bien** Le Seigneur a nommé ce qui est bon à cultiver et à manger. Utilisez-le avec reconnaissance et bon sens."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:10–11",
+       "show": "Doctrine et Alliances 89:10–11",
+       "text": "Et de plus, en vérité, je vous le dis, toutes les herbes salutaires ont été prévues par Dieu pour la constitution, la nature et l’usage de l’homme, chaque herbe en sa saison et chaque fruit en sa saison; tous ceux-ci doivent être utilisés avec prudence et actions de grâces."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Jeunes, apprenez à faire preuve de modération et de bon sens en matière de santé et d’alimentation, et en particulier de médicaments."
+      },
+      {
+       "t": "p",
+       "text": "De bonnes choses avec mesure."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un jardin qui se distingue** Un jardin bien entretenu se distingue du champ voisin. Le Seigneur a promis la protection à ceux qui observent son conseil."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:20–21",
+       "show": "Doctrine et Alliances 89:20–21",
+       "text": "et ils courront et ne se fatigueront pas, et ils marcheront et ne faibliront pas. Et moi, le Seigneur, je leur fais la promesse que l’ange destructeur passera à côté d’eux, comme pour les enfants d’Israël, et ne les frappera pas. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez d’être différents ; vous serez bénis physiquement et spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Soyez différents et soyez bénis."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un choix sain a apporté une bénédiction durable. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jean-Baptiste",
+    "ref": "Luke 1:15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Avant la naissance de Jean, un ange a dit à son père quelle sorte de vie il mènerait."
+     },
+     {
+      "t": "quote",
+      "text": "Car il sera grand devant le Seigneur. Il ne boira ni vin, ni liqueur enivrante, et il sera rempli de l'Esprit-Saint dès le sein de sa mère;"
+     },
+     {
+      "t": "p",
+      "text": "La vie de Jean a été mise à part dès le début. Il a été rempli du Saint-Esprit. Une vie pure a fait de la place à l’Esprit."
+     }
+    ],
+    "show": "Luc 1:15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une chose dans votre vie qui vous aide à grandir. Deuxièmement, nommez une chose qui vous retient. Troisièmement, faites un petit changement cette semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu se soucie de mon corps et de mon esprit. Je sais que son conseil apporte de vraies bénédictions. Je sais que Jésus-Christ est le Maître Jardinier de nos âmes. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un jardin",
+   "invitations": [
+    "Je vous invite à nommer une chose dans votre vie qui vous aide à grandir.",
+    "Je vous invite à nommer une chose qui vous retient.",
+    "Je vous invite à faire un petit changement cette semaine."
+   ],
+   "blessings": [
+    "Vous verrez votre vie plus clairement.",
+    "Vous commencerez à changer.",
+    "Vous porterez de bons fruits."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 5:22",
+    "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,",
+    "show": "Galates 5:22"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un piano désaccordé peut quand même produire du son. Mais il ne produira pas de musique. Quelqu’un doit l’accorder. Notre corps est un instrument pour l’Esprit. La Parole de Sagesse aide à le garder accordé, pour que la musique puisse passer."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La Parole de Sagesse garde notre corps accordé pour que l’Esprit puisse agir à travers nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le guide de l’accordeur** Un accordeur suit une référence. Le Seigneur nous en a donné une pour notre santé en 1833."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:2–3",
+       "show": "Doctrine et Alliances 89:2–3",
+       "text": "pour être envoyée avec salutations; non par commandement ou par contrainte, mais par révélation et parole de sagesse, montrant l’ordre et la volonté de Dieu dans le salut temporel de tous les saints dans les derniers jours; donnée comme principe accompagné d’une promesse, adaptée à la capacité des faibles et des plus faibles de tous les saints, qui sont ou peuvent être appelés saints."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Principles and Promises » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en 1833, le Seigneur a révélé au prophète Joseph Smith un plan pour une vie saine."
+      },
+      {
+       "t": "p",
+       "text": "La référence est claire."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le son de la bénédiction** Un instrument accordé se joue avec aisance. Le Seigneur a promis la santé, la sagesse et des trésors de connaissance."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:18–19",
+       "show": "Doctrine et Alliances 89:18–19",
+       "text": "Et tous les saints qui se souviennent de garder et de pratiquer ces paroles, marchant dans l’obéissance aux commandements, recevront la santé en leur nombril et de la moelle pour leurs os. Et ils trouveront de la sagesse et de grands trésors de connaissance, oui, des trésors cachés;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que si nous honorons le principe de la Parole de Sagesse, nous recevrons les bénédictions promises."
+      },
+      {
+       "t": "p",
+       "text": "Honorez-la et la musique vient."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un instrument pour l’Esprit** L’Esprit joue à travers nous. Paul a appelé notre corps un temple du Saint-Esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 6:19–20",
+       "show": "1 Corinthiens 6:19–20",
+       "text": "Ne savez-vous pas que votre corps est le temple du Saint-Esprit qui est en vous, que vous avez reçu de Dieu, et que vous ne vous appartenez point à vous-mêmes? Car vous avez été rachetés à un grand prix. Glorifiez donc Dieu dans votre corps et dans votre esprit, qui appartiennent à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la Parole de Sagesse est une loi spirituelle."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit a besoin d’un instrument accordé."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une corde coupée** Une corde coupée ne peut pas jouer. Une habitude nuisible peut réduire au silence le meilleur d’entre nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:16",
+       "show": "Romains 6:16",
+       "text": "Ne savez-vous pas qu'en vous livrant à quelqu'un comme esclaves pour lui obéir, vous êtes esclaves de celui à qui vous obéissez, soit du péché qui conduit à la mort, soit de l'obéissance qui conduit à la justice?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "La dépendance à n’importe quelle substance asservit non seulement le corps physique, mais aussi l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Gardez chaque corde intacte."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ni trop tendue, ni trop lâche** Un accordeur connaît l’équilibre. Trop de tension casse une corde. Dieu a donné de bonnes choses pour être utilisées avec reconnaissance et avec soin."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:10–11",
+       "show": "Doctrine et Alliances 89:10–11",
+       "text": "Et de plus, en vérité, je vous le dis, toutes les herbes salutaires ont été prévues par Dieu pour la constitution, la nature et l’usage de l’homme, chaque herbe en sa saison et chaque fruit en sa saison; tous ceux-ci doivent être utilisés avec prudence et actions de grâces."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Jeunes, apprenez à faire preuve de modération et de bon sens en matière de santé et d’alimentation, et en particulier de médicaments."
+      },
+      {
+       "t": "p",
+       "text": "Gardez l’équilibre."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Jouer un autre air** D’autres jouent peut-être une autre chanson. Nous pouvons choisir la nôtre. Le Seigneur a promis la force et la protection."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:20–21",
+       "show": "Doctrine et Alliances 89:20–21",
+       "text": "et ils courront et ne se fatigueront pas, et ils marcheront et ne faibliront pas. Et moi, le Seigneur, je leur fais la promesse que l’ange destructeur passera à côté d’eux, comme pour les enfants d’Israël, et ne les frappera pas. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez d’être différents ; vous serez bénis physiquement et spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Jouez votre propre air."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il est resté fidèle à une norme, même quand c’était difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les jeunes guerriers",
+    "ref": "Alma 53:20–21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un groupe de jeunes hommes est parti au combat. Leurs mères les avaient instruits. Ils étaient connus pour leur façon de vivre."
+     },
+     {
+      "t": "quote",
+      "text": "Et c’étaient tous de jeunes hommes, et ils étaient extrêmement vaillants dans leur courage, et aussi dans leur force et leur activité; mais voici, ce n’était pas tout: c’étaient des hommes qui étaient fidèles en tout temps dans tout ce qui leur était confié. Oui, c’étaient des hommes pleins de vérité et de sérieux, car on leur avait enseigné à garder les commandements de Dieu et à marcher en droiture devant lui."
+     },
+     {
+      "t": "p",
+      "text": "Leur force venait de la façon dont ils avaient été instruits et dont ils vivaient. Ils observaient les commandements, et ils étaient fidèles."
+     }
+    ],
+    "show": "Alma 53:20–21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à ce que signifie « être accordé » pour vous. Deuxièmement, demandez à une personne de confiance de vous aider à rester sur la bonne voie. Troisièmement, remerciez Dieu pour votre corps chaque matin."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que mon corps est un don de Dieu. Je sais que la Parole de Sagesse m’aide à entendre l’Esprit. Je sais que Jésus-Christ a vécu pour que je puisse être rendu entier. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un instrument accordé",
+   "invitations": [
+    "Je vous invite à penser à ce que signifie « être accordé » pour vous.",
+    "Je vous invite à demander à une personne de confiance de vous aider à rester sur la bonne voie.",
+    "Je vous invite à remercier Dieu pour votre corps chaque matin."
+   ],
+   "blessings": [
+    "Vous aurez du soutien.",
+    "Votre corps sera une bénédiction pour vous.",
+    "Votre gratitude grandira."
+   ],
+   "closingVerse": {
+    "ref": "Philippians 4:13",
+    "text": "Je puis tout par celui qui me fortifie.",
+    "show": "Philippiens 4:13"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une maison reste solide quand on en prend soin. On répare le toit. On garde les fondations au sec. On n’attend pas la tempête. La Parole de Sagesse est ce genre de soin. Elle garde la maison de notre corps prête pour tout ce qui vient."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La Parole de Sagesse garde notre corps solide, comme une maison bien entretenue. Dieu promet de fortifier ceux qui observent ses commandements."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le plan du bâtisseur** Une bonne maison commence par un bon plan. Le Seigneur nous a donné son plan pour notre santé."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:2–3",
+       "show": "Doctrine et Alliances 89:2–3",
+       "text": "pour être envoyée avec salutations; non par commandement ou par contrainte, mais par révélation et parole de sagesse, montrant l’ordre et la volonté de Dieu dans le salut temporel de tous les saints dans les derniers jours; donnée comme principe accompagné d’une promesse, adaptée à la capacité des faibles et des plus faibles de tous les saints, qui sont ou peuvent être appelés saints."
+      },
+      {
+       "t": "p",
+       "text": "Le président Thomas S. Monson, président de L’Église de Jésus-Christ des Saints des Derniers Jours, a donné cet enseignement dans son discours « Principles and Promises » (titre original anglais) à la conférence générale d’octobre 2016."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’en 1833, le Seigneur a révélé au prophète Joseph Smith un plan pour une vie saine."
+      },
+      {
+       "t": "p",
+       "text": "Le plan est solide."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une maison qui dure** Les soins d’aujourd’hui apportent la force de demain. Le Seigneur a promis la santé et la sagesse à ceux qui observent son conseil."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:18–19",
+       "show": "Doctrine et Alliances 89:18–19",
+       "text": "Et tous les saints qui se souviennent de garder et de pratiquer ces paroles, marchant dans l’obéissance aux commandements, recevront la santé en leur nombril et de la moelle pour leurs os. Et ils trouveront de la sagesse et de grands trésors de connaissance, oui, des trésors cachés;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que si nous honorons le principe de la Parole de Sagesse, nous recevrons les bénédictions promises."
+      },
+      {
+       "t": "p",
+       "text": "Les soins bâtissent la force."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une maison pour l’Esprit** Cette maison est une demeure. Paul a dit que le Saint-Esprit habite dans notre corps."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 6:19–20",
+       "show": "1 Corinthiens 6:19–20",
+       "text": "Ne savez-vous pas que votre corps est le temple du Saint-Esprit qui est en vous, que vous avez reçu de Dieu, et que vous ne vous appartenez point à vous-mêmes? Car vous avez été rachetés à un grand prix. Glorifiez donc Dieu dans votre corps et dans votre esprit, qui appartiennent à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que la Parole de Sagesse est une loi spirituelle."
+      },
+      {
+       "t": "p",
+       "text": "Gardez la maison digne de l’Esprit."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La pourriture dans les poutres** La pourriture agit lentement et hors de vue. Les habitudes nuisibles font de même. Elles affaiblissent toute la maison."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 6:16",
+       "show": "Romains 6:16",
+       "text": "Ne savez-vous pas qu'en vous livrant à quelqu'un comme esclaves pour lui obéir, vous êtes esclaves de celui à qui vous obéissez, soit du péché qui conduit à la mort, soit de l'obéissance qui conduit à la justice?"
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "La dépendance à n’importe quelle substance asservit non seulement le corps physique, mais aussi l’esprit."
+      },
+      {
+       "t": "p",
+       "text": "Protégez les poutres."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des provisions fraîches** Une bonne maison garde de bons aliments sur la table. Dieu nous a donné des choses saines à apprécier avec reconnaissance et bon sens."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:10–11",
+       "show": "Doctrine et Alliances 89:10–11",
+       "text": "Et de plus, en vérité, je vous le dis, toutes les herbes salutaires ont été prévues par Dieu pour la constitution, la nature et l’usage de l’homme, chaque herbe en sa saison et chaque fruit en sa saison; tous ceux-ci doivent être utilisés avec prudence et actions de grâces."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président suppléant du Collège des douze apôtres, a donné cet enseignement dans son discours « The Word of Wisdom: The Principle and the Promises » (titre original anglais) à la conférence générale d’avril 1996."
+      },
+      {
+       "t": "p",
+       "text": "Jeunes, apprenez à faire preuve de modération et de bon sens en matière de santé et d’alimentation, et en particulier de médicaments."
+      },
+      {
+       "t": "p",
+       "text": "Bonne nourriture, bon sens."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Rester debout quand les tempêtes viennent** Les tempêtes mettent chaque maison à l’épreuve. Le Seigneur a promis la force et la protection à ceux qui choisissent sa voie."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 89:20–21",
+       "show": "Doctrine et Alliances 89:20–21",
+       "text": "et ils courront et ne se fatigueront pas, et ils marcheront et ne faibliront pas. Et moi, le Seigneur, je leur fais la promesse que l’ange destructeur passera à côté d’eux, comme pour les enfants d’Israël, et ne les frappera pas. Amen."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Addiction or Freedom » (titre original anglais) à la conférence générale d’octobre 1988."
+      },
+      {
+       "t": "p",
+       "text": "Choisissez d’être différents ; vous serez bénis physiquement et spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "La maison tiendra."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où Dieu l’a fortifié alors qu’il observait ses commandements. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La famille de Néphi dans le désert",
+    "ref": "1 Nephi 17:2–3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "La famille de Néphi a traversé un désert difficile avec peu de nourriture. Pourtant, ils étaient forts."
+     },
+     {
+      "t": "quote",
+      "text": "Et si grandes furent les bénédictions du Seigneur sur nous que, pendant que nous vivions de viande crue dans le désert, nos femmes donnaient du lait en abondance pour leurs enfants et étaient fortes, oui, comme les hommes; et elles commencèrent à supporter leurs voyages sans murmures. Et ainsi, nous voyons que les commandements de Dieu doivent s’accomplir. Et si les enfants des hommes gardent les commandements de Dieu, il les nourrit et les fortifie, et fournit les moyens par lesquels ils peuvent accomplir ce qu’il leur a commandé; c’est pourquoi, il nous fournit des moyens pendant que nous séjournions dans le désert."
+     },
+     {
+      "t": "p",
+      "text": "Le Seigneur les a nourris et fortifiés. Il fait de même pour nous quand nous faisons ce qu’Il demande."
+     }
+    ],
+    "show": "1 Néphi 17:2–3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, regardez vos habitudes comme un propriétaire. Qu’est-ce qui a besoin d’être réparé ? Deuxièmement, réparez une chose cette semaine. Troisièmement, demandez à Dieu la force de persévérer."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu fortifie ceux qui observent ses commandements. Je sais que la Parole de Sagesse est une bénédiction dans ma vie. Je sais que Jésus-Christ est la pierre angulaire de notre maison. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une maison bien entretenue",
+   "invitations": [
+    "Je vous invite à regarder vos habitudes comme un propriétaire et à vous demander ce qui a besoin d’être réparé.",
+    "Je vous invite à réparer une chose cette semaine.",
+    "Je vous invite à demander à Dieu la force de persévérer."
+   ],
+   "blessings": [
+    "Votre maison et votre corps seront en meilleur ordre.",
+    "Vous ressentirez la satisfaction du progrès.",
+    "Dieu vous fortifiera."
+   ],
+   "closingVerse": {
+    "ref": "D&C 64:33",
+    "text": "C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand.",
+    "show": "Doctrine et Alliances 64:33"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Le président Thomas S. Monson",
+    "Talk": "« Principles and Promises » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2016"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président Boyd K. Packer",
+    "Talk": "« The Word of Wisdom: The Principle and the Promises » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1996"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Russell M. Nelson",
+    "Talk": "« Addiction or Freedom » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1988"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Russell M. Nelson",
+    "Talk": "« Addiction or Freedom » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1988"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Boyd K. Packer",
+    "Talk": "« The Word of Wisdom: The Principle and the Promises » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1996"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Russell M. Nelson",
+    "Talk": "« Addiction or Freedom » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1988"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une voiture et son manuel",
+    "Story": "Le choix de Daniel",
+    "Reference": "Daniel 1:8, 15"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une glissière sur une route de montagne",
+    "Story": "Les Récabites refusent le vin",
+    "Reference": "Jérémie 35:5–6"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un jardin",
+    "Story": "Jean-Baptiste",
+    "Reference": "Luc 1:15"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un instrument accordé",
+    "Story": "Les jeunes guerriers",
+    "Reference": "Alma 53:20–21"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une maison bien entretenue",
+    "Story": "La famille de Néphi dans le désert",
+    "Reference": "1 Néphi 17:2–3"
+   }
+  ],
+  "verses": "Doctrine et Alliances 89:2–3, 89:10–11, 89:18–21; 1 Corinthiens 6:19–20; Romains 6:16; Daniel 1:8, 15; Jérémie 35:5–6; Luc 1:15; Alma 53:20–21; 1 Néphi 17:2–3."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
