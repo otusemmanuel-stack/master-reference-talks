@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 28,
- "count": 67,
+ "indexVersion": 29,
+ "count": 69,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -539,6 +539,22 @@
    "order": 4,
    "file": "fr/marriage.json",
    "bytes": 54335
+  },
+  {
+   "id": "mothers",
+   "title": "Les mères",
+   "phase": 10,
+   "order": 5,
+   "file": "fr/mothers.json",
+   "bytes": 54803
+  },
+  {
+   "id": "fathers",
+   "title": "Les pères",
+   "phase": 10,
+   "order": 6,
+   "file": "fr/fathers.json",
+   "bytes": 54840
   }
  ]
 }

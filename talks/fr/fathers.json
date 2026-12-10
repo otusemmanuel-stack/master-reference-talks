@@ -1,0 +1,1305 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "fathers",
+ "title": "Les pères",
+ "phase": 10,
+ "order": 6,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "On ne voit jamais les fondations d’une maison. Elles sont sous le plancher, hors de vue. Mais tout repose sur elles. Quand une tempête frappe, les murs tiennent parce que les fondations tiennent."
+    },
+    {
+     "t": "p",
+     "text": "Un bon père est souvent ainsi. Son travail est discret et souvent invisible. Mais la famille repose sur lui."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Les pères comptent. Ils ne sont pas accessoires. Ils donnent à une famille de la stabilité par l’amour, le sacrifice et l’exemple. Et ils ne sont jamais seuls dans cette œuvre, car Dieu est le Père parfait."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Personne d’autre ne peut remplir cette place.** Des fondations ont une seule tâche, et aucune autre partie de la maison ne peut l’accomplir. Un père a dans la famille une place que personne d’autre ne peut remplir de la même façon."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:6",
+       "show": "Malachie 4:6",
+       "text": "Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, loin d’être superflus, les pères sont uniques et irremplaçables."
+      },
+      {
+       "t": "p",
+       "text": "Les fondations ne peuvent pas être remplacées."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Le modèle parfait.** Les bâtisseurs travaillent d’après un plan. Les pères en ont un aussi. Notre Père céleste est l’exemple parfait de ce que peut être un père."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’expression parfaite et divine de la paternité est notre Père céleste."
+      },
+      {
+       "t": "p",
+       "text": "Nous bâtissons selon son plan."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Cela coûte quelque chose.** Poser des fondations est un travail dur et lourd. La paternité demande du temps, des efforts et des sacrifices. Mais elle rend une joie que peu de choses égalent."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:14–15",
+       "show": "Mosiah 4:14–15",
+       "text": "Et vous ne souffrirez pas que vos enfants soient affamés ou nus; et vous ne souffrirez pas non plus qu’ils transgressent les lois de Dieu, et se battent et se querellent, et servent le diable, qui est le maître du péché, ou qui est l’esprit malin dont ont parlé nos pères, l’ennemi de toute justice. Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "La paternité exige des sacrifices, mais elle est une source de satisfaction incomparable, voire de joie."
+      },
+      {
+       "t": "p",
+       "text": "Le coût est réel, et la joie aussi."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Bâtissez pour le long terme.** De bonnes fondations sont coulées en pensant à l’avenir. La tâche d’un père est d’élever ses enfants dans la lumière et la vérité, même si cela veut dire renoncer à quelque chose qu’il désire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 6:4",
+       "show": "Éphésiens 6:4",
+       "text": "Et vous, pères, n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné aux pères qu’ils doivent se consacrer, voire se sacrifier, à l’éducation de leurs enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Nous bâtissons pour le long terme."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Donnez la direction.** Une maison est construite face à une certaine direction. Un père aide à fixer la direction de sa famille. La meilleure direction est vers l’Église, les alliances et les ordonnances."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Conduisez votre famille à l’Église, aux alliances et aux ordonnances."
+      },
+      {
+       "t": "p",
+       "text": "La maison est tournée du bon côté."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Montrez, ne vous contentez pas de dire.** Les enfants ne lisent pas les fondations. Ils vivent dans la maison. L’exemple d’un père est ce qu’ils ressentent chaque jour. Ils ont besoin d’un modèle."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 20:7",
+       "show": "Proverbes 20:7",
+       "text": "Le juste marche dans son intégrité; Heureux ses enfants après lui!"
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur attend des pères qu’ils aident à façonner leurs enfants, et les enfants veulent et ont besoin d’un modèle."
+      },
+      {
+       "t": "p",
+       "text": "Les enfants vivent de ce que nous modelons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un père, le sien ou un autre, a été un fondement stable. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Abraham enseigne sa maison",
+    "ref": "Genesis 18:19",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le Seigneur connaissait Abraham. Il savait qu’Abraham enseignerait à sa famille à Le suivre."
+     },
+     {
+      "t": "quote",
+      "text": "Car je l'ai choisi, afin qu'il ordonne à ses fils et à sa maison après lui de garder la voie de l'Éternel, en pratiquant la droiture et la justice, et qu'ainsi l'Éternel accomplisse en faveur d'Abraham les promesses qu'il lui a faites…"
+     },
+     {
+      "t": "p",
+      "text": "L’enseignement d’Abraham a atteint sa maison et au-delà."
+     }
+    ],
+    "show": "Genèse 18:19"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, si vous êtes père, donnez à chaque enfant dix minutes de toute votre attention cette semaine. Si vous n’êtes pas père, remerciez un homme qui a été un exemple stable pour vous."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, dites chaque jour une prière pour votre famille par son nom."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous ne savez pas comment diriger, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu aime les pères et veut les aider. Je sais qu’Il est le Père parfait. Je suis reconnaissant pour les hommes bons qui ont élevé ma vie. Je sais que Jésus-Christ fortifie chaque père qui se tourne vers Lui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Les fondations d’une maison",
+   "invitations": [
+    "Je vous invite à donner à chaque enfant dix minutes de toute votre attention cette semaine, ou à remercier un homme qui a été un exemple stable pour vous.",
+    "Je vous invite à prier pour votre famille par son nom chaque jour.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous ne savez pas comment diriger."
+   ],
+   "blessings": [
+    "Vos enfants se sentiront valorisés.",
+    "Vous serez guidé dans votre direction.",
+    "Votre foyer sera bâti sur un fondement ferme."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 7:9",
+    "text": "Sache donc que c'est l'Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu'à la millième génération envers ceux qui l'aiment et qui observent ses commandements.",
+    "show": "Deutéronome 7:9"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un bon entraîneur ne joue pas le match à la place de l’équipe. Il la prépare. Il enseigne les bases, fait faire les exercices et se tient sur la touche. Quand un joueur fait une erreur, l’entraîneur ne s’en va pas. Il reste et aide."
+    },
+    {
+     "t": "p",
+     "text": "Un père peut être beaucoup comme cela. Il ne peut pas vivre la vie de ses enfants à leur place. Mais il peut se tenir à côté d’eux, les enseigner et les encourager."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un père entraîne en aimant, en enseignant et en montrant le chemin. Cela lui coûte du temps et des efforts. Mais cela apporte une joie profonde, et il est guidé par le Père parfait."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Il n’y a qu’un seul entraîneur pour cette équipe.** Une équipe peut avoir beaucoup d’aides, mais son propre entraîneur est spécial. Un père est unique et irremplaçable dans sa famille."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:6",
+       "show": "Malachie 4:6",
+       "text": "Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, loin d’être superflus, les pères sont uniques et irremplaçables."
+      },
+      {
+       "t": "p",
+       "text": "Personne d’autre ne peut être son entraîneur."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Apprenez des meilleurs.** Les grands entraîneurs apprennent de grands entraîneurs. Un père apprend de son Père céleste, qui est le modèle parfait d’amour et de patience."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’expression parfaite et divine de la paternité est notre Père céleste."
+      },
+      {
+       "t": "p",
+       "text": "Nous apprenons du Meilleur."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les petits matins et les longues soirées.** Entraîner prend plus de temps que personne ne le voit. La paternité aussi. Elle demande beaucoup, et elle rend quelque chose qui vaut plus que le coût."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:14–15",
+       "show": "Mosiah 4:14–15",
+       "text": "Et vous ne souffrirez pas que vos enfants soient affamés ou nus; et vous ne souffrirez pas non plus qu’ils transgressent les lois de Dieu, et se battent et se querellent, et servent le diable, qui est le maître du péché, ou qui est l’esprit malin dont ont parlé nos pères, l’ennemi de toute justice. Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "La paternité exige des sacrifices, mais elle est une source de satisfaction incomparable, voire de joie."
+      },
+      {
+       "t": "p",
+       "text": "L’effort est payé de retour en joie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Enseignez-leur le vrai jeu.** Le vrai jeu consiste à élever des enfants qui connaissent Dieu. Un père donne le meilleur de lui-même pour cela, même quand cela lui coûte quelque chose qu’il aimerait garder."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 6:4",
+       "show": "Éphésiens 6:4",
+       "text": "Et vous, pères, n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné aux pères qu’ils doivent se consacrer, voire se sacrifier, à l’éducation de leurs enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Le vrai jeu consiste à élever des enfants dans la lumière."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Lancez le jeu.** Un entraîneur choisit une direction. Un père conduit sa famille à l’Église, aux alliances et aux ordonnances. C’est le plan de jeu qui compte le plus."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Conduisez votre famille à l’Église, aux alliances et aux ordonnances."
+      },
+      {
+       "t": "p",
+       "text": "C’est le jeu qui compte."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les joueurs regardent l’entraîneur.** Les jeunes joueurs copient ce qu’ils voient. Si l’entraîneur reste calme, ils apprennent le calme. L’exemple d’un père façonne ses enfants plus que ses discours."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 20:7",
+       "show": "Proverbes 20:7",
+       "text": "Le juste marche dans son intégrité; Heureux ses enfants après lui!"
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur attend des pères qu’ils aident à façonner leurs enfants, et les enfants veulent et ont besoin d’un modèle."
+      },
+      {
+       "t": "p",
+       "text": "Ils apprennent de ce qu’ils voient."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un père ou une figure paternelle est resté à ses côtés dans une période difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le père du fils prodigue",
+    "ref": "Luke 15:20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un jeune homme a quitté la maison et fait de mauvais choix. Quand il s’est enfin retourné, son père l’a vu de loin."
+     },
+     {
+      "t": "quote",
+      "text": "Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa."
+     },
+     {
+      "t": "p",
+      "text": "Le père avait guetté et attendu. Un bon père n’abandonne jamais un enfant."
+     }
+    ],
+    "show": "Luc 15:20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un enfant, ou un jeune que vous aimez, et demandez-lui comment s’est passée sa journée. Puis écoutez vraiment."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, partagez une leçon que vous avez apprise à la dure."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si la relation avec un enfant vous semble brisée, parlez à votre évêque ou président de branche. De l’aide est disponible."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les pères peuvent bénir leur famille de manières que nul autre ne peut. Je sais que Dieu aide ceux qui Lui demandent des conseils. J’ai vu la puissance d’un père qui n’abandonne pas. Je sais que Jésus-Christ montre à chaque père comment aimer. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un entraîneur",
+   "invitations": [
+    "Je vous invite à demander à un enfant ou à un jeune comment s’est passée sa journée, et à écouter vraiment.",
+    "Je vous invite à partager une leçon que vous avez apprise à la dure.",
+    "Je vous invite à parler à votre évêque ou président de branche si une relation vous semble brisée."
+   ],
+   "blessings": [
+    "La confiance grandira.",
+    "Ils apprendront de votre exemple.",
+    "La guérison viendra."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 6:7",
+    "text": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
+    "show": "Deutéronome 6:7"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un grand arbre tient debout dans le vent et la neige. Ce que l’on voit, c’est le tronc et les feuilles. Ce que l’on ne voit pas, ce sont les racines. Elles vont profond et s’étendent loin. Elles absorbent l’eau et retiennent l’arbre au sol. Sans elles, la première tempête le renverserait."
+    },
+    {
+     "t": "p",
+     "text": "Un père peut être comme les racines d’une famille. Son travail est souvent hors de vue. Mais il maintient tout en place."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un père aide une famille à rester enracinée. Il le fait par un amour régulier, des sacrifices et son exemple. Il est guidé par le Père parfait, et il conduit sa famille vers Dieu."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un seul système de racines.** Un arbre ne peut pas emprunter les racines d’un autre arbre. Une famille ne peut pas emprunter un père. Sa place est la sienne, et personne ne peut la prendre."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:6",
+       "show": "Malachie 4:6",
+       "text": "Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, loin d’être superflus, les pères sont uniques et irremplaçables."
+      },
+      {
+       "t": "p",
+       "text": "Sa place est la sienne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les racines cherchent l’eau.** Les racines vont là où est l’eau. Un père va aussi à la source. Notre Père céleste est l’exemple parfait, et les pères peuvent puiser en Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’expression parfaite et divine de la paternité est notre Père céleste."
+      },
+      {
+       "t": "p",
+       "text": "Nous puisons à la source."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les racines travaillent dur.** Traverser un sol dur demande des efforts. La paternité aussi. Mais ce qui pousse est une source de joie profonde."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:14–15",
+       "show": "Mosiah 4:14–15",
+       "text": "Et vous ne souffrirez pas que vos enfants soient affamés ou nus; et vous ne souffrirez pas non plus qu’ils transgressent les lois de Dieu, et se battent et se querellent, et servent le diable, qui est le maître du péché, ou qui est l’esprit malin dont ont parlé nos pères, l’ennemi de toute justice. Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "La paternité exige des sacrifices, mais elle est une source de satisfaction incomparable, voire de joie."
+      },
+      {
+       "t": "p",
+       "text": "Le travail est dur, et la joie est profonde."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Nourrissez les branches.** Les racines envoient la vie à chaque branche. Un père donne le meilleur de lui-même pour que ses enfants puissent grandir dans la lumière et la vérité."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 6:4",
+       "show": "Éphésiens 6:4",
+       "text": "Et vous, pères, n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné aux pères qu’ils doivent se consacrer, voire se sacrifier, à l’éducation de leurs enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Il donne pour qu’ils grandissent."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Grandissez vers la lumière.** Les arbres se penchent vers le soleil. Un père peut tourner sa famille vers le Seigneur, vers l’Église, les alliances et les ordonnances."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Conduisez votre famille à l’Église, aux alliances et aux ordonnances."
+      },
+      {
+       "t": "p",
+       "text": "Il penche la famille vers la lumière."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les jeunes arbres apprennent des vieux.** Les jeunes plants poussent près des arbres plus âgés et prennent forme d’après eux. Les enfants font cela avec leur père. Ils ont besoin d’un exemple à suivre."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 20:7",
+       "show": "Proverbes 20:7",
+       "text": "Le juste marche dans son intégrité; Heureux ses enfants après lui!"
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur attend des pères qu’ils aident à façonner leurs enfants, et les enfants veulent et ont besoin d’un modèle."
+      },
+      {
+       "t": "p",
+       "text": "Les enfants prennent forme d’après l’exemple."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où le travail discret d’un père a tenu une famille ensemble. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph protège sa famille",
+    "ref": "Matthew 2:13–14",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un ange a averti Joseph que l’enfant Jésus était en danger. Joseph n’a pas attendu. Il a pris sa famille et est parti aussitôt, de nuit."
+     },
+     {
+      "t": "quote",
+      "text": "Lorsqu'ils furent partis, voici, un ange du Seigneur apparut en songe à Joseph, et dit: Lève-toi, prends le petit enfant et sa mère, fuis en Égypte, et restes-y jusqu'à ce que je te parle; car Hérode cherchera le petit enfant pour le faire périr. Joseph se leva, prit de nuit le petit enfant et sa mère, et se retira en Égypte."
+     },
+     {
+      "t": "p",
+      "text": "Joseph a écouté et agi. Un père qui suit la direction de Dieu protège sa famille."
+     }
+    ],
+    "show": "Matthieu 2:13–14"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, demandez-vous où votre famille a besoin de plus de stabilité. Choisissez une petite chose que vous pouvez faire cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, soyez attentif à une inspiration concernant votre famille, et agissez."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous avez besoin d’aide pour un fardeau à la maison, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu guide les pères qui Le cherchent. Je sais qu’Il bénit le travail discret. J’ai vu une famille tenue par la foi d’un père. Je sais que Jésus-Christ est le Roc sur lequel toutes les racines devraient grandir. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Les racines d’un arbre",
+   "invitations": [
+    "Je vous invite à choisir une petite chose pour apporter plus de stabilité à votre famille cette semaine.",
+    "Je vous invite à être attentif à une inspiration concernant votre famille et à agir.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous portez un fardeau à la maison."
+   ],
+   "blessings": [
+    "Votre famille se sentira plus stable.",
+    "Vous recevrez une révélation personnelle.",
+    "Vous trouverez de l’aide pour vos fardeaux."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 119:105",
+    "text": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+    "show": "Psaumes 119:105"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Chaque escalier a une rampe. On n’y pense pas beaucoup. On la tient quand les marches sont raides. Un enfant l’attrape sans qu’on le lui dise. Une personne âgée s’y appuie. Elle ne bouge pas et ne se plaint pas. Elle est simplement là."
+    },
+    {
+     "t": "p",
+     "text": "Un père peut être ce genre de soutien stable pour sa famille."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un bon père est une rampe stable. Il tient ferme pour que les autres puissent monter. Il apprend de notre Père céleste, se donne lui-même et montre le chemin vers le Seigneur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Intégrée, pas ajoutée.** Une rampe fait partie de l’escalier. Un père fait partie de la famille. Il est unique et ne peut pas être remplacé."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:6",
+       "show": "Malachie 4:6",
+       "text": "Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, loin d’être superflus, les pères sont uniques et irremplaçables."
+      },
+      {
+       "t": "p",
+       "text": "Il fait partie de l’escalier."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Ancrée dans quelque chose de solide.** Une rampe ne vaut que ce qui la tient. Un père est ancré à son Père céleste, qui est le modèle parfait."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’expression parfaite et divine de la paternité est notre Père céleste."
+      },
+      {
+       "t": "p",
+       "text": "Il est ancré en Dieu."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Elle supporte la tension.** Les rampes portent du poids. Les pères aussi. La tension est réelle. La satisfaction aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:14–15",
+       "show": "Mosiah 4:14–15",
+       "text": "Et vous ne souffrirez pas que vos enfants soient affamés ou nus; et vous ne souffrirez pas non plus qu’ils transgressent les lois de Dieu, et se battent et se querellent, et servent le diable, qui est le maître du péché, ou qui est l’esprit malin dont ont parlé nos pères, l’ennemi de toute justice. Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "La paternité exige des sacrifices, mais elle est une source de satisfaction incomparable, voire de joie."
+      },
+      {
+       "t": "p",
+       "text": "Il porte le poids, et y trouve de la joie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Elle va jusqu’en haut.** Une bonne rampe ne s’arrête pas à mi-chemin. Les soins d’un père pour ses enfants vont jusqu’au bout, même quand cela lui coûte quelque chose qu’il aimerait garder."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 6:4",
+       "show": "Éphésiens 6:4",
+       "text": "Et vous, pères, n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné aux pères qu’ils doivent se consacrer, voire se sacrifier, à l’éducation de leurs enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Ses soins vont jusqu’au bout."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Elle mène quelque part.** Une rampe montre où est le haut. Un père oriente sa famille vers l’Église, les alliances et les ordonnances."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Conduisez votre famille à l’Église, aux alliances et aux ordonnances."
+      },
+      {
+       "t": "p",
+       "text": "Elle montre le chemin vers le haut."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les enfants copient la prise.** Un enfant observe comment les autres tiennent la rampe. Avec le temps, ils la tiennent de la même façon. Les enfants s’accrochent à ce que leur père modèle."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 20:7",
+       "show": "Proverbes 20:7",
+       "text": "Le juste marche dans son intégrité; Heureux ses enfants après lui!"
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur attend des pères qu’ils aident à façonner leurs enfants, et les enfants veulent et ont besoin d’un modèle."
+      },
+      {
+       "t": "p",
+       "text": "Ils s’accrochent à ce qu’il modèle."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un père ou une figure paternelle a été un soutien stable. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Léhi veut que sa famille goûte au fruit",
+    "ref": "1 Nephi 8:12–13",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Léhi a eu une vision de l’arbre de vie. Le fruit l’a rempli de joie. Sa première pensée a été pour sa famille."
+     },
+     {
+      "t": "quote",
+      "text": "Et comme j’en mangeais le fruit, il me remplit l’âme d’une joie extrêmement grande; c’est pourquoi, je commençai à désirer que ma famille en mangeât aussi, car je savais qu’il était plus désirable que tous les autres fruits. Et comme je jetais les regards autour de moi dans l’espoir de découvrir peut-être ma famille aussi, je vis une rivière d’eau; et elle coulait, et elle était près de l’arbre dont je mangeais le fruit."
+     },
+     {
+      "t": "p",
+      "text": "Un bon père veut que sa famille partage ce qu’il y a de meilleur."
+     }
+    ],
+    "show": "1 Néphi 8:12–13"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à quelque chose de bon dans votre vie que vous voulez que votre famille partage. Prévoyez une façon de le partager."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, dites-leur pourquoi cela compte pour vous."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous ne savez pas quelle est votre place dans votre famille, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les pères qui s’appuient sur Dieu peuvent être une force pour ceux qu’ils aiment. Je sais qu’Il donne du courage et de la patience. J’ai ressenti de la joie à partager l’Évangile avec ma famille. Je sais que Jésus-Christ nous soutient quand nous montons. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une rampe d’escalier",
+   "invitations": [
+    "Je vous invite à penser à quelque chose de bon dans votre vie que vous voulez que votre famille partage.",
+    "Je vous invite à leur dire pourquoi cela compte pour vous.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous ne savez pas quelle est votre place dans votre famille."
+   ],
+   "blessings": [
+    "Votre famille grandira dans la foi.",
+    "Ils sentiront votre amour.",
+    "Vous trouverez votre place."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 6:24",
+    "text": "L'Éternel nous a commandé de mettre en pratique toutes ces lois, et de craindre l'Éternel, notre Dieu, afin que nous fussions toujours heureux, et qu'il nous conservât la vie, comme il le fait aujourd'hui.",
+    "show": "Deutéronome 6:24"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Sur un sentier sombre, une personne porte une lanterne. La lumière est petite. Elle n’éclaire pas toute la forêt. Mais elle montre les quelques pas suivants, et tous ceux qui sont derrière elle peuvent voir où poser les pieds."
+    },
+    {
+     "t": "p",
+     "text": "Un père peut être ce porteur de lanterne pour sa famille. Il ne voit peut-être pas toute la route. Mais il peut porter la lumière et marcher devant."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Un père porte la lumière pour sa famille. Il apprend de notre Père céleste, donne son temps et sa force, et marche vers le Seigneur. Ses enfants suivent la lumière qu’ils voient en lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une lanterne, un porteur.** Chaque famille a un père, et personne d’autre ne peut porter cette lanterne. Sa place est unique et ne peut pas être remplacée."
+      },
+      {
+       "t": "verse",
+       "ref": "Malachi 4:6",
+       "show": "Malachie 4:6",
+       "text": "Il ramènera le cœur des pères à leurs enfants, Et le cœur des enfants à leurs pères, De peur que je ne vienne frapper le pays d'interdit."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, loin d’être superflus, les pères sont uniques et irremplaçables."
+      },
+      {
+       "t": "p",
+       "text": "Sa lanterne éclaire sa famille."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Allumée à un plus grand feu.** La lanterne est allumée à une autre flamme. Un père est allumé par notre Père céleste, l’exemple parfait de la paternité."
+      },
+      {
+       "t": "verse",
+       "ref": "Romans 8:16–17",
+       "show": "Romains 8:16–17",
+       "text": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. Or, si nous sommes enfants, nous sommes aussi héritiers: héritiers de Dieu, et cohéritiers de Christ, si toutefois nous souffrons avec lui, afin d'être glorifiés avec lui."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "L’expression parfaite et divine de la paternité est notre Père céleste."
+      },
+      {
+       "t": "p",
+       "text": "Il est allumé à un plus grand feu."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Lourde à porter.** Une lanterne pèse dans la main, et le sentier est long. La paternité demande des sacrifices. Mais la lumière sur les visages derrière lui en vaut la peine."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:14–15",
+       "show": "Mosiah 4:14–15",
+       "text": "Et vous ne souffrirez pas que vos enfants soient affamés ou nus; et vous ne souffrirez pas non plus qu’ils transgressent les lois de Dieu, et se battent et se querellent, et servent le diable, qui est le maître du péché, ou qui est l’esprit malin dont ont parlé nos pères, l’ennemi de toute justice. Mais vous leur enseignerez à marcher dans les voies de la vérité et de la sagesse; vous leur enseignerez à s’aimer les uns les autres et à se servir les uns les autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "La paternité exige des sacrifices, mais elle est une source de satisfaction incomparable, voire de joie."
+      },
+      {
+       "t": "p",
+       "text": "Le poids vaut la lumière."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Donnez la lumière.** Un bon porteur de lanterne ne garde pas la lumière pour lui. Il se donne lui-même pour que les enfants puissent marcher dans la lumière et la vérité."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 6:4",
+       "show": "Éphésiens 6:4",
+       "text": "Et vous, pères, n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné aux pères qu’ils doivent se consacrer, voire se sacrifier, à l’éducation de leurs enfants dans la lumière et la vérité."
+      },
+      {
+       "t": "p",
+       "text": "Il donne sa lumière."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Marchez vers le bon endroit.** La lumière est utile parce qu’elle mène quelque part. Un père conduit sa famille à l’Église, aux alliances et aux ordonnances."
+      },
+      {
+       "t": "verse",
+       "ref": "Joshua 24:15",
+       "show": "Josué 24:15",
+       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+      },
+      {
+       "t": "p",
+       "text": "Elder Boyd K. Packer, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Father and the Family » (titre original anglais) à la conférence générale d’avril 1994 (session du samedi matin)."
+      },
+      {
+       "t": "p",
+       "text": "Conduisez votre famille à l’Église, aux alliances et aux ordonnances."
+      },
+      {
+       "t": "p",
+       "text": "La lumière mène quelque part."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Les enfants marchent là où tombe la lumière.** Les enfants marchent là où la lanterne éclaire. Ils suivent ce qu’ils voient. Les pères aident à façonner leurs enfants par leur façon de vivre."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 20:7",
+       "show": "Proverbes 20:7",
+       "text": "Le juste marche dans son intégrité; Heureux ses enfants après lui!"
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « Fathers » (titre original anglais) à la conférence générale d’avril 2016 (session du dimanche matin)."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur attend des pères qu’ils aident à façonner leurs enfants, et les enfants veulent et ont besoin d’un modèle."
+      },
+      {
+       "t": "p",
+       "text": "Ils suivent la lumière qu’ils voient."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où un père ou une figure paternelle a porté la lumière pour lui. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Alma conseille son fils",
+    "ref": "Alma 37:35",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Alma a donné à son fils Hélaman des conseils attentifs. Il voulait qu’il apprenne tôt ce qu’Alma avait appris à la dure."
+     },
+     {
+      "t": "quote",
+      "text": "Oh! souviens-toi, mon fils, et apprends la sagesse dans ta jeunesse; oui, apprends dans ta jeunesse à garder les commandements de Dieu."
+     },
+     {
+      "t": "p",
+      "text": "Les conseils d’un père peuvent éclairer une longue route pour son enfant."
+     }
+    ],
+    "show": "Alma 37:35"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, notez une chose que votre père, ou une figure paternelle, vous a enseignée et que vous appréciez encore. Remerciez-le si vous le pouvez."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, partagez un bon conseil avec un jeune cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous portez un lourd fardeau en tant que père ou enfant, parlez à votre évêque ou président de branche."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu est le Père parfait. Je sais qu’Il éclaire le chemin de chaque père qui Le demande. Je suis reconnaissant envers ceux qui ont porté une lumière pour moi. Je sais que Jésus-Christ est la Lumière du monde. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une lanterne",
+   "invitations": [
+    "Je vous invite à noter une chose que votre père, ou une figure paternelle, vous a enseignée, et à le remercier si vous le pouvez.",
+    "Je vous invite à partager un bon conseil avec un jeune cette semaine.",
+    "Je vous invite à parler à votre évêque ou président de branche si vous portez un lourd fardeau."
+   ],
+   "blessings": [
+    "La gratitude réchauffera votre cœur.",
+    "Un jeune sera béni par vos conseils.",
+    "Vous serez élevé."
+   ],
+   "closingVerse": {
+    "ref": "2 Timothy 1:7",
+    "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse.",
+    "show": "2 Timothée 1:7"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« Fathers » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016, session du dimanche matin"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« Fathers » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016, session du dimanche matin"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« Fathers » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016, session du dimanche matin"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Boyd K. Packer, du Collège des douze apôtres",
+    "Talk": "« The Father and the Family » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1994, session du samedi matin"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Boyd K. Packer, du Collège des douze apôtres",
+    "Talk": "« The Father and the Family » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1994, session du samedi matin"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder D. Todd Christofferson, du Collège des douze apôtres",
+    "Talk": "« Fathers » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2016, session du dimanche matin"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Les fondations d’une maison",
+    "Story": "Abraham enseigne sa maison",
+    "Reference": "Genèse 18:19"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un entraîneur",
+    "Story": "Le père du fils prodigue",
+    "Reference": "Luc 15:20"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Les racines d’un arbre",
+    "Story": "Joseph protège sa famille",
+    "Reference": "Matthieu 2:13–14"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une rampe d’escalier",
+    "Story": "Léhi veut que sa famille goûte au fruit",
+    "Reference": "1 Néphi 8:12–13"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une lanterne",
+    "Story": "Alma conseille son fils",
+    "Reference": "Alma 37:35"
+   }
+  ],
+  "verses": "Malachie 4:6; Romains 8:16–17; Mosiah 4:14–15; Éphésiens 6:4; Josué 24:15; Proverbes 20:7. Versets des récits : Genèse 18:19; Luc 15:20; Matthieu 2:13–14; 1 Néphi 8:12–13; Alma 37:35."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
