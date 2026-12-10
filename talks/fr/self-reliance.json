@@ -1,0 +1,1245 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "self-reliance",
+ "title": "L’autonomie",
+ "phase": 8,
+ "order": 3,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un sac à dos pendant une longue randonnée ne contient que ce que vous y avez mis. Si vous avez bien préparé, vous pouvez aller loin. Sinon, vous le sentez dès la deuxième colline. L’autonomie consiste à bien préparer son sac. C’est apprendre à porter ce que l’on peut, afin de marcher avec Dieu et d’aider les autres en chemin."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’autonomie, c’est faire ce que nous pouvons, avec l’aide du Seigneur, afin de grandir et de bénir les autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Préparé pour la montée** Bien préparer son sac, c’est une question de croissance. Nous grandissons dans le corps, l’intelligence et l’esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:52",
+       "show": "Luc 2:52",
+       "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’indépendance et l’autonomie sont essentielles à notre croissance spirituelle et temporelle."
+      },
+      {
+       "t": "p",
+       "text": "Préparez-vous à grandir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plus qu’un programme** L’autonomie n’est pas une liste de contrôle. Elle fait partie de l’Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27–28",
+       "show": "Doctrine et Alliances 58:27–28",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’autonomie est une doctrine de l’Évangile de Jésus-Christ, et non un programme."
+      },
+      {
+       "t": "p",
+       "text": "Elle fait partie de l’Évangile."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Seulement ce que vous pouvez porter** Un randonneur qui emporte trop se fatigue. Le Seigneur connaît nos limites."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur n’attend pas de nous que nous fassions plus que ce que nous pouvons faire, mais qu’Il attend que nous fassions ce que nous pouvons faire, quand nous pouvons le faire."
+      },
+      {
+       "t": "p",
+       "text": "Faites ce que vous pouvez."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un pas, puis le suivant** Un sentier se parcourt jour après jour. L’autonomie se construit jour après jour."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 6:6, 8",
+       "show": "Proverbes 6:6, 8",
+       "text": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage. Elle prépare en été sa nourriture, Elle amasse pendant la moisson de quoi manger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Elle ne s’arrête jamais ; c’est un processus continu et quotidien."
+      },
+      {
+       "t": "p",
+       "text": "Continuez à marcher."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Porter son propre sac** Le Seigneur nous demande de porter ce que nous sommes capables de porter. Puis Il aide pour le reste."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 42:42",
+       "show": "Doctrine et Alliances 42:42",
+       "text": "Tu ne seras pas paresseux, car le paresseux ne mangera pas le pain et ne portera pas les vêtements du travailleur."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il attend de ses enfants qu’ils soient autonomes dans la mesure de leurs possibilités."
+      },
+      {
+       "t": "p",
+       "text": "Portez ce que vous pouvez."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Faites le premier pas** Le sentier ne commence que quand quelqu’un fait un pas. Et le Christ fortifie ce pas."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Le pas le plus important de tous est de commencer."
+      },
+      {
+       "t": "p",
+       "text": "Commencez aujourd’hui."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a appris à faire quelque chose par lui-même, ou à subvenir aux besoins de sa famille. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La veuve et l’huile",
+    "ref": "2 Kings 4:2, 7",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une veuve avait des dettes. Elle n’avait presque rien. Élisée lui a demandé ce qu’elle avait."
+     },
+     {
+      "t": "quote",
+      "text": "Élisée lui dit: Que puis-je faire pour toi? Dis-moi, qu'as-tu à la maison? Elle répondit: Ta servante n'a rien du tout à la maison qu'un vase d'huile. Elle alla le rapporter à l'homme de Dieu, et il dit: Va vendre l'huile, et paie ta dette; et tu vivras, toi et tes fils, de ce qui restera."
+     },
+     {
+      "t": "p",
+      "text": "Elle avait un peu d’huile. C’était son point de départ. Dieu lui a demandé d’utiliser ce qu’elle avait, et Il l’a rendu suffisant."
+     }
+    ],
+    "show": "2 Rois 4:2, 7"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, listez ce que vous avez déjà : compétences, temps, santé et amis. Deuxièmement, choisissez un petit pas vers plus d’autonomie. Troisièmement, faites ce pas cette semaine et demandez à notre Père céleste de le bénir."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu veut que ses enfants grandissent. Je sais qu’Il bénit notre travail honnête. Je sais que Jésus-Christ donne de la force à chaque pas que nous faisons. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un sac à dos en randonnée",
+   "invitations": [
+    "Je vous invite à lister ce que vous avez déjà : compétences, temps, santé et amis.",
+    "Je vous invite à choisir un petit pas vers plus d’autonomie.",
+    "Je vous invite à faire ce pas cette semaine et à demander à notre Père céleste de le bénir."
+   ],
+   "blessings": [
+    "Vous verrez ce que vous avez déjà.",
+    "Vous grandirez en confiance.",
+    "Notre Père céleste bénira vos efforts."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 6:33",
+    "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
+    "show": "Matthieu 6:33"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un jardin ne pousse pas parce qu’on le souhaite. Quelqu’un prépare le sol. Quelqu’un plante, arrose et arrache les mauvaises herbes. Puis, avec le temps, la nourriture pousse. L’autonomie ressemble beaucoup à cela. C’est un travail lent et régulier. Et le Seigneur est dans le jardin avec nous."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’autonomie est un jardin que nous soignons chaque jour, et Dieu donne la croissance."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Sol et semence** Un jardin fait grandir toute une vie : le corps, l’intelligence et l’esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:52",
+       "show": "Luc 2:52",
+       "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’indépendance et l’autonomie sont essentielles à notre croissance spirituelle et temporelle."
+      },
+      {
+       "t": "p",
+       "text": "Grandissez dans tous les domaines de la vie."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une partie du plan** Un jardinier suit un plan. L’autonomie fait partie du plan de Dieu pour nous."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27–28",
+       "show": "Doctrine et Alliances 58:27–28",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’autonomie est une doctrine de l’Évangile de Jésus-Christ, et non un programme."
+      },
+      {
+       "t": "p",
+       "text": "Elle fait partie du plan."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un jardin que vous pouvez gérer** Une parcelle trop grande devient un fardeau. Plantez ce que vous pouvez entretenir."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur n’attend pas de nous que nous fassions plus que ce que nous pouvons faire, mais qu’Il attend que nous fassions ce que nous pouvons faire, quand nous pouvons le faire."
+      },
+      {
+       "t": "p",
+       "text": "Entretenez ce que vous pouvez."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Arrosez chaque jour** Les plantes ont besoin d’eau chaque jour, pas une seule fois. L’autonomie est une habitude quotidienne."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 6:6, 8",
+       "show": "Proverbes 6:6, 8",
+       "text": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage. Elle prépare en été sa nourriture, Elle amasse pendant la moisson de quoi manger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Elle ne s’arrête jamais ; c’est un processus continu et quotidien."
+      },
+      {
+       "t": "p",
+       "text": "Arrosez chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Arracher soi-même ses mauvaises herbes** Le jardinier arrache les mauvaises herbes. Attendre la pluie ne le fera pas. Nous faisons notre part."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 42:42",
+       "show": "Doctrine et Alliances 42:42",
+       "text": "Tu ne seras pas paresseux, car le paresseux ne mangera pas le pain et ne portera pas les vêtements du travailleur."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il attend de ses enfants qu’ils soient autonomes dans la mesure de leurs possibilités."
+      },
+      {
+       "t": "p",
+       "text": "Faites votre part."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Plantez la première graine** Aucun jardin ne pousse à partir d’une graine restée dans son sachet. Commencez, et faites confiance au Christ pour vous fortifier."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Le pas le plus important de tous est de commencer."
+      },
+      {
+       "t": "p",
+       "text": "Plantez la graine."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait pousser quelque chose, appris une compétence ou traversé une période difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La veuve de Sarepta",
+    "ref": "1 Kings 17:14–15",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une veuve en était à son dernier repas. Élie lui a demandé de faire confiance à Dieu et de partager."
+     },
+     {
+      "t": "quote",
+      "text": "Car ainsi parle l'Éternel, le Dieu d'Israël: La farine qui est dans le pot ne manquera point et l'huile qui est dans la cruche ne diminuera point, jusqu'au jour où l'Éternel fera tomber de la pluie sur la face du sol. Elle alla, et elle fit selon la parole d'Élie. Et pendant longtemps elle eut de quoi manger, elle et sa famille, aussi bien qu'Élie."
+     },
+     {
+      "t": "p",
+      "text": "Elle a fait sa part avec le peu qu’elle avait. Dieu a fait la sienne, et il y a eu assez chaque jour."
+     }
+    ],
+    "show": "1 Rois 17:14–15"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un domaine à soigner : la nourriture, l’argent, une compétence ou la santé. Deuxièmement, notez une chose que vous ferez chaque jour pour lui. Troisièmement, faites le point avec vous-même dans une semaine."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste aide ceux qui travaillent et Lui font confiance. Je sais que de petits efforts quotidiens s’additionnent. Je sais que Jésus-Christ est la source de tout ce qui pousse de bon. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un jardin",
+   "invitations": [
+    "Je vous invite à choisir un domaine à soigner : la nourriture, l’argent, une compétence ou la santé.",
+    "Je vous invite à noter une chose que vous ferez chaque jour pour lui.",
+    "Je vous invite à faire le point avec vous-même dans une semaine."
+   ],
+   "blessings": [
+    "Votre effort portera du fruit.",
+    "Vous verrez des progrès.",
+    "Vous prendrez de l’assurance."
+   ],
+   "closingVerse": {
+    "ref": "Galatians 6:9",
+    "text": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+    "show": "Galates 6:9"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un marin ne peut pas contrôler le vent. Mais il peut régler les voiles et tenir le gouvernail. Cette part-là lui appartient. L’autonomie est ainsi. Nous ne contrôlons pas chaque tempête. Nous pouvons apprendre, travailler et nous préparer. Et nous demandons à Dieu de gonfler les voiles."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’autonomie, c’est s’occuper de la part qui est la nôtre et faire confiance à Dieu pour le vent."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un équipage qui ne cesse de grandir** De bons marins continuent d’apprendre. Nous continuons de grandir dans tous les domaines de la vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:52",
+       "show": "Luc 2:52",
+       "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’indépendance et l’autonomie sont essentielles à notre croissance spirituelle et temporelle."
+      },
+      {
+       "t": "p",
+       "text": "Continuez à apprendre."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La carte du navire** Un navire a une carte. L’Évangile est la nôtre, et l’autonomie y figure."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27–28",
+       "show": "Doctrine et Alliances 58:27–28",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’autonomie est une doctrine de l’Évangile de Jésus-Christ, et non un programme."
+      },
+      {
+       "t": "p",
+       "text": "Elle figure sur la carte."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Pas trop de voile** Trop de voile dans une tempête fera chavirer un bateau. Le Seigneur ne demande que ce que nous pouvons faire."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur n’attend pas de nous que nous fassions plus que ce que nous pouvons faire, mais qu’Il attend que nous fassions ce que nous pouvons faire, quand nous pouvons le faire."
+      },
+      {
+       "t": "p",
+       "text": "Ajustez la voile."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Chaque jour en mer** Une traversée est faite de nombreux jours. Chaque jour, nous vérifions les cordages et les voiles."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 6:6, 8",
+       "show": "Proverbes 6:6, 8",
+       "text": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage. Elle prépare en été sa nourriture, Elle amasse pendant la moisson de quoi manger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Elle ne s’arrête jamais ; c’est un processus continu et quotidien."
+      },
+      {
+       "t": "p",
+       "text": "Vérifiez les cordages chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**La main sur le gouvernail** Nous ne pouvons pas demander à quelqu’un d’autre de gouverner notre bateau. Nous tenons le gouvernail dans la mesure de nos moyens."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 42:42",
+       "show": "Doctrine et Alliances 42:42",
+       "text": "Tu ne seras pas paresseux, car le paresseux ne mangera pas le pain et ne portera pas les vêtements du travailleur."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il attend de ses enfants qu’ils soient autonomes dans la mesure de leurs possibilités."
+      },
+      {
+       "t": "p",
+       "text": "Tenez le gouvernail."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Quittez le quai** Un bateau qui ne quitte jamais le quai ne navigue jamais. Commencez, et le Christ vous fortifiera."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Le pas le plus important de tous est de commencer."
+      },
+      {
+       "t": "p",
+       "text": "Quittez le quai."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a trouvé un moyen d’avancer par ses propres efforts et avec l’aide de Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi fabrique un arc",
+    "ref": "1 Nephi 16:23",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "L’arc d’acier de Néphi s’est brisé. Sa famille avait faim et était prête à abandonner. Néphi n’a pas abandonné."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que moi, Néphi, je fis un arc dans du bois et une flèche d’une baguette droite; c’est pourquoi, je m’armai d’un arc et d’une flèche, d’une fronde et de pierres. Et je dis à mon père: Où irai-je pour me procurer de la nourriture?"
+     },
+     {
+      "t": "p",
+      "text": "Néphi a fabriqué un nouvel arc de ses propres mains. Puis il a demandé à son père où aller. Il a d’abord travaillé, et il a demandé une direction. Les deux comptaient."
+     }
+    ],
+    "show": "1 Néphi 16:23"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un problème que vous attendez toujours que quelqu’un d’autre règle. Deuxièmement, décidez quelle part vous revient. Troisièmement, faites cette part, et demandez à Dieu une direction pour le reste."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste nous donne une direction quand nous demandons et travaillons. Je sais qu’Il ne nous laisse pas seuls dans les tempêtes. Je sais que Jésus-Christ est notre force. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un voilier",
+   "invitations": [
+    "Je vous invite à penser à un problème que vous attendez toujours que quelqu’un d’autre règle.",
+    "Je vous invite à décider quelle part vous revient.",
+    "Je vous invite à faire cette part, et à demander à Dieu une direction pour le reste."
+   ],
+   "blessings": [
+    "Vous assumerez votre responsabilité.",
+    "Vous recevrez de la direction.",
+    "Vous ferez des progrès."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un puits ne retient de l’eau que parce que quelqu’un l’a creusé. Et il reste plein seulement parce que quelqu’un garde la corde et le seau en bon état. Personne ne s’attend à ce que l’eau monte toute seule. L’autonomie, c’est le creusement et l’entretien. Elle assure qu’il y a de l’eau quand nous en avons besoin, et un peu pour partager."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’autonomie, c’est creuser et entretenir notre propre puits, afin de pouvoir boire et donner."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Creuser plus profond** Un puits devient plus profond avec le temps. Nous aussi, dans le corps, l’intelligence et l’esprit."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:52",
+       "show": "Luc 2:52",
+       "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’indépendance et l’autonomie sont essentielles à notre croissance spirituelle et temporelle."
+      },
+      {
+       "t": "p",
+       "text": "Allez plus profond."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Alimenté par une source** Un puits est alimenté par une source en dessous. L’autonomie est alimentée par l’Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27–28",
+       "show": "Doctrine et Alliances 58:27–28",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’autonomie est une doctrine de l’Évangile de Jésus-Christ, et non un programme."
+      },
+      {
+       "t": "p",
+       "text": "L’Évangile est la source."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un seau que vous pouvez soulever** Un seau trop lourd ne peut pas être soulevé. Le Seigneur demande ce que nous pouvons porter."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur n’attend pas de nous que nous fassions plus que ce que nous pouvons faire, mais qu’Il attend que nous fassions ce que nous pouvons faire, quand nous pouvons le faire."
+      },
+      {
+       "t": "p",
+       "text": "Soulevez ce que vous pouvez."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Puisez chaque jour** Nous puisons de l’eau chaque jour. L’autonomie n’est pas un grand effort unique, mais un effort quotidien."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 6:6, 8",
+       "show": "Proverbes 6:6, 8",
+       "text": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage. Elle prépare en été sa nourriture, Elle amasse pendant la moisson de quoi manger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Elle ne s’arrête jamais ; c’est un processus continu et quotidien."
+      },
+      {
+       "t": "p",
+       "text": "Puisez chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Votre propre corde** Quelqu’un d’autre ne peut pas hisser votre seau indéfiniment. Nous faisons notre part, dans la mesure de nos moyens."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 42:42",
+       "show": "Doctrine et Alliances 42:42",
+       "text": "Tu ne seras pas paresseux, car le paresseux ne mangera pas le pain et ne portera pas les vêtements du travailleur."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il attend de ses enfants qu’ils soient autonomes dans la mesure de leurs possibilités."
+      },
+      {
+       "t": "p",
+       "text": "Tirez votre propre corde."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Descendez le premier seau** Un puits ne sert à rien tant que le seau n’est pas descendu. Commencez, et le Christ vous fortifiera."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Le pas le plus important de tous est de commencer."
+      },
+      {
+       "t": "p",
+       "text": "Descendez le seau."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a travaillé dur pour répondre à un besoin. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Ruth glane dans le champ",
+    "ref": "Ruth 2:2–3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Ruth et Naomi n’avaient pas de nourriture. Ruth n’a pas attendu qu’on la secoure. Elle a demandé à aller travailler."
+     },
+     {
+      "t": "quote",
+      "text": "Ruth la Moabite dit à Naomi: Laisse-moi, je te prie, aller glaner des épis dans le champ de celui aux yeux duquel je trouverai grâce. Elle lui répondit: Va, ma fille. Elle alla glaner dans un champ, derrière les moissonneurs. Et il se trouva par hasard que la pièce de terre appartenait à Boaz, qui était de la famille d'Élimélec."
+     },
+     {
+      "t": "p",
+      "text": "Ruth a travaillé dur, dans un travail humble, pour sa famille. Et elle a été conduite au bon champ. Dieu ouvre des portes à ceux qui se mettent au travail."
+     }
+    ],
+    "show": "Ruth 2:2–3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à un besoin dans votre foyer que vous pouvez combler vous-même. Deuxièmement, faites une petite action vers lui cette semaine. Troisièmement, remerciez notre Père céleste pour la force de le faire."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste honore l’effort honnête. Je sais qu’Il nous conduit à la bonne porte quand nous nous mettons au travail. Je sais que Jésus-Christ soulève ce que nous ne pouvons pas soulever seuls. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un puits",
+   "invitations": [
+    "Je vous invite à penser à un besoin dans votre foyer que vous pouvez combler vous-même.",
+    "Je vous invite à faire une petite action vers lui cette semaine.",
+    "Je vous invite à remercier notre Père céleste pour la force de le faire."
+   ],
+   "blessings": [
+    "Vous répondrez à votre propre besoin.",
+    "Vous vous sentirez capable.",
+    "Votre gratitude grandira."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 40:31",
+    "text": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+    "show": "Ésaïe 40:31"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à un garde-manger. Quelques boîtes de conserve, du riz, un sac de farine. Ce n’est pas luxueux. Mais lors d’une semaine difficile, cela veut dire qu’une famille peut manger sans panique. L’autonomie ressemble beaucoup à un garde-manger. Nous le remplissons peu à peu, avant d’en avoir besoin. Ensuite, quand viennent les jours difficiles, nous sommes prêts."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’autonomie, c’est remplir les étagères peu à peu, afin d’être prêts et de pouvoir aider les autres."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Des étagères pour chaque besoin** Nos étagères contiennent plus que de la nourriture. Elles contiennent l’instruction, la santé et la foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 2:52",
+       "show": "Luc 2:52",
+       "text": "Et Jésus croissait en sagesse, en stature, et en grâce, devant Dieu et devant les hommes."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’indépendance et l’autonomie sont essentielles à notre croissance spirituelle et temporelle."
+      },
+      {
+       "t": "p",
+       "text": "Remplissez chaque étagère."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Une partie de l’Évangile** Un garde-manger n’est pas un projet à terminer. C’est une façon de vivre l’Évangile."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 58:27–28",
+       "show": "Doctrine et Alliances 58:27–28",
+       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’autonomie est une doctrine de l’Évangile de Jésus-Christ, et non un programme."
+      },
+      {
+       "t": "p",
+       "text": "Vivez-la comme une doctrine."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Commencez là où vous êtes** On ne remplit pas un garde-manger en un seul passage. Ajoutez ce que vous pouvez, quand vous le pouvez."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 4:27",
+       "show": "Mosiah 4:27",
+       "text": "Et veillez à ce que tout cela se fasse avec sagesse et ordre; car il n’est pas requis que l’homme coure plus vite qu’il n’a de force. Et en outre, il est nécessaire qu’il soit diligent, afin qu’il remporte ainsi le prix; c’est pourquoi, tout doit se faire avec ordre."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur n’attend pas de nous que nous fassions plus que ce que nous pouvons faire, mais qu’Il attend que nous fassions ce que nous pouvons faire, quand nous pouvons le faire."
+      },
+      {
+       "t": "p",
+       "text": "Ajoutez ce que vous pouvez."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Un peu chaque semaine** De petits ajouts s’additionnent. L’habitude compte plus que le montant."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 6:6, 8",
+       "show": "Proverbes 6:6, 8",
+       "text": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage. Elle prépare en été sa nourriture, Elle amasse pendant la moisson de quoi manger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Hugo E. Martinez, des soixante-dix, a donné cet enseignement dans son discours « Teaching Self-Reliance to Children and Youth » (titre original anglais) à la conférence générale d’avril 2022."
+      },
+      {
+       "t": "p",
+       "text": "Elle ne s’arrête jamais ; c’est un processus continu et quotidien."
+      },
+      {
+       "t": "p",
+       "text": "Un peu chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Vos propres étagères** Nous remplissons nos propres étagères, dans la mesure de nos moyens. Et nous sommes heureux de partager ce que nous avons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 42:42",
+       "show": "Doctrine et Alliances 42:42",
+       "text": "Tu ne seras pas paresseux, car le paresseux ne mangera pas le pain et ne portera pas les vêtements du travailleur."
+      },
+      {
+       "t": "p",
+       "text": "Elder L. Tom Perry, du Collège des douze apôtres, a donné cet enseignement dans son discours « Becoming Self-Reliant » (titre original anglais) à la conférence générale d’octobre 1991."
+      },
+      {
+       "t": "p",
+       "text": "Il attend de ses enfants qu’ils soient autonomes dans la mesure de leurs possibilités."
+      },
+      {
+       "t": "p",
+       "text": "Remplissez les vôtres."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "**Achetez la première boîte** Un garde-manger commence par un article. Commencez, et le Christ vous fortifiera."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 4:13",
+       "show": "Philippiens 4:13",
+       "text": "Je puis tout par celui qui me fortifie."
+      },
+      {
+       "t": "p",
+       "text": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président, a donné cet enseignement dans son discours « There Was Bread » (titre original anglais) à la conférence générale d’octobre 2020."
+      },
+      {
+       "t": "p",
+       "text": "Le pas le plus important de tous est de commencer."
+      },
+      {
+       "t": "p",
+       "text": "Commencez par un."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où être préparé a rendu une semaine difficile plus facile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph met le grain en réserve",
+    "ref": "Genesis 41:48–49",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "On avait dit à Joseph que sept bonnes années seraient suivies de sept années difficiles. Il n’a pas attendu."
+     },
+     {
+      "t": "quote",
+      "text": "Joseph rassembla tous les produits de ces sept années dans le pays d'Égypte; il fit des approvisionnements dans les villes, mettant dans l'intérieur de chaque ville les productions des champs d'alentour. Joseph amassa du blé, comme le sable de la mer, en quantité si considérable que l'on cessa de compter, parce qu'il n'y avait plus de nombre."
+     },
+     {
+      "t": "p",
+      "text": "Il s’est préparé pendant les bonnes années. Quand les années difficiles sont venues, il y avait de la nourriture, et d’autres ont été nourris aussi. Se préparer est une façon d’aimer les gens avant qu’ils aient besoin d’aide."
+     }
+    ],
+    "show": "Genèse 41:48–49"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, regardez votre propre garde-manger, vos économies ou vos compétences. Deuxièmement, choisissez une chose à ajouter ce mois-ci. Troisièmement, gardez un peu de côté pour quelqu’un d’autre."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que notre Père céleste prépare une voie quand nous nous préparons. Je sais que de petites habitudes régulières apportent la paix. Je sais que Jésus-Christ est le fondement de toute bonne préparation. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un garde-manger",
+   "invitations": [
+    "Je vous invite à regarder votre propre garde-manger, vos économies ou vos compétences.",
+    "Je vous invite à choisir une chose à ajouter ce mois-ci.",
+    "Je vous invite à garder un peu de côté pour quelqu’un d’autre."
+   ],
+   "blessings": [
+    "Vous serez mieux préparé.",
+    "Vous pourrez aider les autres.",
+    "Vous vous sentirez en sécurité."
+   ],
+   "closingVerse": {
+    "ref": "Mosiah 4:16",
+    "text": "Et vous-mêmes, vous porterez aussi secours à ceux qui ont besoin de votre secours; vous donnerez de vos biens à celui qui est dans le besoin; et vous ne souffrirez pas que le mendiant vous adresse sa supplication en vain, et ne le renverrez pas pour qu’il périsse.",
+    "show": "Mosiah 4:16"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder L. Tom Perry, du Collège des douze apôtres",
+    "Talk": "« Becoming Self-Reliant » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1991"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Hugo E. Martinez, des soixante-dix",
+    "Talk": "« Teaching Self-Reliance to Children and Youth » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2022"
+   },
+   {
+    "Point": "3",
+    "Speaker": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président",
+    "Talk": "« There Was Bread » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2020"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Hugo E. Martinez, des soixante-dix",
+    "Talk": "« Teaching Self-Reliance to Children and Youth » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2022"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder L. Tom Perry, du Collège des douze apôtres",
+    "Talk": "« Becoming Self-Reliant » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1991"
+   },
+   {
+    "Point": "6",
+    "Speaker": "L’évêque W. Christopher Waddell, premier conseiller dans l’Évêché président",
+    "Talk": "« There Was Bread » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2020"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un sac à dos en randonnée",
+    "Story": "La veuve et l’huile",
+    "Reference": "2 Rois 4:2, 7"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un jardin",
+    "Story": "La veuve de Sarepta",
+    "Reference": "1 Rois 17:14–15"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un voilier",
+    "Story": "Néphi fabrique un arc",
+    "Reference": "1 Néphi 16:23"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un puits",
+    "Story": "Ruth glane dans le champ",
+    "Reference": "Ruth 2:2–3"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un garde-manger",
+    "Story": "Joseph met le grain en réserve",
+    "Reference": "Genèse 41:48–49"
+   }
+  ],
+  "verses": "Luc 2:52, Doctrine et Alliances 58:27–28, Mosiah 4:27, Proverbes 6:6 and 6:8, Doctrine et Alliances 42:42, Philippiens 4:13, and the story verses listed above."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

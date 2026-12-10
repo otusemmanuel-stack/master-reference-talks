@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 18,
- "count": 47,
+ "indexVersion": 19,
+ "count": 49,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -379,6 +379,22 @@
    "order": 2,
    "file": "fr/ministering.json",
    "bytes": 49825
+  },
+  {
+   "id": "self-reliance",
+   "title": "L’autonomie",
+   "phase": 8,
+   "order": 3,
+   "file": "fr/self-reliance.json",
+   "bytes": 48874
+  },
+  {
+   "id": "caring-for-the-poor-and-needy",
+   "title": "Prendre soin des pauvres et des nécessiteux",
+   "phase": 8,
+   "order": 4,
+   "file": "fr/caring-for-the-poor-and-needy.json",
+   "bytes": 52838
   }
  ]
 }
