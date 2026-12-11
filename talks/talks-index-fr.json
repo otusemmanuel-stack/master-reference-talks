@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 36,
- "count": 83,
+ "indexVersion": 37,
+ "count": 85,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -667,6 +667,22 @@
    "order": null,
    "file": "fr/repentance.json",
    "bytes": 109660
+  },
+  {
+   "id": "the-atonement-of-jesus-christ",
+   "title": "L’expiation de Jésus-Christ",
+   "phase": null,
+   "order": null,
+   "file": "fr/the-atonement-of-jesus-christ.json",
+   "bytes": 96496
+  },
+  {
+   "id": "the-birth-of-the-savior",
+   "title": "La naissance du Sauveur",
+   "phase": null,
+   "order": null,
+   "file": "fr/the-birth-of-the-savior.json",
+   "bytes": 91160
   }
  ]
 }
