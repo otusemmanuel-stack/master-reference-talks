@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 32,
- "count": 75,
+ "indexVersion": 33,
+ "count": 77,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -603,6 +603,22 @@
    "order": null,
    "file": "fr/enduring-to-the-end.json",
    "bytes": 120599
+  },
+  {
+   "id": "faith-in-jesus-christ",
+   "title": "La foi en Jésus-Christ",
+   "phase": null,
+   "order": null,
+   "file": "fr/faith-in-jesus-christ.json",
+   "bytes": 125098
+  },
+  {
+   "id": "following-jesus-christ",
+   "title": "Suivre Jésus-Christ",
+   "phase": null,
+   "order": null,
+   "file": "fr/following-jesus-christ.json",
+   "bytes": 79683
   }
  ]
 }
