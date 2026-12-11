@@ -1,0 +1,1525 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-savior-as-healer",
+ "title": "Le Sauveur, notre Guérisseur",
+ "phase": null,
+ "order": null,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Il fut un temps où les médecins venaient à la maison. Ils portaient une sacoche noire. Ils s’asseyaient près du lit. Peu leur importait qu’il soit tard dans la nuit. Si l’on était malade, ils venaient."
+    },
+    {
+     "t": "p",
+     "text": "Le Sauveur est ainsi. Il n’attend pas que nous soyons assez bien pour venir à Lui. Il va là où nous sommes. Il s’assoit avec nous dans les heures sombres. Il connaît le chemin de chaque chambre de malade, de chaque cœur brisé et de chaque nuit sans sommeil."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de Jésus-Christ comme de notre Guérisseur."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Pendant sa vie, Jésus a guéri les malades, les aveugles, les boiteux et les solitaires. Il guérit encore aujourd’hui. Il guérit les corps, et Il guérit les cœurs. Il guérit la culpabilité que nous portons et le chagrin que nous ne savons pas nommer. Il ne guérit pas toujours de la façon ou au moment que nous attendons. Mais Il ne détourne jamais le regard de celui qui tend la main vers Lui. Et Il ne cesse jamais d’aimer celui qui souffre."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il a guéri tous ceux qui sont venus."
+      },
+      {
+       "t": "p",
+       "text": "Les Évangiles ne racontent pas quelques guérisons. Ils parlent de foules. Partout où Jésus allait, on Lui amenait les malades. Personne n’était renvoyé. Il guérissait toute maladie. Et Matthieu dit que cela accomplissait une prophétie au sujet du Sauveur."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 4:23–24",
+       "show": "Matthieu 4:23–24",
+       "text": "Jésus parcourait toute la Galilée, enseignant dans les synagogues, prêchant la bonne nouvelle du royaume, et guérissant toute maladie et toute infirmité parmi le peuple. Sa renommée se répandit dans toute la Syrie, et on lui amenait tous ceux qui souffraient de maladies et de douleurs de divers genres, des démoniaques, des lunatiques, des paralytiques; et il les guérissait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 8:16–17",
+       "show": "Matthieu 8:16–17",
+       "text": "Le soir, on amena auprès de Jésus plusieurs démoniaques. Il chassa les esprits par sa parole, et il guérit tous les malades, afin que s'accomplît ce qui avait été annoncé par Ésaïe, le prophète: Il a pris nos infirmités, et il s'est chargé de nos maladies."
+      },
+      {
+       "t": "p",
+       "text": "Elder C. Scott Grow, des soixante-dix, l’a dit dans son discours « The Miracle of the Atonement » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ est le grand Guérisseur de notre âme. Quand nous péchons, Satan nous dit que nous sommes perdus. À l’inverse, notre Rédempteur offre la rédemption à tous, quoi que nous ayons fait de mal, même à vous et à moi."
+      },
+      {
+       "t": "p",
+       "text": "Même à vous et à moi. C’est la partie à retenir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit ceux qui tendent la main vers Lui."
+      },
+      {
+       "t": "p",
+       "text": "Une femme était malade depuis douze ans. Elle avait vu beaucoup de médecins. Elle avait tout dépensé. Rien n’avait marché. Alors elle a fait une chose courageuse et discrète. Elle a tendu la main et touché le bord de son vêtement."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:25–29, 34",
+       "show": "Marc 5:25–29, 34",
+       "text": "Or, il y avait une femme atteinte d'une perte de sang depuis douze ans. Elle avait beaucoup souffert entre les mains de plusieurs médecins, elle avait dépensé tout ce qu'elle possédait, et elle n'avait éprouvé aucun soulagement, mais était allée plutôt en empirant. Ayant entendu parler de Jésus, elle vint dans la foule par derrière, et toucha son vêtement. Car elle disait: Si je puis seulement toucher ses vêtements, je serai guérie. Au même instant la perte de sang s'arrêta, et elle sentit dans son corps qu'elle était guérie de son mal. Mais Jésus lui dit: Ma fille, ta foi t'a sauvée; va en paix, et sois guérie de ton mal."
+      },
+      {
+       "t": "p",
+       "text": "Elder Donald L. Hallstrom, des soixante-dix, a donné ce conseil dans son discours « Turn to the Lord » (titre original anglais), à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté ainsi : sans tarder, tournez-vous vers le Seigneur. Exercez toute la foi que vous avez en Lui. Laissez-Le partager votre fardeau. Permettez à sa grâce d’alléger votre charge. Ne laissez jamais une circonstance terrestre vous handicaper spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Elle n’a pas attendu de se sentir assez forte. Elle a tendu la main au milieu de sa faiblesse. Nous le pouvons aussi."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit les cœurs brisés."
+      },
+      {
+       "t": "p",
+       "text": "Certaines blessures ne se voient pas. Un cœur peut être brisé par une perte, par une trahison, par des années de solitude. Ésaïe a écrit au sujet de Celui qui viendrait panser les cœurs brisés. Jésus a lu ces paroles dans la synagogue et a dit qu’elles parlaient de Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 4:18",
+       "show": "Luc 4:18",
+       "text": "L'Esprit du Seigneur est sur moi, Parce qu'il m'a oint pour annoncer une bonne nouvelle aux pauvres; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la délivrance, Et aux aveugles le recouvrement de la vue, Pour renvoyer libres les opprimés,"
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 147:3",
+       "show": "Psaumes 147:3",
+       "text": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, l’a dit dans son discours « The Atonement Covers All Pain » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que tout ce qui viendra peut être serré dans les bras de Jésus. Toutes les âmes peuvent être guéries par sa puissance. Toute douleur peut être apaisée. En Lui, nous pouvons trouver du repos pour notre âme. Nos circonstances terrestres ne changent peut-être pas tout de suite, mais notre douleur, notre inquiétude, notre souffrance et notre peur peuvent être englouties dans sa paix et son baume guérisseur."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez à quel point c’est honnête. Nos circonstances ne changent peut-être pas tout de suite. Mais notre douleur peut quand même être apaisée."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit le poids du péché."
+      },
+      {
+       "t": "p",
+       "text": "Il existe une sorte de maladie dont nous ne parlons pas. La culpabilité. Elle nous fait nous sentir lourds et honteux. Le Sauveur connaît ce poids. Il nous invite à le Lui apporter. Dans le Livre de Mormon, Il a dit aux Néphites qu’Il voulait les guérir. Et dans l’Évangile de Matthieu, Il a appelé ceux qui sont fatigués à venir se reposer."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 9:13",
+       "show": "3 Néphi 9:13",
+       "text": "Ô vous tous qui êtes épargnés parce que vous étiez plus justes qu’eux, n’allez-vous pas maintenant revenir à moi, et vous repentir de vos péchés, et être convertis, afin que je vous guérisse?"
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, l’a dit dans son discours « Repent … That I May Heal You » (titre original anglais), à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Il a enseigné que le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "Capable et désireux. Il n’est pas réticent. Il attend."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit à sa façon et en son temps."
+      },
+      {
+       "t": "p",
+       "text": "Certains d’entre nous ont prié pour être guéris et ne l’ont pas encore vu. C’est un endroit difficile. Les Écritures nous font une promesse. Néphi a vu que le Sauveur se lèverait avec la guérison sous ses ailes. Et Jean a vu un jour où toute larme serait essuyée."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:13",
+       "show": "2 Néphi 25:13",
+       "text": "Voici, ils le crucifieront, et lorsqu’il aura été déposé dans un sépulcre pendant trois jours, il se lèvera d’entre les morts, avec la guérison sous ses ailes; et tous ceux qui croiront en son nom seront sauvés dans le royaume de Dieu. C’est pourquoi, mon âme met ses délices à prophétiser à son sujet, car j’ai vu son jour, et mon cœur exalte son saint nom."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, l’a dit dans son discours « Jesus Christ: The Master Healer » (titre original anglais), à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit connaître ce sentiment, les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais sous-estimée. Il a enseigné que la perspective d’un Père céleste infiniment sage est bien plus large que la nôtre. Alors que nous connaissons nos problèmes et nos souffrances mortels, Il connaît notre progrès et notre potentiel immortels. Si nous prions pour connaître sa volonté et nous y soumettons avec patience et courage, la guérison céleste peut avoir lieu à sa façon et en son temps."
+      },
+      {
+       "t": "p",
+       "text": "Sa façon et son moment. Cela ne veut pas dire qu’Il est absent. Cela veut dire qu’Il voit plus que nous."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit encore aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur n’a pas cessé de guérir quand Il a quitté la Galilée. Quand Il a rendu visite aux Néphites, Il a posé une question simple. En avez-vous qui sont malades ? Amenez-les ici. Et Il les a tous guéris."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:7–9",
+       "show": "3 Néphi 17:7–9",
+       "text": "En avez-vous parmi vous qui sont malades? Amenez-les ici. En avez-vous qui sont estropiés, ou aveugles, ou boiteux, ou mutilés, ou lépreux, ou qui sont desséchés, qui sont sourds, ou qui sont affligés de toute autre manière? Amenez-les ici et je les guérirai, car j’ai compassion de vous; mes entrailles sont remplies de miséricorde. Car je vois que vous désirez que je vous montre ce que j’ai fait à vos frères à Jérusalem, car je vois que votre foi est suffisante pour que je vous guérisse. Et il arriva que lorsqu’il eut ainsi parlé, toute la multitude, d’un commun accord, s’avança avec ses malades, et ses affligés, et ses estropiés, et avec ses aveugles, et avec ses muets, et avec tous ceux qui étaient affligés de toute autre manière; et il guérit chacun d’eux à mesure qu’on les lui amenait."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, l’a dit dans son discours « We Can Do Better and Be Better » (titre original anglais), à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que trop de gens considèrent le repentir comme une punition, quelque chose à éviter. Mais ce sentiment d’être pénalisé est suscité par Satan. Il essaie de nous empêcher de regarder vers Jésus-Christ, qui se tient les bras ouverts, espérant et désirant nous guérir, nous pardonner, nous purifier, nous fortifier et nous sanctifier."
+      },
+      {
+       "t": "p",
+       "text": "Les bras ouverts. C’est ainsi qu’Il se tient. Il attend encore que nous Lui apportions ce qui nous fait mal."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié au Sauveur, notre Guérisseur. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "L’homme descendu par le toit",
+    "ref": "Mark 2:3–5, 11–12",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Quatre amis portaient un homme qui ne pouvait pas marcher. La maison où Jésus enseignait était pleine. Ils ne pouvaient pas entrer. Alors ils sont montés et ont ouvert le toit. Puis ils ont descendu leur ami jusqu’au Seigneur."
+     },
+     {
+      "t": "quote",
+      "text": "Des gens vinrent à lui, amenant un paralytique porté par quatre hommes. Comme ils ne pouvaient l'aborder, à cause de la foule, ils découvrirent le toit de la maison où il était, et ils descendirent par cette ouverture le lit sur lequel le paralytique était couché. Jésus, voyant leur foi, dit au paralytique: Mon enfant, tes péchés sont pardonnés. Je te l'ordonne, dit-il au paralytique, lève-toi, prends ton lit, et va dans ta maison. Et, à l'instant, il se leva, prit son lit, et sortit en présence de tout le monde, de sorte qu'ils étaient tous dans l'étonnement et glorifiaient Dieu, disant: Nous n'avons jamais rien vu de pareil."
+     },
+     {
+      "t": "p",
+      "text": "Remarquez que le Seigneur a vu leur foi, pas seulement celle de l’homme. Parfois nous ne pouvons pas aller au Sauveur par nous-mêmes. Nous avons besoin d’amis qui nous portent. Et parfois c’est nous qui portons."
+     }
+    ],
+    "show": "Marc 2:3–5, 11–12"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une chose de votre vie qui a besoin de guérison. Ce peut être un corps, un cœur ou une relation. Portez-la au Seigneur dans la prière cette semaine. Soyez précis. Deuxièmement, demandez-vous qui vous pouvez porter jusqu’à Lui. Un ami, un membre de votre famille, un voisin. Proposez de prier avec lui ou de rester avec lui. Troisièmement, si la culpabilité est le poids que vous portez, parlez à votre évêque ou président de branche. Il peut vous aider à faire le pas suivant vers la guérison."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est le grand Guérisseur. Je sais qu’Il voit chaque blessure et qu’Il n’est jamais trop occupé pour aucun de nous. Je sais que sa guérison vient en son temps et à sa façon, et qu’elle est réelle. Je suis reconnaissant pour un Sauveur qui reste. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un médecin qui se déplace à domicile",
+   "invitations": [
+    "Je vous invite à nommer une chose de votre vie qui a besoin de guérison et à la porter au Seigneur dans la prière.",
+    "Je vous invite à proposer de prier avec une personne ou de rester avec elle, pour la porter jusqu’à Lui.",
+    "Je vous invite à parler à votre évêque ou président de branche si la culpabilité est le poids que vous portez."
+   ],
+   "blessings": [
+    "Vous serez guéri à sa façon et en son temps.",
+    "Quelqu’un se sentira porté.",
+    "Vous serez relevé."
+   ],
+   "closingVerse": {
+    "ref": "John 14:27",
+    "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point.",
+    "show": "Jean 14:27"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Quand un os se casse, un médecin ne le répare pas en le souhaitant. L’os doit être remis en place. Puis on pose un plâtre, et le plâtre reste des semaines. Rien ne semble se passer. Mais sous le plâtre, l’os se ressoude. Et quand le plâtre est enfin retiré, le bras est entier."
+    },
+    {
+     "t": "p",
+     "text": "Je pense à cela quand je pense à la guérison. Elle ne ressemble pas toujours à ce que nous attendons. Elle peut prendre beaucoup de temps. Mais si nous laissons le Seigneur remettre en place ce qui est brisé et que nous Lui faisons ensuite confiance, cela guérit."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de Jésus-Christ comme de notre Guérisseur."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Sauveur a guéri beaucoup de gens pendant son ministère, et Il guérit encore. Il guérit les corps malades. Il guérit les cœurs blessés. Il guérit la culpabilité et la honte. Il guérit à sa façon et en son temps. Notre part est de Lui apporter ce qui est brisé, puis de Lui faire confiance pendant que la guérison s’opère. Il est patient, et Il ne renonce pas à nous."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il a guéri tous ceux qui sont venus à Lui."
+      },
+      {
+       "t": "p",
+       "text": "L’une des choses qui frappent dans le Nouveau Testament est le nombre de gens qui venaient à Jésus. Ils venaient de partout. Ils amenaient des membres de leur famille sur des lits et des civières. Et Il les guérissait. Personne qui est venu avec foi n’a été renvoyé."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 4:23–24",
+       "show": "Matthieu 4:23–24",
+       "text": "Jésus parcourait toute la Galilée, enseignant dans les synagogues, prêchant la bonne nouvelle du royaume, et guérissant toute maladie et toute infirmité parmi le peuple. Sa renommée se répandit dans toute la Syrie, et on lui amenait tous ceux qui souffraient de maladies et de douleurs de divers genres, des démoniaques, des lunatiques, des paralytiques; et il les guérissait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 8:16–17",
+       "show": "Matthieu 8:16–17",
+       "text": "Le soir, on amena auprès de Jésus plusieurs démoniaques. Il chassa les esprits par sa parole, et il guérit tous les malades, afin que s'accomplît ce qui avait été annoncé par Ésaïe, le prophète: Il a pris nos infirmités, et il s'est chargé de nos maladies."
+      },
+      {
+       "t": "p",
+       "text": "Elder C. Scott Grow, des soixante-dix, a témoigné du Sauveur dans son discours « The Miracle of the Atonement » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ est le grand Guérisseur de notre âme. Quand nous péchons, Satan nous dit que nous sommes perdus. À l’inverse, notre Rédempteur offre la rédemption à tous, quoi que nous ayons fait de mal, même à vous et à moi."
+      },
+      {
+       "t": "p",
+       "text": "Il n’a pas guéri seulement les dignes. Il a guéri ceux qui sont venus."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il répond à une main tendue."
+      },
+      {
+       "t": "p",
+       "text": "La femme qui a touché son vêtement n’a pas demandé une longue conversation. Elle avait une foi simple. Elle croyait que, si elle tendait la main, elle serait guérie. Et elle l’a été. Jésus s’est arrêté, s’est retourné et lui a parlé avec bonté."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:25–29, 34",
+       "show": "Marc 5:25–29, 34",
+       "text": "Or, il y avait une femme atteinte d'une perte de sang depuis douze ans. Elle avait beaucoup souffert entre les mains de plusieurs médecins, elle avait dépensé tout ce qu'elle possédait, et elle n'avait éprouvé aucun soulagement, mais était allée plutôt en empirant. Ayant entendu parler de Jésus, elle vint dans la foule par derrière, et toucha son vêtement. Car elle disait: Si je puis seulement toucher ses vêtements, je serai guérie. Au même instant la perte de sang s'arrêta, et elle sentit dans son corps qu'elle était guérie de son mal. Mais Jésus lui dit: Ma fille, ta foi t'a sauvée; va en paix, et sois guérie de ton mal."
+      },
+      {
+       "t": "p",
+       "text": "Elder Donald L. Hallstrom, des soixante-dix, l’a dit dans son discours « Turn to the Lord » (titre original anglais), à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté ainsi : sans tarder, tournez-vous vers le Seigneur. Exercez toute la foi que vous avez en Lui. Laissez-Le partager votre fardeau. Permettez à sa grâce d’alléger votre charge. Ne laissez jamais une circonstance terrestre vous handicaper spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Sans tarder. N’attendez pas de vous sentir prêt. Tendez la main maintenant."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit le cœur."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur ne guérit pas seulement ce que nous voyons. Il guérit le cœur brisé. Ésaïe l’a vu, et Jésus l’a annoncé dans sa ville. Cela fait partie de la raison pour laquelle Il est venu."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 4:18",
+       "show": "Luc 4:18",
+       "text": "L'Esprit du Seigneur est sur moi, Parce qu'il m'a oint pour annoncer une bonne nouvelle aux pauvres; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la délivrance, Et aux aveugles le recouvrement de la vue, Pour renvoyer libres les opprimés,"
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 147:3",
+       "show": "Psaumes 147:3",
+       "text": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, l’a dit dans son discours « The Atonement Covers All Pain » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que tout ce qui viendra peut être serré dans les bras de Jésus. Toutes les âmes peuvent être guéries par sa puissance. Toute douleur peut être apaisée. En Lui, nous pouvons trouver du repos pour notre âme. Nos circonstances terrestres ne changent peut-être pas tout de suite, mais notre douleur, notre inquiétude, notre souffrance et notre peur peuvent être englouties dans sa paix et son baume guérisseur."
+      },
+      {
+       "t": "p",
+       "text": "Un plâtre ne fait pas disparaître la douleur. Mais il maintient les choses en place pour que la guérison puisse avoir lieu. C’est ce que fait la paix du Sauveur."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il soulève le poids de la culpabilité."
+      },
+      {
+       "t": "p",
+       "text": "Le péché brise quelque chose en nous. Ce n’est pas un os, mais c’est réel. Le Sauveur est le seul qui peut le remettre en place. Il a dit aux Néphites qu’Il voulait les guérir. Il a dit à ceux qui sont fatigués de venir à Lui et de se reposer."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 9:13",
+       "show": "3 Néphi 9:13",
+       "text": "Ô vous tous qui êtes épargnés parce que vous étiez plus justes qu’eux, n’allez-vous pas maintenant revenir à moi, et vous repentir de vos péchés, et être convertis, afin que je vous guérisse?"
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, l’a dit dans son discours « Repent … That I May Heal You » (titre original anglais), à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Il a enseigné que le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "Se repentir, c’est permettre au Seigneur de remettre l’os en place. Cela fait un peu mal. Mais cela guérit."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit en son temps."
+      },
+      {
+       "t": "p",
+       "text": "Les plâtres s’enlèvent après des semaines. Certaines guérisons prennent plus de temps. Le Seigneur voit tout le tableau, et Il sait combien de temps chaque guérison demande. Néphi a dit que le Christ se lèverait avec la guérison sous ses ailes. Jean a vu le jour où toute larme a disparu."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:13",
+       "show": "2 Néphi 25:13",
+       "text": "Voici, ils le crucifieront, et lorsqu’il aura été déposé dans un sépulcre pendant trois jours, il se lèvera d’entre les morts, avec la guérison sous ses ailes; et tous ceux qui croiront en son nom seront sauvés dans le royaume de Dieu. C’est pourquoi, mon âme met ses délices à prophétiser à son sujet, car j’ai vu son jour, et mon cœur exalte son saint nom."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, l’a dit dans son discours « Jesus Christ: The Master Healer » (titre original anglais), à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit connaître ce sentiment, les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais sous-estimée. Il a enseigné que la perspective d’un Père céleste infiniment sage est bien plus large que la nôtre. Alors que nous connaissons nos problèmes et nos souffrances mortels, Il connaît notre progrès et notre potentiel immortels. Si nous prions pour connaître sa volonté et nous y soumettons avec patience et courage, la guérison céleste peut avoir lieu à sa façon et en son temps."
+      },
+      {
+       "t": "p",
+       "text": "Les prières ne sont jamais ignorées. C’est une promesse à retenir quand le plâtre paraît lourd."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il nous invite encore."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur dit encore : Venez. Il l’a dit aux Néphites. Il le dit aujourd’hui. Il n’est pas loin, et Il n’a pas changé."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:7–9",
+       "show": "3 Néphi 17:7–9",
+       "text": "En avez-vous parmi vous qui sont malades? Amenez-les ici. En avez-vous qui sont estropiés, ou aveugles, ou boiteux, ou mutilés, ou lépreux, ou qui sont desséchés, qui sont sourds, ou qui sont affligés de toute autre manière? Amenez-les ici et je les guérirai, car j’ai compassion de vous; mes entrailles sont remplies de miséricorde. Car je vois que vous désirez que je vous montre ce que j’ai fait à vos frères à Jérusalem, car je vois que votre foi est suffisante pour que je vous guérisse. Et il arriva que lorsqu’il eut ainsi parlé, toute la multitude, d’un commun accord, s’avança avec ses malades, et ses affligés, et ses estropiés, et avec ses aveugles, et avec ses muets, et avec tous ceux qui étaient affligés de toute autre manière; et il guérit chacun d’eux à mesure qu’on les lui amenait."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, l’a enseigné dans son discours « We Can Do Better and Be Better » (titre original anglais), à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que trop de gens considèrent le repentir comme une punition, quelque chose à éviter. Mais ce sentiment d’être pénalisé est suscité par Satan. Il essaie de nous empêcher de regarder vers Jésus-Christ, qui se tient les bras ouverts, espérant et désirant nous guérir, nous pardonner, nous purifier, nous fortifier et nous sanctifier."
+      },
+      {
+       "t": "p",
+       "text": "La guérison n’est pas une punition. C’est une étreinte."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié au Sauveur, notre Guérisseur. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les dix lépreux",
+    "ref": "Luke 17:12–19",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dix hommes atteints de la lèpre se tenaient à distance et appelaient Jésus. Ils étaient des exclus. Ils devaient vivre à l’écart de tous. Jésus leur a dit d’aller se montrer aux sacrificateurs. Pendant qu’ils y allaient, ils furent guéris. Un seul est revenu."
+     },
+     {
+      "t": "quote",
+      "text": "Comme il entrait dans un village, dix lépreux vinrent à sa rencontre. Se tenant à distance, ils élevèrent la voix, et dirent: Jésus, maître, aie pitié de nous! Dès qu'il les eut vus, il leur dit: Allez vous montrer aux sacrificateurs. Et, pendant qu'ils y allaient, il arriva qu'ils furent guéris. L'un d'eux, se voyant guéri, revint sur ses pas, glorifiant Dieu à haute voix. Il tomba sur sa face aux pieds de Jésus, et lui rendit grâces. C'était un Samaritain. Jésus, prenant la parole, dit: Les dix n'ont-ils pas été guéris? Et les neuf autres, où sont-ils? Ne s'est-il trouvé que cet étranger pour revenir et donner gloire à Dieu? Puis il lui dit: Lève-toi, va; ta foi t'a sauvé."
+     },
+     {
+      "t": "p",
+      "text": "Dix furent guéris, et un seul est revenu. Celui-là a entendu quelque chose de plus : ta foi t’a sauvé. La gratitude ouvre une guérison plus profonde."
+     }
+    ],
+    "show": "Luc 17:12–19"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, si vous attendez une guérison, demandez au Seigneur ce qu’Il veut que vous fassiez pendant que vous attendez. Écoutez même une petite réponse. Deuxièmement, dites merci. Nommez trois façons dont le Seigneur vous a déjà aidé ce mois-ci. Troisièmement, rendez visite à quelqu’un qui porte un plâtre à sa façon, malade, en deuil ou seul. Restez avec lui. Vous n’avez rien à réparer."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je témoigne que Jésus-Christ guérit. Je l’ai vu, ou je connais des gens qui l’ont vu. Je sais qu’Il est patient avec notre guérison, et qu’Il ne nous laisse jamais dans le noir. Je sais que toute larme sera essuyée. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un os remis en place dans un plâtre",
+   "invitations": [
+    "Je vous invite à demander au Seigneur ce qu’Il veut que vous fassiez pendant que vous attendez la guérison.",
+    "Je vous invite à nommer trois façons dont Il vous a déjà aidé ce mois-ci.",
+    "Je vous invite à rendre visite à quelqu’un qui est malade, en deuil ou seul."
+   ],
+   "blessings": [
+    "Vous serez guidé.",
+    "Votre gratitude grandira.",
+    "Quelqu’un se sentira moins seul."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 53:4",
+    "text": "Cependant, ce sont nos souffrances qu'il a portées, C'est de nos douleurs qu'il s'est chargé; Et nous l'avons considéré comme puni, Frappé de Dieu, et humilié.",
+    "show": "Ésaïe 53:4"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Vous êtes-vous déjà écorché le genou sérieusement ? Au début, cela pique. Puis une croûte se forme. Dessous, une peau neuve commence à pousser. On ne voit pas son travail. On ne peut pas la presser. Mais jour après jour, le corps se répare. Un matin, la croûte tombe, et il y a de la peau fraîche dessous."
+    },
+    {
+     "t": "p",
+     "text": "Dieu a placé la guérison dans le monde. Elle fait partie du fonctionnement des choses. Et le Sauveur porte ce même don jusque dans nos besoins les plus profonds."
+    },
+    {
+     "t": "p",
+     "text": "Je voudrais parler de Jésus-Christ comme du Guérisseur."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Jésus a guéri les malades quand Il vivait parmi les hommes, et Il nous guérit maintenant. Il guérit le corps quand c’est sa volonté. Il guérit le cœur. Il guérit l’âme accablée par le péché. La guérison peut être rapide ou lente, mais elle vient de Lui. Tout ce qu’Il demande, c’est que nous venions à Lui et que nous Lui fassions confiance pendant qu’Il œuvre. Le Sauveur est Celui qui nous rend entiers."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les malades sont venus, et Il les a guéris."
+      },
+      {
+       "t": "p",
+       "text": "Des foules suivaient Jésus de ville en ville. Elles amenaient des amis, des enfants et des parents. Les Écritures disent qu’Il guérissait toute maladie. Matthieu nous dit aussi que cela avait été annoncé par Ésaïe. Le Messie prendrait sur Lui nos infirmités."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 4:23–24",
+       "show": "Matthieu 4:23–24",
+       "text": "Jésus parcourait toute la Galilée, enseignant dans les synagogues, prêchant la bonne nouvelle du royaume, et guérissant toute maladie et toute infirmité parmi le peuple. Sa renommée se répandit dans toute la Syrie, et on lui amenait tous ceux qui souffraient de maladies et de douleurs de divers genres, des démoniaques, des lunatiques, des paralytiques; et il les guérissait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 8:16–17",
+       "show": "Matthieu 8:16–17",
+       "text": "Le soir, on amena auprès de Jésus plusieurs démoniaques. Il chassa les esprits par sa parole, et il guérit tous les malades, afin que s'accomplît ce qui avait été annoncé par Ésaïe, le prophète: Il a pris nos infirmités, et il s'est chargé de nos maladies."
+      },
+      {
+       "t": "p",
+       "text": "Elder C. Scott Grow, des soixante-dix, l’a dit dans son discours « The Miracle of the Atonement » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ est le grand Guérisseur de notre âme. Quand nous péchons, Satan nous dit que nous sommes perdus. À l’inverse, notre Rédempteur offre la rédemption à tous, quoi que nous ayons fait de mal, même à vous et à moi."
+      },
+      {
+       "t": "p",
+       "text": "Il a pris nos infirmités. C’est pourquoi Il les comprend."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La guérison commence par une main tendue."
+      },
+      {
+       "t": "p",
+       "text": "Une femme dans la foule avait une perte de sang depuis douze ans. Elle avait dépensé tout son argent chez les médecins. Elle allait plus mal, pas mieux. Mais elle croyait. Elle s’est frayé un chemin dans la foule et a touché son vêtement. Ce petit acte de foi a ouvert la porte."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:25–29, 34",
+       "show": "Marc 5:25–29, 34",
+       "text": "Or, il y avait une femme atteinte d'une perte de sang depuis douze ans. Elle avait beaucoup souffert entre les mains de plusieurs médecins, elle avait dépensé tout ce qu'elle possédait, et elle n'avait éprouvé aucun soulagement, mais était allée plutôt en empirant. Ayant entendu parler de Jésus, elle vint dans la foule par derrière, et toucha son vêtement. Car elle disait: Si je puis seulement toucher ses vêtements, je serai guérie. Au même instant la perte de sang s'arrêta, et elle sentit dans son corps qu'elle était guérie de son mal. Mais Jésus lui dit: Ma fille, ta foi t'a sauvée; va en paix, et sois guérie de ton mal."
+      },
+      {
+       "t": "p",
+       "text": "Elder Donald L. Hallstrom, des soixante-dix, a offert ce conseil dans son discours « Turn to the Lord » (titre original anglais), à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté ainsi : sans tarder, tournez-vous vers le Seigneur. Exercez toute la foi que vous avez en Lui. Laissez-Le partager votre fardeau. Permettez à sa grâce d’alléger votre charge. Ne laissez jamais une circonstance terrestre vous handicaper spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Quand nos propres efforts s’épuisent, nous pouvons encore tendre la main. Ce n’est pas de la faiblesse. C’est de la foi."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit ce que personne d’autre ne voit."
+      },
+      {
+       "t": "p",
+       "text": "Une croûte se voit facilement. Un cœur brisé, non. Beaucoup de gens portent un chagrin dont ils ne parlent jamais. Ils sourient et passent à autre chose. Mais le Sauveur voit. Il est venu panser ceux qui ont le cœur brisé, et Ésaïe et le psalmiste l’ont dit bien avant sa venue."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 4:18",
+       "show": "Luc 4:18",
+       "text": "L'Esprit du Seigneur est sur moi, Parce qu'il m'a oint pour annoncer une bonne nouvelle aux pauvres; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la délivrance, Et aux aveugles le recouvrement de la vue, Pour renvoyer libres les opprimés,"
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 147:3",
+       "show": "Psaumes 147:3",
+       "text": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, l’a dit dans son discours « The Atonement Covers All Pain » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que tout ce qui viendra peut être serré dans les bras de Jésus. Toutes les âmes peuvent être guéries par sa puissance. Toute douleur peut être apaisée. En Lui, nous pouvons trouver du repos pour notre âme. Nos circonstances terrestres ne changent peut-être pas tout de suite, mais notre douleur, notre inquiétude, notre souffrance et notre peur peuvent être englouties dans sa paix et son baume guérisseur."
+      },
+      {
+       "t": "p",
+       "text": "Baume guérisseur. Le mot convient. Il apaise avant de guérir."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit la culpabilité que nous portons."
+      },
+      {
+       "t": "p",
+       "text": "La culpabilité est une vieille blessure. Elle peut rester des années, et chaque fois que nous y pensons, elle fait mal. Le Seigneur ne nous a pas laissés seuls avec elle. Il promet de nous guérir quand nous revenons à Lui. Il promet aussi du repos à ceux qui sont fatigués."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 9:13",
+       "show": "3 Néphi 9:13",
+       "text": "Ô vous tous qui êtes épargnés parce que vous étiez plus justes qu’eux, n’allez-vous pas maintenant revenir à moi, et vous repentir de vos péchés, et être convertis, afin que je vous guérisse?"
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, l’a dit dans son discours « Repent … That I May Heal You » (titre original anglais), à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Il a enseigné que le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "Une cicatrice peut rester. Mais la blessure est fermée."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La guérison prend le temps qu’elle prend."
+      },
+      {
+       "t": "p",
+       "text": "On ne peut pas faire pousser la peau plus vite en la regardant. C’est vrai aussi de certaines guérisons dans la vie. Nous prions, et nous attendons. Le Seigneur ne répond pas toujours selon notre calendrier. Mais les Écritures nous disent la fin de l’histoire. La guérison est sous ses ailes, et un jour toutes les larmes seront séchées."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:13",
+       "show": "2 Néphi 25:13",
+       "text": "Voici, ils le crucifieront, et lorsqu’il aura été déposé dans un sépulcre pendant trois jours, il se lèvera d’entre les morts, avec la guérison sous ses ailes; et tous ceux qui croiront en son nom seront sauvés dans le royaume de Dieu. C’est pourquoi, mon âme met ses délices à prophétiser à son sujet, car j’ai vu son jour, et mon cœur exalte son saint nom."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, l’a dit dans son discours « Jesus Christ: The Master Healer » (titre original anglais), à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit connaître ce sentiment, les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais sous-estimée. Il a enseigné que la perspective d’un Père céleste infiniment sage est bien plus large que la nôtre. Alors que nous connaissons nos problèmes et nos souffrances mortels, Il connaît notre progrès et notre potentiel immortels. Si nous prions pour connaître sa volonté et nous y soumettons avec patience et courage, la guérison céleste peut avoir lieu à sa façon et en son temps."
+      },
+      {
+       "t": "p",
+       "text": "La guérison est en cours, même quand nous ne la voyons pas."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il œuvre encore aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur ne s’est pas arrêté quand Il a quitté les rives de la Galilée. Il a rendu visite aux Néphites et leur a demandé qui avait besoin de guérison. Tous ceux qui sont venus, Il les a guéris. Il le demande encore aujourd’hui."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:7–9",
+       "show": "3 Néphi 17:7–9",
+       "text": "En avez-vous parmi vous qui sont malades? Amenez-les ici. En avez-vous qui sont estropiés, ou aveugles, ou boiteux, ou mutilés, ou lépreux, ou qui sont desséchés, qui sont sourds, ou qui sont affligés de toute autre manière? Amenez-les ici et je les guérirai, car j’ai compassion de vous; mes entrailles sont remplies de miséricorde. Car je vois que vous désirez que je vous montre ce que j’ai fait à vos frères à Jérusalem, car je vois que votre foi est suffisante pour que je vous guérisse. Et il arriva que lorsqu’il eut ainsi parlé, toute la multitude, d’un commun accord, s’avança avec ses malades, et ses affligés, et ses estropiés, et avec ses aveugles, et avec ses muets, et avec tous ceux qui étaient affligés de toute autre manière; et il guérit chacun d’eux à mesure qu’on les lui amenait."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, l’a dit dans son discours « We Can Do Better and Be Better » (titre original anglais), à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que trop de gens considèrent le repentir comme une punition, quelque chose à éviter. Mais ce sentiment d’être pénalisé est suscité par Satan. Il essaie de nous empêcher de regarder vers Jésus-Christ, qui se tient les bras ouverts, espérant et désirant nous guérir, nous pardonner, nous purifier, nous fortifier et nous sanctifier."
+      },
+      {
+       "t": "p",
+       "text": "Il ne retient rien. Il se tient les bras ouverts."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié au Sauveur, notre Guérisseur. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "L’homme au bassin de Béthesda",
+    "ref": "John 5:5–9",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Près du bassin de Béthesda gisait une foule de malades, d’aveugles et de boiteux. Un homme y était depuis trente-huit ans. Quand Jésus l’a vu, Il lui a posé une question surprenante."
+     },
+     {
+      "t": "quote",
+      "text": "Là se trouvait un homme malade depuis trente-huit ans. Jésus, l'ayant vu couché, et sachant qu'il était malade depuis longtemps, lui dit: Veux-tu être guéri? Le malade lui répondit: Seigneur, je n'ai personne pour me jeter dans la piscine quand l'eau est agitée, et, pendant que j'y vais, un autre descend avant moi. Lève-toi, lui dit Jésus, prends ton lit, et marche. Aussitôt cet homme fut guéri; il prit son lit, et marcha. C'était un jour de sabbat."
+     },
+     {
+      "t": "p",
+      "text": "Trente-huit ans. Le Sauveur l’a remarqué. Il a demandé : « Veux-tu être guéri ? » Il n’impose la guérison à personne. Il demande. Et quand l’homme a dit oui, à sa façon, le Seigneur l’a guéri."
+     }
+    ],
+    "show": "Jean 5:5–9"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, posez-vous la question du Sauveur. « Veux-tu être guéri ? » Répondez-y honnêtement dans la prière. Deuxièmement, soyez patient avec votre propre guérison et avec celle des autres. Ne pressez pas une personne en deuil. Troisièmement, partagez avec quelqu’un qui en a besoin une chose qui vous a aidé à guérir. Ce peut être un cantique, un passage d’Écriture ou une parole aimable."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ guérit. Je sais qu’Il a guéri en Galilée, et qu’Il guérit maintenant. Je sais qu’Il n’a jamais renoncé à moi. Je sais que, lorsque je me tourne vers Lui, je trouve du repos. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une peau qui guérit lentement sur une cicatrice",
+   "invitations": [
+    "Je vous invite à répondre honnêtement dans la prière à la question du Sauveur : « Veux-tu être guéri ? »",
+    "Je vous invite à être patient avec votre propre guérison et avec celle des autres.",
+    "Je vous invite à partager avec quelqu’un qui en a besoin une chose qui vous a aidé à guérir."
+   ],
+   "blessings": [
+    "Vous serez rendu entier.",
+    "Vous trouverez la paix.",
+    "Quelqu’un sera aidé."
+   ],
+   "closingVerse": {
+    "ref": "James 5:14-15",
+    "text": "Quelqu'un parmi vous est-il malade? Qu'il appelle les anciens de l'Église, et que les anciens prient pour lui, en l'oignant d'huile au nom du Seigneur; la prière de la foi sauvera le malade, et le Seigneur le relèvera; et s'il a commis des péchés, il lui sera pardonné.",
+    "show": "Jacques 5:14–15"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à une infirmière qui travaille de nuit. Tous les autres dorment. Les couloirs sont silencieux. Un patient appuie sur le bouton d’appel à deux heures du matin, effrayé, souffrant. L’infirmière vient. Elle s’assoit. Elle dit : « Je suis là. »"
+    },
+    {
+     "t": "p",
+     "text": "Ce petit geste peut tout signifier. Ce n’est pas un remède. Mais c’est du soin."
+    },
+    {
+     "t": "p",
+     "text": "Le Sauveur est le Guérisseur qui reste toute la nuit. Il est là quand personne d’autre n’est éveillé. Je voudrais en parler aujourd’hui."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Jésus-Christ a guéri les corps, les cœurs et les âmes. Il a guéri ceux qui sont venus à Lui, et ceux qui ont été amenés par des amis. Il guérit encore aujourd’hui. Sa guérison ne ressemble pas toujours à ce que nous espérons, mais elle est toujours réelle. Il reste avec nous pendant les longues nuits, et Il ne part pas avant que l’œuvre soit achevée. Tout ce qu’Il demande, c’est que nous appelions."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il n’était jamais trop occupé pour guérir."
+      },
+      {
+       "t": "p",
+       "text": "Imaginez l’emploi du temps du Seigneur en Galilée. Des foules se pressaient autour de Lui chaque jour. Les gens venaient à toute heure. Et Il les guérissait, un par un. Il ne se lassait pas d’eux. Le prophète Ésaïe avait dit qu’Il prendrait sur Lui nos maladies."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 4:23–24",
+       "show": "Matthieu 4:23–24",
+       "text": "Jésus parcourait toute la Galilée, enseignant dans les synagogues, prêchant la bonne nouvelle du royaume, et guérissant toute maladie et toute infirmité parmi le peuple. Sa renommée se répandit dans toute la Syrie, et on lui amenait tous ceux qui souffraient de maladies et de douleurs de divers genres, des démoniaques, des lunatiques, des paralytiques; et il les guérissait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 8:16–17",
+       "show": "Matthieu 8:16–17",
+       "text": "Le soir, on amena auprès de Jésus plusieurs démoniaques. Il chassa les esprits par sa parole, et il guérit tous les malades, afin que s'accomplît ce qui avait été annoncé par Ésaïe, le prophète: Il a pris nos infirmités, et il s'est chargé de nos maladies."
+      },
+      {
+       "t": "p",
+       "text": "Elder C. Scott Grow, des soixante-dix, l’a enseigné dans son discours « The Miracle of the Atonement » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ est le grand Guérisseur de notre âme. Quand nous péchons, Satan nous dit que nous sommes perdus. À l’inverse, notre Rédempteur offre la rédemption à tous, quoi que nous ayons fait de mal, même à vous et à moi."
+      },
+      {
+       "t": "p",
+       "text": "Le verset dit : « Le soir ». Ils sont venus le soir. La journée était finie. Et Il a quand même guéri."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il répond à celui qui appelle."
+      },
+      {
+       "t": "p",
+       "text": "La femme atteinte d’une perte de sang n’a pas appelé. Elle a seulement tendu la main. Mais le principe est le même. Quand nous nous tournons vers Lui, Il se tourne vers nous. Le Seigneur s’est arrêté pour la chercher et lui parler."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:25–29, 34",
+       "show": "Marc 5:25–29, 34",
+       "text": "Or, il y avait une femme atteinte d'une perte de sang depuis douze ans. Elle avait beaucoup souffert entre les mains de plusieurs médecins, elle avait dépensé tout ce qu'elle possédait, et elle n'avait éprouvé aucun soulagement, mais était allée plutôt en empirant. Ayant entendu parler de Jésus, elle vint dans la foule par derrière, et toucha son vêtement. Car elle disait: Si je puis seulement toucher ses vêtements, je serai guérie. Au même instant la perte de sang s'arrêta, et elle sentit dans son corps qu'elle était guérie de son mal. Mais Jésus lui dit: Ma fille, ta foi t'a sauvée; va en paix, et sois guérie de ton mal."
+      },
+      {
+       "t": "p",
+       "text": "Elder Donald L. Hallstrom, des soixante-dix, a lancé cette invitation dans son discours « Turn to the Lord » (titre original anglais), à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté ainsi : sans tarder, tournez-vous vers le Seigneur. Exercez toute la foi que vous avez en Lui. Laissez-Le partager votre fardeau. Permettez à sa grâce d’alléger votre charge. Ne laissez jamais une circonstance terrestre vous handicaper spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Appuyez sur le bouton d’appel. Il viendra."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il prend soin du cœur."
+      },
+      {
+       "t": "p",
+       "text": "Une partie de la douleur la plus profonde se situe dans le cœur. Une amitié perdue. Un enfant qui est parti. Un rêve qui ne s’est pas réalisé. Le Seigneur le sait. Il est venu guérir ceux qui ont le cœur brisé, et Il panse leurs blessures."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 4:18",
+       "show": "Luc 4:18",
+       "text": "L'Esprit du Seigneur est sur moi, Parce qu'il m'a oint pour annoncer une bonne nouvelle aux pauvres; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la délivrance, Et aux aveugles le recouvrement de la vue, Pour renvoyer libres les opprimés,"
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 147:3",
+       "show": "Psaumes 147:3",
+       "text": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, l’a dit dans son discours « The Atonement Covers All Pain » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que tout ce qui viendra peut être serré dans les bras de Jésus. Toutes les âmes peuvent être guéries par sa puissance. Toute douleur peut être apaisée. En Lui, nous pouvons trouver du repos pour notre âme. Nos circonstances terrestres ne changent peut-être pas tout de suite, mais notre douleur, notre inquiétude, notre souffrance et notre peur peuvent être englouties dans sa paix et son baume guérisseur."
+      },
+      {
+       "t": "p",
+       "text": "Une infirmière ne guérit peut-être pas la maladie. Mais elle s’assoit avec le patient, et cela aide. Le Sauveur fait les deux."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit l’âme."
+      },
+      {
+       "t": "p",
+       "text": "Il y a une sorte de nuit que nous fabriquons nous-mêmes. Nous faisons des erreurs. Nous avons honte. Nous évitons la lumière. Le Seigneur ne nous laisse pas dans cette nuit. Il nous invite à revenir. Il veut nous guérir et nous donner du repos."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 9:13",
+       "show": "3 Néphi 9:13",
+       "text": "Ô vous tous qui êtes épargnés parce que vous étiez plus justes qu’eux, n’allez-vous pas maintenant revenir à moi, et vous repentir de vos péchés, et être convertis, afin que je vous guérisse?"
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, en a témoigné dans son discours « Repent … That I May Heal You » (titre original anglais), à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Il a enseigné que le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "La paix de la conscience. C’est le matin après une dure nuit."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il reste jusqu’au matin."
+      },
+      {
+       "t": "p",
+       "text": "Certains d’entre nous sont au milieu d’une longue nuit en ce moment. Nous avons prié et attendu. Rien n’a changé. Les Écritures disent que le Seigneur viendra avec la guérison. Il se lève, et la guérison est sous ses ailes. Et à la fin, Il essuie toute larme."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:13",
+       "show": "2 Néphi 25:13",
+       "text": "Voici, ils le crucifieront, et lorsqu’il aura été déposé dans un sépulcre pendant trois jours, il se lèvera d’entre les morts, avec la guérison sous ses ailes; et tous ceux qui croiront en son nom seront sauvés dans le royaume de Dieu. C’est pourquoi, mon âme met ses délices à prophétiser à son sujet, car j’ai vu son jour, et mon cœur exalte son saint nom."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, l’a dit dans son discours « Jesus Christ: The Master Healer » (titre original anglais), à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit connaître ce sentiment, les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais sous-estimée. Il a enseigné que la perspective d’un Père céleste infiniment sage est bien plus large que la nôtre. Alors que nous connaissons nos problèmes et nos souffrances mortels, Il connaît notre progrès et notre potentiel immortels. Si nous prions pour connaître sa volonté et nous y soumettons avec patience et courage, la guérison céleste peut avoir lieu à sa façon et en son temps."
+      },
+      {
+       "t": "p",
+       "text": "Nos prières ne sont jamais ignorées. Il est de garde la nuit, et Il est toujours avec nous."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il est ici maintenant."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a demandé aux Néphites d’amener ceux qui étaient malades. Il nous le demande encore aujourd’hui. Si vous connaissez quelqu’un qui souffre, amenez-le à Lui. Si c’est vous, venez vous-même."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:7–9",
+       "show": "3 Néphi 17:7–9",
+       "text": "En avez-vous parmi vous qui sont malades? Amenez-les ici. En avez-vous qui sont estropiés, ou aveugles, ou boiteux, ou mutilés, ou lépreux, ou qui sont desséchés, qui sont sourds, ou qui sont affligés de toute autre manière? Amenez-les ici et je les guérirai, car j’ai compassion de vous; mes entrailles sont remplies de miséricorde. Car je vois que vous désirez que je vous montre ce que j’ai fait à vos frères à Jérusalem, car je vois que votre foi est suffisante pour que je vous guérisse. Et il arriva que lorsqu’il eut ainsi parlé, toute la multitude, d’un commun accord, s’avança avec ses malades, et ses affligés, et ses estropiés, et avec ses aveugles, et avec ses muets, et avec tous ceux qui étaient affligés de toute autre manière; et il guérit chacun d’eux à mesure qu’on les lui amenait."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, l’a enseigné dans son discours « We Can Do Better and Be Better » (titre original anglais), à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que trop de gens considèrent le repentir comme une punition, quelque chose à éviter. Mais ce sentiment d’être pénalisé est suscité par Satan. Il essaie de nous empêcher de regarder vers Jésus-Christ, qui se tient les bras ouverts, espérant et désirant nous guérir, nous pardonner, nous purifier, nous fortifier et nous sanctifier."
+      },
+      {
+       "t": "p",
+       "text": "Il n’est pas loin. Il est le plus proche."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié au Sauveur, notre Guérisseur. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Bartimée l’aveugle",
+    "ref": "Mark 10:46–52",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Bartimée était assis au bord de la route à la sortie de Jéricho, et mendiait. Quand il a entendu que Jésus passait, il a crié pour demander pitié. On lui a dit de se taire. Il a crié plus fort."
+     },
+     {
+      "t": "quote",
+      "text": "Ils arrivèrent à Jéricho. Et, lorsque Jésus en sortit, avec ses disciples et une assez grande foule, le fils de Timée, Bartimée, mendiant aveugle, était assis au bord du chemin. Il entendit que c'était Jésus de Nazareth, et il se mit à crier; Fils de David, Jésus aie pitié de moi! Plusieurs le reprenaient, pour le faire taire; mais il criait beaucoup plus fort; Fils de David, aie pitié de moi! Jésus s'arrêta, et dit: Appelez-le. Ils appelèrent l'aveugle, en lui disant: Prends courage, lève-toi, il t'appelle. L'aveugle jeta son manteau, et, se levant d'un bond, vint vers Jésus. Jésus, prenant la parole, lui dit: Que veux-tu que je te fasse? Rabbouni, lui répondit l'aveugle, que je recouvre la vue. Et Jésus lui dit: Va, ta foi t'a sauvé. Aussitôt il recouvra la vue, et suivit Jésus dans le chemin."
+     },
+     {
+      "t": "p",
+      "text": "La foule lui disait de se taire. Le Seigneur s’est arrêté. Il l’a appelé. Il lui a demandé ce qu’il voulait. Puis Il l’a guéri. Quand d’autres nous disent de nous taire sur notre douleur, le Sauveur s’arrête encore pour écouter."
+     }
+    ],
+    "show": "Marc 10:46–52"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, ce soir, dites au Seigneur quelque chose que vous gardez en vous. Ne vous souciez pas de la façon dont cela sonne. Deuxièmement, soyez un ami de la nuit pour quelqu’un cette semaine. Un message, un appel, une visite. Dites : « Je suis là. » Troisièmement, quand vous avez peur, souvenez-vous de Bartimée. Criez. Le Seigneur s’arrêtera."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est un Guérisseur qui reste. Je sais qu’Il entend chaque prière, même les silencieuses. Je sais qu’Il apporte la paix au cœur troublé. Je sais qu’Il nous aime chacun, et qu’Il n’est jamais loin. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une infirmière qui reste toute la nuit",
+   "invitations": [
+    "Je vous invite à dire au Seigneur ce soir quelque chose que vous gardez en vous.",
+    "Je vous invite à être un ami pour quelqu’un cette semaine par un message, un appel ou une visite.",
+    "Je vous invite à crier vers Lui quand vous avez peur."
+   ],
+   "blessings": [
+    "Il s’arrêtera et vous entendra.",
+    "Quelqu’un sentira qu’il n’est pas seul.",
+    "Vous sentirez sa sollicitude."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 41:10",
+    "text": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante.",
+    "show": "Ésaïe 41:10"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez une chambre de malade la nuit. Les rideaux sont tirés. L’air est lourd. Puis quelqu’un allume une bougie. Elle ne remplit pas la pièce de lumière du soleil. Mais l’obscurité n’est plus complète. Le malade peut voir le visage d’un être cher, et cela change tout."
+    },
+    {
+     "t": "p",
+     "text": "Le Sauveur est cette lumière dans nos chambres les plus difficiles. Il n’ôte pas toujours la nuit d’un coup. Mais Il est là, et nous ne sommes pas seuls."
+    },
+    {
+     "t": "p",
+     "text": "Je voudrais parler de Jésus-Christ comme du Guérisseur."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Sauveur a guéri beaucoup de gens en Terre sainte, et Il guérit des gens aujourd’hui. Il guérit les corps, les cœurs brisés et les âmes troublées. Parfois la guérison est rapide. Souvent elle vient lentement, en son temps. Mais elle est réelle. Il nous invite à venir à Lui, et Il ne renvoie jamais personne."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il a guéri chaque personne qui est venue."
+      },
+      {
+       "t": "p",
+       "text": "Les Écritures ne disent pas qu’Il en a guéri quelques-uns. Elles disent qu’Il a guéri toute maladie. Quand le soir est venu, on Lui a amené les malades, et personne n’est rentré sans être touché. Matthieu dit que cela accomplissait ce qu’Ésaïe avait dit. Le Messie porterait nos maladies."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 4:23–24",
+       "show": "Matthieu 4:23–24",
+       "text": "Jésus parcourait toute la Galilée, enseignant dans les synagogues, prêchant la bonne nouvelle du royaume, et guérissant toute maladie et toute infirmité parmi le peuple. Sa renommée se répandit dans toute la Syrie, et on lui amenait tous ceux qui souffraient de maladies et de douleurs de divers genres, des démoniaques, des lunatiques, des paralytiques; et il les guérissait."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 8:16–17",
+       "show": "Matthieu 8:16–17",
+       "text": "Le soir, on amena auprès de Jésus plusieurs démoniaques. Il chassa les esprits par sa parole, et il guérit tous les malades, afin que s'accomplît ce qui avait été annoncé par Ésaïe, le prophète: Il a pris nos infirmités, et il s'est chargé de nos maladies."
+      },
+      {
+       "t": "p",
+       "text": "Elder C. Scott Grow, des soixante-dix, l’a dit dans son discours « The Miracle of the Atonement » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Jésus-Christ est le grand Guérisseur de notre âme. Quand nous péchons, Satan nous dit que nous sommes perdus. À l’inverse, notre Rédempteur offre la rédemption à tous, quoi que nous ayons fait de mal, même à vous et à moi."
+      },
+      {
+       "t": "p",
+       "text": "Personne n’est allé trop loin. Cela vous inclut, vous et moi."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il répond à la foi, même tremblante."
+      },
+      {
+       "t": "p",
+       "text": "La femme qui a touché son vêtement avait peur. Elle n’a pas demandé d’attention. Elle a seulement espéré. Et cela a suffi. Il s’est retourné, Il l’a vue, et Il l’a appelée sa fille."
+      },
+      {
+       "t": "verse",
+       "ref": "Mark 5:25–29, 34",
+       "show": "Marc 5:25–29, 34",
+       "text": "Or, il y avait une femme atteinte d'une perte de sang depuis douze ans. Elle avait beaucoup souffert entre les mains de plusieurs médecins, elle avait dépensé tout ce qu'elle possédait, et elle n'avait éprouvé aucun soulagement, mais était allée plutôt en empirant. Ayant entendu parler de Jésus, elle vint dans la foule par derrière, et toucha son vêtement. Car elle disait: Si je puis seulement toucher ses vêtements, je serai guérie. Au même instant la perte de sang s'arrêta, et elle sentit dans son corps qu'elle était guérie de son mal. Mais Jésus lui dit: Ma fille, ta foi t'a sauvée; va en paix, et sois guérie de ton mal."
+      },
+      {
+       "t": "p",
+       "text": "Elder Donald L. Hallstrom, des soixante-dix, a donné ce conseil dans son discours « Turn to the Lord » (titre original anglais), à la conférence générale d’avril 2010."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté ainsi : sans tarder, tournez-vous vers le Seigneur. Exercez toute la foi que vous avez en Lui. Laissez-Le partager votre fardeau. Permettez à sa grâce d’alléger votre charge. Ne laissez jamais une circonstance terrestre vous handicaper spirituellement."
+      },
+      {
+       "t": "p",
+       "text": "Allumez une bougie de foi. Il vous y rejoindra."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il console ceux qui ont le cœur brisé."
+      },
+      {
+       "t": "p",
+       "text": "Certaines blessures ne se voient pas sur un dossier. Un décès dans la famille. Une promesse brisée. Une longue saison de solitude. Le Sauveur est venu pour celles-ci aussi. Il est venu guérir ceux qui ont le cœur brisé et panser les blessures."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 4:18",
+       "show": "Luc 4:18",
+       "text": "L'Esprit du Seigneur est sur moi, Parce qu'il m'a oint pour annoncer une bonne nouvelle aux pauvres; Il m'a envoyé pour guérir ceux qui ont le cœur brisé, Pour proclamer aux captifs la délivrance, Et aux aveugles le recouvrement de la vue, Pour renvoyer libres les opprimés,"
+      },
+      {
+       "t": "verse",
+       "ref": "Psalms 147:3",
+       "show": "Psaumes 147:3",
+       "text": "Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures."
+      },
+      {
+       "t": "p",
+       "text": "Elder Kent F. Richards, des soixante-dix, l’a dit dans son discours « The Atonement Covers All Pain » (titre original anglais), à la conférence générale d’avril 2011."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que tout ce qui viendra peut être serré dans les bras de Jésus. Toutes les âmes peuvent être guéries par sa puissance. Toute douleur peut être apaisée. En Lui, nous pouvons trouver du repos pour notre âme. Nos circonstances terrestres ne changent peut-être pas tout de suite, mais notre douleur, notre inquiétude, notre souffrance et notre peur peuvent être englouties dans sa paix et son baume guérisseur."
+      },
+      {
+       "t": "p",
+       "text": "La pièce peut rester la même. Mais nous n’y sommes plus seuls."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il soulève le poids du péché."
+      },
+      {
+       "t": "p",
+       "text": "La culpabilité est lourde. Elle rend la pièce petite et sombre. Mais le Seigneur nous en appelle. Il nous demande de revenir, et promet de nous guérir. Il offre aussi un joug plus léger."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 9:13",
+       "show": "3 Néphi 9:13",
+       "text": "Ô vous tous qui êtes épargnés parce que vous étiez plus justes qu’eux, n’allez-vous pas maintenant revenir à moi, et vous repentir de vos péchés, et être convertis, afin que je vous guérisse?"
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen, du Collège des douze apôtres, l’a dit dans son discours « Repent … That I May Heal You » (titre original anglais), à la conférence générale d’octobre 2009."
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Il a enseigné que le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "Désireux. Il n’est pas réticent. Il est désireux."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit en son temps."
+      },
+      {
+       "t": "p",
+       "text": "Une bougie brûle lentement. Elle ne presse pas l’aube. Mais elle continue de brûler jusqu’à ce que le matin vienne. Les Écritures promettent que la guérison est sous ses ailes, et qu’un jour Il essuiera toute larme."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 25:13",
+       "show": "2 Néphi 25:13",
+       "text": "Voici, ils le crucifieront, et lorsqu’il aura été déposé dans un sépulcre pendant trois jours, il se lèvera d’entre les morts, avec la guérison sous ses ailes; et tous ceux qui croiront en son nom seront sauvés dans le royaume de Dieu. C’est pourquoi, mon âme met ses délices à prophétiser à son sujet, car j’ai vu son jour, et mon cœur exalte son saint nom."
+      },
+      {
+       "t": "verse",
+       "ref": "Revelation 21:4",
+       "show": "Apocalypse 21:4",
+       "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, l’a dit dans son discours « Jesus Christ: The Master Healer » (titre original anglais), à la conférence générale d’octobre 2005."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit connaître ce sentiment, les craintes et les larmes de tels moments. Mais il sait aussi que nos prières ne sont jamais ignorées et que notre foi n’est jamais sous-estimée. Il a enseigné que la perspective d’un Père céleste infiniment sage est bien plus large que la nôtre. Alors que nous connaissons nos problèmes et nos souffrances mortels, Il connaît notre progrès et notre potentiel immortels. Si nous prions pour connaître sa volonté et nous y soumettons avec patience et courage, la guérison céleste peut avoir lieu à sa façon et en son temps."
+      },
+      {
+       "t": "p",
+       "text": "À sa façon et en son temps. Nous pouvons lui faire confiance."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il guérit encore."
+      },
+      {
+       "t": "p",
+       "text": "Quand le Sauveur a rendu visite aux Néphites, Il n’a pas seulement enseigné. Il a guéri. Il a demandé qu’on Lui amène les malades, et Il les a tous guéris. Cette invitation n’a pas expiré."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 17:7–9",
+       "show": "3 Néphi 17:7–9",
+       "text": "En avez-vous parmi vous qui sont malades? Amenez-les ici. En avez-vous qui sont estropiés, ou aveugles, ou boiteux, ou mutilés, ou lépreux, ou qui sont desséchés, qui sont sourds, ou qui sont affligés de toute autre manière? Amenez-les ici et je les guérirai, car j’ai compassion de vous; mes entrailles sont remplies de miséricorde. Car je vois que vous désirez que je vous montre ce que j’ai fait à vos frères à Jérusalem, car je vois que votre foi est suffisante pour que je vous guérisse. Et il arriva que lorsqu’il eut ainsi parlé, toute la multitude, d’un commun accord, s’avança avec ses malades, et ses affligés, et ses estropiés, et avec ses aveugles, et avec ses muets, et avec tous ceux qui étaient affligés de toute autre manière; et il guérit chacun d’eux à mesure qu’on les lui amenait."
+      },
+      {
+       "t": "p",
+       "text": "Le président Russell M. Nelson, président de l’Église, l’a dit dans son discours « We Can Do Better and Be Better » (titre original anglais), à la conférence générale d’avril 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que trop de gens considèrent le repentir comme une punition, quelque chose à éviter. Mais ce sentiment d’être pénalisé est suscité par Satan. Il essaie de nous empêcher de regarder vers Jésus-Christ, qui se tient les bras ouverts, espérant et désirant nous guérir, nous pardonner, nous purifier, nous fortifier et nous sanctifier."
+      },
+      {
+       "t": "p",
+       "text": "Les bras ouverts. C’est ainsi qu’Il nous attend."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié au Sauveur, notre Guérisseur. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus guérit Malchus",
+    "ref": "Luke 22:50–51",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Cela s’est passé la nuit de son arrestation. Le Sauveur allait être emmené. Il allait souffrir et mourir. Et pourtant, au milieu de cette heure terrible, Il s’est arrêté pour guérir un ennemi."
+     },
+     {
+      "t": "quote",
+      "text": "Et l'un d'eux frappa le serviteur du souverain sacrificateur, et lui emporta l'oreille droite. Mais Jésus, prenant la parole, dit: Laissez, arrêtez! Et, ayant touché l'oreille de cet homme, il le guérit."
+     },
+     {
+      "t": "p",
+      "text": "L’homme faisait partie de la foule venue L’arrêter. Jean nous dit qu’il s’appelait Malchus. Le Seigneur avait toutes les raisons de ne penser qu’à Lui-même. Au contraire, Il a tendu la main et guéri. Sa miséricorde atteint même ceux qui sont contre Lui."
+     }
+    ],
+    "show": "Luc 22:50–51"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, nommez une blessure que vous portez, et portez-la au Seigneur dans la prière cette semaine. Deuxièmement, soyez une lumière pour quelqu’un dans une pièce sombre. Rendez-lui visite, appelez-le ou restez avec lui. Troisièmement, pensez à quelqu’un qui vous a fait du tort. Demandez au Seigneur de vous aider à lui souhaiter du bien, comme Il a guéri celui qui est venu L’arrêter."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est la lumière dans nos pièces les plus sombres. Je sais qu’Il guérit, à sa façon et en son temps. Je sais que ses bras sont ouverts à nous tous. Je sais qu’Il vit et qu’Il nous aime. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une bougie dans une chambre de malade",
+   "invitations": [
+    "Je vous invite à porter au Seigneur cette semaine une blessure que vous portez.",
+    "Je vous invite à être une lumière pour quelqu’un dans une pièce sombre.",
+    "Je vous invite à demander au Seigneur de vous aider à souhaiter du bien à quelqu’un qui vous a fait du tort."
+   ],
+   "blessings": [
+    "Vous serez consolé.",
+    "Quelqu’un se sentira moins seul.",
+    "Votre cœur sera guéri."
+   ],
+   "closingVerse": {
+    "ref": "Psalm 46:1-2",
+    "text": "Au chef des chantres. Des fils de Koré. Sur alamoth. Cantique. Dieu est pour nous un refuge et un appui, Un secours qui ne manque jamais dans la détresse. C'est pourquoi nous sommes sans crainte quand la terre est bouleversée, Et que les montagnes chancellent au cœur des mers,",
+    "show": "Psaumes 46:1–2"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder C. Scott Grow",
+    "Talk": "« The Miracle of the Atonement » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2011 ; Ensign ou Liahona, mai 2011, 109"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Elder Donald L. Hallstrom",
+    "Talk": "« Turn to the Lord » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2010 ; Ensign ou Liahona, mai 2010, 80"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Elder Kent F. Richards",
+    "Talk": "« The Atonement Covers All Pain » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2011 ; Ensign ou Liahona, mai 2011, 16"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Neil L. Andersen",
+    "Talk": "« Repent … That I May Heal You » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2009 ; Ensign ou Liahona, novembre 2009, 40–41"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Russell M. Nelson",
+    "Talk": "« Jesus Christ: The Master Healer » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2005 ; Ensign ou Liahona, novembre 2005, 86"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Le président Russell M. Nelson",
+    "Talk": "« We Can Do Better and Be Better » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2019 ; Ensign ou Liahona, mai 2019, 67"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un médecin qui se déplace à domicile",
+    "Story": "L’homme descendu par le toit",
+    "Reference": "Marc 2:3–5, 11–12"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un os remis en place dans un plâtre",
+    "Story": "Les dix lépreux",
+    "Reference": "Luc 17:12–19"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une peau qui guérit lentement sur une cicatrice",
+    "Story": "L’homme au bassin de Béthesda",
+    "Reference": "Jean 5:5–9"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Une infirmière qui reste toute la nuit",
+    "Story": "Bartimée l’aveugle",
+    "Reference": "Marc 10:46–52"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une bougie dans une chambre de malade",
+    "Story": "Jésus guérit Malchus",
+    "Reference": "Luc 22:50–51"
+   }
+  ],
+  "verses": "Matthieu 4:23–24; Matthieu 8:16–17; Marc 5:25–29, 34; Luc 4:18; Psaumes 147:3; 3 Néphi 9:13; Matthieu 11:28–30; 2 Néphi 25:13; Apocalypse 21:4; 3 Néphi 17:7–9. Versets des récits : Marc 2:3–5, 11–12; Luc 17:12–19; Jean 5:5–9; Marc 10:46–52; Luc 22:50–51."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

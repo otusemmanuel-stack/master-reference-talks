@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 38,
- "count": 87,
+ "indexVersion": 39,
+ "count": 89,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -699,6 +699,22 @@
    "order": null,
    "file": "fr/the-sacrament.json",
    "bytes": 90275
+  },
+  {
+   "id": "the-savior-as-healer",
+   "title": "Le Sauveur, notre Guérisseur",
+   "phase": null,
+   "order": null,
+   "file": "fr/the-savior-as-healer.json",
+   "bytes": 87257
+  },
+  {
+   "id": "the-second-coming",
+   "title": "Le second avènement",
+   "phase": null,
+   "order": null,
+   "file": "fr/the-second-coming.json",
+   "bytes": 85808
   }
  ]
 }
