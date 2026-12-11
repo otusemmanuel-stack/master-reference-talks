@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 37,
- "count": 85,
+ "indexVersion": 38,
+ "count": 87,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -683,6 +683,22 @@
    "order": null,
    "file": "fr/the-birth-of-the-savior.json",
    "bytes": 91160
+  },
+  {
+   "id": "the-resurrection",
+   "title": "La Résurrection",
+   "phase": null,
+   "order": null,
+   "file": "fr/the-resurrection.json",
+   "bytes": 98370
+  },
+  {
+   "id": "the-sacrament",
+   "title": "La sainte-cène",
+   "phase": null,
+   "order": null,
+   "file": "fr/the-sacrament.json",
+   "bytes": 90275
   }
  ]
 }

@@ -1,0 +1,1525 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "the-sacrament",
+ "title": "La sainte-cène",
+ "phase": null,
+ "order": null,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à la table du dîner de votre famille. C’est plus qu’un endroit où manger. C’est l’endroit où l’on s’assoit ensemble. On parle. On rit. On se souvient les uns des autres. Même un jour difficile, la table ramène tout le monde."
+    },
+    {
+     "t": "p",
+     "text": "Chaque dimanche, le Seigneur dresse une table pour nous. Un petit morceau de pain. Une petite coupe d’eau. Cela paraît simple. Mais c’est l’un des moments les plus sacrés de la semaine."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de la sainte-cène. Ce qu’elle est, pourquoi le Sauveur l’a donnée et ce qu’elle peut faire pour nous."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La sainte-cène est la façon dont nous nous souvenons de Jésus-Christ. Chaque semaine, nous mangeons le pain et buvons l’eau en souvenir de son corps et de son sang. Nous renouvelons nos alliances. Nous sommes purifiés et pardonnés. On nous promet que son Esprit sera avec nous. C’est un don à recevoir, et non seulement un rituel à subir. Si nous venons prêts, elle change la semaine qui vient."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous le faisons pour nous souvenir de Lui."
+      },
+      {
+       "t": "p",
+       "text": "La nuit avant sa mort, Jésus a mangé avec ses apôtres. Il a rompu le pain. Il leur a passé la coupe. Il leur a demandé de le refaire encore et encore, pour qu’ils n’oublient pas. Après sa Résurrection, Il a fait la même invitation aux Néphites."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:19–20",
+       "show": "Luc 22:19–20",
+       "text": "Ensuite il prit du pain; et, après avoir rendu grâces, il le rompit, et le leur donna, en disant: Ceci est mon corps, qui est donné pour vous; faites ceci en mémoire de moi. Il prit de même la coupe, après le souper, et la leur donna, en disant: Cette coupe est la nouvelle alliance en mon sang, qui est répandu pour vous."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:7",
+       "show": "3 Néphi 18:7",
+       "text": "Et cela, vous le ferez en souvenir de mon corps, que je vous ai montré. Et ce sera un témoignage pour le Père que vous vous souvenez toujours de moi. Et si vous vous souvenez toujours de moi, vous aurez mon Esprit avec vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « To Always Remember Him » (titre original anglais), paru dans l’Ensign d’avril 2011. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que nous devrions d’abord mettre en place ce qui nous permet de toujours nous souvenir de Lui : la prière fréquente et l’étude des Écritures, l’étude réfléchie des enseignements des apôtres, la préparation hebdomadaire pour prendre la sainte-cène dignement, le culte du dimanche, et le fait de noter et de nous rappeler ce que l’Esprit et l’expérience nous enseignent sur la condition de disciple."
+      },
+      {
+       "t": "p",
+       "text": "Se souvenir est quelque chose que nous faisons exprès. La sainte-cène est l’un des moyens qu’Il nous a donnés pour le faire."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous renouvelons nos alliances."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous avons été baptisés, nous avons fait des promesses. La sainte-cène est l’endroit où nous disons de nouveau oui à ces promesses. Les prières disent ce que nous promettons. Nous sommes disposés à prendre sur nous son nom. Nous nous souviendrons toujours de Lui. Nous garderons ses commandements."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 4:3",
+       "show": "Moroni 4:3",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 5:2",
+       "show": "Moroni 5:2",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce vin pour l’âme de tous ceux qui en boivent, afin qu’ils le fassent en souvenir du sang de ton Fils, qui a été versé pour eux, afin qu’ils te témoignent, ô Dieu, Père éternel, qu’ils se souviennent toujours de lui, et qu’ils aient son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson l’a dit dans son discours « Born of God » (titre original anglais), à la conférence générale d’octobre 1985."
+      },
+      {
+       "t": "p",
+       "text": "Il a décrit des disciples fidèles : presque chaque semaine, ils prennent la sainte-cène et témoignent de nouveau à leur Père éternel qu’ils sont disposés à prendre sur eux le nom de son Fils, à se souvenir toujours de Lui et à garder ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez le mot « de nouveau ». Chaque semaine, nous recommençons, avec la même promesse et le même Sauveur."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous sommes purifiés."
+      },
+      {
+       "t": "p",
+       "text": "La sainte-cène ne concerne pas seulement ce que nous promettons. Elle concerne aussi ce que le Seigneur donne. Quand nous venons avec un cœur brisé et un esprit contrit, Il renouvelle la purification que nous avons d’abord reçue au baptême. Le sang du Sauveur a été répandu « pour la rémission des péchés »."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 26:26–28",
+       "show": "Matthieu 26:26–28",
+       "text": "Pendant qu'ils mangeaient, Jésus prit du pain; et, après avoir rendu grâces, il le rompit, et le donna aux disciples, en disant: Prenez, mangez, ceci est mon corps. Il prit ensuite une coupe; et, après avoir rendu grâces, il la leur donna, en disant: Buvez-en tous; car ceci est mon sang, le sang de l'alliance, qui est répandu pour plusieurs, pour la rémission des péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:8–9",
+       "show": "Doctrine et Alliances 59:8–9",
+       "text": "Tu offriras un sacrifice en justice au Seigneur, ton Dieu, celui d’un cœur brisé et d’un esprit contrit. Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, l’a dit dans son discours « The Aaronic Priesthood and the Sacrament » (titre original anglais), à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons le commandement de nous repentir de nos péchés, de venir au Seigneur avec un cœur brisé et un esprit contrit, et de prendre la sainte-cène en respectant ses alliances. Quand nous renouvelons ainsi nos alliances baptismales, le Seigneur renouvelle l’effet purificateur de notre baptême."
+      },
+      {
+       "t": "p",
+       "text": "Nous n’avons pas à porter les erreurs de la semaine dernière dans la semaine suivante. Voilà ce que la sainte-cène offre."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Son Esprit nous est promis."
+      },
+      {
+       "t": "p",
+       "text": "Les prières se terminent par une promesse : afin qu’ils aient toujours son Esprit avec eux. Quand le Sauveur a donné la sainte-cène aux Néphites, ils ont été remplis. Ils l’ont senti. Ils ont crié leur louange."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 20:8–9",
+       "show": "3 Néphi 20:8–9",
+       "text": "Et il leur dit: Celui qui mange ce pain, mange de mon corps pour son âme; et celui qui boit de ce vin, boit de mon sang pour son âme; et son âme n’aura jamais faim ni soif, mais sera rassasiée. Alors, quand toute la multitude eut mangé et bu, voici, elle fut remplie de l’Esprit; et elle cria d’une seule voix et rendit gloire à Jésus, qu’elle voyait et entendait."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, l’a dit dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté à nous qualifier pour la promesse de notre Sauveur que, en prenant la sainte-cène, nous serons rassasiés (voir 3 Néphi 20:8 ; voir aussi 3 Néphi 18:9), c’est-à-dire remplis de l’Esprit (voir 3 Néphi 20:9). Il a enseigné que cet Esprit, le Saint-Esprit, est notre consolateur, notre guide d’orientation, notre communicateur, notre interprète, notre témoin et notre purificateur, notre guide infaillible et notre sanctificateur pour notre voyage mortel vers la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Un consolateur. Un guide d’orientation. Un guide infaillible. Voilà ce qui est offert chaque dimanche."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous nous préparons."
+      },
+      {
+       "t": "p",
+       "text": "Paul a dit aux Corinthiens de prendre la sainte-cène avec soin. Il ne voulait pas dire que nous devons être parfaits. Il voulait dire que nous devons réfléchir à ce que nous faisons. Regardez votre vie. Remarquez ce qui doit être réparé. Puis venez."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:27–29",
+       "show": "1 Corinthiens 11:27–29",
+       "text": "C'est pourquoi celui qui mangera le pain ou boira la coupe du Seigneur indignement, sera coupable envers le corps et le sang du Seigneur. Que chacun donc s'éprouve soi-même, et qu'ainsi il mange du pain et boive de la coupe; car celui qui mange et boit sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jay E. Jensen, des soixante-dix, l’a raconté dans son discours « Arms of Safety » (titre original anglais), à la conférence générale d’octobre 2008. Il parlait d’un jeune homme qu’il avait aidé, comme évêque, à se repentir. Au bout d’un temps, le jeune homme a pu prendre de nouveau la sainte-cène."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que, assis sur l’estrade pendant cette réunion de sainte-cène, ses yeux ont été attirés par le jeune homme qui prenait maintenant la sainte-cène dignement. Il a vu des bras de miséricorde, d’amour et de sécurité l’entourer pendant que la guérison de l’Expiation réchauffait son âme et allégeait son fardeau, ce qui a produit le pardon, la paix et le bonheur promis."
+      },
+      {
+       "t": "p",
+       "text": "Se préparer n’est pas une question de peur. C’est faire de la place à la miséricorde."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous avons besoin de Lui chaque semaine."
+      },
+      {
+       "t": "p",
+       "text": "Nous avons faim encore et encore. Le corps a besoin de nourriture chaque jour. L’esprit a besoin de nourriture, lui aussi. Jésus s’est appelé le pain de vie. La sainte-cène est un repas hebdomadaire pour l’âme."
+      },
+      {
+       "t": "verse",
+       "ref": "John 6:35",
+       "show": "Jean 6:35",
+       "text": "Jésus leur dit: Je suis le pain de vie. Celui qui vient à moi n'aura jamais faim, et celui qui croit en moi n'aura jamais soif."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, l’a dit dans son discours « Out of Darkness into His Marvelous Light » (titre original anglais), à la conférence générale d’avril 2002."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la lumière spirituelle du Saint-Esprit est présente, les ténèbres de Satan s’en vont. Si nous laissons la lumière de l’Esprit vaciller ou s’éteindre en n’observant pas les commandements, en ne prenant pas la sainte-cène, en ne priant pas ou en n’étudiant pas les Écritures, les ténèbres de l’adversaire entreront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "La lumière de l’Esprit ne reste pas allumée toute seule. Nous la gardons allumée en revenant à la table."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié à la sainte-cène. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jésus donne la sainte-cène aux Néphites",
+    "ref": "3 Nephi 18:1–5",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Après sa Résurrection, Jésus a rendu visite aux Néphites au temple d’Abondance. Il les a instruits. Puis Il a demandé du pain et du vin. Il voulait qu’ils connaissent cette ordonnance par eux-mêmes."
+     },
+     {
+      "t": "quote",
+      "text": "Et il arriva que Jésus commanda à ses disciples de lui apporter du pain et du vin. Et tandis qu’ils étaient partis chercher du pain et du vin, il commanda à la multitude de s’asseoir par terre. Et lorsque les disciples furent venus avec du pain et du vin, il prit le pain, et le rompit, et le bénit; et il en donna aux disciples et leur commanda de manger. Et lorsqu’ils eurent mangé et furent rassasiés, il leur commanda d’en donner à la multitude. Et lorsque la multitude eut mangé et fut rassasiée, il dit aux disciples: Voici, il y en aura un qui sera ordonné parmi vous, et je lui donnerai le pouvoir de rompre le pain et de le bénir, et de le donner au peuple de mon Église, à tous ceux qui croiront et seront baptisés en mon nom."
+     },
+     {
+      "t": "p",
+      "text": "Regardez comment Il a fait. Il a pris le pain, Il l’a rompu et Il l’a béni. Il l’a donné d’abord à ses disciples, et ils l’ont donné à tous les autres. C’est le même modèle que nous suivons aujourd’hui."
+     }
+    ],
+    "show": "3 Néphi 18:1–5"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, ce dimanche, arrivez quelques minutes en avance. Asseyez-vous tranquillement. Pensez à la semaine qui vient de passer. Demandez-vous ce que vous aimeriez laisser derrière vous. Deuxièmement, écoutez les prières de la sainte-cène, mot pour mot. Remarquez ce que vous promettez et ce qui vous est promis. Troisièmement, choisissez une chose à faire cette semaine pour tenir votre promesse de vous souvenir de Lui. Ce pourrait être une prière le soir ou un verset le matin."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la sainte-cène est un don saint du Sauveur. Je sais qu’Il est le pain de vie. Quand j’en prends avec un cœur sincère, je me sens pardonné et je me sens plus proche de Lui. Je suis reconnaissant d’avoir un moyen de recommencer chaque semaine. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une table de famille",
+   "invitations": [
+    "Je vous invite à arriver quelques minutes en avance ce dimanche et à vous asseoir tranquillement.",
+    "Je vous invite à écouter les prières de la sainte-cène mot pour mot.",
+    "Je vous invite à choisir une chose à faire cette semaine pour tenir votre promesse de vous souvenir de Lui."
+   ],
+   "blessings": [
+    "Vous sentirez l’Esprit.",
+    "Vous saurez ce que vous promettez et ce qui vous est promis.",
+    "Vous aurez toujours son Esprit avec vous."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 20:77",
+    "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen.",
+    "show": "Doctrine et Alliances 20:77"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "La plupart d’entre nous savent ce que c’est quand la batterie d’un téléphone est presque vide. Il s’assombrit. Il ralentit. Puis il s’éteint au pire moment. Alors nous le branchons. Pas une fois par an. Chaque jour, et parfois plus."
+    },
+    {
+     "t": "p",
+     "text": "Notre esprit fonctionne un peu ainsi. La vie le vide. Le stress, l’inquiétude, les petites erreurs et le bruit du monde nous usent. Nous avons besoin d’être reconnectés, encore et encore."
+    },
+    {
+     "t": "p",
+     "text": "La sainte-cène est la façon dont le Seigneur nous aide à le faire. Je voudrais en parler aujourd’hui."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Chaque semaine, nous prenons du pain et de l’eau en souvenir du corps et du sang du Sauveur. Ce faisant, nous Lui faisons des promesses, et Il nous en fait. Il pardonne. Il fortifie. Il envoie son Esprit. La sainte-cène a été donnée par le Sauveur Lui-même, et nous devrions la traiter comme la partie la plus importante de notre semaine. C’est là que nous revenons à Lui."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "C’est ainsi que nous nous souvenons."
+      },
+      {
+       "t": "p",
+       "text": "Le mot que le Sauveur a employé encore et encore est « souvenir ». Il savait avec quelle facilité nous oublions. Alors Il nous a donné une façon simple de Le garder à l’esprit. Il l’a donnée à ses apôtres à Jérusalem, puis au peuple des Amériques."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:19–20",
+       "show": "Luc 22:19–20",
+       "text": "Ensuite il prit du pain; et, après avoir rendu grâces, il le rompit, et le leur donna, en disant: Ceci est mon corps, qui est donné pour vous; faites ceci en mémoire de moi. Il prit de même la coupe, après le souper, et la leur donna, en disant: Cette coupe est la nouvelle alliance en mon sang, qui est répandu pour vous."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:7",
+       "show": "3 Néphi 18:7",
+       "text": "Et cela, vous le ferez en souvenir de mon corps, que je vous ai montré. Et ce sera un témoignage pour le Père que vous vous souvenez toujours de moi. Et si vous vous souvenez toujours de moi, vous aurez mon Esprit avec vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné ce conseil dans son article « To Always Remember Him » (titre original anglais), paru dans l’Ensign d’avril 2011. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que nous devrions d’abord mettre en place ce qui nous permet de toujours nous souvenir de Lui : la prière fréquente et l’étude des Écritures, l’étude réfléchie des enseignements des apôtres, la préparation hebdomadaire pour prendre la sainte-cène dignement, le culte du dimanche, et le fait de noter et de nous rappeler ce que l’Esprit et l’expérience nous enseignent sur la condition de disciple."
+      },
+      {
+       "t": "p",
+       "text": "La sainte-cène est le centre de ces habitudes. Le reste de la liste nous aide à nous y préparer."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "C’est ainsi que nous tenons nos promesses."
+      },
+      {
+       "t": "p",
+       "text": "Les prières de la sainte-cène ne sont pas longues, mais chaque expression compte. Nous disons que nous sommes disposés à prendre sur nous son nom. Nous disons que nous nous souviendrons toujours de Lui. Nous disons que nous garderons ses commandements. C’est l’alliance que nous avons faite à notre baptême, et nous la renouvelons."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 4:3",
+       "show": "Moroni 4:3",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 5:2",
+       "show": "Moroni 5:2",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce vin pour l’âme de tous ceux qui en boivent, afin qu’ils le fassent en souvenir du sang de ton Fils, qui a été versé pour eux, afin qu’ils te témoignent, ô Dieu, Père éternel, qu’ils se souviennent toujours de lui, et qu’ils aient son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson l’a enseigné dans son discours « Born of God » (titre original anglais), à la conférence générale d’octobre 1985."
+      },
+      {
+       "t": "p",
+       "text": "Il a décrit des disciples fidèles : presque chaque semaine, ils prennent la sainte-cène et témoignent de nouveau à leur Père éternel qu’ils sont disposés à prendre sur eux le nom de son Fils, à se souvenir toujours de Lui et à garder ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Il a parlé de « presque chaque semaine ». Pas une fois. Pas de temps en temps. C’est une habitude régulière des fidèles."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "C’est ainsi que nous sommes rendus purs."
+      },
+      {
+       "t": "p",
+       "text": "Nous sommes tous imparfaits. Nous quittons tous la chapelle le dimanche, puis nous commettons des erreurs le lundi. Le Seigneur le sait. C’est pourquoi Il a donné un moyen d’être renouvelés. La sainte-cène est un rappel hebdomadaire que son sang a été répandu pour le pardon des péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 26:26–28",
+       "show": "Matthieu 26:26–28",
+       "text": "Pendant qu'ils mangeaient, Jésus prit du pain; et, après avoir rendu grâces, il le rompit, et le donna aux disciples, en disant: Prenez, mangez, ceci est mon corps. Il prit ensuite une coupe; et, après avoir rendu grâces, il la leur donna, en disant: Buvez-en tous; car ceci est mon sang, le sang de l'alliance, qui est répandu pour plusieurs, pour la rémission des péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:8–9",
+       "show": "Doctrine et Alliances 59:8–9",
+       "text": "Tu offriras un sacrifice en justice au Seigneur, ton Dieu, celui d’un cœur brisé et d’un esprit contrit. Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, l’a enseigné dans son discours « The Aaronic Priesthood and the Sacrament » (titre original anglais), à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons le commandement de nous repentir de nos péchés, de venir au Seigneur avec un cœur brisé et un esprit contrit, et de prendre la sainte-cène en respectant ses alliances. Quand nous renouvelons ainsi nos alliances baptismales, le Seigneur renouvelle l’effet purificateur de notre baptême."
+      },
+      {
+       "t": "p",
+       "text": "La purification est réelle. Elle est renouvelée chaque fois que nous venons avec un cœur humble."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "C’est ainsi que nous recevons l’Esprit."
+      },
+      {
+       "t": "p",
+       "text": "L’Esprit est la vraie source de puissance. Dans les prières et dans les propres paroles du Sauveur, la promesse est la même. Si nous nous souvenons toujours de Lui, nous aurons son Esprit avec nous. Les Néphites l’ont senti. Ils ont été remplis."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 20:8–9",
+       "show": "3 Néphi 20:8–9",
+       "text": "Et il leur dit: Celui qui mange ce pain, mange de mon corps pour son âme; et celui qui boit de ce vin, boit de mon sang pour son âme; et son âme n’aura jamais faim ni soif, mais sera rassasiée. Alors, quand toute la multitude eut mangé et bu, voici, elle fut remplie de l’Esprit; et elle cria d’une seule voix et rendit gloire à Jésus, qu’elle voyait et entendait."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, l’a dit dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté à nous qualifier pour la promesse de notre Sauveur que, en prenant la sainte-cène, nous serons rassasiés (voir 3 Néphi 20:8 ; voir aussi 3 Néphi 18:9), c’est-à-dire remplis de l’Esprit (voir 3 Néphi 20:9). Il a enseigné que cet Esprit, le Saint-Esprit, est notre consolateur, notre guide d’orientation, notre communicateur, notre interprète, notre témoin et notre purificateur, notre guide infaillible et notre sanctificateur pour notre voyage mortel vers la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Chaque semaine, la mission est renouvelée."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Elle nous demande d’abord de regarder à l’intérieur."
+      },
+      {
+       "t": "p",
+       "text": "Avant de manger et de boire, dit Paul, nous devons nous examiner nous-mêmes. Ce n’est pas un appel à nous sentir plus mal. C’est un appel à être honnêtes. Quand nous voyons quelque chose à corriger, nous pouvons l’apporter au Seigneur. Si c’est grave, nous pouvons en parler à notre évêque ou président de branche."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:27–29",
+       "show": "1 Corinthiens 11:27–29",
+       "text": "C'est pourquoi celui qui mangera le pain ou boira la coupe du Seigneur indignement, sera coupable envers le corps et le sang du Seigneur. Que chacun donc s'éprouve soi-même, et qu'ainsi il mange du pain et boive de la coupe; car celui qui mange et boit sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jay E. Jensen, des soixante-dix, a parlé d’un jeune homme qu’il avait conseillé comme évêque. Dans son discours « Arms of Safety » (titre original anglais), à la conférence générale d’octobre 2008, il a décrit le jour où le jeune homme a pu de nouveau prendre la sainte-cène."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que, assis sur l’estrade pendant cette réunion de sainte-cène, ses yeux ont été attirés par le jeune homme qui prenait maintenant la sainte-cène dignement. Il a vu des bras de miséricorde, d’amour et de sécurité l’entourer pendant que la guérison de l’Expiation réchauffait son âme et allégeait son fardeau, ce qui a produit le pardon, la paix et le bonheur promis."
+      },
+      {
+       "t": "p",
+       "text": "C’est le but de tout cela. Pas la honte. La miséricorde, l’amour, la sécurité et la paix."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Elle garde la lumière allumée."
+      },
+      {
+       "t": "p",
+       "text": "Le pain nourrit le corps pendant quelques heures. Le Sauveur nourrit l’âme d’une façon qui dure. Il a dit qu’Il est le pain de vie. Quand nous mangeons de Lui, nous n’avons plus faim."
+      },
+      {
+       "t": "verse",
+       "ref": "John 6:35",
+       "show": "Jean 6:35",
+       "text": "Jésus leur dit: Je suis le pain de vie. Celui qui vient à moi n'aura jamais faim, et celui qui croit en moi n'aura jamais soif."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, a donné cet avertissement, et cette invitation, dans son discours « Out of Darkness into His Marvelous Light » (titre original anglais), à la conférence générale d’avril 2002."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la lumière spirituelle du Saint-Esprit est présente, les ténèbres de Satan s’en vont. Si nous laissons la lumière de l’Esprit vaciller ou s’éteindre en n’observant pas les commandements, en ne prenant pas la sainte-cène, en ne priant pas ou en n’étudiant pas les Écritures, les ténèbres de l’adversaire entreront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "Une batterie chargée, une lampe allumée. La sainte-cène est la façon de garder les deux."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié à la sainte-cène. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La manne dans le désert",
+    "ref": "Exodus 16:14–15, 31",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les Israélites étaient dans le désert. Ils n’avaient pas de pain. Chaque matin, le Seigneur envoyait quelque chose de nouveau à manger. Ils devaient le ramasser chaque jour. Ils ne pouvaient pas le garder pour plus tard, et il ne se conservait pas. Ils devaient revenir et ramasser de nouveau."
+     },
+     {
+      "t": "quote",
+      "text": "Quand cette rosée fut dissipée, il y avait à la surface du désert quelque chose de menu comme des grains, quelque chose de menu comme la gelée blanche sur la terre. Les enfants d'Israël regardèrent et ils se dirent l'un à l'autre: Qu'est-ce que cela? car ils ne savaient pas ce que c'était. Moïse leur dit: C'est le pain que L'Éternel vous donne pour nourriture. La maison d'Israël donna à cette nourriture le nom de manne. Elle ressemblait à de la graine de coriandre; elle était blanche, et avait le goût d'un gâteau au miel."
+     },
+     {
+      "t": "p",
+      "text": "La manne était une image du vrai Pain, Jésus-Christ. Comme la manne, la sainte-cène est donnée fraîche chaque semaine. Nous ne pouvons pas la mettre de côté. Nous revenons et la recevons de nouveau."
+     }
+    ],
+    "show": "Exode 16:14–15, 31"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, préparez dimanche à l’avance. Dormez assez le samedi. Venez l’esprit clair. Deuxièmement, rangez votre téléphone pendant la sainte-cène. Faites-en le seul moment de calme de votre semaine. Troisièmement, choisissez une chose que l’Esprit vous dit pendant la sainte-cène, et écrivez-la avant de quitter la chapelle."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je témoigne que Jésus-Christ est le Pain de vie. Je sais que, lorsque je viens à Lui avec un cœur humble, je suis renouvelé. Je sais qu’Il tient sa promesse d’envoyer son Esprit. Je suis reconnaissant pour la sainte-cène, et pour la possibilité de recommencer chaque semaine. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une batterie de téléphone à recharger",
+   "invitations": [
+    "Je vous invite à dormir assez le samedi et à venir l’esprit clair.",
+    "Je vous invite à ranger votre téléphone pendant la sainte-cène.",
+    "Je vous invite à écrire une chose que l’Esprit vous dit avant de quitter la chapelle."
+   ],
+   "blessings": [
+    "Vous serez prêt à sentir l’Esprit.",
+    "Vous aurez un moment de calme chaque semaine.",
+    "Vous vous souviendrez de ce que l’Esprit enseigne."
+   ],
+   "closingVerse": {
+    "ref": "Doctrine and Covenants 59:9-10",
+    "text": "Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements; car en vérité, c’est ce jour qui t’est désigné pour que tu te reposes de tes labeurs et pour que tu présentes tes dévotions au Très-Haut.",
+    "show": "Doctrine et Alliances 59:9–10"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une vitre se couvre de poussière lentement. On ne le remarque pas jour après jour. Puis un matin, le soleil la frappe juste comme il faut, et on voit chaque tache. Alors on prend un chiffon, on l’essuie, et la lumière passe de nouveau."
+    },
+    {
+     "t": "p",
+     "text": "Notre vie est comme cette vitre. De petites choses s’accumulent. Une parole dure. Un choix égoïste. Une prière sautée. Rien de cela ne paraît grand sur le moment. Mais avec le temps, la lumière s’assombrit."
+    },
+    {
+     "t": "p",
+     "text": "La sainte-cène est la façon qu’a le Seigneur de nettoyer la vitre. Je voudrais en parler aujourd’hui."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le Sauveur nous a donné la sainte-cène pour que nous nous souvenions de Lui et recommencions à neuf. Chaque semaine, nous renouvelons nos promesses envers Lui et recevons son pardon. Il promet son Esprit en retour. On nous demande de venir avec humilité et préparés. La sainte-cène n’est pas une pause dans la réunion. Elle en est le cœur, et c’est un don."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Cela commence par se souvenir."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur ne nous a pas demandé de faire beaucoup de choses la nuit où Il a été trahi. Il nous a demandé de nous souvenir. Un morceau de pain. Une coupe. Encore et encore, en souvenir de Lui. Les Néphites ont reçu la même demande."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:19–20",
+       "show": "Luc 22:19–20",
+       "text": "Ensuite il prit du pain; et, après avoir rendu grâces, il le rompit, et le leur donna, en disant: Ceci est mon corps, qui est donné pour vous; faites ceci en mémoire de moi. Il prit de même la coupe, après le souper, et la leur donna, en disant: Cette coupe est la nouvelle alliance en mon sang, qui est répandu pour vous."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:7",
+       "show": "3 Néphi 18:7",
+       "text": "Et cela, vous le ferez en souvenir de mon corps, que je vous ai montré. Et ce sera un témoignage pour le Père que vous vous souvenez toujours de moi. Et si vous vous souvenez toujours de moi, vous aurez mon Esprit avec vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a expliqué comment se souvenir dans son article « To Always Remember Him » (titre original anglais), paru dans l’Ensign d’avril 2011. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que nous devrions d’abord mettre en place ce qui nous permet de toujours nous souvenir de Lui : la prière fréquente et l’étude des Écritures, l’étude réfléchie des enseignements des apôtres, la préparation hebdomadaire pour prendre la sainte-cène dignement, le culte du dimanche, et le fait de noter et de nous rappeler ce que l’Esprit et l’expérience nous enseignent sur la condition de disciple."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez la liste. Se souvenir se construit à partir de petits actes quotidiens. La sainte-cène en occupe le centre."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "C’est une alliance, pas seulement une coutume."
+      },
+      {
+       "t": "p",
+       "text": "Il serait facile de traiter la sainte-cène comme une routine. Mais les paroles des prières sont une promesse. Nous disons que nous sommes disposés à prendre sur nous son nom, à nous souvenir de Lui et à garder ses commandements. La prière continue en disant ce que nous recevons en retour."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 4:3",
+       "show": "Moroni 4:3",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 5:2",
+       "show": "Moroni 5:2",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce vin pour l’âme de tous ceux qui en boivent, afin qu’ils le fassent en souvenir du sang de ton Fils, qui a été versé pour eux, afin qu’ils te témoignent, ô Dieu, Père éternel, qu’ils se souviennent toujours de lui, et qu’ils aient son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a décrit les disciples fidèles dans son discours « Born of God » (titre original anglais), à la conférence générale d’octobre 1985."
+      },
+      {
+       "t": "p",
+       "text": "Il a décrit des disciples fidèles : presque chaque semaine, ils prennent la sainte-cène et témoignent de nouveau à leur Père éternel qu’ils sont disposés à prendre sur eux le nom de son Fils, à se souvenir toujours de Lui et à garder ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Témoigner de nouveau veut dire le redire, et le penser de nouveau."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Elle essuie la vitre."
+      },
+      {
+       "t": "p",
+       "text": "C’est là que l’image de la vitre aide le plus. Le Seigneur ne demande pas seulement nos promesses. Il nous donne le pardon. Le sang du Christ a été répandu pour ôter les péchés, et la sainte-cène nous le rappelle chaque semaine."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 26:26–28",
+       "show": "Matthieu 26:26–28",
+       "text": "Pendant qu'ils mangeaient, Jésus prit du pain; et, après avoir rendu grâces, il le rompit, et le donna aux disciples, en disant: Prenez, mangez, ceci est mon corps. Il prit ensuite une coupe; et, après avoir rendu grâces, il la leur donna, en disant: Buvez-en tous; car ceci est mon sang, le sang de l'alliance, qui est répandu pour plusieurs, pour la rémission des péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:8–9",
+       "show": "Doctrine et Alliances 59:8–9",
+       "text": "Tu offriras un sacrifice en justice au Seigneur, ton Dieu, celui d’un cœur brisé et d’un esprit contrit. Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, l’a dit dans son discours « The Aaronic Priesthood and the Sacrament » (titre original anglais), à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons le commandement de nous repentir de nos péchés, de venir au Seigneur avec un cœur brisé et un esprit contrit, et de prendre la sainte-cène en respectant ses alliances. Quand nous renouvelons ainsi nos alliances baptismales, le Seigneur renouvelle l’effet purificateur de notre baptême."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur brisé et un esprit contrit. C’est le chiffon. Le Sauveur est Celui qui nettoie."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La lumière passe."
+      },
+      {
+       "t": "p",
+       "text": "Une fois la vitre propre, la lumière peut passer. C’est l’Esprit. Les prières le promettent. Le Sauveur l’a promis quand Il a donné la sainte-cène aux Néphites. Ils ont été remplis, et ils L’ont loué."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 20:8–9",
+       "show": "3 Néphi 20:8–9",
+       "text": "Et il leur dit: Celui qui mange ce pain, mange de mon corps pour son âme; et celui qui boit de ce vin, boit de mon sang pour son âme; et son âme n’aura jamais faim ni soif, mais sera rassasiée. Alors, quand toute la multitude eut mangé et bu, voici, elle fut remplie de l’Esprit; et elle cria d’une seule voix et rendit gloire à Jésus, qu’elle voyait et entendait."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a décrit l’Esprit dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté à nous qualifier pour la promesse de notre Sauveur que, en prenant la sainte-cène, nous serons rassasiés (voir 3 Néphi 20:8 ; voir aussi 3 Néphi 18:9), c’est-à-dire remplis de l’Esprit (voir 3 Néphi 20:9). Il a enseigné que cet Esprit, le Saint-Esprit, est notre consolateur, notre guide d’orientation, notre communicateur, notre interprète, notre témoin et notre purificateur, notre guide infaillible et notre sanctificateur pour notre voyage mortel vers la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Quand la vitre est propre, nous voyons plus clairement. C’est ce que l’Esprit fait pour nous."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous venons prêts."
+      },
+      {
+       "t": "p",
+       "text": "Paul a écrit que nous devons nous examiner avant de prendre la sainte-cène. Cela veut dire nous arrêter pour regarder notre vie, et être honnêtes. Cela ne veut pas dire attendre d’être parfaits. Cela veut dire venir avec un cœur sincère et un vrai désir de changer."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:27–29",
+       "show": "1 Corinthiens 11:27–29",
+       "text": "C'est pourquoi celui qui mangera le pain ou boira la coupe du Seigneur indignement, sera coupable envers le corps et le sang du Seigneur. Que chacun donc s'éprouve soi-même, et qu'ainsi il mange du pain et boive de la coupe; car celui qui mange et boit sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jay E. Jensen, des soixante-dix, a raconté cette histoire dans son discours « Arms of Safety » (titre original anglais), à la conférence générale d’octobre 2008. Comme évêque, il avait aidé un jeune homme à se repentir. Voici ce qu’il a vu quand le jeune homme a de nouveau pris la sainte-cène."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que, assis sur l’estrade pendant cette réunion de sainte-cène, ses yeux ont été attirés par le jeune homme qui prenait maintenant la sainte-cène dignement. Il a vu des bras de miséricorde, d’amour et de sécurité l’entourer pendant que la guérison de l’Expiation réchauffait son âme et allégeait son fardeau, ce qui a produit le pardon, la paix et le bonheur promis."
+      },
+      {
+       "t": "p",
+       "text": "Si vous portez quelque chose de lourd, il y a un chemin. Parlez au Seigneur. Parlez à votre évêque ou président de branche. Les bras de la miséricorde sont réels."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous revenons chaque semaine."
+      },
+      {
+       "t": "p",
+       "text": "Les vitres se couvrent de nouveau de poussière. Ce n’est pas un échec. C’est ainsi que va la vie. Le Seigneur le sait. Il nous a donné un moyen hebdomadaire de revenir, parce qu’Il savait que nous en aurions besoin."
+      },
+      {
+       "t": "verse",
+       "ref": "John 6:35",
+       "show": "Jean 6:35",
+       "text": "Jésus leur dit: Je suis le pain de vie. Celui qui vient à moi n'aura jamais faim, et celui qui croit en moi n'aura jamais soif."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, l’a dit dans son discours « Out of Darkness into His Marvelous Light » (titre original anglais), à la conférence générale d’avril 2002."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la lumière spirituelle du Saint-Esprit est présente, les ténèbres de Satan s’en vont. Si nous laissons la lumière de l’Esprit vaciller ou s’éteindre en n’observant pas les commandements, en ne prenant pas la sainte-cène, en ne priant pas ou en n’étudiant pas les Écritures, les ténèbres de l’adversaire entreront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "Chaque semaine, une chance de plus de laisser entrer la lumière."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié à la sainte-cène. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le Sauveur nourrit la multitude",
+    "ref": "John 6:11–13",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Une foule de milliers de personnes avait suivi Jésus. Elles avaient faim, et il y avait peu de nourriture. Jésus a pris cinq pains et deux poissons, a rendu grâces, et a nourri tout le monde. Ensuite, le lendemain, Il a dit au peuple qu’Il est le Pain de vie."
+     },
+     {
+      "t": "quote",
+      "text": "Jésus prit les pains, rendit grâces, et les distribua à ceux qui étaient assis; il leur donna de même des poissons, autant qu'ils en voulurent. Lorsqu'ils furent rassasiés, il dit à ses disciples: Ramassez les morceaux qui restent, afin que rien ne se perde. Ils les ramassèrent donc, et ils remplirent douze paniers avec les morceaux qui restèrent des cinq pains d'orge, après que tous eurent mangé."
+     },
+     {
+      "t": "p",
+      "text": "Il y en avait plus à la fin qu’au début. C’est ce que le Sauveur fait d’une petite offrande. Un petit morceau de pain, donné par Lui, rassasie une âme affamée et en laisse en réserve."
+     }
+    ],
+    "show": "Jean 6:11–13"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, ce dimanche, passez une minute avant la sainte-cène à penser à ce que vous voulez laisser derrière vous. Soyez honnête avec vous-même. Deuxièmement, si quelque chose de lourd pèse sur votre cœur, parlez à votre évêque ou président de branche. Il détient des clés de miséricorde. Troisièmement, remerciez quelqu’un qui aide à préparer, bénir ou passer la sainte-cène. Son service est un don pour tous."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur pardonne. Je sais que, lorsque je viens à la sainte-cène avec un cœur humble, Il nettoie la vitre. Je sais que son Esprit vient, et que ses promesses sont vraies. Je Le remercie pour son corps et son sang, donnés pour moi. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une vitre poussiéreuse essuyée",
+   "invitations": [
+    "Je vous invite à passer une minute avant la sainte-cène à penser à ce que vous voulez laisser derrière vous.",
+    "Je vous invite à parler à votre évêque ou président de branche si quelque chose de lourd pèse sur votre cœur.",
+    "Je vous invite à remercier quelqu’un qui aide à préparer, bénir ou passer la sainte-cène."
+   ],
+   "blessings": [
+    "Vous serez purifié.",
+    "Vous trouverez la miséricorde.",
+    "Quelqu’un se sentira apprécié."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 1:18",
+    "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine.",
+    "show": "Ésaïe 1:18"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un piano peut sonner magnifiquement dans une salle. Mais après quelques mois, il se désaccorde. Personne ne l’a cassé. Les cordes s’étirent. Le bois bouge. Les notes sonnent encore, mais quelque chose cloche. Un accordeur vient, et en quelques petits tours, tout l’instrument retrouve l’harmonie."
+    },
+    {
+     "t": "p",
+     "text": "Je pense à la sainte-cène de cette façon. Nous ne cessons pas d’être de bonnes personnes entre les dimanches. Mais nous dérivons. Un peu à côté ici. Un peu à côté là. Et chaque semaine, le Seigneur nous invite à être accordés de nouveau."
+    },
+    {
+     "t": "p",
+     "text": "Je voudrais parler de ce qui se passe à la sainte-cène, et de la raison pour laquelle cela compte."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La sainte-cène est l’ordonnance que Jésus a donnée pour nous aider à nous souvenir de Lui. Chaque semaine, nous mangeons du pain et buvons de l’eau en souvenir de son corps et de son sang. Nous renouvelons nos alliances. Il nous purifie et promet son Esprit. Elle nous demande de nous examiner avec honnêteté et espérance. Et elle peut nous ramener, un peu plus près de Lui, chaque semaine."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La première note est le souvenir."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur aurait pu nous demander de faire beaucoup de choses. Il nous a demandé de nous souvenir de Lui. À la dernière Cène, Il a dit à ses apôtres de le faire en mémoire de Lui. Dans les Amériques, Il a donné les mêmes paroles aux Néphites."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:19–20",
+       "show": "Luc 22:19–20",
+       "text": "Ensuite il prit du pain; et, après avoir rendu grâces, il le rompit, et le leur donna, en disant: Ceci est mon corps, qui est donné pour vous; faites ceci en mémoire de moi. Il prit de même la coupe, après le souper, et la leur donna, en disant: Cette coupe est la nouvelle alliance en mon sang, qui est répandu pour vous."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:7",
+       "show": "3 Néphi 18:7",
+       "text": "Et cela, vous le ferez en souvenir de mon corps, que je vous ai montré. Et ce sera un témoignage pour le Père que vous vous souvenez toujours de moi. Et si vous vous souvenez toujours de moi, vous aurez mon Esprit avec vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci à ce sujet dans son article « To Always Remember Him » (titre original anglais), paru dans l’Ensign d’avril 2011. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que nous devrions d’abord mettre en place ce qui nous permet de toujours nous souvenir de Lui : la prière fréquente et l’étude des Écritures, l’étude réfléchie des enseignements des apôtres, la préparation hebdomadaire pour prendre la sainte-cène dignement, le culte du dimanche, et le fait de noter et de nous rappeler ce que l’Esprit et l’expérience nous enseignent sur la condition de disciple."
+      },
+      {
+       "t": "p",
+       "text": "La sainte-cène est la note-clé. Tout le reste de la liste est accordé sur elle."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La deuxième note est la promesse."
+      },
+      {
+       "t": "p",
+       "text": "Chaque prière de la sainte-cène a la même forme. Nous demandons à Dieu de bénir le pain et l’eau. Nous disons que nous prendrons sur nous son nom, que nous nous souviendrons toujours de Lui et que nous garderons ses commandements. Et Il promet que nous pouvons toujours avoir son Esprit avec nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 4:3",
+       "show": "Moroni 4:3",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 5:2",
+       "show": "Moroni 5:2",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce vin pour l’âme de tous ceux qui en boivent, afin qu’ils le fassent en souvenir du sang de ton Fils, qui a été versé pour eux, afin qu’ils te témoignent, ô Dieu, Père éternel, qu’ils se souviennent toujours de lui, et qu’ils aient son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson a parlé de la façon dont vivent les disciples dans son discours « Born of God » (titre original anglais), à la conférence générale d’octobre 1985."
+      },
+      {
+       "t": "p",
+       "text": "Il a décrit des disciples fidèles : presque chaque semaine, ils prennent la sainte-cène et témoignent de nouveau à leur Père éternel qu’ils sont disposés à prendre sur eux le nom de son Fils, à se souvenir toujours de Lui et à garder ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "L’alliance que nous avons faite au baptême est le diapason sur lequel nous nous accordons."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La troisième note est la miséricorde."
+      },
+      {
+       "t": "p",
+       "text": "Quand le piano est désaccordé, personne n’est puni. Il est simplement réparé. Le Sauveur ne nous a pas donné la sainte-cène pour nous gronder. Il nous l’a donnée pour nous pardonner. Son sang a été répandu pour la rémission des péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 26:26–28",
+       "show": "Matthieu 26:26–28",
+       "text": "Pendant qu'ils mangeaient, Jésus prit du pain; et, après avoir rendu grâces, il le rompit, et le donna aux disciples, en disant: Prenez, mangez, ceci est mon corps. Il prit ensuite une coupe; et, après avoir rendu grâces, il la leur donna, en disant: Buvez-en tous; car ceci est mon sang, le sang de l'alliance, qui est répandu pour plusieurs, pour la rémission des péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:8–9",
+       "show": "Doctrine et Alliances 59:8–9",
+       "text": "Tu offriras un sacrifice en justice au Seigneur, ton Dieu, celui d’un cœur brisé et d’un esprit contrit. Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, l’a enseigné dans son discours « The Aaronic Priesthood and the Sacrament » (titre original anglais), à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons le commandement de nous repentir de nos péchés, de venir au Seigneur avec un cœur brisé et un esprit contrit, et de prendre la sainte-cène en respectant ses alliances. Quand nous renouvelons ainsi nos alliances baptismales, le Seigneur renouvelle l’effet purificateur de notre baptême."
+      },
+      {
+       "t": "p",
+       "text": "Nous apportons un cœur brisé. Il apporte le renouvellement."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La quatrième note est l’Esprit."
+      },
+      {
+       "t": "p",
+       "text": "Quand un piano est accordé, il remplit une pièce. Quand nous sommes accordés au Seigneur, son Esprit nous remplit. C’est la promesse qu’Il a faite aux Néphites."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 20:8–9",
+       "show": "3 Néphi 20:8–9",
+       "text": "Et il leur dit: Celui qui mange ce pain, mange de mon corps pour son âme; et celui qui boit de ce vin, boit de mon sang pour son âme; et son âme n’aura jamais faim ni soif, mais sera rassasiée. Alors, quand toute la multitude eut mangé et bu, voici, elle fut remplie de l’Esprit; et elle cria d’une seule voix et rendit gloire à Jésus, qu’elle voyait et entendait."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, l’a dit dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté à nous qualifier pour la promesse de notre Sauveur que, en prenant la sainte-cène, nous serons rassasiés (voir 3 Néphi 20:8 ; voir aussi 3 Néphi 18:9), c’est-à-dire remplis de l’Esprit (voir 3 Néphi 20:9). Il a enseigné que cet Esprit, le Saint-Esprit, est notre consolateur, notre guide d’orientation, notre communicateur, notre interprète, notre témoin et notre purificateur, notre guide infaillible et notre sanctificateur pour notre voyage mortel vers la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Un consolateur et un guide. Il donne les deux à ceux qui demandent."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’accordeur nous demande d’être honnêtes."
+      },
+      {
+       "t": "p",
+       "text": "Un accordeur écoute d’abord. Il joue une note et entend ce qui ne va pas. De la même façon, Paul dit de nous examiner nous-mêmes. Ce n’est pas pour nous punir. C’est pour entendre ce qui cloche, afin que cela puisse être corrigé."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:27–29",
+       "show": "1 Corinthiens 11:27–29",
+       "text": "C'est pourquoi celui qui mangera le pain ou boira la coupe du Seigneur indignement, sera coupable envers le corps et le sang du Seigneur. Que chacun donc s'éprouve soi-même, et qu'ainsi il mange du pain et boive de la coupe; car celui qui mange et boit sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jay E. Jensen, des soixante-dix, l’a raconté dans son discours « Arms of Safety » (titre original anglais), à la conférence générale d’octobre 2008. Il était évêque à l’époque et aidait un jeune homme à se repentir. Plus tard, il l’a vu prendre de nouveau la sainte-cène."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que, assis sur l’estrade pendant cette réunion de sainte-cène, ses yeux ont été attirés par le jeune homme qui prenait maintenant la sainte-cène dignement. Il a vu des bras de miséricorde, d’amour et de sécurité l’entourer pendant que la guérison de l’Expiation réchauffait son âme et allégeait son fardeau, ce qui a produit le pardon, la paix et le bonheur promis."
+      },
+      {
+       "t": "p",
+       "text": "L’honnêteté est le point de départ de l’accord. Et le résultat est la paix."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous sommes accordés de nouveau chaque semaine."
+      },
+      {
+       "t": "p",
+       "text": "Personne ne s’attend à ce qu’un piano reste accordé pour toujours. Nous ne devrions pas non plus nous y attendre. C’est pourquoi la sainte-cène vient chaque semaine, et non une fois par an. Et c’est pourquoi le Seigneur s’appelle le pain de vie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 6:35",
+       "show": "Jean 6:35",
+       "text": "Jésus leur dit: Je suis le pain de vie. Celui qui vient à moi n'aura jamais faim, et celui qui croit en moi n'aura jamais soif."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, a donné ce conseil dans son discours « Out of Darkness into His Marvelous Light » (titre original anglais), à la conférence générale d’avril 2002."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la lumière spirituelle du Saint-Esprit est présente, les ténèbres de Satan s’en vont. Si nous laissons la lumière de l’Esprit vaciller ou s’éteindre en n’observant pas les commandements, en ne prenant pas la sainte-cène, en ne priant pas ou en n’étudiant pas les Écritures, les ténèbres de l’adversaire entreront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "La sainte-cène nous garde accordés et dans la lumière."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié à la sainte-cène. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le pain rompu à Emmaüs",
+    "ref": "Luke 24:30–31",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Deux disciples rentraient chez eux après la crucifixion. Ils étaient tristes et perdus. Un étranger les a rejoints et leur a parlé des Écritures. Ils L’ont invité à rester souper. À table, quelque chose s’est passé."
+     },
+     {
+      "t": "quote",
+      "text": "Pendant qu'il était à table avec eux, il prit le pain; et, après avoir rendu grâces, il le rompit, et le leur donna. Alors leurs yeux s'ouvrirent, et ils le reconnurent; mais il disparut de devant eux."
+     },
+     {
+      "t": "p",
+      "text": "Ils Le reconnurent à la fraction du pain. Nous trouvons souvent le Seigneur quand nous sommes assis tranquillement, avec un simple morceau de pain dans les mains. C’est la sainte-cène. C’est l’endroit où nos yeux peuvent s’ouvrir."
+     }
+    ],
+    "show": "Luc 24:30–31"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pendant la sainte-cène ce dimanche, écoutez la phrase de la prière qui vous marque le plus. Pensez-y toute la semaine. Deuxièmement, parlez à un ami ou à un membre de votre famille d’un moment où la sainte-cène vous a aidé à sentir l’Esprit. Troisièmement, si vous vous êtes éloigné, prévoyez de revenir. Le pain et l’eau vous attendent, et il y a une place pour vous."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la sainte-cène est sacrée. Je sais que le Sauveur l’a donnée par amour. Je sais que, lorsque j’en prends avec foi, je suis renouvelé et rapproché de Lui. Je sais que son Esprit est réel. J’apporte ce témoignage au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un piano accordé de nouveau",
+   "invitations": [
+    "Je vous invite à écouter la phrase de la prière de la sainte-cène qui vous marque et à y penser toute la semaine.",
+    "Je vous invite à parler à un ami ou à un membre de votre famille d’un moment où la sainte-cène vous a aidé à sentir l’Esprit.",
+    "Je vous invite à revenir à la sainte-cène si vous vous êtes éloigné."
+   ],
+   "blessings": [
+    "Vous vous rapprocherez du Sauveur.",
+    "Quelqu’un sera encouragé.",
+    "Vous serez accueilli."
+   ],
+   "closingVerse": {
+    "ref": "Luke 24:32",
+    "text": "Et ils se dirent l'un à l'autre: Notre cœur ne brûlait-il pas au dedans de nous, lorsqu'il nous parlait en chemin et nous expliquait les Écritures?",
+    "show": "Luc 24:32"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Regardez une alliance de mariage. Elle est petite et simple. Elle ne fait rien. Elle ne s’allume pas et ne fait aucun bruit. Mais quand une personne la regarde, elle se souvient. Elle se souvient d’une promesse, et de la personne à qui elle l’a faite."
+    },
+    {
+     "t": "p",
+     "text": "La sainte-cène fonctionne de façon semblable. Un morceau de pain. Une coupe d’eau. Ils sont simples. Mais quand nous les prenons, nous nous souvenons d’une alliance, et de Celui qui l’a rendue possible."
+    },
+    {
+     "t": "p",
+     "text": "Je voudrais parler de la sainte-cène, et de la raison pour laquelle le Sauveur nous l’a donnée."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "La sainte-cène est un rappel hebdomadaire du sacrifice du Sauveur. Quand nous mangeons le pain et buvons l’eau, nous promettons de prendre sur nous son nom, de nous souvenir de Lui et de garder ses commandements. En retour, Il promet son Esprit. Il nous pardonne. Il nous fortifie. Nous venons avec un cœur honnête, et nous repartons avec une espérance renouvelée. C’est un petit acte qui porte le plus grand sens."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’alliance nous rappelle une promesse, et la sainte-cène nous rappelle Lui."
+      },
+      {
+       "t": "p",
+       "text": "La nuit avant sa mort, Jésus a rompu le pain et passé une coupe. Il a dit à ses apôtres de le faire en souvenir de Lui. Le Sauveur a répété les mêmes paroles aux Néphites après sa résurrection."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 22:19–20",
+       "show": "Luc 22:19–20",
+       "text": "Ensuite il prit du pain; et, après avoir rendu grâces, il le rompit, et le leur donna, en disant: Ceci est mon corps, qui est donné pour vous; faites ceci en mémoire de moi. Il prit de même la coupe, après le souper, et la leur donna, en disant: Cette coupe est la nouvelle alliance en mon sang, qui est répandu pour vous."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 18:7",
+       "show": "3 Néphi 18:7",
+       "text": "Et cela, vous le ferez en souvenir de mon corps, que je vous ai montré. Et ce sera un témoignage pour le Père que vous vous souvenez toujours de moi. Et si vous vous souvenez toujours de moi, vous aurez mon Esprit avec vous."
+      },
+      {
+       "t": "p",
+       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, l’a dit dans son article « To Always Remember Him » (titre original anglais), paru dans l’Ensign d’avril 2011. C’est un article de magazine, et non un discours de conférence."
+      },
+      {
+       "t": "p",
+       "text": "Il a écrit que nous devrions d’abord mettre en place ce qui nous permet de toujours nous souvenir de Lui : la prière fréquente et l’étude des Écritures, l’étude réfléchie des enseignements des apôtres, la préparation hebdomadaire pour prendre la sainte-cène dignement, le culte du dimanche, et le fait de noter et de nous rappeler ce que l’Esprit et l’expérience nous enseignent sur la condition de disciple."
+      },
+      {
+       "t": "p",
+       "text": "Celui qui porte une alliance n’oublie pas la promesse. Celui qui prend la sainte-cène avec soin n’oublie pas le Sauveur."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous disons les paroles de la promesse."
+      },
+      {
+       "t": "p",
+       "text": "Un mariage comporte des paroles. La sainte-cène aussi. Les prières ont été données par le Seigneur et nous les disons de la même façon chaque semaine. On nous demande d’écouter, et de dire oui dans notre cœur."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 4:3",
+       "show": "Moroni 4:3",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce pain pour l’âme de tous ceux qui en prennent, afin qu’ils le mangent en souvenir du corps de ton Fils, et te témoignent, ô Dieu, Père éternel, qu’ils veulent prendre sur eux le nom de ton Fils, se souvenir toujours de lui et garder les commandements qu’il leur a donnés, afin qu’ils aient toujours son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Moroni 5:2",
+       "show": "Moroni 5:2",
+       "text": "Ô Dieu, Père éternel, nous te demandons, au nom de ton Fils, Jésus-Christ, de bénir et de sanctifier ce vin pour l’âme de tous ceux qui en boivent, afin qu’ils le fassent en souvenir du sang de ton Fils, qui a été versé pour eux, afin qu’ils te témoignent, ô Dieu, Père éternel, qu’ils se souviennent toujours de lui, et qu’ils aient son Esprit avec eux. Amen."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 18:8–10",
+       "show": "Mosiah 18:8–10",
+       "text": "Et il arriva qu’il leur dit: Voici, ici se trouvent les eaux de Mormon (car c’est ainsi qu’elles étaient appelées); et maintenant, puisque vous désirez entrer dans la bergerie de Dieu et être appelés son peuple, et êtes disposés à porter les fardeaux les uns des autres, afin qu’ils soient légers; oui, et êtes disposés à pleurer avec ceux qui pleurent, oui, et à consoler ceux qui ont besoin de consolation, et à être les témoins de Dieu en tout temps, et en toutes choses, et dans tous les lieux où vous serez, jusqu’à la mort, afin d’être rachetés par Dieu et d’être comptés avec ceux de la première résurrection, afin que vous ayez la vie éternelle — Or, je vous le dis, si c’est là le désir de votre cœur, qu’avez-vous qui vous empêche d’être baptisés au nom du Seigneur, en témoignage devant lui que vous avez conclu avec lui l’alliance de le servir et de garder ses commandements, afin qu’il déverse plus abondamment son Esprit sur vous?"
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson l’a dit dans son discours « Born of God » (titre original anglais), à la conférence générale d’octobre 1985."
+      },
+      {
+       "t": "p",
+       "text": "Il a décrit des disciples fidèles : presque chaque semaine, ils prennent la sainte-cène et témoignent de nouveau à leur Père éternel qu’ils sont disposés à prendre sur eux le nom de son Fils, à se souvenir toujours de Lui et à garder ses commandements."
+      },
+      {
+       "t": "p",
+       "text": "Un couple qui s’aime le dit souvent, et le pense chaque fois. La sainte-cène nous permet de faire de même avec le Seigneur."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La promesse est accueillie par le pardon."
+      },
+      {
+       "t": "p",
+       "text": "Une alliance a deux côtés. Nous donnons notre parole. Le Seigneur donne la sienne. Dans la sainte-cène, Il nous donne la purification. Il renouvelle ce que le baptême a commencé."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 26:26–28",
+       "show": "Matthieu 26:26–28",
+       "text": "Pendant qu'ils mangeaient, Jésus prit du pain; et, après avoir rendu grâces, il le rompit, et le donna aux disciples, en disant: Prenez, mangez, ceci est mon corps. Il prit ensuite une coupe; et, après avoir rendu grâces, il la leur donna, en disant: Buvez-en tous; car ceci est mon sang, le sang de l'alliance, qui est répandu pour plusieurs, pour la rémission des péchés."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 59:8–9",
+       "show": "Doctrine et Alliances 59:8–9",
+       "text": "Tu offriras un sacrifice en justice au Seigneur, ton Dieu, celui d’un cœur brisé et d’un esprit contrit. Et afin de te préserver plus complètement des souillures du monde, tu iras en mon saint jour à la maison de prière et tu y offriras tes sacrements;"
+      },
+      {
+       "t": "p",
+       "text": "Le président Dallin H. Oaks, premier conseiller dans la Première Présidence, l’a dit dans son discours « The Aaronic Priesthood and the Sacrament » (titre original anglais), à la conférence générale d’octobre 2019."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons le commandement de nous repentir de nos péchés, de venir au Seigneur avec un cœur brisé et un esprit contrit, et de prendre la sainte-cène en respectant ses alliances. Quand nous renouvelons ainsi nos alliances baptismales, le Seigneur renouvelle l’effet purificateur de notre baptême."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous manquons le but, nous n’avons pas à nous cacher. Nous pouvons revenir et être renouvelés."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Son Esprit est la récompense de l’alliance."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur ne fait pas que demander. Il donne. Le grand don de la sainte-cène est l’Esprit, pour être avec nous pendant la semaine. Les Néphites l’ont senti au moment où ils en ont pris."
+      },
+      {
+       "t": "verse",
+       "ref": "3 Nephi 20:8–9",
+       "show": "3 Néphi 20:8–9",
+       "text": "Et il leur dit: Celui qui mange ce pain, mange de mon corps pour son âme; et celui qui boit de ce vin, boit de mon sang pour son âme; et son âme n’aura jamais faim ni soif, mais sera rassasiée. Alors, quand toute la multitude eut mangé et bu, voici, elle fut remplie de l’Esprit; et elle cria d’une seule voix et rendit gloire à Jésus, qu’elle voyait et entendait."
+      },
+      {
+       "t": "p",
+       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, l’a dit dans son discours « Always Have His Spirit » (titre original anglais), à la conférence générale d’octobre 1996."
+      },
+      {
+       "t": "p",
+       "text": "Il a exhorté à nous qualifier pour la promesse de notre Sauveur que, en prenant la sainte-cène, nous serons rassasiés (voir 3 Néphi 20:8 ; voir aussi 3 Néphi 18:9), c’est-à-dire remplis de l’Esprit (voir 3 Néphi 20:9). Il a enseigné que cet Esprit, le Saint-Esprit, est notre consolateur, notre guide d’orientation, notre communicateur, notre interprète, notre témoin et notre purificateur, notre guide infaillible et notre sanctificateur pour notre voyage mortel vers la vie éternelle."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a donné une promesse qui contient plus que ce que nous voyons d’abord."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous venons avec un cœur honnête."
+      },
+      {
+       "t": "p",
+       "text": "L’alliance ne signifie quelque chose que si la promesse est tenue. De la même façon, la sainte-cène nous demande d’être honnêtes sur notre situation. Paul dit de nous examiner nous-mêmes. Ce n’est pas pour nous effrayer. C’est pour nous aider à réparer, afin que la sainte-cène puisse nous bénir."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Corinthians 11:27–29",
+       "show": "1 Corinthiens 11:27–29",
+       "text": "C'est pourquoi celui qui mangera le pain ou boira la coupe du Seigneur indignement, sera coupable envers le corps et le sang du Seigneur. Que chacun donc s'éprouve soi-même, et qu'ainsi il mange du pain et boive de la coupe; car celui qui mange et boit sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Jay E. Jensen, des soixante-dix, l’a raconté dans son discours « Arms of Safety » (titre original anglais), à la conférence générale d’octobre 2008. Il avait été l’évêque d’un jeune homme qui avait besoin de se repentir. Au bout d’un temps, ce jeune homme a pu de nouveau prendre la sainte-cène."
+      },
+      {
+       "t": "p",
+       "text": "Il a raconté que, assis sur l’estrade pendant cette réunion de sainte-cène, ses yeux ont été attirés par le jeune homme qui prenait maintenant la sainte-cène dignement. Il a vu des bras de miséricorde, d’amour et de sécurité l’entourer pendant que la guérison de l’Expiation réchauffait son âme et allégeait son fardeau, ce qui a produit le pardon, la paix et le bonheur promis."
+      },
+      {
+       "t": "p",
+       "text": "Il y a toujours un chemin du retour. Le Seigneur est prêt à nous y rencontrer."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une promesse se renouvelle encore et encore."
+      },
+      {
+       "t": "p",
+       "text": "Les bons mariages ne se font pas en un jour. Ils se construisent par de petits actes, répétés chaque semaine et chaque jour. Notre chemin avec le Sauveur est pareil. Chaque semaine, nous revenons à la table."
+      },
+      {
+       "t": "verse",
+       "ref": "John 6:35",
+       "show": "Jean 6:35",
+       "text": "Jésus leur dit: Je suis le pain de vie. Celui qui vient à moi n'aura jamais faim, et celui qui croit en moi n'aura jamais soif."
+      },
+      {
+       "t": "p",
+       "text": "Elder Robert D. Hales, du Collège des douze apôtres, l’a dit dans son discours « Out of Darkness into His Marvelous Light » (titre original anglais), à la conférence générale d’avril 2002."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la lumière spirituelle du Saint-Esprit est présente, les ténèbres de Satan s’en vont. Si nous laissons la lumière de l’Esprit vaciller ou s’éteindre en n’observant pas les commandements, en ne prenant pas la sainte-cène, en ne priant pas ou en n’étudiant pas les Écritures, les ténèbres de l’adversaire entreront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "Nous gardons la lumière allumée en revenant, et en restant près de Celui qui la donne."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai lié à la sainte-cène. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La Pâque et le sang sur la porte",
+    "ref": "Exodus 12:13",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Avant que les Israélites quittent l’Égypte, le Seigneur leur a donné un signe. Un agneau a été tué. Son sang a été placé sur la porte. Quand le destructeur passerait dans le pays, il verrait le sang et passerait par-dessus cette maison. Le repas de la Pâque est ce que Jésus mangeait avec les apôtres quand Il leur a donné la sainte-cène."
+     },
+     {
+      "t": "quote",
+      "text": "Le sang vous servira de signe sur les maisons où vous serez; je verrai le sang, et je passerai par-dessus vous, et il n'y aura point de plaie qui vous détruise, quand je frapperai le pays d'Égypte."
+     },
+     {
+      "t": "p",
+      "text": "L’agneau représentait le Sauveur. Le sang sur la porte était un signe de confiance. Aujourd’hui, le pain et l’eau font de même. Ils nous rappellent que nous sommes protégés par son sacrifice, et que nous Lui appartenons."
+     }
+    ],
+    "show": "Exode 12:13"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une chose que vous avez promise au Seigneur. Écrivez-la sur une petite carte. Gardez-la là où vous la verrez. Deuxièmement, prenez la sainte-cène ce dimanche comme un renouvellement, et non comme une routine. Écoutez chaque mot. Troisièmement, dites à un membre de votre famille pourquoi la sainte-cène compte pour vous. Restez bref et sincère."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je témoigne que Jésus-Christ est le Fils de Dieu. Je sais qu’Il a donné son corps et son sang pour nous. Je sais que la sainte-cène est la façon dont je me souviens, dont je renouvelle et dont je suis rendu pur. Je sais qu’Il tient chaque promesse qu’Il fait. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une alliance de mariage",
+   "invitations": [
+    "Je vous invite à écrire sur une petite carte une chose que vous avez promise au Seigneur.",
+    "Je vous invite à prendre la sainte-cène ce dimanche comme un renouvellement, et non une routine.",
+    "Je vous invite à dire à un membre de votre famille pourquoi la sainte-cène compte pour vous."
+   ],
+   "blessings": [
+    "Vous vous souviendrez de vos alliances.",
+    "Vous vous sentirez renouvelé.",
+    "Votre famille ressentira votre foi."
+   ],
+   "closingVerse": {
+    "ref": "Mosiah 5:5",
+    "text": "Et nous sommes disposés à conclure avec notre Dieu l’alliance de faire sa volonté et d’être obéissants à ses commandements dans tout ce qu’il nous commandera, tout le reste de nos jours, afin de ne pas attirer sur nous un tourment sans fin, comme l’ange l’a dit, afin de ne pas boire à la coupe de la colère de Dieu.",
+    "show": "Mosiah 5:5"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Elder D. Todd Christofferson",
+    "Talk": "« To Always Remember Him » (titre original anglais)",
+    "Source": "Ensign, avril 2011, 51 (article de magazine, et non discours de conférence)"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Le président Ezra Taft Benson",
+    "Talk": "« Born of God » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1985 (Ensign, novembre 1985, 5, 6–7)"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Dallin H. Oaks",
+    "Talk": "« The Aaronic Priesthood and the Sacrament » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2019"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Elder Dallin H. Oaks",
+    "Talk": "« Always Have His Spirit » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1996 (Ensign, novembre 1996, 61)"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Jay E. Jensen",
+    "Talk": "« Arms of Safety » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2008 (Ensign ou Liahona, novembre 2008, 49)"
+   },
+   {
+    "Point": "6",
+    "Speaker": "Elder Robert D. Hales",
+    "Talk": "« Out of Darkness into His Marvelous Light » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2002 (Ensign, mai 2002, 70, 71)"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une table de famille",
+    "Story": "Jésus donne la sainte-cène aux Néphites",
+    "Reference": "3 Néphi 18:1–5"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une batterie de téléphone à recharger",
+    "Story": "La manne dans le désert",
+    "Reference": "Exode 16:14–15, 31"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une vitre poussiéreuse essuyée",
+    "Story": "Le Sauveur nourrit la multitude",
+    "Reference": "Jean 6:11–13"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un piano accordé de nouveau",
+    "Story": "Le pain rompu à Emmaüs",
+    "Reference": "Luc 24:30–31"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une alliance de mariage",
+    "Story": "La Pâque et le sang sur la porte",
+    "Reference": "Exode 12:13"
+   }
+  ],
+  "verses": "Luc 22:19–20; 3 Néphi 18:7; Moroni 4:3; Moroni 5:2; Mosiah 18:8–10; Matthieu 26:26–28; Doctrine et Alliances 59:8–9; 3 Néphi 20:8–9; 1 Corinthiens 11:27–29; Jean 6:35. Versets des récits : 3 Néphi 18:1–5; Exode 16:14–15, 31; Jean 6:11–13; Luc 24:30–31; Exode 12:13."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
