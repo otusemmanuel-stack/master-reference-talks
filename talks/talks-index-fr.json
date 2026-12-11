@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 39,
- "count": 89,
+ "indexVersion": 40,
+ "count": 90,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -715,6 +715,14 @@
    "order": null,
    "file": "fr/the-second-coming.json",
    "bytes": 85808
+  },
+  {
+   "id": "the-gift-of-the-holy-ghost",
+   "title": "Le don du Saint-Esprit",
+   "phase": null,
+   "order": null,
+   "file": "fr/the-gift-of-the-holy-ghost.json",
+   "bytes": 112301
   }
  ]
 }
