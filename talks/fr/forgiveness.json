@@ -1,0 +1,2267 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "forgiveness",
+ "title": "Le pardon",
+ "phase": null,
+ "order": null,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez que vous faites une longue randonnée. Au début du sentier, quelqu’un vous remet une pierre. Elle est petite. Vous la mettez dans votre sac à dos et vous continuez à marcher."
+    },
+    {
+     "t": "p",
+     "text": "Un kilomètre plus loin, quelqu’un d’autre vous remet une pierre. Vous la prenez aussi. Puis une autre. Certaines, vous les avez ramassées vous-même, parce que vous étiez en colère et que vous vouliez une preuve. Après quelques heures, vos épaules vous font mal. Vos pas ralentissent. Vous vous demandez pourquoi le sentier semble si dur."
+    },
+    {
+     "t": "p",
+     "text": "Le sentier n’est pas le problème. C’est le poids."
+    },
+    {
+     "t": "p",
+     "text": "C’est ce que fait une blessure non pardonnée. Elle ne reste pas petite. Elle nous accompagne, jour après jour. Nous la portons dans nos foyers, dans nos paroisses ou branches, et dans nos prières. Et la personne qui nous a blessés n’a souvent aucune idée que nous la portons encore."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de poser les pierres. Je veux parler du pardon. Non pas comme d’une règle qui rend la vie plus difficile, mais comme d’un don qui rend la montée plus légère."
+    },
+    {
+     "t": "p",
+     "text": "Je parlerai de deux sortes de pardon. La première est le pardon que Dieu nous donne. La seconde est le pardon qu’Il nous demande de donner aux autres. Elles sont liées. Et quand nous voyons comment, tout prend sens."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le pardon vient de Jésus-Christ. Il nous pardonne entièrement, et Il nous demande de pardonner aux autres. Quand nous le faisons, Il ôte le poids de notre cœur et nous donne la paix."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par la façon dont Dieu nous voit."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup de gens pensent à Dieu comme à un juge qui a une longue liste de nos erreurs. Les Écritures dressent un autre portrait. Elles montrent un Père patient et lent à la colère. Un Père qui préfère pardonner que se souvenir."
+      },
+      {
+       "t": "p",
+       "text": "Le psalmiste Le décrit ainsi."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 103:8–12",
+       "show": "Psaumes 103:8–12",
+       "text": "L'Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté; Il ne conteste pas sans cesse, Il ne garde pas sa colère à toujours; Il ne nous traite pas selon nos péchés, Il ne nous punit pas selon nos iniquités. Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions."
+      },
+      {
+       "t": "p",
+       "text": "Regardez cette dernière image. L’orient et l’occident ne se rejoignent jamais. On peut marcher vers l’orient toute sa vie sans jamais arriver à l’occident. C’est à cette distance que Dieu éloigne de nous nos péchés quand Il pardonne."
+      },
+      {
+       "t": "p",
+       "text": "Maintenant, comment recevons-nous cela ? Jean donne une réponse claire."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Le mot est fidèle. Dieu tient parole. Si nous venons à Lui honnêtement, Il ne nous repousse pas. Il pardonne, et Il purifie."
+      },
+      {
+       "t": "p",
+       "text": "Et Ésaïe rapporte la voix même du Seigneur à ce sujet."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:25",
+       "show": "Ésaïe 43:25",
+       "text": "C'est moi, moi qui efface tes transgressions pour l'amour de moi, Et je ne me souviendrai plus de tes péchés."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur dit : je ne me souviendrai plus. C’est difficile à imaginer pour nous. Nous nous souvenons de tout. Mais Il dit qu’Il lâchera prise."
+      },
+      {
+       "t": "p",
+       "text": "Voici donc la première vérité. Le pardon de Dieu est réel, et il est complet. Si vous avez craint qu’Il retienne encore quelque chose contre vous, écoutez de nouveau ces paroles. Il est miséricordieux. Il est fidèle. Il ne tient pas un registre pour l’utiliser contre vous."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Maintenant, comment Dieu peut-Il nous pardonner et rester juste ? La réponse est Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le péché a un coût. Quelqu’un doit le payer. Jésus a pris ce coût sur Lui. Il a souffert à Gethsémané et sur la croix afin que nous n’ayons pas à porter seuls tout le poids de nos péchés. Paul le dit simplement."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 1:14",
+       "show": "Colossiens 1:14",
+       "text": "en qui nous avons la rédemption, la rémission des péchés."
+      },
+      {
+       "t": "p",
+       "text": "Le pardon n’est pas bon marché. Il a tout coûté au Sauveur. C’est pourquoi nous ne le prenons pas à la légère. Et c’est aussi pourquoi nous pouvons lui faire confiance. Il a été payé en entier."
+      },
+      {
+       "t": "p",
+       "text": "Le Livre de Mormon répète cette promesse à de nombreuses reprises. Le Seigneur parle à Alma et dit ceci."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Toutes les fois. Pas une fois. Pas deux fois. Toutes les fois que nous nous repentons. Cela ne veut pas dire que nous devons être négligents. Cela veut dire que nous ne devons jamais abandonner en pensant avoir épuisé sa patience."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a enseigné un jour sur le sens du mot expiation. Dans son discours « The Atonement » (titre original anglais), à la conférence générale d’octobre 1996, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’étude du mot expiation dans les langues sémitiques de l’époque de l’Ancien Testament révèle un riche sens. En hébreu, le mot de base pour expiation est kaphar, un verbe qui signifie « couvrir » ou « pardonner ». Le mot araméen et arabe kafat, qui signifie « une étreinte étroite », lui est apparenté, sans doute en lien avec l’étreinte rituelle égyptienne. Le Livre de Mormon fait allusion à cette étreinte : Léhi a dit que le Seigneur a racheté son âme et qu’il est « enserré éternellement dans les bras de son amour » (2 Néphi 1:15). Un autre passage offre l’espérance glorieuse d’être « serré dans les bras de Jésus » (Mormon 5:11)."
+      },
+      {
+       "t": "p",
+       "text": "J’aime cela. Le mot qui désigne l’expiation est proche du mot qui désigne une étreinte. Le pardon n’est pas seulement un dossier effacé. C’est être tenu dans des bras."
+      },
+      {
+       "t": "p",
+       "text": "Léhi l’a ressenti quand il a parlé à ses fils."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "p",
+       "text": "Voici donc la deuxième vérité. Le pardon est possible grâce à Jésus-Christ. Et Il ne pardonne pas de loin. Il pardonne les bras ouverts."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Voici où cela devient personnel. Le même Sauveur qui nous pardonne nous demande de pardonner aux autres."
+      },
+      {
+       "t": "p",
+       "text": "Il a été très clair à ce sujet. Dans le Sermon sur la montagne, Il a dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:14–15",
+       "show": "Matthieu 6:14–15",
+       "text": "Si vous pardonnez aux hommes leurs offenses, votre Père céleste vous pardonnera aussi; mais si vous ne pardonnez pas aux hommes, votre Père ne vous pardonnera pas non plus vos offenses."
+      },
+      {
+       "t": "p",
+       "text": "C’est une déclaration sérieuse. Et elle peut sembler injuste au début. Pourquoi Dieu lierait-Il son pardon envers moi à la façon dont je traite quelqu’un d’autre ?"
+      },
+      {
+       "t": "p",
+       "text": "Voici une façon de le voir. Si mes mains sont crispées sur une rancune, je ne peux rien recevoir. Je n’ai pas de main ouverte. Pardonner aux autres n’est pas le prix de la miséricorde de Dieu. C’est la façon de lui faire de la place."
+      },
+      {
+       "t": "p",
+       "text": "De nos jours, le Seigneur a répété le commandement et l’a rendu encore plus fort."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:9–11",
+       "show": "Doctrine et Alliances 64:9–11",
+       "text": "C’est pourquoi je vous dis que vous devez vous pardonner les uns aux autres; car celui qui ne pardonne pas à son frère ses offenses est condamné devant le Seigneur, car c’est en lui que reste le plus grand péché. Moi, le Seigneur, je pardonne à qui je veux pardonner, mais de vous il est requis de pardonner à tous les hommes. Et vous devriez dire en votre cœur: que Dieu juge entre toi et moi, et te récompense selon tes actes."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez la dernière partie. Que Dieu juge. On ne nous demande pas de décider ce que l’autre mérite. On nous demande de confier ce travail à Quelqu’un qui voit tout et qui est parfaitement juste."
+      },
+      {
+       "t": "p",
+       "text": "Le président Gordon B. Hinckley savait que ce n’est pas facile. Dans son article « Of You It Is Required to Forgive » (titre original anglais), paru dans l’Ensign de juin 1991, il a écrit ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié ses lecteurs de demander au Seigneur la force de pardonner. Il a écrit que cela n’est peut-être pas facile et ne viendra peut-être pas vite, mais que, si nous le cherchons avec sincérité et le cultivons, cela viendra."
+      },
+      {
+       "t": "p",
+       "text": "Je trouve du réconfort là-dedans. Il ne dit pas que ce sera facile. Il ne dit pas que ce sera rapide. Il dit : demandez de la force, et persévérez. Si pardonner à quelqu’un vous paraît impossible aujourd’hui, vous n’êtes pas en train d’échouer. Vous êtes au milieu du travail."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Alors comment posons-nous vraiment les pierres ? Soyons pratiques."
+      },
+      {
+       "t": "p",
+       "text": "La première étape est d’être honnête sur ce que nous ressentons. Beaucoup d’entre nous cachent leur colère à eux-mêmes. Nous disons : « Ce n’est rien », alors que ce n’est pas rien. Mais une pierre que l’on refuse de regarder est une pierre que l’on ne peut pas lâcher."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust a donné ce conseil. Dans son discours « The Healing Power of Forgiveness » (titre original anglais), à la conférence générale d’avril 2007, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons reconnaître nos sentiments de colère. Cela demandera de l’humilité, mais si nous nous mettons à genoux et demandons à notre Père céleste de nous donner un sentiment de pardon, Il nous aidera. Le Seigneur exige que nous pardonnions « à tous les hommes » (D&C 64:10) pour notre propre bien, car la haine freine la croissance spirituelle, comme l’a écrit Orson F. Whitney. C’est seulement lorsque nous nous débarrassons de la haine et de l’amertume que le Seigneur peut mettre du réconfort dans notre cœur."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez ce qu’il dit. Nommer le sentiment. Puis se mettre à genoux et demander de l’aide. Nous n’avons pas à trouver la force seuls. Et remarquez la raison. Le Seigneur nous demande de pardonner pour notre propre bien. Ce n’est pas une règle faite pour nous accabler. C’est une règle faite pour nous protéger."
+      },
+      {
+       "t": "p",
+       "text": "La deuxième étape est de voir comment le Christ a pardonné. Paul nous donne le modèle."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:13",
+       "show": "Colossiens 3:13",
+       "text": "Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi."
+      },
+      {
+       "t": "p",
+       "text": "Comme Christ vous a pardonné. Voilà la mesure. Pas comme le monde pardonne, avec des conditions et une longue mémoire. Comme le Christ a pardonné."
+      },
+      {
+       "t": "p",
+       "text": "La troisième étape est de renoncer au rôle de juge. Jésus a dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:37",
+       "show": "Luc 6:37",
+       "text": "Ne jugez point, et vous ne serez point jugés; ne condamnez point, et vous ne serez point condamnés; absolvez, et vous serez absous."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous pardonnons, nous ne disons pas que ce qui est arrivé était acceptable. Nous disons : je ne serai pas celui qui prononce la sentence. Je la laisse à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Et le plus grand exemple de tous est venu de la croix. Suspendu là dans la douleur, après avoir été moqué et battu, Jésus a dit ceci."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 23:34",
+       "show": "Luc 23:34",
+       "text": "Jésus dit: Père, pardonne-leur, car ils ne savent ce qu'ils font. Ils se partagèrent ses vêtements, en tirant au sort."
+      },
+      {
+       "t": "p",
+       "text": "Il était encore dans l’agonie. Il n’a pas attendu des excuses. Il a pardonné le premier."
+      },
+      {
+       "t": "p",
+       "text": "Le président Faust a ajouté une deuxième pensée qui compte quand la blessure est profonde. Il a dit :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la tragédie frappe, nous ne devrions pas chercher à nous venger nous-mêmes, mais laisser la justice suivre son cours, puis lâcher prise. Il a dit qu’il n’est pas facile de lâcher prise et de vider notre cœur du ressentiment qui couve. Le Sauveur nous offre à tous une précieuse paix par son Expiation, mais elle ne peut venir que si nous sommes disposés à chasser les sentiments négatifs de colère, de dépit ou de vengeance."
+      },
+      {
+       "t": "p",
+       "text": "Que la justice suive son cours. Pardonner ne veut pas dire que nous restons en danger. Cela ne veut pas dire que nous ignorons des torts que la loi ou l’Église doivent traiter. Cela veut dire qu’une fois que ces choses sont entre de bonnes mains, nous cessons de porter nous-mêmes la colère."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Maintenant, je veux parler à celui qui pense : « Je pourrais pardonner aux autres. Mais je n’arrive pas à croire que Dieu m’ait pardonné. »"
+      },
+      {
+       "t": "p",
+       "text": "Certains d’entre vous portent une lourde pierre à eux. Vous avez fait quelque chose, il y a des années peut-être, et vous grimacez encore quand vous y pensez. Vous avez prié. Vous avez changé. Et pourtant une voix dit : « C’est trop grave. »"
+      },
+      {
+       "t": "p",
+       "text": "Regardons quelqu’un qui avait toutes les raisons de le croire. Le peuple d’Ammon était composé de Lamanites qui avaient fait des choses terribles. Ils avaient tué. Quand ils sont venus au Seigneur, voici comment l’un de leurs dirigeants a prié."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Il l’a dit clairement. Il nous a pardonnés. Il a ôté la culpabilité de notre cœur. Remarquez que c’est la culpabilité elle-même qui a été enlevée. Pas seulement recouverte, pas seulement ignorée."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer a parlé de cela. Dans son discours « The Brilliant Morning of Forgiveness » (titre original anglais), à la conférence générale d’octobre 1995, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile nous apprend que l’on peut obtenir par le repentir le soulagement du tourment et de la culpabilité. À l’exception de ceux, peu nombreux, qui se détournent vers la perdition après avoir connu la plénitude, aucune habitude, aucune dépendance, aucune rébellion, aucune transgression, aucune offense n’est exclue de la promesse d’un pardon complet."
+      },
+      {
+       "t": "p",
+       "text": "Aucune habitude. Aucune dépendance. Aucune rébellion. Aucune transgression. Aucune offense. Cette liste couvre beaucoup de terrain. Quoi que vous portiez, cela figure sur cette liste."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen l’a dit ainsi. Dans son discours « Repent . . . That I May Heal You » (titre original anglais), à la conférence générale d’octobre 2009, il a témoigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "Capable et désireux. Pas seulement capable. Désireux. Il veut vous pardonner. Si vous ne devez retenir qu’une ligne aujourd’hui, retenez celle-là."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Enfin, le pardon n’est pas un événement unique. C’est une façon de vivre."
+      },
+      {
+       "t": "p",
+       "text": "Pierre a posé au Seigneur une question que beaucoup d’entre nous ont posée en silence."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:21–22",
+       "show": "Matthieu 18:21–22",
+       "text": "Alors Pierre s'approcha de lui, et dit: Seigneur, combien de fois pardonnerai-je à mon frère, lorsqu'il péchera contre moi? Sera-ce jusqu'à sept fois? Jésus lui dit: Je ne te dis pas jusqu'à sept fois, mais jusqu'à septante fois sept fois."
+      },
+      {
+       "t": "p",
+       "text": "Pierre pensait que sept était généreux. Jésus a répondu par un nombre si grand qu’il cesse d’être un nombre. Il devient une habitude. Nous pardonnons, et quand la blessure revient, nous pardonnons de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "À quoi cela ressemble-t-il au quotidien ? Paul nous le dit."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:31–32",
+       "show": "Éphésiens 4:31–32",
+       "text": "Que toute amertume, toute animosité, toute colère, toute clameur, toute calomnie, et toute espèce de méchanceté, disparaissent du milieu de vous. Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Rejeter. Être bon. Avoir de la compassion. Ce sont de petits choix. Nous les faisons à table, dans la voiture, dans le groupe de messagerie. Une réponse plus douce. Un mot que nous décidons de ne pas dire. Une bonne pensée sur quelqu’un qui ne l’a pas méritée."
+      },
+      {
+       "t": "p",
+       "text": "C’est ainsi que le sac à dos devient plus léger. Pas en un moment spectaculaire, mais une pierre à la fois."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a pardonné à quelqu’un, ou où quelqu’un lui a pardonné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Joseph pardonne à ses frères",
+    "ref": "Genesis 50:19–21",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Les frères de Joseph l’ont vendu comme esclave. Il a perdu sa maison, son père et des années de sa vie. Plus tard, il est devenu gouverneur en Égypte, et ces mêmes frères sont venus à lui dans le besoin. Après la mort de leur père, ils ont eu peur. Ils pensaient que Joseph prendrait enfin sa revanche. Voici ce qu’il leur a dit."
+     },
+     {
+      "t": "quote",
+      "text": "Joseph leur dit: Soyez sans crainte; car suis-je à la place de Dieu? Vous aviez médité de me faire du mal: Dieu l'a changé en bien, pour accomplir ce qui arrive aujourd'hui, pour sauver la vie à un peuple nombreux. Soyez donc sans crainte; je vous entretiendrai, vous et vos enfants. Et il les consola, en parlant à leur cœur."
+     },
+     {
+      "t": "p",
+      "text": "Joseph n’a pas fait semblant que cela ne lui avait pas fait mal. Il a dit : « Vous aviez médité de me faire du mal. » Mais il a quitté le siège du juge. Il a demandé : « Suis-je à la place de Dieu ? » Puis il les a nourris et leur a parlé avec bonté."
+     }
+    ],
+    "show": "Genèse 50:19–21"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Cette semaine, essayez une petite chose."
+    },
+    {
+     "t": "p",
+     "text": "Prenez un moment de calme et demandez-vous : « Quelle pierre est-ce que je porte ? » Écrivez le nom ou le souvenir. Ne vous jugez pas pour cela."
+    },
+    {
+     "t": "p",
+     "text": "Puis mettez-vous à genoux et demandez à notre Père céleste le sentiment de pardon. Demandez-Lui de vous aider à le désirer, si vous ne le désirez pas encore. C’est suffisant pour le premier jour."
+    },
+    {
+     "t": "p",
+     "text": "Si la pierre concerne quelqu’un d’autre, priez pour cette personne par son nom pendant une semaine. Il est difficile de garder rancune à quelqu’un pour qui l’on prie."
+    },
+    {
+     "t": "p",
+     "text": "Si la pierre vous concerne vous-même, relisez 1 Jean 1:9. Puis confessez-vous au Seigneur, et si la question est grave, parlez avec votre évêque ou président de branche. Laissez le Christ l’ôter."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ pardonne. J’ai ressenti le poids de ce que je portais, et je l’ai senti s’alléger. Je sais qu’Il nous demande de pardonner aux autres, et je sais qu’Il nous donne la force de le faire. Quand nous posons nos pierres, nous trouvons une paix que nous ne pouvions pas créer nous-mêmes. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un sac à dos de pierres",
+   "invitations": [
+    "Je vous invite à vous demander : « Quelle pierre est-ce que je porte ? » et à l’écrire.",
+    "Je vous invite à demander à notre Père céleste le sentiment de pardon, et à prier pour la personne par son nom.",
+    "Je vous invite à vous confesser au Seigneur et à parler avec votre évêque ou président de branche si la question est grave."
+   ],
+   "blessings": [
+    "Votre fardeau s’allégera.",
+    "Votre cœur s’adoucira.",
+    "Vous serez purifié par Jésus-Christ."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 1:18",
+    "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine.",
+    "show": "Ésaïe 1:18"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Il existe un vieux dicton sur la colère. Garder rancune, c’est comme saisir un charbon ardent pour le jeter à quelqu’un. On prévoit de le brûler. Mais c’est soi-même qu’on brûle."
+    },
+    {
+     "t": "p",
+     "text": "Je l’ai vu arriver. Une famille cesse de se parler aux fêtes. Deux amis traversent la rue pour s’éviter. Un homme est assis à l’église chaque dimanche et ne peut pas regarder la personne assise trois rangs devant lui. Les années passent. Celui qui a causé la blessure est passé à autre chose. Et le charbon est toujours dans la main de celui qui a été blessé."
+    },
+    {
+     "t": "p",
+     "text": "Nous n’appelons pas cela une brûlure. Nous appelons cela avoir raison. Nous disons : « J’ai toutes les raisons d’être contrarié. » Et souvent, c’est vrai. La blessure était réelle."
+    },
+    {
+     "t": "p",
+     "text": "Mais avoir raison est lourd à porter. Et le Seigneur nous offre mieux que d’avoir raison. Il nous offre la paix."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de la façon d’ouvrir la main. Nous verrons ce que Dieu fait de nos péchés, ce qu’Il nous demande de faire des péchés des autres, et pourquoi ces deux choses vont ensemble."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Quand nous pardonnons, nous suivons le Sauveur et nous nous libérons nous-mêmes. Il nous a pardonné à grand prix, et Il nous enseigne à transmettre cette miséricorde. Par Lui, notre cœur peut guérir."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Avant de parler de ce que nous devons aux autres, commençons par ce qui nous a été donné."
+      },
+      {
+       "t": "p",
+       "text": "Si vous craignez que Dieu soit prompt à la colère ou lent à pardonner, les Psaumes disent le contraire. Écoutez comment David décrit le Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 103:8–12",
+       "show": "Psaumes 103:8–12",
+       "text": "L'Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté; Il ne conteste pas sans cesse, Il ne garde pas sa colère à toujours; Il ne nous traite pas selon nos péchés, Il ne nous punit pas selon nos iniquités. Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions."
+      },
+      {
+       "t": "p",
+       "text": "Imaginez le ciel. Il n’a pas de plafond que l’on puisse toucher. Voilà la grandeur de sa miséricorde. Puis imaginez la distance de l’orient à l’occident. Elle n’a pas de fin. Voilà à quelle distance nos péchés sont éloignés quand Il pardonne."
+      },
+      {
+       "t": "p",
+       "text": "Il y a une condition, et elle est douce. Nous venons à Lui et nous disons la vérité."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Il est fidèle. Cela veut dire que nous pouvons compter sur Lui. Nous n’avons pas à nous demander chaque fois s’Il tiendra sa promesse."
+      },
+      {
+       "t": "p",
+       "text": "Et Il nous dit ce qu’Il fait de ce qu’Il pardonne."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:25",
+       "show": "Ésaïe 43:25",
+       "text": "C'est moi, moi qui efface tes transgressions pour l'amour de moi, Et je ne me souviendrai plus de tes péchés."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous pardonnons, nous disons souvent : « Je pardonne, mais je n’oublierai jamais. » Le Seigneur dit autre chose de Lui-même. Il ne garde pas le souvenir pour s’en servir plus tard."
+      },
+      {
+       "t": "p",
+       "text": "Cela compte pour la suite. Nous ne pouvons donner que ce que nous avons reçu. Si vous ne croyez pas être pardonné, il est très difficile de pardonner à quelqu’un d’autre. Laissez donc cette vérité s’installer d’abord. Pour Lui, vous n’êtes pas un dossier d’anciennes erreurs. Vous êtes un enfant qu’Il veut ramener à la maison."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pourquoi Dieu peut-Il pardonner si librement ? Parce que Quelqu’un a déjà payé."
+      },
+      {
+       "t": "p",
+       "text": "Pensez à ce qu’est le pardon. Quand quelqu’un vous fait du tort et que vous lui pardonnez, vous prenez la perte sur vous. Vous dites : « Tu me dois quelque chose, mais je ne l’exigerai pas. » Cela vous coûte quelque chose."
+      },
+      {
+       "t": "p",
+       "text": "Pensez maintenant au Sauveur. Chaque péché a un coût, et Il a pris tous ces coûts sur Lui. Paul a écrit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 1:14",
+       "show": "Colossiens 1:14",
+       "text": "en qui nous avons la rédemption, la rémission des péchés."
+      },
+      {
+       "t": "p",
+       "text": "Rédemption veut dire racheter. Il nous a rachetés. C’est pourquoi son pardon n’est pas une échappatoire. C’est un don qui a un prix, et Il l’a payé."
+      },
+      {
+       "t": "p",
+       "text": "Puis Il a fait une promesse au peuple d’Alma, et elle s’applique à nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Pensez au nombre de fois où vous êtes retourné à Lui avec le même combat. Peut-être avez-vous eu honte. Peut-être vous êtes-vous demandé s’Il était fatigué de vous. Ce verset répond à cela. Toutes les fois. Chaque fois que nous revenons, Il nous reçoit."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson nous a donné une belle image de ce que ce pardon fait ressentir. Dans son discours « The Atonement » (titre original anglais), à la conférence générale d’octobre 1996, il a expliqué :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’étude du mot expiation dans les langues sémitiques de l’époque de l’Ancien Testament révèle un riche sens. En hébreu, le mot de base pour expiation est kaphar, un verbe qui signifie « couvrir » ou « pardonner ». Le mot araméen et arabe kafat, qui signifie « une étreinte étroite », lui est apparenté, sans doute en lien avec l’étreinte rituelle égyptienne. Le Livre de Mormon fait allusion à cette étreinte : Léhi a dit que le Seigneur a racheté son âme et qu’il est « enserré éternellement dans les bras de son amour » (2 Néphi 1:15). Un autre passage offre l’espérance glorieuse d’être « serré dans les bras de Jésus » (Mormon 5:11)."
+      },
+      {
+       "t": "p",
+       "text": "Couvrir. Embrasser. Être serré dans ses bras. Ce n’est pas le langage d’un tribunal. C’est le langage d’un père qui court sur la route à la rencontre de son enfant."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Léhi a employé ces mêmes mots vers la fin de sa vie."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "p",
+       "text": "Si vous avez ressenti cet amour, ne serait-ce qu’une fois, vous savez pourquoi les gens sont prêts à pardonner. Vous avez été du côté de celui qui reçoit, et cela vous change."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Nous arrivons maintenant à la partie que beaucoup d’entre nous aimeraient sauter. Le Seigneur nous demande de transmettre cette miséricorde."
+      },
+      {
+       "t": "p",
+       "text": "Il ne l’a pas cachée dans une note en bas de page. Il l’a dite dans le Sermon sur la montagne, juste après avoir enseigné la prière du Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:14–15",
+       "show": "Matthieu 6:14–15",
+       "text": "Si vous pardonnez aux hommes leurs offenses, votre Père céleste vous pardonnera aussi; mais si vous ne pardonnez pas aux hommes, votre Père ne vous pardonnera pas non plus vos offenses."
+      },
+      {
+       "t": "p",
+       "text": "Pourquoi une déclaration si ferme ? Je pense que c’est parce qu’un cœur ne peut pas être ouvert et fermé en même temps. Si je serre un charbon, je ne peux pas prendre le don qu’Il me tend. Il ne nous punit pas. Il nous dit ce que font nos mains."
+      },
+      {
+       "t": "p",
+       "text": "Dans une révélation aux premiers saints, Il l’a redit, et Il a ajouté quelque chose d’important."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:9–11",
+       "show": "Doctrine et Alliances 64:9–11",
+       "text": "C’est pourquoi je vous dis que vous devez vous pardonner les uns aux autres; car celui qui ne pardonne pas à son frère ses offenses est condamné devant le Seigneur, car c’est en lui que reste le plus grand péché. Moi, le Seigneur, je pardonne à qui je veux pardonner, mais de vous il est requis de pardonner à tous les hommes. Et vous devriez dire en votre cœur: que Dieu juge entre toi et moi, et te récompense selon tes actes."
+      },
+      {
+       "t": "p",
+       "text": "Deux choses ressortent. D’abord, le Seigneur se réserve le droit de décider à qui Il pardonne. C’est Lui le juge. Pas nous. Ensuite, on nous demande de pardonner à tous. À tous les hommes. Sans liste d’exceptions."
+      },
+      {
+       "t": "p",
+       "text": "Cela paraît impossible quand la blessure est profonde. Le président Gordon B. Hinckley l’avait compris. Dans son article « Of You It Is Required to Forgive » (titre original anglais), paru dans l’Ensign de juin 1991, il a écrit ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié ses lecteurs de demander au Seigneur la force de pardonner. Il a écrit que cela n’est peut-être pas facile et ne viendra peut-être pas vite, mais que, si nous le cherchons avec sincérité et le cultivons, cela viendra."
+      },
+      {
+       "t": "p",
+       "text": "Il emploie le mot supplier. Un prophète nous supplie parce qu’il sait ce qui est en jeu. Et il nous donne la permission de prendre du temps. Cela ne viendra peut-être pas vite. Ce qu’il demande, c’est que nous continuions à chercher, honnêtement, jusqu’à ce que cela vienne."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Parlons du comment. Quand on tient un charbon ardent, la première chose à admettre est que la main fait mal."
+      },
+      {
+       "t": "p",
+       "text": "Cela semble évident. Mais beaucoup d’entre nous sautent cette étape. Nous nous disons que c’est derrière nous. Nous nous occupons. Puis une petite chose arrive, et la colère revient d’un coup."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust a parlé directement de cela dans son discours « The Healing Power of Forgiveness » (titre original anglais), à la conférence générale d’avril 2007. Il a dit :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons reconnaître nos sentiments de colère. Cela demandera de l’humilité, mais si nous nous mettons à genoux et demandons à notre Père céleste de nous donner un sentiment de pardon, Il nous aidera. Le Seigneur exige que nous pardonnions « à tous les hommes » (D&C 64:10) pour notre propre bien, car la haine freine la croissance spirituelle, comme l’a écrit Orson F. Whitney. C’est seulement lorsque nous nous débarrassons de la haine et de l’amertume que le Seigneur peut mettre du réconfort dans notre cœur."
+      },
+      {
+       "t": "p",
+       "text": "Deux choses m’aident ici. Un, il dit qu’il faut de l’humilité. Admettre que je suis en colère n’est pas une faiblesse. Deux, il dit de demander à notre Père céleste un sentiment de pardon. Pas seulement l’acte. Le sentiment. C’est une prière qu’Il aime exaucer."
+      },
+      {
+       "t": "p",
+       "text": "Une fois honnêtes, nous suivons le modèle que le Sauveur a établi. Paul le dit en une phrase."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:13",
+       "show": "Colossiens 3:13",
+       "text": "Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi."
+      },
+      {
+       "t": "p",
+       "text": "Supporter veut dire se supporter les uns les autres. Nous sommes tous parfois difficiles à vivre. Puis vient la norme : comme Christ a pardonné."
+      },
+      {
+       "t": "p",
+       "text": "Comment a-t-Il pardonné ? Il n’a pas d’abord demandé des excuses parfaites. Et Il ne s’est pas d’abord assis en juge. Dans le Sermon sur la montagne, Il nous a dit de laisser ce siège vide."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:37",
+       "show": "Luc 6:37",
+       "text": "Ne jugez point, et vous ne serez point jugés; ne condamnez point, et vous ne serez point condamnés; absolvez, et vous serez absous."
+      },
+      {
+       "t": "p",
+       "text": "Puis Il nous a montré à quoi cela ressemble quand cela coûte le plus."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 23:34",
+       "show": "Luc 23:34",
+       "text": "Jésus dit: Père, pardonne-leur, car ils ne savent ce qu'ils font. Ils se partagèrent ses vêtements, en tirant au sort."
+      },
+      {
+       "t": "p",
+       "text": "Les soldats se partageaient ses vêtements pendant qu’Il souffrait. Et sa prière était pour eux."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons penser : « Mais si le tort est grave ? » Le président Faust a aussi traité cela."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la tragédie frappe, nous ne devrions pas chercher à nous venger nous-mêmes, mais laisser la justice suivre son cours, puis lâcher prise. Il a dit qu’il n’est pas facile de lâcher prise et de vider notre cœur du ressentiment qui couve. Le Sauveur nous offre à tous une précieuse paix par son Expiation, mais elle ne peut venir que si nous sommes disposés à chasser les sentiments négatifs de colère, de dépit ou de vengeance."
+      },
+      {
+       "t": "p",
+       "text": "Voyez l’ordre. Que la justice suive son cours. Puis lâchez prise. Le pardon n’annule ni la sécurité, ni l’honnêteté, ni les justes conséquences. Il ne veut pas dire que vous devez rester près de quelqu’un qui continue de vous blesser. Il veut dire que vous ne laisserez pas le ressentiment s’installer en vous gratuitement."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Parfois, la personne la plus difficile à pardonner n’est pas quelqu’un d’autre. C’est la personne dans le miroir."
+      },
+      {
+       "t": "p",
+       "text": "Peut-être avez-vous fait un choix que vous voudriez pouvoir défaire. Vous avez demandé pardon à Dieu. Votre esprit dit que vous êtes pardonné. Votre cœur ne suit pas. Vous repassez sans cesse ce moment."
+      },
+      {
+       "t": "p",
+       "text": "Si c’est votre cas, les Écritures ont une bonne nouvelle. Il y a dans le Livre de Mormon un peuple qui connaissait bien ce sentiment. Les Lamanites qui sont devenus le peuple d’Ammon avaient ôté beaucoup de vies avant de se joindre à l’Église. Quand ils se sont convertis, leur roi a rendu grâces à Dieu."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Le roi n’a pas dit : « J’espère qu’Il nous a pardonnés. » Il a dit : « Il nous a pardonnés. » Et la culpabilité a été ôtée de leur cœur. C’est ce que fait le pardon. Il ne change pas seulement le dossier. Il change ce que nous ressentons à l’intérieur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer nous a dit à quel point cette promesse est large. Dans son discours « The Brilliant Morning of Forgiveness » (titre original anglais), à la conférence générale d’octobre 1995, il a dit :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile nous apprend que l’on peut obtenir par le repentir le soulagement du tourment et de la culpabilité. À l’exception de ceux, peu nombreux, qui se détournent vers la perdition après avoir connu la plénitude, aucune habitude, aucune dépendance, aucune rébellion, aucune transgression, aucune offense n’est exclue de la promesse d’un pardon complet."
+      },
+      {
+       "t": "p",
+       "text": "Le soulagement du tourment et de la culpabilité. Ce sont des mots forts, et ils s’adressent à des personnes qui luttent vraiment."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen a ajouté son propre témoignage à la conférence générale d’octobre 2009, dans son discours « Repent . . . That I May Heal You » (titre original anglais) :"
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "Un merveilleux privilège. Pas un fardeau. Pas une sentence. Un privilège. Si vous vous punissez encore, demandez-vous si vous ne vous accrochez pas à quelque chose que le Sauveur vous a déjà enlevé."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Voici la dernière chose que je veux dire. Le pardon est quelque chose que l’on pratique, comme un muscle que l’on développe."
+      },
+      {
+       "t": "p",
+       "text": "Pierre voulait une limite. Il a demandé au Seigneur combien de fois il devait pardonner."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:21–22",
+       "show": "Matthieu 18:21–22",
+       "text": "Alors Pierre s'approcha de lui, et dit: Seigneur, combien de fois pardonnerai-je à mon frère, lorsqu'il péchera contre moi? Sera-ce jusqu'à sept fois? Jésus lui dit: Je ne te dis pas jusqu'à sept fois, mais jusqu'à septante fois sept fois."
+      },
+      {
+       "t": "p",
+       "text": "Septante fois sept fois font 490. Mais personne n’est censé tenir un compte et s’arrêter à 491. Le Seigneur dit que le nombre n’est pas l’essentiel. C’est le cœur."
+      },
+      {
+       "t": "p",
+       "text": "Paul nous dit quel genre de cœur construire."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:31–32",
+       "show": "Éphésiens 4:31–32",
+       "text": "Que toute amertume, toute animosité, toute colère, toute clameur, toute calomnie, et toute espèce de méchanceté, disparaissent du milieu de vous. Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez la liste des choses à rejeter. L’amertume. La colère. L’animosité. Les cris. La calomnie. La méchanceté. Puis remarquez ce qui prend leur place. La bonté. Un cœur compatissant. Le pardon."
+      },
+      {
+       "t": "p",
+       "text": "On ne le fait pas une seule fois. On le fait chaque fois que l’ancien sentiment revient. Et chaque fois, cela devient un peu plus facile, et un peu plus silencieux."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a pardonné à quelqu’un, ou où quelqu’un lui a pardonné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le serviteur impitoyable",
+    "ref": "Matthew 18:32–35",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus a raconté l’histoire d’un serviteur qui devait à son maître une très grosse somme. Le maître lui a remis toute la dette. Mais ce même serviteur a trouvé un compagnon qui lui devait une petite somme. Il l’a saisi et l’a fait jeter en prison. Quand le maître l’a appris, voici ce qu’il a dit."
+     },
+     {
+      "t": "quote",
+      "text": "Alors le maître fit appeler ce serviteur, et lui dit: Méchant serviteur, je t'avais remis en entier ta dette, parce que tu m'en avais supplié; ne devais-tu pas aussi avoir pitié de ton compagnon, comme j'ai eu pitié de toi? Et son maître, irrité, le livra aux bourreaux, jusqu'à ce qu'il eût payé tout ce qu'il devait. C'est ainsi que mon Père céleste vous traitera, si chacun de vous ne pardonne à son frère de tout son cœur."
+     },
+     {
+      "t": "p",
+      "text": "Le serviteur avait reçu un grand pardon et n’avait pas su pardonner peu. Nous sommes ce serviteur quand nous oublions combien il nous a été pardonné. L’histoire nous invite à nous en souvenir. Puis à agir."
+     }
+    ],
+    "show": "Matthieu 18:32–35"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici trois petites étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, pensez à une personne à qui vous n’avez pas pardonné. Vous n’avez pas à vous sentir prêt. Dites simplement son nom dans une prière."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, demandez à notre Père céleste le sentiment de pardon, comme l’a enseigné le président Faust. Puis guettez les petites occasions d’être gentil. Un message. Un salut. Un bon mot sur cette personne à quelqu’un d’autre."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, si vous êtes dur envers vous-même, lisez à voix haute Alma 24:10 et 1 Jean 1:9. Laissez les mots faire leur œuvre. Si un péché grave n’a pas été pleinement réglé, parlez avec votre évêque ou président de branche. Cela fait partie de la manière dont Il l’ôte."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu est miséricordieux. Je sais que Jésus-Christ a payé le prix afin que nous puissions être pardonnés. J’ai vu ce qui se passe quand un cœur lâche enfin une rancune. La paix entre. Je témoigne que cette paix est réelle et qu’elle est pour chacun de nous. Au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un charbon ardent",
+   "invitations": [
+    "Je vous invite à prononcer dans la prière le nom d’une personne à qui vous n’avez pas pardonné.",
+    "Je vous invite à demander à notre Père céleste le sentiment de pardon et à guetter les petites occasions d’être gentil.",
+    "Je vous invite à parler avec votre évêque ou président de branche si un péché grave n’a pas été pleinement réglé."
+   ],
+   "blessings": [
+    "Votre cœur commencera à guérir.",
+    "Vous sentirez la paix.",
+    "Vous serez pardonné."
+   ],
+   "closingVerse": {
+    "ref": "Isaiah 55:7",
+    "text": "Que le méchant abandonne sa voie, Et l'homme d'iniquité ses pensées; Qu'il retourne à l'Éternel, qui aura pitié de lui, A notre Dieu, qui ne se lasse pas de pardonner.",
+    "show": "Ésaïe 55:7"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez un homme dans une petite cellule. Les murs sont gris. Le lit est dur. Il est là depuis longtemps, et il s’y est habitué. Il fait les cent pas. Il se plaint du gardien. Il répète ce qu’il dirait à celui qui l’a mis là."
+    },
+    {
+     "t": "p",
+     "text": "Un jour, il s’appuie contre la porte, et elle s’ouvre. Elle n’avait jamais été fermée à clé. Le loquet était à l’intérieur. Pendant toutes ces années, la seule chose qui le retenait était sa propre main sur le verrou."
+    },
+    {
+     "t": "p",
+     "text": "Le manque de pardon fonctionne ainsi. Nous pensons que l’autre a la clé. Nous attendons des excuses, ou qu’il change, ou qu’il comprenne enfin ce qu’il a fait. Et nous restons dans la cellule."
+    },
+    {
+     "t": "p",
+     "text": "Mais le Sauveur nous dit quelque chose de surprenant. La porte s’ouvre de notre côté. Nous n’avons pas besoin de leur permission pour sortir."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de cette porte. Je dirai ce que Dieu a fait pour nous pardonner, ce qu’Il nous demande en retour, et comment faire ce premier pas à l’air libre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le pardon ouvre une porte que nous seuls pouvons ouvrir. Parce que Jésus-Christ nous a pardonné, nous pouvons pardonner aux autres, et nous pouvons trouver la liberté et la paix de l’autre côté."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par nous demander à quel genre de Dieu nous avons affaire."
+      },
+      {
+       "t": "p",
+       "text": "Si vous avez grandi en Le voyant comme strict et difficile à satisfaire, les Psaumes pourraient vous surprendre. David a chanté ainsi le caractère du Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 103:8–12",
+       "show": "Psaumes 103:8–12",
+       "text": "L'Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté; Il ne conteste pas sans cesse, Il ne garde pas sa colère à toujours; Il ne nous traite pas selon nos péchés, Il ne nous punit pas selon nos iniquités. Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions."
+      },
+      {
+       "t": "p",
+       "text": "Il ne nous a pas traités selon nos péchés. Pensez-y. S’Il nous donnait exactement ce que nous méritons, aucun de nous ne tiendrait debout. Au lieu de cela, Il est patient. Il est miséricordieux. Il nous donne du temps."
+      },
+      {
+       "t": "p",
+       "text": "Que faisons-nous alors de nos péchés ? Jean nous indique le chemin simple."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Confessez, et Il pardonne. Et pas seulement Il pardonne. Il purifie. Une personne pardonnée n’est pas simplement excusée. Une personne pardonnée est rendue pure."
+      },
+      {
+       "t": "p",
+       "text": "Ésaïe nous donne encore une ligne à garder. C’est le Seigneur qui parle directement."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:25",
+       "show": "Ésaïe 43:25",
+       "text": "C'est moi, moi qui efface tes transgressions pour l'amour de moi, Et je ne me souviendrai plus de tes péchés."
+      },
+      {
+       "t": "p",
+       "text": "Effacé. Pensez à une page dont l’encre a été enlevée. Il n’y a plus rien à lire. C’est ainsi qu’Il traite un péché dont nous nous sommes vraiment détournés."
+      },
+      {
+       "t": "p",
+       "text": "Je commence ici parce que cela donne le ton pour tout le reste. Avant qu’on nous demande de faire quoi que ce soit, on nous montre ce qu’Il a déjà fait. Son amour vient en premier. Ses commandements suivent. C’est ainsi qu’un bon Père enseigne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quelqu’un pourrait demander : « Comment la miséricorde peut-elle être juste ? Si Dieu efface tout simplement, qu’en est-il de la justice ? »"
+      },
+      {
+       "t": "p",
+       "text": "C’est une question légitime, et l’Évangile y répond. La justice a été satisfaite par Jésus-Christ. Il n’a pas ignoré la dette. Il l’a payée."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 1:14",
+       "show": "Colossiens 1:14",
+       "text": "en qui nous avons la rédemption, la rémission des péchés."
+      },
+      {
+       "t": "p",
+       "text": "À Gethsémané, Il a pris nos péchés sur Lui. Sur la croix, Il a donné sa vie. C’est le prix de la porte qui nous est ouverte. Nous ne l’avons pas méritée. Nous ne le pouvions pas."
+      },
+      {
+       "t": "p",
+       "text": "Et à cause de ce prix, l’offre ne s’épuise pas. Le Seigneur a dit à Alma :"
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Toutes les fois. Si vous avez traversé le même combat une douzaine de fois, cette promesse est pour vous. Chaque fois que vous revenez, la réponse est la même."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson a aidé beaucoup d’entre nous à voir le pardon sous un jour nouveau. Dans son discours « The Atonement » (titre original anglais), à la conférence générale d’octobre 1996, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’étude du mot expiation dans les langues sémitiques de l’époque de l’Ancien Testament révèle un riche sens. En hébreu, le mot de base pour expiation est kaphar, un verbe qui signifie « couvrir » ou « pardonner ». Le mot araméen et arabe kafat, qui signifie « une étreinte étroite », lui est apparenté, sans doute en lien avec l’étreinte rituelle égyptienne. Le Livre de Mormon fait allusion à cette étreinte : Léhi a dit que le Seigneur a racheté son âme et qu’il est « enserré éternellement dans les bras de son amour » (2 Néphi 1:15). Un autre passage offre l’espérance glorieuse d’être « serré dans les bras de Jésus » (Mormon 5:11)."
+      },
+      {
+       "t": "p",
+       "text": "Une étreinte étroite. Pensez à la différence entre être gracié par un inconnu et être serré dans les bras par quelqu’un qui nous aime. L’Expiation est la seconde."
+      },
+      {
+       "t": "p",
+       "text": "Léhi l’a ressenti quand il a béni sa famille."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous sortons de la cellule, nous ne marchons donc pas dans un champ vide. Nous entrons dans les bras de Celui qui a ouvert la voie."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Maintenant, la porte. Comment s’ouvre-t-elle ?"
+      },
+      {
+       "t": "p",
+       "text": "Elle s’ouvre quand nous choisissons de pardonner. Et le Seigneur ne nous laisse pas deviner à propos de ce choix. Il l’a enseigné dans le Sermon sur la montagne."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:14–15",
+       "show": "Matthieu 6:14–15",
+       "text": "Si vous pardonnez aux hommes leurs offenses, votre Père céleste vous pardonnera aussi; mais si vous ne pardonnez pas aux hommes, votre Père ne vous pardonnera pas non plus vos offenses."
+      },
+      {
+       "t": "p",
+       "text": "Quand j’ai lu cela pour la première fois, j’ai ressenti une petite inquiétude. Cela ressemblait à un échange. Mais plus j’y pense, plus j’y vois une description. Un cœur qui ne pardonne pas est un cœur fermé. Et un cœur fermé ne peut pas recevoir."
+      },
+      {
+       "t": "p",
+       "text": "De nos jours, Il a donné un enseignement semblable aux saints."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:9–11",
+       "show": "Doctrine et Alliances 64:9–11",
+       "text": "C’est pourquoi je vous dis que vous devez vous pardonner les uns aux autres; car celui qui ne pardonne pas à son frère ses offenses est condamné devant le Seigneur, car c’est en lui que reste le plus grand péché. Moi, le Seigneur, je pardonne à qui je veux pardonner, mais de vous il est requis de pardonner à tous les hommes. Et vous devriez dire en votre cœur: que Dieu juge entre toi et moi, et te récompense selon tes actes."
+      },
+      {
+       "t": "p",
+       "text": "Que Dieu juge entre moi et toi. Je trouve un vrai soulagement dans cette phrase. On ne me demande pas de rien prouver. On ne me demande pas de régler les comptes. On me demande de reculer et de laisser un Juge parfaitement équitable s’occuper de ce que je ne peux pas."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur sait combien c’est difficile. Le président Gordon B. Hinckley aussi. Dans son article « Of You It Is Required to Forgive » (titre original anglais), paru dans l’Ensign de juin 1991, il a écrit ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié ses lecteurs de demander au Seigneur la force de pardonner. Il a écrit que cela n’est peut-être pas facile et ne viendra peut-être pas vite, mais que, si nous le cherchons avec sincérité et le cultivons, cela viendra."
+      },
+      {
+       "t": "p",
+       "text": "Demandez de la force. Cherchez-la sincèrement. Persévérez. C’est un chemin que chacun peut suivre, même un jour où la colère est forte."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Vous voilà donc devant la porte. Que faut-il pour la pousser ?"
+      },
+      {
+       "t": "p",
+       "text": "Cela commence par l’honnêteté. On ne peut pas quitter une cellule dont on fait semblant qu’elle n’existe pas. Si vous êtes en colère, dites-le, au moins à vous-même et à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust a enseigné cela dans son discours « The Healing Power of Forgiveness » (titre original anglais), à la conférence générale d’avril 2007. Il a dit :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons reconnaître nos sentiments de colère. Cela demandera de l’humilité, mais si nous nous mettons à genoux et demandons à notre Père céleste de nous donner un sentiment de pardon, Il nous aidera. Le Seigneur exige que nous pardonnions « à tous les hommes » (D&C 64:10) pour notre propre bien, car la haine freine la croissance spirituelle, comme l’a écrit Orson F. Whitney. C’est seulement lorsque nous nous débarrassons de la haine et de l’amertume que le Seigneur peut mettre du réconfort dans notre cœur."
+      },
+      {
+       "t": "p",
+       "text": "Pour notre propre bien. Je veux que vous l’entendiez. Quand le Seigneur nous demande de pardonner, Il pense à nous. La haine ralentit notre croissance. La lâcher nous permet d’avancer."
+      },
+      {
+       "t": "p",
+       "text": "Ensuite, nous regardons comment le Christ a fait. Paul dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:13",
+       "show": "Colossiens 3:13",
+       "text": "Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi."
+      },
+      {
+       "t": "p",
+       "text": "Faites de même, vous aussi. On nous donne la même tâche que la sienne, en plus petit. Nous pardonnons, comme Il a pardonné."
+      },
+      {
+       "t": "p",
+       "text": "Vient ensuite la question de juger. Jésus a dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:37",
+       "show": "Luc 6:37",
+       "text": "Ne jugez point, et vous ne serez point jugés; ne condamnez point, et vous ne serez point condamnés; absolvez, et vous serez absous."
+      },
+      {
+       "t": "p",
+       "text": "Cela ne nous dit pas de n’avoir aucune norme. Cela nous dit de ne pas prendre le siège qui appartient à Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Et puis, la croix."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 23:34",
+       "show": "Luc 23:34",
+       "text": "Jésus dit: Père, pardonne-leur, car ils ne savent ce qu'ils font. Ils se partagèrent ses vêtements, en tirant au sort."
+      },
+      {
+       "t": "p",
+       "text": "C’est l’exemple vers lequel je reviens quand mon propre cœur est lent. S’Il a pu dire cela, je peux sûrement demander de l’aide pour dire quelque chose de semblable."
+      },
+      {
+       "t": "p",
+       "text": "Le président Faust a aussi donné une mise en garde pour les blessures profondes."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la tragédie frappe, nous ne devrions pas chercher à nous venger nous-mêmes, mais laisser la justice suivre son cours, puis lâcher prise. Il a dit qu’il n’est pas facile de lâcher prise et de vider notre cœur du ressentiment qui couve. Le Sauveur nous offre à tous une précieuse paix par son Expiation, mais elle ne peut venir que si nous sommes disposés à chasser les sentiments négatifs de colère, de dépit ou de vengeance."
+      },
+      {
+       "t": "p",
+       "text": "Il est honnête. Ce n’est pas facile. Mais il montre aussi la récompense, une paix précieuse. Et cette paix vient par l’Expiation."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il y a une autre cellule dans laquelle certains d’entre nous vivent. C’est celle que nous avons construite pour nous-mêmes."
+      },
+      {
+       "t": "p",
+       "text": "Nous savons ce que nous avons fait. Nous nous sommes repentis. Mais nous retournons sans cesse à ce souvenir, comme si purger une peine supplémentaire allait d’une manière ou d’une autre le compenser."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur n’a jamais demandé que nous purgions un temps supplémentaire. Regardez ce qui s’est passé avec le peuple d’Ammon. C’étaient des Lamanites qui avaient fait des choses terribles. Après leur conversion, leur roi a prié :"
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Par les mérites de son Fils. Pas par leurs longues souffrances. La culpabilité a été ôtée à cause de Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer a dit ceci de l’étendue de la promesse. Dans son discours « The Brilliant Morning of Forgiveness » (titre original anglais), à la conférence générale d’octobre 1995, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile nous apprend que l’on peut obtenir par le repentir le soulagement du tourment et de la culpabilité. À l’exception de ceux, peu nombreux, qui se détournent vers la perdition après avoir connu la plénitude, aucune habitude, aucune dépendance, aucune rébellion, aucune transgression, aucune offense n’est exclue de la promesse d’un pardon complet."
+      },
+      {
+       "t": "p",
+       "text": "Quand je lis cela, je remarque le mot complet. Pas partiel. Pas à l’essai. Complet."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen a rendu le même témoignage en octobre 2009, dans son discours « Repent . . . That I May Heal You » (titre original anglais) :"
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "La joie et la paix de la conscience. Voilà ce qui attend de l’autre côté de la porte. Si vous êtes dans cette cellule depuis longtemps, essayez la porte, je vous en prie."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une dernière chose. La porte ne reste pas ouverte toute seule. Nous devons continuer de sortir."
+      },
+      {
+       "t": "p",
+       "text": "Pierre a un jour demandé au Sauveur jusqu’où cela va."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:21–22",
+       "show": "Matthieu 18:21–22",
+       "text": "Alors Pierre s'approcha de lui, et dit: Seigneur, combien de fois pardonnerai-je à mon frère, lorsqu'il péchera contre moi? Sera-ce jusqu'à sept fois? Jésus lui dit: Je ne te dis pas jusqu'à sept fois, mais jusqu'à septante fois sept fois."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur n’a pas donné à Pierre un nouveau nombre à compter. Il lui a donné une nouvelle façon de vivre. Le pardon devient une habitude du cœur."
+      },
+      {
+       "t": "p",
+       "text": "Et Paul décrit à quoi ressemble cette habitude."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:31–32",
+       "show": "Éphésiens 4:31–32",
+       "text": "Que toute amertume, toute animosité, toute colère, toute clameur, toute calomnie, et toute espèce de méchanceté, disparaissent du milieu de vous. Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "C’est une liste très pratique. Rejetez l’amertume. Rejetez les disputes bruyantes et les remarques blessantes. Choisissez la bonté. Choisissez un cœur tendre."
+      },
+      {
+       "t": "p",
+       "text": "Certains jours, vous aurez l’impression d’être retourné dans la cellule. C’est normal. Continuez. Chaque fois que vous choisissez l’air libre, cela devient un peu plus naturel."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a pardonné à quelqu’un, ou où quelqu’un lui a pardonné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Étienne pardonne à ceux qui le lapident",
+    "ref": "Acts 7:59–60",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Étienne était un disciple fidèle qui enseignait au sujet de Jésus. Une foule furieuse l’a traîné hors de la ville pour le lapider. Pendant que les pierres le frappaient, il ne les a pas maudits. Voici ce que dit le récit."
+     },
+     {
+      "t": "quote",
+      "text": "Et ils lapidaient Étienne, qui priait et disait: Seigneur Jésus, reçois mon esprit! Puis, s'étant mis à genoux, il s'écria d'une voix forte: Seigneur, ne leur impute pas ce péché! Et, après ces paroles, il s'endormit."
+     },
+     {
+      "t": "p",
+      "text": "Il mourait, et sa dernière prière était pour ceux qui le tuaient. Il l’avait appris du Sauveur. Étienne était libre, même sous les pierres. Aucun mur ne pouvait le retenir."
+     }
+    ],
+    "show": "Actes 7:59–60"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Essayez ceci pendant la semaine qui vient."
+    },
+    {
+     "t": "p",
+     "text": "Asseyez-vous et demandez-vous où est la porte. Quelle blessure ne cessez-vous de retrouver ? Nommez-la. Puis dites une courte prière : « Père céleste, aide-moi à vouloir pardonner. » C’est une vraie prière, et Il y répondra."
+    },
+    {
+     "t": "p",
+     "text": "Ensuite, faites une petite chose qui vous rapproche de l’air libre. Dites un mot gentil. Évitez une réponse amère. Priez pour celui qui vous a blessé."
+    },
+    {
+     "t": "p",
+     "text": "Si c’est vous qui portez la culpabilité, ne restez pas dans votre propre cellule. Lisez 1 Jean 1:9. Confessez-vous au Seigneur. Si la question l’exige, parlez avec votre évêque ou président de branche. Puis croyez le Seigneur quand Il dit que vous êtes purifié."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la porte est ouverte. Jésus-Christ l’a ouverte pour nous, à grand prix. J’ai ressenti la paix qui vient quand je choisis de pardonner. Je sais que ce n’est pas toujours rapide, mais que cela en vaut toujours la peine. Je rends ce témoignage au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une cellule déverrouillée",
+   "invitations": [
+    "Je vous invite à nommer la blessure à laquelle vous ne cessez de revenir.",
+    "Je vous invite à prier : « Père céleste, aide-moi à vouloir pardonner. »",
+    "Je vous invite à vous confesser au Seigneur, et à parler avec votre évêque ou président de branche si la question l’exige."
+   ],
+   "blessings": [
+    "Vous serez entendu.",
+    "Vous avancerez vers l’air libre.",
+    "Vous serez purifié."
+   ],
+   "closingVerse": {
+    "ref": "Alma 36:17-19",
+    "text": "Et il arriva que comme j’étais ainsi torturé par le tourment, tandis que j’étais déchiré par le souvenir de mes nombreux péchés, voici, je me souvins aussi d’avoir entendu mon père prophétiser au peuple concernant la venue d’un certain Jésus-Christ, un Fils de Dieu, pour expier les péchés du monde. Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur: Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort. Et alors, voici, lorsque je pensai cela, je ne pus plus me souvenir de mes souffrances; oui, je n’étais plus déchiré par le souvenir de mes péchés.",
+    "show": "Alma 36:17–19"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Pensez à une rivière. Elle naît haut dans les montagnes, et l’eau coule librement vers la vallée. Les fermes sont arrosées. Les villes grandissent. Les poissons nagent. La vie la suit."
+    },
+    {
+     "t": "p",
+     "text": "Imaginez maintenant que quelqu’un construise un barrage en travers de cette rivière. Au début, rien ne semble anormal. L’eau s’accumule, et un lac se forme. Mais en aval, le lit de la rivière se dessèche. Les champs brunissent. Et derrière le barrage, la pression continue de monter."
+    },
+    {
+     "t": "p",
+     "text": "Un cœur peut être un barrage. Quand quelqu’un nous blesse, nous construisons parfois un mur pour tout retenir : la confiance, la chaleur, la bonté. Nous appelons cela de la protection. Et pour un court moment, cela peut l’être. Mais si nous laissons le mur debout pendant des années, la vie que nous voulions protéger commence à se dessécher. Nos amitiés s’amenuisent. Notre joie diminue. Et la pression derrière le mur ne cesse de croître."
+    },
+    {
+     "t": "p",
+     "text": "Le pardon ouvre la vanne. Il laisse l’eau circuler de nouveau. Il n’efface pas ce qui est arrivé, mais il laisse la vie y revenir."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je parlerai de la source de cette eau. Elle commence avec le Sauveur. Nous verrons comment Il nous pardonne, pourquoi Il nous demande de pardonner aux autres, et comment nous pouvons ouvrir nos propres vannes."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Le pardon du Sauveur coule vers nous, et il est destiné à couler à travers nous. Quand nous pardonnons, l’eau de la paix circule de nouveau, d’abord dans notre propre cœur, puis dans la vie de ceux qui nous entourent."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La source de tout cela est le cœur même de Dieu. Commençons donc par là."
+      },
+      {
+       "t": "p",
+       "text": "Si vous n’êtes pas sûr de quel genre d’Être Il est, écoutez le chant de David."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 103:8–12",
+       "show": "Psaumes 103:8–12",
+       "text": "L'Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté; Il ne conteste pas sans cesse, Il ne garde pas sa colère à toujours; Il ne nous traite pas selon nos péchés, Il ne nous punit pas selon nos iniquités. Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions."
+      },
+      {
+       "t": "p",
+       "text": "Lent à la colère. Riche en bonté. Ce ne sont pas les mots de quelqu’un qui cherche une raison de punir. Ce sont les mots de quelqu’un qui cherche une raison de pardonner."
+      },
+      {
+       "t": "p",
+       "text": "Comment cette miséricorde nous parvient-elle ? Par la confession sincère."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "Il n’y a pas de labyrinthe à traverser. Si nous confessons, Il pardonne. Il est fidèle, et Il tient parole chaque fois."
+      },
+      {
+       "t": "p",
+       "text": "Voici ce qu’Il dit de ce qui arrive au péché ensuite."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:25",
+       "show": "Ésaïe 43:25",
+       "text": "C'est moi, moi qui efface tes transgressions pour l'amour de moi, Et je ne me souviendrai plus de tes péchés."
+      },
+      {
+       "t": "p",
+       "text": "Pour l’amour de moi. C’est une expression tendre. Dieu pardonne à cause de ce qu’Il est. Cela vient de sa nature. C’est ce qu’Il est. Il veut que nous soyons entiers."
+      },
+      {
+       "t": "p",
+       "text": "L’eau commence donc dans son cœur. Elle est pure, et il y en a en abondance."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Mais comment est-elle passée de son cœur au nôtre ? Elle est passée par un canal qui Lui a coûté très cher."
+      },
+      {
+       "t": "p",
+       "text": "Le canal est l’Expiation de Jésus-Christ. Paul l’appelle rédemption."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 1:14",
+       "show": "Colossiens 1:14",
+       "text": "en qui nous avons la rédemption, la rémission des péchés."
+      },
+      {
+       "t": "p",
+       "text": "Par son sang. Cette expression nous rappelle le prix. Ce n’était pas une chose tranquille et facile. C’était une souffrance au-delà de ce que nous pouvons imaginer. Et Il l’a fait volontairement, afin que le pardon puisse couler vers chacun de nous."
+      },
+      {
+       "t": "p",
+       "text": "Le Livre de Mormon nous dit que la réserve ne tarit pas."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Toutes les fois. Nous pourrions craindre d’épuiser la réserve. Ce n’est pas le cas. Cette rivière ne s’épuise pas."
+      },
+      {
+       "t": "p",
+       "text": "En octobre 1996, Elder Russell M. Nelson a donné un discours intitulé « The Atonement » (titre original anglais). Il a signalé le sens ancien qui se cache derrière ce mot. Il a dit :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’étude du mot expiation dans les langues sémitiques de l’époque de l’Ancien Testament révèle un riche sens. En hébreu, le mot de base pour expiation est kaphar, un verbe qui signifie « couvrir » ou « pardonner ». Le mot araméen et arabe kafat, qui signifie « une étreinte étroite », lui est apparenté, sans doute en lien avec l’étreinte rituelle égyptienne. Le Livre de Mormon fait allusion à cette étreinte : Léhi a dit que le Seigneur a racheté son âme et qu’il est « enserré éternellement dans les bras de son amour » (2 Néphi 1:15). Un autre passage offre l’espérance glorieuse d’être « serré dans les bras de Jésus » (Mormon 5:11)."
+      },
+      {
+       "t": "p",
+       "text": "Couvert. Embrassé. Enserré. Ce sont des mots de proximité. L’Expiation fait plus qu’effacer une dette. Elle nous rapproche."
+      },
+      {
+       "t": "p",
+       "text": "Léhi l’a dit avec ses propres mots."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous ressentons cet amour, nous voulons le partager. Et c’est pourquoi l’étape suivante a du sens."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’eau n’a jamais été destinée à s’arrêter chez nous. Elle est destinée à continuer de couler."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur l’a enseigné directement."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:14–15",
+       "show": "Matthieu 6:14–15",
+       "text": "Si vous pardonnez aux hommes leurs offenses, votre Père céleste vous pardonnera aussi; mais si vous ne pardonnez pas aux hommes, votre Père ne vous pardonnera pas non plus vos offenses."
+      },
+      {
+       "t": "p",
+       "text": "Pensez au barrage. Si je bloque la rivière en aval, que se passe-t-il en amont ? L’eau n’a nulle part où aller. De la même façon, quand je refuse de laisser la miséricorde passer à travers moi, je cesse aussi de la recevoir. C’est une description de la façon dont un cœur fonctionne. Un cœur bloqué ne peut pas accueillir ce qu’un cœur ouvert peut recevoir."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur l’a redit de nos jours."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:9–11",
+       "show": "Doctrine et Alliances 64:9–11",
+       "text": "C’est pourquoi je vous dis que vous devez vous pardonner les uns aux autres; car celui qui ne pardonne pas à son frère ses offenses est condamné devant le Seigneur, car c’est en lui que reste le plus grand péché. Moi, le Seigneur, je pardonne à qui je veux pardonner, mais de vous il est requis de pardonner à tous les hommes. Et vous devriez dire en votre cœur: que Dieu juge entre toi et moi, et te récompense selon tes actes."
+      },
+      {
+       "t": "p",
+       "text": "La dernière ligne est la clé pour ouvrir la vanne. Dites-la dans votre cœur. Que Dieu juge. Le poids de juger n’est pas le nôtre. Le Seigneur le prend, et nous sommes libres de laisser l’eau circuler."
+      },
+      {
+       "t": "p",
+       "text": "Le président Gordon B. Hinckley était un homme très bon et très pratique. Dans son article « Of You It Is Required to Forgive » (titre original anglais), paru dans l’Ensign de juin 1991, il a écrit ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié ses lecteurs de demander au Seigneur la force de pardonner. Il a écrit que cela n’est peut-être pas facile et ne viendra peut-être pas vite, mais que, si nous le cherchons avec sincérité et le cultivons, cela viendra."
+      },
+      {
+       "t": "p",
+       "text": "Une vanne fermée depuis des années peut être raide. Il peut falloir de l’effort, et du temps. Mais il promet que, si nous continuons de chercher, cela viendra."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Comment ouvrons-nous la vanne ? Allons-y pas à pas."
+      },
+      {
+       "t": "p",
+       "text": "La première étape est de regarder honnêtement le mur. Que retenons-nous, et pourquoi ? Souvent, c’est de la colère. Parfois, c’est de la peur. Parfois, c’est une douleur que nous ne voulons pas ressentir de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust a donné de bons conseils dans son discours « The Healing Power of Forgiveness » (titre original anglais), à la conférence générale d’avril 2007. Il a dit :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons reconnaître nos sentiments de colère. Cela demandera de l’humilité, mais si nous nous mettons à genoux et demandons à notre Père céleste de nous donner un sentiment de pardon, Il nous aidera. Le Seigneur exige que nous pardonnions « à tous les hommes » (D&C 64:10) pour notre propre bien, car la haine freine la croissance spirituelle, comme l’a écrit Orson F. Whitney. C’est seulement lorsque nous nous débarrassons de la haine et de l’amertume que le Seigneur peut mettre du réconfort dans notre cœur."
+      },
+      {
+       "t": "p",
+       "text": "Voyez comment cela fonctionne. Reconnaître. S’agenouiller. Demander. Alors le Seigneur fait ce que nous ne pouvons pas, et Il met du réconfort dans notre cœur. Nous n’avons pas à forcer seuls la vanne."
+      },
+      {
+       "t": "p",
+       "text": "La deuxième étape est de nous souvenir de notre modèle. Paul a écrit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:13",
+       "show": "Colossiens 3:13",
+       "text": "Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi."
+      },
+      {
+       "t": "p",
+       "text": "Si le Christ est le modèle, nous connaissons sa forme. Généreux. Patient. Prêt à faire le premier pas."
+      },
+      {
+       "t": "p",
+       "text": "La troisième étape est de poser le marteau du juge. C’est la plus difficile pour beaucoup d’entre nous. Nous voulons être ceux qui décident de ce que l’autre mérite. Mais Jésus a dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:37",
+       "show": "Luc 6:37",
+       "text": "Ne jugez point, et vous ne serez point jugés; ne condamnez point, et vous ne serez point condamnés; absolvez, et vous serez absous."
+      },
+      {
+       "t": "p",
+       "text": "Puis Il l’a vécu."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 23:34",
+       "show": "Luc 23:34",
+       "text": "Jésus dit: Père, pardonne-leur, car ils ne savent ce qu'ils font. Ils se partagèrent ses vêtements, en tirant au sort."
+      },
+      {
+       "t": "p",
+       "text": "Il n’a pas attendu que les soldats comprennent. Il a pardonné pendant qu’ils étaient encore à l’œuvre."
+      },
+      {
+       "t": "p",
+       "text": "Et quand le tort était vraiment grave ? Le président Faust a dit :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la tragédie frappe, nous ne devrions pas chercher à nous venger nous-mêmes, mais laisser la justice suivre son cours, puis lâcher prise. Il a dit qu’il n’est pas facile de lâcher prise et de vider notre cœur du ressentiment qui couve. Le Sauveur nous offre à tous une précieuse paix par son Expiation, mais elle ne peut venir que si nous sommes disposés à chasser les sentiments négatifs de colère, de dépit ou de vengeance."
+      },
+      {
+       "t": "p",
+       "text": "Il distingue deux choses. La justice est une chose. Le ressentiment en est une autre. Nous pouvons laisser la loi, nos dirigeants et Dieu s’occuper de la justice. Et nous pouvons libérer notre propre cœur du ressentiment. La première ne demande pas la seconde."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Tournons maintenant la rivière vers nous-mêmes."
+      },
+      {
+       "t": "p",
+       "text": "Certaines personnes laissent la miséricorde couler vers les autres, mais construisent un barrage contre elles-mêmes. Elles disent : « Je pardonnerai à tout le monde sauf à moi. »"
+      },
+      {
+       "t": "p",
+       "text": "Les Écritures n’appuient pas ce mur. Écoutez ce que le roi des Lamanites, qui avait tué et combattu les Néphites, a prié après sa conversion."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "La culpabilité a été ôtée. C’est le résultat quand la miséricorde coule jusqu’au bout. Elle ne laisse aucune trace de honte que nous devrions porter pendant des années."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer a expliqué la largeur de la promesse dans son discours « The Brilliant Morning of Forgiveness » (titre original anglais), à la conférence générale d’octobre 1995. Il a dit :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile nous apprend que l’on peut obtenir par le repentir le soulagement du tourment et de la culpabilité. À l’exception de ceux, peu nombreux, qui se détournent vers la perdition après avoir connu la plénitude, aucune habitude, aucune dépendance, aucune rébellion, aucune transgression, aucune offense n’est exclue de la promesse d’un pardon complet."
+      },
+      {
+       "t": "p",
+       "text": "Le mot tourment est honnête. La culpabilité peut être une torture. Mais il dit que le soulagement est possible, et qu’un pardon complet est promis."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen a donné son propre témoignage à la conférence générale d’octobre 2009, dans son discours « Repent . . . That I May Heal You » (titre original anglais) :"
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "La joie et la paix de la conscience. Si vous retenez l’eau depuis des années, laissez-la venir. Elle est pour vous aussi."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une rivière ne coule pas une seule fois. Elle coule chaque jour. Et le pardon, c’est pareil."
+      },
+      {
+       "t": "p",
+       "text": "Pierre voulait savoir où était la limite."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:21–22",
+       "show": "Matthieu 18:21–22",
+       "text": "Alors Pierre s'approcha de lui, et dit: Seigneur, combien de fois pardonnerai-je à mon frère, lorsqu'il péchera contre moi? Sera-ce jusqu'à sept fois? Jésus lui dit: Je ne te dis pas jusqu'à sept fois, mais jusqu'à septante fois sept fois."
+      },
+      {
+       "t": "p",
+       "text": "La réponse du Sauveur supprime la limite. Nous ne pardonnons pas une fois pour nous arrêter ensuite. Nous gardons la vanne ouverte."
+      },
+      {
+       "t": "p",
+       "text": "Et Paul nous dit en termes simples à quoi cela ressemble."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:31–32",
+       "show": "Éphésiens 4:31–32",
+       "text": "Que toute amertume, toute animosité, toute colère, toute clameur, toute calomnie, et toute espèce de méchanceté, disparaissent du milieu de vous. Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez que la bonté et la compassion vont avec le pardon. Nous ne pouvons pas chasser l’amertume et laisser un vide. Nous devons remplir ce vide de quelque chose de bon. Des paroles aimables. Un regard doux. Une volonté de repartir à zéro."
+      },
+      {
+       "t": "p",
+       "text": "C’est ainsi que le lit de la rivière reverdit."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a pardonné à quelqu’un, ou où quelqu’un lui a pardonné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jacob et Ésaü se retrouvent",
+    "ref": "Genesis 33:4",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Des années plus tôt, Jacob avait pris le droit d’aînesse et la bénédiction de son frère Ésaü, et Ésaü avait voulu le tuer. Jacob s’était enfui. Vingt ans plus tard, Jacob est rentré avec sa famille. Il était terrifié. Il a envoyé des présents devant lui. Il s’est prosterné sept fois jusqu’à terre en s’approchant. Et voici ce qui est arrivé."
+     },
+     {
+      "t": "quote",
+      "text": "Ésaü courut à sa rencontre; il l'embrassa, se jeta à son cou, et le baisa. Et ils pleurèrent."
+     },
+     {
+      "t": "p",
+      "text": "Ésaü a couru. Il n’a pas marché lentement en attendant que Jacob fasse le premier pas. Vingt ans de mur sont tombés en un instant. Ils ont pleuré ensemble. La vanne était ouverte dans le cœur d’Ésaü depuis plus longtemps que Jacob ne le savait."
+     }
+    ],
+    "show": "Genèse 33:4"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici un plan simple pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Passez quelques minutes à réfléchir à l’endroit où l’eau s’est arrêtée dans votre vie. Une relation devenue silencieuse. Une personne que vous évitez. Un souvenir que vous gardez derrière un mur."
+    },
+    {
+     "t": "p",
+     "text": "Puis choisissez une petite façon d’ouvrir la vanne. Vous n’avez pas à tendre la main à la personne si ce ne serait pas sûr. Vous pouvez commencer dans la prière. Demandez à notre Père céleste d’adoucir votre cœur."
+    },
+    {
+     "t": "p",
+     "text": "Si vous portez la culpabilité de quelque chose que vous avez fait, laissez la miséricorde couler vers vous. Lisez Alma 24:10 et 1 Jean 1:9. Si c’est une question grave, parlez avec votre évêque ou président de branche. Ils sont là pour vous aider."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que la miséricorde du Sauveur est réelle et qu’elle coule librement. Je sais que, quand je pardonne, quelque chose en moi devient calme et clair. Je l’ai vu dans ma propre vie et dans celle des autres. Je sais que Jésus-Christ est la source de cette paix. Je dis cela au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un barrage et une rivière",
+   "invitations": [
+    "Je vous invite à réfléchir à l’endroit où l’eau s’est arrêtée dans votre vie.",
+    "Je vous invite à demander à notre Père céleste d’adoucir votre cœur.",
+    "Je vous invite à parler avec votre évêque ou président de branche si vous portez la culpabilité de quelque chose de grave."
+   ],
+   "blessings": [
+    "La miséricorde coulera de nouveau.",
+    "Vous sentirez la paix.",
+    "Vous serez aidé."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 28:13",
+    "text": "Celui qui cache ses transgressions ne prospère point, Mais celui qui les avoue et les délaisse obtient miséricorde.",
+    "show": "Proverbes 28:13"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Il y a quelques années, une ville a perdu son pont dans une crue. La rivière était large, et pendant un temps les deux côtés de la ville ont été coupés l’un de l’autre. Des gens qui habitaient à quelques centaines de mètres ne pouvaient plus se rendre visite. Les enfants ne pouvaient pas aller à l’école. Un commerce d’une rive perdait ses clients de l’autre."
+    },
+    {
+     "t": "p",
+     "text": "Il n’a pas fallu longtemps pour que les gens sentent combien ils dépendaient de ce seul pont. Sans lui, tout devenait plus difficile."
+    },
+    {
+     "t": "p",
+     "text": "Une rancune fait la même chose entre deux personnes. Au début, ce n’est qu’une petite fissure. Puis la crue arrive. Une parole dure. Une promesse brisée. Un long silence. Et le pont a disparu. Deux personnes qui s’asseyaient à la même table vivent maintenant sur des rives opposées."
+    },
+    {
+     "t": "p",
+     "text": "Le pardon est le travail de reconstruction. Il est lent, et il demande quelque chose aux deux côtés. Mais il commence par une personne qui pose la première planche."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de la façon dont Jésus-Christ a reconstruit le pont entre nous et Dieu, et de la façon dont Il nous invite à reconstruire les ponts entre nous."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Jésus-Christ a construit le pont entre nous et Dieu, et Il nous demande de construire des ponts les uns vers les autres. Quand nous pardonnons, nous nous reconnectons, et nous trouvons une guérison que nous ne pouvions pas nous donner nous-mêmes."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par le premier pont. Celui qui nous relie à notre Père céleste."
+      },
+      {
+       "t": "p",
+       "text": "Nous supposons parfois que ce pont a disparu. Nous pensons que nos erreurs l’ont emporté, et qu’Il attend sur l’autre rive, les bras croisés. Les Écritures disent qu’il n’en est rien."
+      },
+      {
+       "t": "verse",
+       "ref": "Psalm 103:8–12",
+       "show": "Psaumes 103:8–12",
+       "text": "L'Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté; Il ne conteste pas sans cesse, Il ne garde pas sa colère à toujours; Il ne nous traite pas selon nos péchés, Il ne nous punit pas selon nos iniquités. Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions."
+      },
+      {
+       "t": "p",
+       "text": "Il n’est pas sur l’autre rive, les bras croisés. Il est lent à la colère. Il est plein de miséricorde. Il ne nous a pas traités comme nos péchés le méritent."
+      },
+      {
+       "t": "p",
+       "text": "Comment traversons-nous alors ? Jean donne la réponse simple."
+      },
+      {
+       "t": "verse",
+       "ref": "1 John 1:9",
+       "show": "1 Jean 1:9",
+       "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+      },
+      {
+       "t": "p",
+       "text": "La confession est le premier pas sur le pont. Nous disons ce qui est vrai. Et Il est fidèle. Il nous y rencontre."
+      },
+      {
+       "t": "p",
+       "text": "Puis Ésaïe nous donne une promesse avec les propres mots du Seigneur."
+      },
+      {
+       "t": "verse",
+       "ref": "Isaiah 43:25",
+       "show": "Ésaïe 43:25",
+       "text": "C'est moi, moi qui efface tes transgressions pour l'amour de moi, Et je ne me souviendrai plus de tes péchés."
+      },
+      {
+       "t": "p",
+       "text": "C’est quelque chose que nous ne pouvons pas faire les uns pour les autres. Les gens se souviennent. Ils le ressortent à la dispute suivante. Mais Dieu dit : je ne me souviendrai plus. Une fois que nous avons traversé, Il ne ramène pas l’ancienne crue dans la pièce."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Qui a construit ce pont ? C’est Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Nous n’aurions pas pu le construire. Aucune excuse ni aucun effort de notre part ne pouvait franchir cette distance. Alors Il l’a fait. Il a pris le poids de nos péchés. Il a saigné à Gethsémané. Il a donné sa vie sur la croix. Paul écrit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 1:14",
+       "show": "Colossiens 1:14",
+       "text": "en qui nous avons la rédemption, la rémission des péchés."
+      },
+      {
+       "t": "p",
+       "text": "Le pont est fait de son sacrifice. Chaque fois que nous le traversons, nous marchons sur quelque chose qui Lui a coûté très cher."
+      },
+      {
+       "t": "p",
+       "text": "Et le pont est toujours ouvert. Le Seigneur a dit à Alma :"
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 26:30",
+       "show": "Mosiah 26:30",
+       "text": "Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi."
+      },
+      {
+       "t": "p",
+       "text": "Pas de péage. Pas de limite au nombre de traversées. Toutes les fois que nous nous repentons, nous sommes accueillis de nouveau."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, dans son discours « The Atonement » (titre original anglais), à la conférence générale d’octobre 1996, a dit quelque chose qui m’a aidé à voir ce qui nous attend de l’autre côté :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’étude du mot expiation dans les langues sémitiques de l’époque de l’Ancien Testament révèle un riche sens. En hébreu, le mot de base pour expiation est kaphar, un verbe qui signifie « couvrir » ou « pardonner ». Le mot araméen et arabe kafat, qui signifie « une étreinte étroite », lui est apparenté, sans doute en lien avec l’étreinte rituelle égyptienne. Le Livre de Mormon fait allusion à cette étreinte : Léhi a dit que le Seigneur a racheté son âme et qu’il est « enserré éternellement dans les bras de son amour » (2 Néphi 1:15). Un autre passage offre l’espérance glorieuse d’être « serré dans les bras de Jésus » (Mormon 5:11)."
+      },
+      {
+       "t": "p",
+       "text": "Un pont mène quelque part. Celui-ci mène à une étreinte. Quand nous traversons, on ne nous accueille pas par un sermon. On nous accueille les bras ouverts."
+      },
+      {
+       "t": "p",
+       "text": "Léhi l’a décrit ainsi."
+      },
+      {
+       "t": "verse",
+       "ref": "2 Nephi 1:15",
+       "show": "2 Néphi 1:15",
+       "text": "Mais voici, le Seigneur a racheté mon âme de l’enfer; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour."
+      },
+      {
+       "t": "p",
+       "text": "Il est difficile de rester en colère contre le monde quand on a été tenu ainsi."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pensez maintenant aux autres ponts de votre vie. Ceux qui vous relient aux personnes qui vous ont blessé."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur ne nous demande pas de les construire seuls. Mais Il nous demande de poser la première planche, même quand nous sentons que ce devrait être le travail de l’autre. Il a dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 6:14–15",
+       "show": "Matthieu 6:14–15",
+       "text": "Si vous pardonnez aux hommes leurs offenses, votre Père céleste vous pardonnera aussi; mais si vous ne pardonnez pas aux hommes, votre Père ne vous pardonnera pas non plus vos offenses."
+      },
+      {
+       "t": "p",
+       "text": "J’entendais cela autrefois comme une menace. Maintenant, je l’entends comme un modèle. La façon dont nous traitons les autres est la façon dont nous apprenons à recevoir de Dieu. Une personne qui brûle tous les ponts aura du mal à croire qu’un pont lui soit ouvert."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a de nouveau parlé aux premiers saints et a dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 64:9–11",
+       "show": "Doctrine et Alliances 64:9–11",
+       "text": "C’est pourquoi je vous dis que vous devez vous pardonner les uns aux autres; car celui qui ne pardonne pas à son frère ses offenses est condamné devant le Seigneur, car c’est en lui que reste le plus grand péché. Moi, le Seigneur, je pardonne à qui je veux pardonner, mais de vous il est requis de pardonner à tous les hommes. Et vous devriez dire en votre cœur: que Dieu juge entre toi et moi, et te récompense selon tes actes."
+      },
+      {
+       "t": "p",
+       "text": "De vous il est requis. C’est ferme. Mais regardez l’instruction de la dernière ligne. Dites-la dans votre cœur. Que Dieu juge. C’est Lui qui tient la balance. Nous tenons la planche."
+      },
+      {
+       "t": "p",
+       "text": "Le président Gordon B. Hinckley comprenait combien cela peut être difficile. Dans son article « Of You It Is Required to Forgive » (titre original anglais), paru dans l’Ensign de juin 1991, il a écrit ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a supplié ses lecteurs de demander au Seigneur la force de pardonner. Il a écrit que cela n’est peut-être pas facile et ne viendra peut-être pas vite, mais que, si nous le cherchons avec sincérité et le cultivons, cela viendra."
+      },
+      {
+       "t": "p",
+       "text": "Un pont demande du temps. Vous n’avez pas à le finir aujourd’hui. Vous devez seulement commencer et demander de la force."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Comment posons-nous alors la première planche ? Voici l’aide pratique."
+      },
+      {
+       "t": "p",
+       "text": "Nous commençons par dire la vérité sur ce que nous ressentons. On ne peut pas construire un pont au-dessus d’une rivière dont on fait semblant qu’elle n’existe pas."
+      },
+      {
+       "t": "p",
+       "text": "Le président James E. Faust a donné ce conseil dans son discours « The Healing Power of Forgiveness » (titre original anglais), à la conférence générale d’avril 2007 :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous devons reconnaître nos sentiments de colère. Cela demandera de l’humilité, mais si nous nous mettons à genoux et demandons à notre Père céleste de nous donner un sentiment de pardon, Il nous aidera. Le Seigneur exige que nous pardonnions « à tous les hommes » (D&C 64:10) pour notre propre bien, car la haine freine la croissance spirituelle, comme l’a écrit Orson F. Whitney. C’est seulement lorsque nous nous débarrassons de la haine et de l’amertume que le Seigneur peut mettre du réconfort dans notre cœur."
+      },
+      {
+       "t": "p",
+       "text": "Voyez l’invitation. Se mettre à genoux. Demander à notre Père céleste un sentiment de pardon. Si vous n’y êtes pas encore, demandez le désir d’y arriver. Il nous aidera."
+      },
+      {
+       "t": "p",
+       "text": "Ensuite, il nous faut le bon plan. Paul l’a donné en une ligne."
+      },
+      {
+       "t": "verse",
+       "ref": "Colossians 3:13",
+       "show": "Colossiens 3:13",
+       "text": "Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi."
+      },
+      {
+       "t": "p",
+       "text": "Comme Christ vous a pardonné. Sa façon de faire est le plan de chaque pont que nous construisons."
+      },
+      {
+       "t": "p",
+       "text": "Nous devons aussi laisser le travail de juger à la bonne personne. Jésus a dit :"
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 6:37",
+       "show": "Luc 6:37",
+       "text": "Ne jugez point, et vous ne serez point jugés; ne condamnez point, et vous ne serez point condamnés; absolvez, et vous serez absous."
+      },
+      {
+       "t": "p",
+       "text": "Cela nous libère de devoir déterminer ce que l’autre mérite. Nous pouvons construire sans décider qui avait le plus tort."
+      },
+      {
+       "t": "p",
+       "text": "Et sur la croix, Il nous a montré le plus fort de tous les ponts."
+      },
+      {
+       "t": "verse",
+       "ref": "Luke 23:34",
+       "show": "Luc 23:34",
+       "text": "Jésus dit: Père, pardonne-leur, car ils ne savent ce qu'ils font. Ils se partagèrent ses vêtements, en tirant au sort."
+      },
+      {
+       "t": "p",
+       "text": "Il a commencé le pont de son côté, au milieu de sa douleur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Faust a écrit quelque chose qui aide quand la blessure est grave."
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque la tragédie frappe, nous ne devrions pas chercher à nous venger nous-mêmes, mais laisser la justice suivre son cours, puis lâcher prise. Il a dit qu’il n’est pas facile de lâcher prise et de vider notre cœur du ressentiment qui couve. Le Sauveur nous offre à tous une précieuse paix par son Expiation, mais elle ne peut venir que si nous sommes disposés à chasser les sentiments négatifs de colère, de dépit ou de vengeance."
+      },
+      {
+       "t": "p",
+       "text": "Certains ponts ne doivent pas être reconstruits de la même façon. Si quelqu’un vous a mis en danger, lui pardonner ne veut pas dire retourner dans le danger. Cela veut dire libérer la colère et faire confiance à Dieu et à une juste justice pour le reste. Vous pouvez pardonner et garder quand même une distance de sécurité."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il y a encore un pont, et c’est celui que beaucoup d’entre nous oublient. C’est le pont entre ce que nous avons été et ce que nous devenons."
+      },
+      {
+       "t": "p",
+       "text": "Certains d’entre nous restent d’un côté, regardent leurs pires moments et refusent de traverser. Nous disons : « Je suis toujours cette personne. » Mais le Sauveur dit que nous n’avons pas à y rester."
+      },
+      {
+       "t": "p",
+       "text": "Le roi lamanite converti par l’enseignement d’Ammon l’a dit clairement dans sa prière."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 24:10",
+       "show": "Alma 24:10",
+       "text": "Et je remercie aussi mon Dieu, oui, mon grand Dieu, de ce qu’il nous a accordé de nous en repentir, et aussi de ce qu’il nous a pardonné les nombreux péchés et meurtres que nous avons commis, et a ôté la culpabilité de notre cœur par les mérites de son Fils."
+      },
+      {
+       "t": "p",
+       "text": "Il avait été un homme de guerre. Il a traversé. Et de l’autre côté, la culpabilité avait disparu."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer a enseigné cette promesse dans son discours « The Brilliant Morning of Forgiveness » (titre original anglais), à la conférence générale d’octobre 1995 :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’Évangile nous apprend que l’on peut obtenir par le repentir le soulagement du tourment et de la culpabilité. À l’exception de ceux, peu nombreux, qui se détournent vers la perdition après avoir connu la plénitude, aucune habitude, aucune dépendance, aucune rébellion, aucune transgression, aucune offense n’est exclue de la promesse d’un pardon complet."
+      },
+      {
+       "t": "p",
+       "text": "Le mot clé est exclue. Rien de ce qui figure sur votre liste n’est laissé en dehors de la promesse."
+      },
+      {
+       "t": "p",
+       "text": "Elder Neil L. Andersen a rendu un témoignage semblable dans son discours « Repent . . . That I May Heal You » (titre original anglais), à la conférence générale d’octobre 2009 :"
+      },
+      {
+       "t": "p",
+       "text": "Il a témoigné que le Sauveur est capable et désireux de pardonner nos péchés. À l’exception des péchés de ceux, peu nombreux, qui choisissent la perdition après avoir connu la plénitude, il n’existe aucun péché qui ne puisse être pardonné. Quel merveilleux privilège pour chacun de nous de nous détourner de nos péchés et de venir au Christ. Le pardon divin est l’un des fruits les plus doux de l’Évangile : il ôte la culpabilité et la douleur de notre cœur et les remplace par la joie et la paix de la conscience."
+      },
+      {
+       "t": "p",
+       "text": "Désireux. Le Sauveur attend à l’autre bout du pont, et Il ne regarde pas sa montre."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les ponts ont besoin d’entretien. Nous devons continuer de les traverser, et nous devons continuer de les réparer."
+      },
+      {
+       "t": "p",
+       "text": "Pierre a un jour demandé au Sauveur combien de fois pardonner."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:21–22",
+       "show": "Matthieu 18:21–22",
+       "text": "Alors Pierre s'approcha de lui, et dit: Seigneur, combien de fois pardonnerai-je à mon frère, lorsqu'il péchera contre moi? Sera-ce jusqu'à sept fois? Jésus lui dit: Je ne te dis pas jusqu'à sept fois, mais jusqu'à septante fois sept fois."
+      },
+      {
+       "t": "p",
+       "text": "La réponse n’était pas un nombre à compter. C’était une façon de vivre. Nous continuons de réparer le pont, planche après planche."
+      },
+      {
+       "t": "p",
+       "text": "Paul nous dit à quoi ressemblent les réparations."
+      },
+      {
+       "t": "verse",
+       "ref": "Ephesians 4:31–32",
+       "show": "Éphésiens 4:31–32",
+       "text": "Que toute amertume, toute animosité, toute colère, toute clameur, toute calomnie, et toute espèce de méchanceté, disparaissent du milieu de vous. Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ."
+      },
+      {
+       "t": "p",
+       "text": "Rejetez ce qui abîme. Choisissez ce qui relie. Un mot gentil est une planche. Une réponse patiente est une planche. Une courte prière pour quelqu’un de difficile à aimer est une planche."
+      },
+      {
+       "t": "p",
+       "text": "Une à une, elles s’additionnent. Et un jour, vous levez les yeux et vous vous rendez compte que vous pouvez traverser."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a pardonné à quelqu’un, ou où quelqu’un lui a pardonné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "La femme qui oignit Jésus",
+    "ref": "Luke 7:47–48",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus était invité chez un homme nommé Simon. Une femme connue dans la ville pour ses péchés est entrée. Elle a pleuré aux pieds du Sauveur, les a essuyés avec ses cheveux et les a oints. Simon la jugeait en silence. Jésus s’est tourné et a parlé."
+     },
+     {
+      "t": "quote",
+      "text": "C'est pourquoi, je te le dis, ses nombreux péchés ont été pardonnés: car elle a beaucoup aimé. Mais celui à qui on pardonne peu aime peu. Et il dit à la femme: Tes péchés sont pardonnés."
+     },
+     {
+      "t": "p",
+      "text": "Ce jour-là, elle a traversé un pont très difficile. Elle est entrée dans une pièce pleine de gens qui la jugeaient. Et elle a rencontré Celui qui lui pardonnait. Son amour venait du poids dont elle avait été soulagée. Jésus a dit : « Tes péchés sont pardonnés. » Elle l’a entendu de Lui directement."
+     }
+    ],
+    "show": "Luc 7:47–48"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Essayez ces trois choses cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Choisissez un pont à réparer. Ce peut être une personne qui vous a blessé. Ce peut être une amitié qui s’est refroidie. Ce peut être votre propre cœur. Vous n’avez pas à traverser jusqu’au bout. Posez seulement une planche."
+    },
+    {
+     "t": "p",
+     "text": "Priez chaque jour pour le sentiment de pardon. Restez bref. « Père céleste, aide-moi à pardonner. » C’est suffisant."
+    },
+    {
+     "t": "p",
+     "text": "Et si la culpabilité est ce qui se dresse entre vous et Lui, allez Lui parler honnêtement. Lisez 1 Jean 1:9. Si c’est une question grave, parlez avec votre évêque ou président de branche. Ils vous aideront à traverser."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ nous a ouvert un chemin pour revenir à la maison. Je sais qu’Il pardonne, et je sais qu’Il nous donne la force de pardonner aux autres. J’ai ressenti sa miséricorde dans ma propre vie, et j’en suis reconnaissant. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un pont emporté par la crue",
+   "invitations": [
+    "Je vous invite à choisir un pont à réparer et à poser une planche cette semaine.",
+    "Je vous invite à prier chaque jour : « Père céleste, aide-moi à pardonner. »",
+    "Je vous invite à parler avec votre évêque ou président de branche si la culpabilité se dresse entre vous et Lui."
+   ],
+   "blessings": [
+    "La guérison commencera.",
+    "Votre cœur sera libéré.",
+    "Vous pourrez traverser."
+   ],
+   "closingVerse": {
+    "ref": "Acts 3:19",
+    "text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés, afin que des temps de rafraîchissement viennent de la part du Seigneur,",
+    "show": "Actes 3:19"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "2",
+    "Speaker": "Elder Russell M. Nelson",
+    "Talk": "« The Atonement » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1996, p. 34"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Le président Gordon B. Hinckley",
+    "Talk": "« Of You It Is Required to Forgive » (titre original anglais) (article, et non discours de conférence)",
+    "Source": "Ensign, juin 1991, p. 5"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Le président James E. Faust",
+    "Talk": "« The Healing Power of Forgiveness » (titre original anglais) (deux passages)",
+    "Source": "Conférence générale d’avril 2007, p. 69"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Le président Boyd K. Packer",
+    "Talk": "« The Brilliant Morning of Forgiveness » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1995, p. 19"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Elder Neil L. Andersen",
+    "Talk": "« Repent . . . That I May Heal You » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2009, p. 40–41"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Un sac à dos de pierres",
+    "Story": "Joseph pardonne à ses frères",
+    "Reference": "Genèse 50:19–21"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Un charbon ardent",
+    "Story": "Le serviteur impitoyable",
+    "Reference": "Matthieu 18:32–35"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Une cellule déverrouillée",
+    "Story": "Étienne pardonne à ceux qui le lapident",
+    "Reference": "Actes 7:59–60"
+   },
+   {
+    "Version": "4",
+    "Analogy": "Un barrage et une rivière",
+    "Story": "Jacob et Ésaü se retrouvent",
+    "Reference": "Genèse 33:4"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Un pont emporté par la crue",
+    "Story": "La femme qui oignit Jésus",
+    "Reference": "Luc 7:47–48"
+   }
+  ],
+  "verses": "Point 1: Psalm 103:8–12, 1 Jean 1:9, Ésaïe 43:25. Point 2: Colossiens 1:14, Mosiah 26:30, 2 Néphi 1:15. Point 3: Matthieu 6:14–15, Doctrine et Alliances 64:9–11. Point 4: Colossiens 3:13, Luc 6:37, Luc 23:34. Point 5: Alma 24:10. Point 6: Matthieu 18:21–22, Éphésiens 4:31–32."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

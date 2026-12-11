@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 33,
- "count": 77,
+ "indexVersion": 34,
+ "count": 79,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -619,6 +619,22 @@
    "order": null,
    "file": "fr/following-jesus-christ.json",
    "bytes": 79683
+  },
+  {
+   "id": "forgiveness",
+   "title": "Le pardon",
+   "phase": null,
+   "order": null,
+   "file": "fr/forgiveness.json",
+   "bytes": 120157
+  },
+  {
+   "id": "grace",
+   "title": "La grâce",
+   "phase": null,
+   "order": null,
+   "file": "fr/grace.json",
+   "bytes": 90730
   }
  ]
 }
