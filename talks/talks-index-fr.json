@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 34,
- "count": 79,
+ "indexVersion": 35,
+ "count": 81,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -635,6 +635,22 @@
    "order": null,
    "file": "fr/grace.json",
    "bytes": 90730
+  },
+  {
+   "id": "hope",
+   "title": "L’espérance",
+   "phase": null,
+   "order": null,
+   "file": "fr/hope.json",
+   "bytes": 113126
+  },
+  {
+   "id": "humility",
+   "title": "L’humilité",
+   "phase": null,
+   "order": null,
+   "file": "fr/humility.json",
+   "bytes": 112946
   }
  ]
 }

@@ -1,0 +1,1963 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "humility",
+ "title": "L’humilité",
+ "phase": null,
+ "order": null,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez un homme qui veut apprendre auprès d’un sage maître. Le maître lui verse une tasse de thé. L’homme tend sa tasse, et le maître continue de verser. Le thé déborde et coule sur la table. L’homme recule d’un bond. « Arrêtez ! La tasse est pleine ! »"
+    },
+    {
+     "t": "p",
+     "text": "Le maître sourit. « Oui. Et vous aussi. Comment puis-je vous enseigner quoi que ce soit si vous êtes déjà plein ? »"
+    },
+    {
+     "t": "p",
+     "text": "Cette vieille histoire dit quelque chose de vrai sur l’humilité. Une tasse pleine ne peut pas être remplie. Quelqu’un qui pense déjà tout savoir n’a plus de place pour apprendre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’humilité n’est pas penser du mal de soi. Ce n’est ni de la faiblesse ni de la timidité. L’humilité, c’est être enseignable. C’est savoir que Dieu est plus grand que nous et que nous avons besoin de Lui chaque jour."
+    },
+    {
+     "t": "p",
+     "text": "L’Évangile enseigne que l’humilité ouvre la porte à tout ce qui est bon. Elle invite l’Esprit. Elle nous rapproche des autres. Elle permet à la grâce du Sauveur d’agir en nous."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six parties aujourd’hui. Ce qu’est l’humilité. Ce que fait l’orgueil. Comment l’humilité nous aide dans la faiblesse. Comment elle nous garde enseignables. Comment elle façonne notre manière de traiter les autres. Et comment elle nous conduit au Sauveur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par les paroles mêmes du Sauveur. Ses disciples avaient discuté pour savoir qui était le plus grand. Jésus a appelé un petit enfant et l’a placé au milieu d’eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:3–4",
+       "show": "Matthieu 18:3–4",
+       "text": "et dit: Je vous le dis en vérité, si vous ne vous convertissez et si vous ne devenez comme les petits enfants, vous n'entrerez pas dans le royaume des cieux. C'est pourquoi, quiconque se rendra humble comme ce petit enfant sera le plus grand dans le royaume des cieux."
+      },
+      {
+       "t": "p",
+       "text": "Devenez comme les petits enfants. Pas puérils, mais semblables à des enfants. Un petit enfant fait confiance. Un petit enfant pose des questions. Un petit enfant ne prétend pas savoir ce qu’il ne sait pas. Et le plus grand dans le royaume, dit Jésus, est celui qui s’humilie ainsi."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a enseigné la même chose. Il a dit que nous devons nous dépouiller de notre nature égoïste naturelle."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 3:19",
+       "show": "Mosiah 3:19",
+       "text": "Car l’homme naturel est ennemi de Dieu, et l’est depuis la chute d’Adam, et le sera pour toujours et à jamais, à moins qu’il ne se rende aux persuasions de l’Esprit-Saint, et ne se dépouille de l’homme naturel, et ne devienne un saint par l’expiation du Christ, le Seigneur, et ne devienne semblable à un enfant, soumis, doux, humble, patient, plein d’amour, disposé à se soumettre à tout ce que le Seigneur juge bon de lui infliger, tout comme un enfant se soumet à son père."
+      },
+      {
+       "t": "p",
+       "text": "Voici une liste. Soumis. Doux. Humble. Patient. Plein d’amour. Disposé à se soumettre. Ce sont les marques d’une personne qui s’est rendue à l’Esprit-Saint. Remarquez qu’il est dit « devienne ». C’est un processus. Nous ne nous réveillons pas humbles. Nous le devenons par l’expiation du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson, qui a été président de l’Église, a donné l’une des définitions les plus claires de l’humilité. Il l’a fait en nommant son contraire. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’antidote de l’orgueil est l’humilité, la douceur, la soumission (voir Alma 7:23). C’est le cœur brisé et l’esprit contrit (voir 3 Néphi 9:20 ; 12:19 ; D&C 20:37 ; 59:8 ; Psaumes 34:18 ; Ésaïe 57:15 ; 66:2)."
+      },
+      {
+       "t": "p",
+       "text": "L’antidote de l’orgueil. C’est une bonne image. L’orgueil est une sorte de poison, et l’humilité est le remède. Et le remède, c’est le cœur brisé et l’esprit contrit. Cela veut dire que nous venons à Dieu avec une tasse vide, prêts à recevoir ce qu’Il donne."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que se passe-t-il quand la tasse est pleine de nous-mêmes ? Les Écritures parlent clairement de l’orgueil."
+      },
+      {
+       "t": "p",
+       "text": "Salomon a écrit un court avertissement qui est cité depuis trois mille ans."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 16:18",
+       "show": "Proverbes 16:18",
+       "text": "L'arrogance précède la ruine, Et l'orgueil précède la chute."
+      },
+      {
+       "t": "p",
+       "text": "Avant la chute. L’orgueil ne fait pas que nous sentir mal. Il nous prépare à être blessés. Quand nous pensons être au-dessus de la correction, au-dessus du conseil, au-dessus du besoin des autres, nous cessons de regarder où nous posons le pied."
+      },
+      {
+       "t": "p",
+       "text": "Jacques a expliqué ce qui est en jeu."
+      },
+      {
+       "t": "verse",
+       "ref": "James 4:6",
+       "show": "Jacques 4:6",
+       "text": "Il accorde, au contraire, une grâce plus excellente; c'est pourquoi l'Écriture dit: Dieu résiste aux orgueilleux, Mais il fait grâce aux humbles."
+      },
+      {
+       "t": "p",
+       "text": "Dieu résiste aux orgueilleux. C’est une phrase dure. Mais regardez l’autre moitié. Il fait grâce aux humbles. La grâce est l’aide et la force qui viennent de Dieu. Les humbles la reçoivent. Les orgueilleux la repoussent."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a décrit comment l’orgueil se manifeste dans la vie réelle. Dans son discours « Pride and the Priesthood » (titre original anglais), à la conférence générale d’octobre 2010, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’au fond l’orgueil est un péché de comparaison. Il commence généralement par l’idée que nous sommes merveilleux et que nous avons accompli de grandes choses, mais il semble toujours finir par la conclusion que nous sommes meilleurs que les autres. C’est le péché de celui qui remercie Dieu d’être plus spécial que les autres. Au fond, il y a le désir d’être admiré ou envié. C’est le péché de l’autoglorification."
+      },
+      {
+       "t": "p",
+       "text": "Un péché de comparaison. La plupart d’entre nous ne se pensent pas orgueilleux. Mais beaucoup d’entre nous comparent. Nous mesurons notre maison, nos enfants, notre appel, nos talents à ceux de quelqu’un d’autre. Et quand nous sommes en avance, nous nous sentons bien. Quand nous sommes en retard, nous nous sentons amers. Les deux sont de l’orgueil. Les deux remplissent la tasse de nous-mêmes."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Voici la bonne nouvelle. L’humilité ne nous laisse pas faibles. Elle fait de la place pour la force de Dieu."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a enseigné cette vérité à Moroni à un moment où Moroni sentait sa propre faiblesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:27",
+       "show": "Éther 12:27",
+       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+      },
+      {
+       "t": "p",
+       "text": "Je donne aux hommes de la faiblesse afin qu’ils soient humbles. C’est une idée surprenante. Nos faiblesses ne sont pas des accidents. Ce sont des invitations. Quand nous voyons combien nous avons besoin de Lui, nous nous tournons vers Lui. Et alors Il rend fortes les choses faibles."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a fait une autre promesse aux premiers jours de l’Église."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 112:10",
+       "show": "Doctrine et Alliances 112:10",
+       "text": "Sois humble, et le Seigneur, ton Dieu, te conduira par la main et te donnera la réponse à tes prières."
+      },
+      {
+       "t": "p",
+       "text": "Te conduira par la main. Pensez à un enfant qui traverse une rue passante. Le parent prend la main de l’enfant. L’enfant n’a pas besoin de connaître le chemin. Il doit seulement s’accrocher. Voilà à quoi ressemble l’humilité."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a parlé de l’humilité dans les temps difficiles. Dans son discours « To Be Healed » (titre original anglais), à la conférence générale d’avril 1994, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur apportera un soulagement par un pouvoir divin quand nous chercherons la délivrance avec humilité et foi en Jésus-Christ. Il a mis en garde contre des phrases comme « Personne ne me comprend ; je n’arrive pas à m’en sortir ni à obtenir l’aide dont j’ai besoin ». Ces phrases se retournent contre nous. Personne ne peut nous aider sans foi et sans effort de notre part, et notre croissance personnelle l’exige."
+      },
+      {
+       "t": "p",
+       "text": "L’humilité et la foi. Ces deux-là vont ensemble. L’humilité dit : je ne peux pas le faire seul. La foi dit : mais Lui le peut. Et Elder Scott met en garde contre la voix opposée, celle qui dit que personne ne me comprend. Cette voix garde la tasse fermée. La personne humble laisse l’aide entrer."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pensons de nouveau à la tasse vide. Pour rester enseignables, nous devons continuer de vider ce que nous pensons déjà savoir. Comment le faisons-nous ?"
+      },
+      {
+       "t": "p",
+       "text": "Alma a enseigné aux pauvres parmi les Zoramites quelque chose sur le choix de l’humilité. Ils avaient été rendus humbles par leur situation. Il voulait qu’ils voient qu’il y avait une meilleure voie."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:14–16",
+       "show": "Alma 32:14–16",
+       "text": "Et maintenant, comme je vous l’ai dit, parce que vous avez été forcés d’être humbles, vous êtes bénis; ne pensez-vous pas que ceux qui s’humilient vraiment à cause de la parole sont encore plus bénis? Oui, celui qui s’humilie vraiment, et se repent de ses péchés, et persévère jusqu’à la fin, celui-là sera béni — oui, beaucoup plus béni que ceux qui sont forcés d’être humbles à cause de leur extrême pauvreté. C’est pourquoi, bénis sont ceux qui s’humilient sans être forcés d’être humbles; ou plutôt, en d’autres termes, béni est celui qui croit en la parole de Dieu et est baptisé sans obstination de cœur, oui, sans être amené à connaître la parole, ou même forcé de connaître, avant de croire."
+      },
+      {
+       "t": "p",
+       "text": "Il y a deux façons de devenir humble. Nous pouvons y être contraints par les temps difficiles, ou nous pouvons le choisir. Alma dit que la seconde voie est plus bénie. Humiliez-vous sans attendre d’y être forcés."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson a repris ce même point. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu aura un peuple humble. Nous pouvons choisir d’être humbles, ou nous pouvons y être contraints. Il a rappelé qu’Alma a dit que bénis sont ceux qui s’humilient sans être forcés d’être humbles (voir Alma 32:16), et il nous a exhortés à choisir d’être humbles."
+      },
+      {
+       "t": "p",
+       "text": "Choisissons. C’est une décision. Personne ne peut nous rendre humbles de la manière qui compte, bien que la vie puisse essayer. L’humiliation qui nous bénit est celle que nous choisissons."
+      },
+      {
+       "t": "p",
+       "text": "L’orgueil a un son, et le président Henry B. Eyring, de la Première Présidence, l’a décrit. Dans son discours « Prayer » (titre original anglais), à la conférence générale d’octobre 2001, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’orgueil crée en nous un bruit qui rend la voix douce de l’Esprit difficile à entendre. Bientôt, dans notre vanité, nous ne tendons même plus l’oreille pour l’entendre. Nous pouvons vite en venir à penser que nous n’en avons pas besoin."
+      },
+      {
+       "t": "p",
+       "text": "Un bruit en nous. Une tasse pleine fait du bruit quand elle clapote. Nous cessons d’entendre la voix douce. Et bientôt, nous ne l’écoutons même plus. La personne humble est silencieuse à l’intérieur. Ce silence permet à l’Esprit de parler. Si vous voulez entendre l’Esprit plus clairement, un point de départ est de baisser le bruit de votre propre orgueil."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’humilité change notre façon de traiter les autres. Il est difficile de regarder quelqu’un de haut quand nous sommes agenouillés à côté de lui."
+      },
+      {
+       "t": "p",
+       "text": "Paul a écrit aux saints de Philippes à ce sujet."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 2:3–5",
+       "show": "Philippiens 2:3–5",
+       "text": "Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. Ayez en vous les sentiments qui étaient en Jésus-Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Que l’humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Cela ne veut pas dire faire semblant que les autres sont meilleurs en tout. Cela veut dire que nous cessons de rivaliser. Nous regardons l’autre et nous voyons quelqu’un qui mérite d’être honoré. Et nous ne regardons pas seulement à nos propres affaires, mais aussi à celles des autres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Uchtdorf a expliqué pourquoi l’orgueil abîme nos relations. Dans le même discours, « Pride and the Priesthood » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre cœur est rempli d’orgueil, nous commettons un péché grave, car nous violons les deux grands commandements (voir Matthieu 22:36–40). Au lieu d’adorer Dieu et d’aimer notre prochain, nous révélons le véritable objet de notre adoration et de notre amour : l’image que nous voyons dans le miroir."
+      },
+      {
+       "t": "p",
+       "text": "L’image que nous voyons dans le miroir. C’est une phrase incisive. Quand l’orgueil règne, nous nous sommes mis au centre. Nous cessons d’aimer Dieu et d’aimer notre prochain. L’humilité nous retourne. Elle nous oriente vers l’extérieur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson a donné des moyens pratiques de choisir l’humilité. Dans « Beware of Pride » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons choisir de nous humilier en pardonnant à ceux qui nous ont offensés (voir 3 Néphi 13:11, 14 ; D&C 64:10). Nous pouvons choisir de nous humilier en rendant un service désintéressé (voir Mosiah 2:16–17)."
+      },
+      {
+       "t": "p",
+       "text": "Pardonner. Servir. Deux choses qui rendent l’orgueil mal à l’aise. Quand nous pardonnons, nous renonçons à notre droit d’avoir raison. Quand nous servons, nous mettons quelqu’un d’autre en premier. Les deux vident la tasse."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Où l’humilité mène-t-elle ? Au Sauveur, qui est notre parfait exemple."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit ces paroles à quiconque est accablé par la vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Recevez mes instructions, car je suis doux et humble de cœur. Le Fils de Dieu se décrit ainsi. L’être le plus puissant de l’univers a choisi d’être doux. Et Il nous invite à apprendre de Lui. Une personne assez humble pour apprendre trouvera du repos."
+      },
+      {
+       "t": "p",
+       "text": "Pierre, qui savait ce que c’était d’être humilié, a donné une promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 5:6",
+       "show": "1 Pierre 5:6",
+       "text": "Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable;"
+      },
+      {
+       "t": "p",
+       "text": "Afin qu’il vous élève au temps convenable. Le Seigneur élève ceux qui s’inclinent. Pas selon notre calendrier, et pas pour notre orgueil. Mais au temps convenable. C’est une promesse que les humbles ne sont jamais oubliés."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où l’humilité a fait une différence dans sa vie. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Naaman et le Jourdain",
+    "ref": "2 Kings 5:13–14",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Naaman était un chef de l’armée de Syrie. Il était aussi lépreux. Une jeune servante lui a parlé d’un prophète en Israël qui pouvait le guérir. Naaman s’est rendu auprès d’Élisée. Mais Élisée n’est pas sorti. Il a envoyé un messager qui a dit : va te laver sept fois dans le Jourdain. Naaman était furieux. Il s’attendait à quelque chose de grandiose. Il s’est détourné pour partir. Alors ses serviteurs ont pris la parole."
+     },
+     {
+      "t": "quote",
+      "text": "Mais ses serviteurs s'approchèrent pour lui parler, et ils dirent: Mon père, si le prophète t'eût demandé quelque chose de difficile, ne l'aurais-tu pas fait? Combien plus dois-tu faire ce qu'il t'a dit: Lave-toi, et tu seras pur! Il descendit alors et se plongea sept fois dans le Jourdain, selon la parole de l'homme de Dieu; et sa chair redevint comme la chair d'un jeune enfant, et il fut pur."
+     },
+     {
+      "t": "p",
+      "text": "La tasse de Naaman était pleine de ses propres idées. Il voulait un autre remède. Mais quand il s’est humilié et a fait la chose simple, il a été guéri. Et regardez le résultat. Sa chair redevint comme la chair d’un jeune enfant. L’humilité l’a fait redevenir comme un enfant, et l’a rendu pur. Parfois ce que le Seigneur nous demande est simple. Ce qui est difficile, c’est l’orgueil qui dit que c’est trop simple."
+     }
+    ],
+    "show": "2 Rois 5:13–14"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, videz la tasse. Choisissez un domaine où vous pensez déjà connaître la réponse. Une habitude de parent, une méthode de travail, une opinion sur quelqu’un. Demandez au Seigneur ce qui pourrait vous échapper."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, choisissez l’humilité. Faites une chose que le président Benson a citée. Pardonnez à quelqu’un, ou rendez un service désintéressé. Faites-le avant que personne ne vous y oblige."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, faites taire le bruit. Passez dix minutes en silence devant le Seigneur. Ne demandez rien. Écoutez simplement. Laissez le bruit de l’orgueil retomber, et voyez ce que l’Esprit dit."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est doux et humble de cœur. Je sais que, lorsque nous nous humilions devant Lui, Il nous conduit par la main. J’ai ressenti son aide surtout quand j’ai cessé d’essayer de tout faire par moi-même. Je sais que sa grâce suffit à tous ceux qui viennent à Lui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une tasse vide",
+   "invitations": [
+    "Je vous invite à demander au Seigneur ce qui pourrait vous échapper dans un domaine où vous pensez déjà connaître la réponse.",
+    "Je vous invite à pardonner à quelqu’un ou à rendre un service désintéressé avant que personne ne vous le demande.",
+    "Je vous invite à rester assis en silence pendant dix minutes et à écouter l’Esprit."
+   ],
+   "blessings": [
+    "Vous apprendrez de nouvelles choses.",
+    "Vous sentirez l’Esprit.",
+    "L’orgueil retombera et la paix viendra."
+   ],
+   "closingVerse": {
+    "ref": "Mosiah 2:17",
+    "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu.",
+    "show": "Mosiah 2:17"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "À Bethléem, il y a une vieille église construite sur le lieu où Jésus est censé être né. Pour y entrer, il faut passer par une porte. La porte est très petite. Elle est si basse que chaque visiteur, même grand, doit s’incliner pour passer."
+    },
+    {
+     "t": "p",
+     "text": "La porte a été faite ainsi exprès. Il y a longtemps, elle a été rendue plus petite pour que les gens n’entrent pas à cheval. Aujourd’hui, elle sert de maître. Personne n’entre dans ce lieu en se tenant droit. Tout le monde s’incline."
+    },
+    {
+     "t": "p",
+     "text": "C’est une belle image de l’humilité. Nous ne pouvons pas franchir la porte qui mène au Sauveur la tête haute."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Quand nous entendons le mot humble, nous pensons parfois à quelqu’un de petit, de silencieux ou de timide. Mais l’humilité ne consiste pas à être petit. Elle consiste à être honnête. C’est nous voir tels que nous sommes et voir Dieu tel qu’Il est. Nous sommes ses enfants, et nous avons besoin de Lui. Il est notre Père, et Il est capable de nous aider."
+    },
+    {
+     "t": "p",
+     "text": "L’humilité est la porte basse vers toutes les bénédictions que le Seigneur a pour nous. Elle ouvre la voie à son Esprit, à sa grâce et à sa direction."
+    },
+    {
+     "t": "p",
+     "text": "Nous parcourrons six parties. Ce qu’est l’humilité. Ce que fait l’orgueil. Comment l’humilité change la faiblesse en force. Comment elle nous garde à l’écoute. Comment elle façonne notre amour pour les autres. Et comment elle nous amène au Christ."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Commençons par ce que le Sauveur a enseigné. Ses disciples sont venus Lui demander qui était le plus grand. Il a répondu par un enfant."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:3–4",
+       "show": "Matthieu 18:3–4",
+       "text": "et dit: Je vous le dis en vérité, si vous ne vous convertissez et si vous ne devenez comme les petits enfants, vous n'entrerez pas dans le royaume des cieux. C'est pourquoi, quiconque se rendra humble comme ce petit enfant sera le plus grand dans le royaume des cieux."
+      },
+      {
+       "t": "p",
+       "text": "Si vous ne devenez comme les petits enfants. Un enfant passe facilement les portes basses. Un enfant ne craint pas de demander de l’aide. Un enfant ne s’inquiète pas d’avoir l’air ridicule. C’est l’esprit que Jésus demande. Et celui qui s’humilie ainsi est le plus grand."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a décrit à quoi ressemble cet esprit d’enfant."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 3:19",
+       "show": "Mosiah 3:19",
+       "text": "Car l’homme naturel est ennemi de Dieu, et l’est depuis la chute d’Adam, et le sera pour toujours et à jamais, à moins qu’il ne se rende aux persuasions de l’Esprit-Saint, et ne se dépouille de l’homme naturel, et ne devienne un saint par l’expiation du Christ, le Seigneur, et ne devienne semblable à un enfant, soumis, doux, humble, patient, plein d’amour, disposé à se soumettre à tout ce que le Seigneur juge bon de lui infliger, tout comme un enfant se soumet à son père."
+      },
+      {
+       "t": "p",
+       "text": "Soumis, doux, humble, patient, plein d’amour. Voilà à quoi ressemble le saint. Et c’est un devenir. Le verset dit que cela se fait par l’expiation du Christ. Nous ne nous rendons pas humbles en nous efforçant fort. Nous nous rendons à l’Esprit, et Il nous change."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson, qui était alors président de l’Église, a défini l’humilité en nommant ce qu’elle guérit. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’antidote de l’orgueil est l’humilité, la douceur, la soumission (voir Alma 7:23). C’est le cœur brisé et l’esprit contrit (voir 3 Néphi 9:20 ; 12:19 ; D&C 20:37 ; 59:8 ; Psaumes 34:18 ; Ésaïe 57:15 ; 66:2)."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur brisé et un esprit contrit. C’est le sacrifice que le Seigneur demande. Pas un sacrifice bruyant. Pas un sacrifice spectaculaire. Un cœur adouci. Et c’est, dit le président Benson, le remède de l’orgueil. C’est une porte basse que chacun peut franchir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pourquoi l’Évangile insiste-t-il tant là-dessus ? Parce que l’orgueil ferme la porte."
+      },
+      {
+       "t": "p",
+       "text": "Salomon nous a donné une phrase qui a duré des siècles."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 16:18",
+       "show": "Proverbes 16:18",
+       "text": "L'arrogance précède la ruine, Et l'orgueil précède la chute."
+      },
+      {
+       "t": "p",
+       "text": "Avant la chute. Une personne à l’esprit hautain ne regarde pas où elle pose le pied. Elle se regarde elle-même. Et c’est alors que nous trébuchons."
+      },
+      {
+       "t": "p",
+       "text": "Jacques a donné le même message sous un autre angle."
+      },
+      {
+       "t": "verse",
+       "ref": "James 4:6",
+       "show": "Jacques 4:6",
+       "text": "Il accorde, au contraire, une grâce plus excellente; c'est pourquoi l'Écriture dit: Dieu résiste aux orgueilleux, Mais il fait grâce aux humbles."
+      },
+      {
+       "t": "p",
+       "text": "Dieu résiste aux orgueilleux. Il ne verse pas sa grâce dans une tasse pleine. Mais Il la donne librement aux humbles. Cela veut dire que chaque personne a le même accès à la grâce. La seule différence est de savoir si nous nous inclinons pour la recevoir."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a décrit une forme d’orgueil que beaucoup d’entre nous ne voient pas. Dans son discours « Pride and the Priesthood » (titre original anglais), à la conférence générale d’octobre 2010, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’au fond l’orgueil est un péché de comparaison. Il commence généralement par l’idée que nous sommes merveilleux et que nous avons accompli de grandes choses, mais il semble toujours finir par la conclusion que nous sommes meilleurs que les autres. C’est le péché de celui qui remercie Dieu d’être plus spécial que les autres. Au fond, il y a le désir d’être admiré ou envié. C’est le péché de l’autoglorification."
+      },
+      {
+       "t": "p",
+       "text": "Le désir d’être admiré ou envié. Beaucoup d’entre nous le ressentent. Les réseaux sociaux, le travail, même l’Église peuvent nous donner envie d’être vus comme meilleurs. Mais regardez où cela finit. Donc je suis meilleur que vous. Et cette pensée construit un mur entre les gens. Elle rend la porte haute et large pour nous, et étroite pour tous les autres."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Alors que faisons-nous de notre faiblesse ? Faisons-nous semblant qu’elle n’existe pas ? Le Seigneur a un meilleur plan."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit à Moroni quelque chose sur la faiblesse qui a encouragé beaucoup de gens depuis."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:27",
+       "show": "Éther 12:27",
+       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+      },
+      {
+       "t": "p",
+       "text": "Je leur montrerai leur faiblesse. C’est la bonté du Seigneur. Il ne nous fait pas honte. Il nous montre où nous avons besoin de Lui. Puis Il promet une grâce qui suffit. Si nous nous humilions et avons la foi, les choses faibles deviennent fortes."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a fait une autre promesse à un serviteur de l’Église des premiers temps."
+      },
+      {
+       "t": "verse",
+       "ref": "Doctrine and Covenants 112:10",
+       "show": "Doctrine et Alliances 112:10",
+       "text": "Sois humble, et le Seigneur, ton Dieu, te conduira par la main et te donnera la réponse à tes prières."
+      },
+      {
+       "t": "p",
+       "text": "Te conduira par la main. C’est ainsi qu’un parent aimant conduit un petit enfant à travers une porte basse et une pièce sombre. Nous n’avons pas à voir tout le chemin. Nous avons seulement à tenir la main."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a parlé de la façon dont l’humilité aide dans les temps difficiles. Dans son discours « To Be Healed » (titre original anglais), à la conférence générale d’avril 1994, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur apportera un soulagement par un pouvoir divin quand nous chercherons la délivrance avec humilité et foi en Jésus-Christ. Il a mis en garde contre des phrases comme « Personne ne me comprend ; je n’arrive pas à m’en sortir ni à obtenir l’aide dont j’ai besoin ». Ces phrases se retournent contre nous. Personne ne peut nous aider sans foi et sans effort de notre part, et notre croissance personnelle l’exige."
+      },
+      {
+       "t": "p",
+       "text": "Chercher la délivrance avec humilité et foi. Pas avec colère. Pas avec orgueil. Quand nous souffrons, nous sommes tentés de dire que personne ne comprend. Elder Scott dit que ces mots ferment la porte. L’humilité l’ouvre. Elle dit : Seigneur, j’ai besoin d’aide, et je ferai ma part."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La porte basse nous enseigne aussi à rester à l’écoute. Une personne humble continue d’apprendre. Comment garder cet esprit ?"
+      },
+      {
+       "t": "p",
+       "text": "Alma a parlé à un groupe de pauvres que les difficultés avaient rendus humbles. Il voulait qu’ils voient qu’il y avait plus d’une façon d’être humble."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:14–16",
+       "show": "Alma 32:14–16",
+       "text": "Et maintenant, comme je vous l’ai dit, parce que vous avez été forcés d’être humbles, vous êtes bénis; ne pensez-vous pas que ceux qui s’humilient vraiment à cause de la parole sont encore plus bénis? Oui, celui qui s’humilie vraiment, et se repent de ses péchés, et persévère jusqu’à la fin, celui-là sera béni — oui, beaucoup plus béni que ceux qui sont forcés d’être humbles à cause de leur extrême pauvreté. C’est pourquoi, bénis sont ceux qui s’humilient sans être forcés d’être humbles; ou plutôt, en d’autres termes, béni est celui qui croit en la parole de Dieu et est baptisé sans obstination de cœur, oui, sans être amené à connaître la parole, ou même forcé de connaître, avant de croire."
+      },
+      {
+       "t": "p",
+       "text": "Sans obstination de cœur. Cette expression mérite qu’on la garde. Une personne humble n’est pas obstinée. Quand la parole de Dieu vient, elle y croit, avant même d’avoir vu la preuve. Elle s’incline avant d’y être forcée."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson en a fait un appel à chacun de nous. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu aura un peuple humble. Nous pouvons choisir d’être humbles, ou nous pouvons y être contraints. Il a rappelé qu’Alma a dit que bénis sont ceux qui s’humilient sans être forcés d’être humbles (voir Alma 32:16), et il nous a exhortés à choisir d’être humbles."
+      },
+      {
+       "t": "p",
+       "text": "Soit nous le choisissons, soit nous y sommes contraints. La plupart d’entre nous ont connu les deux. Les temps difficiles peuvent nous rendre humbles. Mais la meilleure voie est de nous incliner de nous-mêmes, avant que la porte ne devienne plus basse."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a parlé de ce que l’orgueil fait à notre écoute. Dans son discours « Prayer » (titre original anglais), à la conférence générale d’octobre 2001, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’orgueil crée en nous un bruit qui rend la voix douce de l’Esprit difficile à entendre. Bientôt, dans notre vanité, nous ne tendons même plus l’oreille pour l’entendre. Nous pouvons vite en venir à penser que nous n’en avons pas besoin."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons vite en venir à penser que nous n’en avons pas besoin. Voilà à quelle vitesse cela arrive. Un jour nous nous sentons forts, et le lendemain nous cessons d’écouter l’Esprit. La personne humble continue d’écouter, parce qu’elle sait qu’elle a besoin d’aide chaque jour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que fait l’humilité pour notre amour des autres ? Elle nous permet de les voir clairement."
+      },
+      {
+       "t": "p",
+       "text": "Paul a écrit aux saints de Philippes et leur a donné une façon de se regarder les uns les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 2:3–5",
+       "show": "Philippiens 2:3–5",
+       "text": "Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. Ayez en vous les sentiments qui étaient en Jésus-Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Ne faites rien par esprit de parti ou par vaine gloire. Cela éclaircirait beaucoup de réunions, beaucoup de familles et beaucoup de lieux de travail. Et que l’humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Considérez aussi les intérêts des autres. L’humilité tourne nos yeux vers l’extérieur."
+      },
+      {
+       "t": "p",
+       "text": "Le président Uchtdorf a dit que l’orgueil fait le contraire. Dans son discours « Pride and the Priesthood » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre cœur est rempli d’orgueil, nous commettons un péché grave, car nous violons les deux grands commandements (voir Matthieu 22:36–40). Au lieu d’adorer Dieu et d’aimer notre prochain, nous révélons le véritable objet de notre adoration et de notre amour : l’image que nous voyons dans le miroir."
+      },
+      {
+       "t": "p",
+       "text": "Le véritable objet de notre adoration. C’est un langage fort, et il est fait pour nous réveiller. L’orgueil fait silencieusement de nous le dieu de notre petit monde. L’humilité rétablit le bon ordre. Dieu d’abord, puis notre prochain."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson nous a donné des moyens de pratiquer cela. Dans « Beware of Pride » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons choisir de nous humilier en pardonnant à ceux qui nous ont offensés (voir 3 Néphi 13:11, 14 ; D&C 64:10). Nous pouvons choisir de nous humilier en rendant un service désintéressé (voir Mosiah 2:16–17)."
+      },
+      {
+       "t": "p",
+       "text": "Deux étapes concrètes. Pardonner. Servir. Remarquez que les deux impliquent une autre personne. Nous ne pouvons pas apprendre l’humilité seulement en privé. Nous l’apprenons en nous penchant vers les autres."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Et où la porte basse mène-t-elle ? À Jésus-Christ."
+      },
+      {
+       "t": "p",
+       "text": "Il s’est décrit d’une façon qui surprend beaucoup de gens."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Doux et humble de cœur. Il est le Roi des rois, et Il se dit humble. Et Il dit : apprenez de moi. Si nous voulons être humbles, nous avons le meilleur maître. Et la récompense est le repos pour notre âme."
+      },
+      {
+       "t": "p",
+       "text": "Pierre, qui avait un jour renié le Seigneur et avait été pardonné, a écrit une promesse aux saints."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 5:6",
+       "show": "1 Pierre 5:6",
+       "text": "Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable;"
+      },
+      {
+       "t": "p",
+       "text": "Sous la puissante main de Dieu. C’est un endroit sûr pour s’incliner. La main qui nous tient est puissante et bonne. Et au temps convenable, elle nous élève. Nous ne nous inclinons pas pour être écrasés. Nous nous inclinons pour être relevés."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a choisi de s’incliner plutôt que de résister. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Marie dit oui",
+    "ref": "Luke 1:38",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Marie était une jeune femme de Nazareth. Un ange est venu à elle avec une nouvelle qui dépassait tout ce qu’elle avait imaginé. Elle allait donner naissance au Fils de Dieu. Elle n’avait aucun plan sur la façon dont cela arriverait. Elle avait beaucoup de questions, et l’ange en a répondu à quelques-unes. Et puis elle a donné sa réponse."
+     },
+     {
+      "t": "quote",
+      "text": "Marie dit: Je suis la servante du Seigneur; qu'il me soit fait selon ta parole! Et l'ange la quitta."
+     },
+     {
+      "t": "p",
+      "text": "Je suis la servante du Seigneur. Elle s’est appelée une servante. Elle n’a pas dit : pourquoi moi, ou laissez-moi y réfléchir. Elle a dit : qu’il me soit fait selon ta parole. C’est cela, l’humilité. Ce n’est pas de la faiblesse. Il a fallu une grande force pour dire oui à quelque chose de si grand. C’était l’humilité de quelqu’un qui fait plus confiance à Dieu qu’à son propre plan."
+     }
+    ],
+    "show": "Luc 1:38"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, inclinez-vous à la porte. Commencez chaque matin par une courte prière à genoux. Dites au Seigneur que vous avez besoin de Lui aujourd’hui. Cela prend une minute, et cela change la façon dont la journée commence."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, estimez quelqu’un d’autre. Choisissez une personne avec qui vous avez tendance à vous comparer. Cette semaine, trouvez une chose que vous pouvez sincèrement admirer chez elle, et dites-la-lui."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, dites oui au Seigneur. Y a-t-il quelque chose qu’Il vous a demandé et que vous remettez à plus tard ? Dites ce que Marie a dit. Qu’il me soit fait selon ta parole. Puis faites le premier pas."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Jésus-Christ est doux et humble de cœur. Je sais que, lorsque nous venons à Lui avec un cœur humble, Il nous donne du repos. J’ai senti sa main me conduire quand j’ai cessé d’essayer de me conduire moi-même. Je sais que sa grâce suffit à chacun de nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une porte basse",
+   "invitations": [
+    "Je vous invite à commencer chaque matin par une courte prière à genoux et à dire au Seigneur que vous avez besoin de Lui.",
+    "Je vous invite à trouver une chose à admirer sincèrement chez quelqu’un avec qui vous vous comparez, et à la lui dire.",
+    "Je vous invite à dire oui à quelque chose que le Seigneur vous a demandé."
+   ],
+   "blessings": [
+    "Vos journées commenceront avec Lui.",
+    "La comparaison perdra son emprise.",
+    "Vous trouverez la paix en vous soumettant à Lui."
+   ],
+   "closingVerse": {
+    "ref": "Mark 10:45",
+    "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs.",
+    "show": "Marc 10:45"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Passez en voiture à côté d’un champ de blé à la fin de l’été et regardez de près. Certaines tiges se tiennent droites et hautes. Elles ont l’air fières. Mais approchez-vous et soulevez-en une. Elle est vide. Les épis pleins de grain pendent bas. Ils se courbent parce qu’ils sont lourds de ce qu’ils portent."
+    },
+    {
+     "t": "p",
+     "text": "Les agriculteurs le savent depuis toujours. L’épi plein s’incline. L’épi vide se tient droit."
+    },
+    {
+     "t": "p",
+     "text": "Je pense que c’est une belle image de l’humilité. Une personne humble n’est pas quelqu’un qui n’a rien à offrir. C’est quelqu’un d’assez plein pour s’incliner. Elle porte de vrais dons, un vrai travail, une vraie foi. Et elle s’incline quand même, parce qu’elle sait d’où tout cela vient."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux que nous regardions ce qui fait plier un cœur ainsi, et pourquoi le Seigneur aime tant cela."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’humilité n’est pas penser moins de soi. C’est savoir qui est Dieu et qui nous sommes devant Lui. C’est accepter que tout ce que nous avons de bon est un don, et que nous avons encore besoin de Lui chaque jour."
+    },
+    {
+     "t": "p",
+     "text": "Le monde nous dit souvent de nous tenir droits et de rester seuls. L’Évangile enseigne une autre force. C’est la force de l’épi mûr. Il s’incline, et il nourrit beaucoup de monde."
+    },
+    {
+     "t": "p",
+     "text": "Dans ce discours, nous verrons six choses. Premièrement, pourquoi Jésus a utilisé un enfant pour nous enseigner. Deuxièmement, pourquoi l’orgueil nous coûte tant. Troisièmement, comment la faiblesse peut devenir force. Quatrièmement, comment garder notre cœur tendre. Cinquièmement, comment l’humilité change notre façon de traiter les autres. Et sixièmement, où tout cela nous conduit, au Sauveur."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les disciples ont un jour demandé à Jésus qui était le plus grand dans le royaume des cieux. C’était une question naturelle pour des hommes ambitieux. Sa réponse a dû les surprendre. Il a appelé un petit enfant et l’a placé devant eux."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:3–4",
+       "show": "Matthieu 18:3–4",
+       "text": "et dit: Je vous le dis en vérité, si vous ne vous convertissez et si vous ne devenez comme les petits enfants, vous n'entrerez pas dans le royaume des cieux. C'est pourquoi, quiconque se rendra humble comme ce petit enfant sera le plus grand dans le royaume des cieux."
+      },
+      {
+       "t": "p",
+       "text": "Pensez à un petit enfant. Un enfant ne prétend pas tout savoir. Un enfant demande de l’aide sans honte. Un enfant fait confiance à ceux qui l’aiment. C’est le modèle que le Seigneur veut que nous suivions."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a enseigné la même chose, et il a ajouté ce qui est en jeu."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 3:19",
+       "show": "Mosiah 3:19",
+       "text": "Car l’homme naturel est ennemi de Dieu, et l’est depuis la chute d’Adam, et le sera pour toujours et à jamais, à moins qu’il ne se rende aux persuasions de l’Esprit-Saint, et ne se dépouille de l’homme naturel, et ne devienne un saint par l’expiation du Christ, le Seigneur, et ne devienne semblable à un enfant, soumis, doux, humble, patient, plein d’amour, disposé à se soumettre à tout ce que le Seigneur juge bon de lui infliger, tout comme un enfant se soumet à son père."
+      },
+      {
+       "t": "p",
+       "text": "Voyez les mots qu’il emploie. Soumis. Doux. Humble. Patient. Plein d’amour. C’est une liste de qualités que la plupart d’entre nous aimeraient avoir. Et remarquez que nous ne les obtenons pas en nous efforçant plus fort tout seuls. Nous les obtenons quand nous nous rendons au Saint-Esprit et comptons sur l’expiation du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson, président de l’Église, a donné un avertissement clair et une réponse claire. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’antidote de l’orgueil est l’humilité, la douceur, la soumission (voir Alma 7:23). C’est le cœur brisé et l’esprit contrit (voir 3 Néphi 9:20 ; 12:19 ; D&C 20:37 ; 59:8 ; Psaumes 34:18 ; Ésaïe 57:15 ; 66:2)."
+      },
+      {
+       "t": "p",
+       "text": "Un antidote est ce qu’on prend quand quelque chose nous empoisonne. L’orgueil est un poison. L’humilité est le remède. Et le remède, c’est un cœur brisé et un esprit contrit. Cela veut dire un cœur ouvert à Dieu, non fermé et sur la défensive."
+      },
+      {
+       "t": "p",
+       "text": "Comme le blé, l’enfant ne s’incline pas parce qu’il est petit. L’enfant s’incline parce qu’il sait qu’il n’est pas la source de sa propre vie."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Parlons maintenant de la tige qui se tient droite parce qu’elle est vide. C’est à cela que ressemble l’orgueil."
+      },
+      {
+       "t": "p",
+       "text": "Salomon l’a écrit simplement."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 16:18",
+       "show": "Proverbes 16:18",
+       "text": "L'arrogance précède la ruine, Et l'orgueil précède la chute."
+      },
+      {
+       "t": "p",
+       "text": "L’orgueil ne s’annonce pas. Il ressemble souvent à de l’assurance ou à du respect de soi. Mais il a un coût caché. Il nous prépare toujours à tomber, parce qu’il détourne nos yeux de Dieu et les pose sur nous-mêmes."
+      },
+      {
+       "t": "p",
+       "text": "Jacques l’a dit encore plus directement."
+      },
+      {
+       "t": "verse",
+       "ref": "James 4:6",
+       "show": "Jacques 4:6",
+       "text": "Il accorde, au contraire, une grâce plus excellente; c'est pourquoi l'Écriture dit: Dieu résiste aux orgueilleux, Mais il fait grâce aux humbles."
+      },
+      {
+       "t": "p",
+       "text": "Dieu résiste aux orgueilleux. C’est une pensée qui fait réfléchir. Mais regardez l’autre moitié. Il fait grâce aux humbles. Le même Dieu qui s’oppose à l’orgueil accourt pour aider celui qui s’incline. Chacun de nous veut cette grâce. Et voici comment la recevoir."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf, de la Première Présidence, a expliqué ce qu’est vraiment l’orgueil. Dans son discours « Pride and the Priesthood » (titre original anglais), à la conférence générale d’octobre 2010, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’au fond l’orgueil est un péché de comparaison. Il commence généralement par l’idée que nous sommes merveilleux et que nous avons accompli de grandes choses, mais il semble toujours finir par la conclusion que nous sommes meilleurs que les autres. C’est le péché de celui qui remercie Dieu d’être plus spécial que les autres. Au fond, il y a le désir d’être admiré ou envié. C’est le péché de l’autoglorification."
+      },
+      {
+       "t": "p",
+       "text": "Un péché de comparaison. C’est une façon utile de le voir. L’orgueil ne consiste pas seulement à être fier de ce que nous avons. Il consiste à nous mesurer aux autres. Nous pouvons être fiers d’être meilleurs. Nous pouvons aussi être fiers, de façon discrète, d’être pires, comme si nos difficultés nous rendaient spéciaux."
+      },
+      {
+       "t": "p",
+       "text": "Dans un champ, aucune tige de blé n’est meilleure qu’une autre parce qu’elle est plus haute. Ce qui compte, c’est ce qu’elle porte. Quand nous cessons de comparer, nous sommes libres de simplement grandir et de donner."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Voici quelque chose qui peut vous surprendre. Le Seigneur ne nous demande pas de faire semblant d’être forts. Il nous demande d’être honnêtes sur notre faiblesse. C’est là que commence sa puissance."
+      },
+      {
+       "t": "p",
+       "text": "Moroni s’inquiétait de sa faiblesse pour écrire. Le Seigneur lui a répondu par une promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:27",
+       "show": "Éther 12:27",
+       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+      },
+      {
+       "t": "p",
+       "text": "Je donne aux hommes de la faiblesse afin qu’ils soient humbles. Nos faiblesses ne sont pas une erreur. Elles sont une porte. Quand nous les voyons honnêtement et les Lui apportons, Il rend fortes les choses faibles. Non en ôtant toutes les faiblesses d’un coup, mais en nous donnant sa grâce."
+      },
+      {
+       "t": "p",
+       "text": "Aux premiers dirigeants de l’Église, le Seigneur a donné une courte instruction qui a aidé beaucoup de gens depuis."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 112:10",
+       "show": "Doctrine et Alliances 112:10",
+       "text": "Sois humble, et le Seigneur, ton Dieu, te conduira par la main et te donnera la réponse à tes prières."
+      },
+      {
+       "t": "p",
+       "text": "Sois humble. Alors Il conduit par la main. Il répond aux prières. C’est un marché simple, et bon. La main qui conduit est bonne et ferme."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a parlé à ceux qui luttent. Dans son discours « To Be Healed » (titre original anglais), à la conférence générale d’avril 1994, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur apportera un soulagement par un pouvoir divin quand nous chercherons la délivrance avec humilité et foi en Jésus-Christ. Il a mis en garde contre des phrases comme « Personne ne me comprend ; je n’arrive pas à m’en sortir ni à obtenir l’aide dont j’ai besoin ». Ces phrases se retournent contre nous. Personne ne peut nous aider sans foi et sans effort de notre part, et notre croissance personnelle l’exige."
+      },
+      {
+       "t": "p",
+       "text": "L’humilité et la foi, ensemble. L’humilité dit : j’ai besoin d’aide. La foi dit : Il peut la donner. Et l’effort est le nôtre. Le blé ne pousse pas sans soleil, mais il doit aussi enfoncer ses racines. Les deux parties comptent."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un épi de blé mûr ne reste tendre que tant qu’il garde sa place dans le champ. Alors comment gardons-nous notre cœur tendre ?"
+      },
+      {
+       "t": "p",
+       "text": "Alma a dit à une foule que l’humilité peut venir de deux façons. L’une est forcée. L’autre est choisie."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:14–16",
+       "show": "Alma 32:14–16",
+       "text": "Et maintenant, comme je vous l’ai dit, parce que vous avez été forcés d’être humbles, vous êtes bénis; ne pensez-vous pas que ceux qui s’humilient vraiment à cause de la parole sont encore plus bénis? Oui, celui qui s’humilie vraiment, et se repent de ses péchés, et persévère jusqu’à la fin, celui-là sera béni — oui, beaucoup plus béni que ceux qui sont forcés d’être humbles à cause de leur extrême pauvreté. C’est pourquoi, bénis sont ceux qui s’humilient sans être forcés d’être humbles; ou plutôt, en d’autres termes, béni est celui qui croit en la parole de Dieu et est baptisé sans obstination de cœur, oui, sans être amené à connaître la parole, ou même forcé de connaître, avant de croire."
+      },
+      {
+       "t": "p",
+       "text": "Celle qui est forcée est aussi une bénédiction. Mais celle qui est choisie est plus grande. C’est le blé qui se courbe dans la brise, non celui qui est aplati par une tempête."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson l’a dit d’une façon que nous pouvons tous retenir. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu aura un peuple humble. Nous pouvons choisir d’être humbles, ou nous pouvons y être contraints. Il a rappelé qu’Alma a dit que bénis sont ceux qui s’humilient sans être forcés d’être humbles (voir Alma 32:16), et il nous a exhortés à choisir d’être humbles."
+      },
+      {
+       "t": "p",
+       "text": "Choisissons. Le choix est à nous aujourd’hui. Nous n’avons pas à attendre une crise."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, nous a dit ce qui arrive quand nous ne le choisissons pas. Dans son discours « Prayer » (titre original anglais), à la conférence générale d’octobre 2001, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’orgueil crée en nous un bruit qui rend la voix douce de l’Esprit difficile à entendre. Bientôt, dans notre vanité, nous ne tendons même plus l’oreille pour l’entendre. Nous pouvons vite en venir à penser que nous n’en avons pas besoin."
+      },
+      {
+       "t": "p",
+       "text": "Un bruit en nous. Beaucoup d’entre nous connaissent ce bruit. C’est la voix qui dit : je peux m’en occuper. Je sais déjà. L’humilité baisse ce bruit, et alors nous pouvons entendre de nouveau la voix douce. C’est pourquoi les personnes humbles sont souvent bien guidées. Elles écoutent."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’humilité n’est jamais seulement une affaire personnelle. Elle se voit dans la façon dont nous traitons ceux qui nous entourent. Paul a donné aux Philippiens un enseignement très pratique."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 2:3–5",
+       "show": "Philippiens 2:3–5",
+       "text": "Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. Ayez en vous les sentiments qui étaient en Jésus-Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Regardez les autres comme étant au-dessus de vous-mêmes. Cela ne veut pas dire que nous faisons semblant de n’avoir aucun talent. Cela veut dire que nous cessons de traiter chaque conversation comme un concours. Nous cherchons ce que les autres font bien. Nous nous intéressons à ce qui compte pour eux."
+      },
+      {
+       "t": "p",
+       "text": "Le président Uchtdorf a montré ce qui est en jeu. Dans son discours « Pride and the Priesthood » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre cœur est rempli d’orgueil, nous commettons un péché grave, car nous violons les deux grands commandements (voir Matthieu 22:36–40). Au lieu d’adorer Dieu et d’aimer notre prochain, nous révélons le véritable objet de notre adoration et de notre amour : l’image que nous voyons dans le miroir."
+      },
+      {
+       "t": "p",
+       "text": "Il dit que l’orgueil et l’amour ne peuvent pas vivre dans le même cœur. Un épi plein de blé se penche vers le sol. Un cœur orgueilleux se penche vers lui-même. Quand nous tournons l’inclinaison vers l’extérieur, nous commençons à aimer."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson nous a ensuite donné deux façons de commencer. Dans « Beware of Pride » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons choisir de nous humilier en pardonnant à ceux qui nous ont offensés (voir 3 Néphi 13:11, 14 ; D&C 64:10). Nous pouvons choisir de nous humilier en rendant un service désintéressé (voir Mosiah 2:16–17)."
+      },
+      {
+       "t": "p",
+       "text": "Pardonner est difficile parce que l’orgueil dit : ils me doivent quelque chose. Servir est difficile parce que l’orgueil dit : mon temps est trop précieux. Les deux sont guéris par la même chose. Un cœur humble."
+      },
+      {
+       "t": "p",
+       "text": "Y a-t-il quelqu’un à qui vous devez pardonner cette semaine ? Y a-t-il quelqu’un que vous pourriez aider discrètement ? Ce sont les endroits où l’humilité devient réelle."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Tout cela nous conduit au Sauveur. C’est Lui qui s’est incliné le plus bas, et c’est Lui qui nous relève."
+      },
+      {
+       "t": "p",
+       "text": "Il nous invite à venir près de Lui et à apprendre de Lui."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Un joug est ce qui attache deux animaux ensemble pour tirer une charge. Quand Il dit : prenez mon joug sur vous, Il dit : venez tirer à côté de moi. Il est doux et humble. Il marche à notre pas et porte l’extrémité la plus lourde. C’est à cela que ressemble l’humilité chez le Sauveur."
+      },
+      {
+       "t": "p",
+       "text": "Et Pierre donne la promesse qui suit."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 5:6",
+       "show": "1 Pierre 5:6",
+       "text": "Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable;"
+      },
+      {
+       "t": "p",
+       "text": "Au temps convenable. Nous n’avons pas à nous pousser vers le haut. La moisson vient en sa saison. L’épi qui s’incline est récolté. La tige vide reste debout dans le champ. Quand nous nous inclinons, Dieu fait l’élévation, et Il la fait mieux que nous ne le pourrions."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il s’est effacé pour laisser briller quelqu’un d’autre. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Jean-Baptiste s’efface",
+    "ref": "John 3:30",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jean-Baptiste avait de nombreux disciples. Des gens venaient de partout pour l’entendre et être baptisés. Puis Jésus a commencé à enseigner, et des gens ont commencé à quitter Jean pour aller à Lui. Certains disciples de Jean en étaient contrariés. Jean ne l’était pas. Il leur a dit pourquoi."
+     },
+     {
+      "t": "quote",
+      "text": "Il faut qu'il croisse, et que je diminue."
+     },
+     {
+      "t": "p",
+      "text": "Jean connaissait sa mission. Il était celui qui préparait la voie. Quand Celui pour qui il préparait est arrivé, il a été heureux de s’effacer. Il ne se sentait pas plus petit. Il se sentait accompli. C’est une vraie image de l’humilité. Elle n’a pas besoin des projecteurs, parce qu’elle sait qui est la lumière."
+     }
+    ],
+    "show": "Jean 3:30"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, nommez le don. Écrivez trois bonnes choses que vous savez faire. Puis, à côté de chacune, écrivez qui vous a aidé à y arriver. Cela aide votre cœur à se courber comme le blé mûr."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, baissez le bruit. Quand vous vous surprenez à dire : je sais déjà cela, arrêtez-vous un instant. Demandez : qu’est-ce que je pourrais apprendre ici ? Puis écoutez."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, effacez-vous pour quelqu’un. Cette semaine, laissez une autre personne prendre le mérite, le premier tour ou le dernier mot. Faites-le discrètement. Remarquez ce que vous ressentez."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu fait grâce aux humbles. Je sais que notre faiblesse n’est pas notre fin. Quand nous la Lui apportons, Il en fait de la force. J’ai ressenti la paix qui vient quand je cesse d’essayer de tout porter seul et que je laisse le Sauveur porter avec moi. Je sais qu’Il vit et qu’Il nous aime chacun. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Du blé mûr qui se courbe",
+   "invitations": [
+    "Je vous invite à écrire trois choses que vous faites bien et qui vous a aidé à y arriver.",
+    "Je vous invite à vous arrêter quand vous vous surprenez à penser : « Je sais déjà cela », et à demander ce que vous pourriez apprendre.",
+    "Je vous invite à laisser quelqu’un d’autre prendre le mérite ou le premier tour."
+   ],
+   "blessings": [
+    "Votre cœur sera enseignable.",
+    "Vous apprendrez davantage.",
+    "Vous trouverez de la joie à élever les autres."
+   ],
+   "closingVerse": {
+    "ref": "Colossians 3:12",
+    "text": "Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d'entrailles de miséricorde, de bonté, d'humilité, de douceur, de patience.",
+    "show": "Colossiens 3:12"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un potier est assis au tour avec une motte d’argile humide. Il enfonce ses pouces au centre et l’argile commence à monter. Elle peut devenir un bol, une cruche ou une lampe. Tout dépend d’une seule chose. L’argile est-elle souple ?"
+    },
+    {
+     "t": "p",
+     "text": "Si l’argile est sèche et dure, rien ne peut être fait. Elle se fend quand le potier appuie. Elle ne prend aucune forme. Mais une argile souple peut devenir quelque chose d’utile et de beau, parce qu’elle laisse les mains du potier faire leur travail."
+    },
+    {
+     "t": "p",
+     "text": "Vous et moi, nous sommes cette argile. Le Seigneur est le potier. Et la question qu’Il nous pose chaque jour est la même. Es-tu souple ?"
+    },
+    {
+     "t": "p",
+     "text": "Voilà ce que veut dire l’humilité. C’est un cœur assez souple pour être façonné."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’orgueil rend un cœur dur. Il dit : je suis déjà devenu ce que je voulais être. L’humilité rend un cœur souple. Elle dit : Seigneur, fais de moi ce que Tu veux."
+    },
+    {
+     "t": "p",
+     "text": "Aucun de nous n’est achevé. Le Seigneur le sait, et Il est patient. Mais Il ne peut façonner que ce qui Lui cède. Plus nous cédons, plus nous devenons."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, nous verrons six parties. Premièrement, ce que le Seigneur demande d’un cœur souple. Deuxièmement, ce qui arrive quand un cœur s’endurcit. Troisièmement, pourquoi la faiblesse n’est pas le problème. Quatrièmement, comment rester souple. Cinquièmement, comment un cœur souple traite les autres. Et sixièmement, le Potier Lui-même."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand les disciples ont demandé qui était le plus grand, Jésus n’a pas donné de rang. Il a donné l’image d’un enfant."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:3–4",
+       "show": "Matthieu 18:3–4",
+       "text": "et dit: Je vous le dis en vérité, si vous ne vous convertissez et si vous ne devenez comme les petits enfants, vous n'entrerez pas dans le royaume des cieux. C'est pourquoi, quiconque se rendra humble comme ce petit enfant sera le plus grand dans le royaume des cieux."
+      },
+      {
+       "t": "p",
+       "text": "Un enfant est de l’argile au meilleur sens. Facile à instruire. Prompt à demander. Prompt à pardonner. Sans crainte d’avoir l’air ridicule. Le Seigneur dit que nous devons devenir ainsi si nous voulons entrer dans son royaume."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a expliqué comment ce changement s’opère."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 3:19",
+       "show": "Mosiah 3:19",
+       "text": "Car l’homme naturel est ennemi de Dieu, et l’est depuis la chute d’Adam, et le sera pour toujours et à jamais, à moins qu’il ne se rende aux persuasions de l’Esprit-Saint, et ne se dépouille de l’homme naturel, et ne devienne un saint par l’expiation du Christ, le Seigneur, et ne devienne semblable à un enfant, soumis, doux, humble, patient, plein d’amour, disposé à se soumettre à tout ce que le Seigneur juge bon de lui infliger, tout comme un enfant se soumet à son père."
+      },
+      {
+       "t": "p",
+       "text": "Le mot clé est se rend. L’homme naturel en nous ne se rend pas. Le saint, si. Et un saint n’est pas fait par notre propre force. Cela se fait par l’expiation du Christ."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson, président de l’Église, a enseigné ce vers quoi tendre. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’antidote de l’orgueil est l’humilité, la douceur, la soumission (voir Alma 7:23). C’est le cœur brisé et l’esprit contrit (voir 3 Néphi 9:20 ; 12:19 ; D&C 20:37 ; 59:8 ; Psaumes 34:18 ; Ésaïe 57:15 ; 66:2)."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur brisé paraît douloureux. Mais pensez de nouveau au potier. Avant que l’argile puisse être façonnée, elle doit être travaillée et assouplie. Un cœur brisé est un cœur qui a été assoupli assez pour être formé. Ce n’est pas un cœur ruiné. C’est un cœur prêt."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que se passe-t-il quand un cœur refuse de s’adoucir ? Les Écritures donnent une réponse claire."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 16:18",
+       "show": "Proverbes 16:18",
+       "text": "L'arrogance précède la ruine, Et l'orgueil précède la chute."
+      },
+      {
+       "t": "p",
+       "text": "L’argile dure se fend. C’est à cela que ressemble une chute. Elle ne vient généralement pas d’un coup. Elle commence par un petit refus d’être instruit, puis un refus d’écouter, puis un refus de se repentir. Et puis, un jour, quelque chose se brise qui n’avait pas besoin de se briser."
+      },
+      {
+       "t": "p",
+       "text": "Jacques ajoute le point de vue du ciel."
+      },
+      {
+       "t": "verse",
+       "ref": "James 4:6",
+       "show": "Jacques 4:6",
+       "text": "Il accorde, au contraire, une grâce plus excellente; c'est pourquoi l'Écriture dit: Dieu résiste aux orgueilleux, Mais il fait grâce aux humbles."
+      },
+      {
+       "t": "p",
+       "text": "Dieu résiste aux orgueilleux. Non parce qu’Il est dur. C’est parce que l’orgueil ferme la porte par laquelle passe la grâce. Une main fermée ne peut pas recevoir un don."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf nous a aidés à voir comment l’orgueil agit. Dans son discours « Pride and the Priesthood » (titre original anglais), à la conférence générale d’octobre 2010, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’au fond l’orgueil est un péché de comparaison. Il commence généralement par l’idée que nous sommes merveilleux et que nous avons accompli de grandes choses, mais il semble toujours finir par la conclusion que nous sommes meilleurs que les autres. C’est le péché de celui qui remercie Dieu d’être plus spécial que les autres. Au fond, il y a le désir d’être admiré ou envié. C’est le péché de l’autoglorification."
+      },
+      {
+       "t": "p",
+       "text": "Un péché de comparaison. Imaginez deux bols sur une étagère, chacun disant : je suis le meilleur bol. Le potier les a faits tous les deux. Il ne les classe pas comme ils se classent l’un l’autre. Il veut seulement qu’ils contiennent de l’eau."
+      },
+      {
+       "t": "p",
+       "text": "Si vous vous surprenez à comparer, c’est un signe que l’argile commence à sécher. C’est le bon moment pour retourner vers le Potier."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Beaucoup de gens pensent que le problème est de ne pas être assez forts. Le Seigneur le voit autrement. Il a une promesse pour celui qui admet sa faiblesse."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:27",
+       "show": "Éther 12:27",
+       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+      },
+      {
+       "t": "p",
+       "text": "Regardez ce qu’Il fait. Il nous montre notre faiblesse. Ce n’est pas pour nous faire honte. C’est pour nous aider à voir où ses mains peuvent travailler. Puis Il donne la grâce, et les choses faibles deviennent fortes. L’argile qui est humble devant le potier peut contenir de l’eau. L’argile qui pense ne pas avoir besoin de potier finit en morceaux."
+      },
+      {
+       "t": "p",
+       "text": "À Joseph Smith et aux premiers saints, le Seigneur a donné une courte et ferme promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 112:10",
+       "show": "Doctrine et Alliances 112:10",
+       "text": "Sois humble, et le Seigneur, ton Dieu, te conduira par la main et te donnera la réponse à tes prières."
+      },
+      {
+       "t": "p",
+       "text": "Te conduira par la main. Les mains sont l’outil du potier. Elles sont douces, et elles connaissent la forme que l’argile doit prendre. Si nous restons humbles, nous sommes dans ces mains."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, nous a donné un moyen de recevoir de l’aide. Dans son discours « To Be Healed » (titre original anglais), à la conférence générale d’avril 1994, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur apportera un soulagement par un pouvoir divin quand nous chercherons la délivrance avec humilité et foi en Jésus-Christ. Il a mis en garde contre des phrases comme « Personne ne me comprend ; je n’arrive pas à m’en sortir ni à obtenir l’aide dont j’ai besoin ». Ces phrases se retournent contre nous. Personne ne peut nous aider sans foi et sans effort de notre part, et notre croissance personnelle l’exige."
+      },
+      {
+       "t": "p",
+       "text": "Remarquez les deux dernières phrases. Personne ne peut aider sans foi et effort de votre part. Même l’argile souple doit rester sur le tour. Nous faisons notre part, qui est de rester, de demander et d’essayer. Le Seigneur fait la sienne, qui est de façonner."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un pot qui a été façonné a encore besoin de soin. S’il reste trop longtemps au soleil, il durcit de nouveau. Alors comment gardons-nous un cœur souple ?"
+      },
+      {
+       "t": "p",
+       "text": "Alma a enseigné que nous pouvons choisir de nous incliner, ou attendre d’y être forcés."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:14–16",
+       "show": "Alma 32:14–16",
+       "text": "Et maintenant, comme je vous l’ai dit, parce que vous avez été forcés d’être humbles, vous êtes bénis; ne pensez-vous pas que ceux qui s’humilient vraiment à cause de la parole sont encore plus bénis? Oui, celui qui s’humilie vraiment, et se repent de ses péchés, et persévère jusqu’à la fin, celui-là sera béni — oui, beaucoup plus béni que ceux qui sont forcés d’être humbles à cause de leur extrême pauvreté. C’est pourquoi, bénis sont ceux qui s’humilient sans être forcés d’être humbles; ou plutôt, en d’autres termes, béni est celui qui croit en la parole de Dieu et est baptisé sans obstination de cœur, oui, sans être amené à connaître la parole, ou même forcé de connaître, avant de croire."
+      },
+      {
+       "t": "p",
+       "text": "Sans obstination de cœur. C’est l’argile souple. Elle n’attend pas le feu pour apprendre. Elle croit la parole et agit selon elle."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson a placé le choix devant nous. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu aura un peuple humble. Nous pouvons choisir d’être humbles, ou nous pouvons y être contraints. Il a rappelé qu’Alma a dit que bénis sont ceux qui s’humilient sans être forcés d’être humbles (voir Alma 32:16), et il nous a exhortés à choisir d’être humbles."
+      },
+      {
+       "t": "p",
+       "text": "Certains d’entre nous y ont été contraints. Nous savons ce que c’est. Mais il y a une route plus douce, et elle est ouverte aujourd’hui."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a mis en garde contre ce qui dessèche notre cœur. Dans son discours « Prayer » (titre original anglais), à la conférence générale d’octobre 2001, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’orgueil crée en nous un bruit qui rend la voix douce de l’Esprit difficile à entendre. Bientôt, dans notre vanité, nous ne tendons même plus l’oreille pour l’entendre. Nous pouvons vite en venir à penser que nous n’en avons pas besoin."
+      },
+      {
+       "t": "p",
+       "text": "Nous pouvons vite en venir à penser que nous n’en avons pas besoin. Un cœur qui s’endurcit se sent rarement dur. Il se sent capable. Il se sent bien. C’est pourquoi la prière quotidienne compte. Quand nous nous agenouillons, nous nous remettons sur le tour."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’argile souple fait autre chose. Elle s’ajuste aux autres pièces. Un cœur orgueilleux est dur et a des angles aigus. Un cœur souple fait de la place."
+      },
+      {
+       "t": "p",
+       "text": "Paul a écrit aux Philippiens à ce sujet."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 2:3–5",
+       "show": "Philippiens 2:3–5",
+       "text": "Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. Ayez en vous les sentiments qui étaient en Jésus-Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Ayez en vous les sentiments qui étaient en Jésus-Christ. On ne nous demande pas d’inventer l’humilité. On nous demande de copier la sienne. Remarquez comment Il traitait les gens. Il écoutait. Il remarquait celui qu’on négligeait. Il a servi lors de la dernière Cène avec un linge et un bassin."
+      },
+      {
+       "t": "p",
+       "text": "Le président Uchtdorf a nommé le coût de l’orgueil pour notre amour. Dans son discours « Pride and the Priesthood » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre cœur est rempli d’orgueil, nous commettons un péché grave, car nous violons les deux grands commandements (voir Matthieu 22:36–40). Au lieu d’adorer Dieu et d’aimer notre prochain, nous révélons le véritable objet de notre adoration et de notre amour : l’image que nous voyons dans le miroir."
+      },
+      {
+       "t": "p",
+       "text": "C’est une ligne difficile à lire. Elle ne semble pas douce. Mais elle est faite comme un avertissement d’un ami. Si le miroir est l’endroit où nous regardons le plus, nous manquons Dieu et tous les autres."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson a donné deux habitudes pratiques. Dans « Beware of Pride » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons choisir de nous humilier en pardonnant à ceux qui nous ont offensés (voir 3 Néphi 13:11, 14 ; D&C 64:10). Nous pouvons choisir de nous humilier en rendant un service désintéressé (voir Mosiah 2:16–17)."
+      },
+      {
+       "t": "p",
+       "text": "Pardonner. Servir. Ce sont les deux outils préférés du potier. Le pardon adoucit les vieux endroits durs. Le service nous façonne en quelque chose d’utile."
+      },
+      {
+       "t": "p",
+       "text": "Pensez à une petite chose que vous pouvez faire pour quelqu’un aujourd’hui. Faites-la sans le dire à personne. Cela seul vous enseignera plus qu’une leçon."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Et qui est le Potier ? C’est le Sauveur, et Il se décrit d’une façon qui nous donne du courage."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "Doux et humble de cœur. Si nous devions mettre notre vie entre les mains de quelqu’un, nous voudrions que ces mains soient douces. Les siennes le sont. Il n’est pas dur. Il ne fait pas honte à l’argile d’être de l’argile. Il nous invite à venir et à nous reposer."
+      },
+      {
+       "t": "p",
+       "text": "Pierre a donné une promesse à quiconque vient."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 5:6",
+       "show": "1 Pierre 5:6",
+       "text": "Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable;"
+      },
+      {
+       "t": "p",
+       "text": "La puissante main de Dieu. La main d’un potier est forte, mais sa force sert à former, non à écraser. Afin qu’il vous élève au temps convenable. Un vase achevé est retiré du tour et placé à un endroit d’honneur. C’est la fin de l’histoire qu’Il a en tête pour nous."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a compris qu’il avait été dur et a choisi de s’adoucir. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le pharisien et le publicain",
+    "ref": "Luke 18:13–14",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Jésus a raconté une histoire à des gens qui se croyaient justes et méprisaient les autres. Deux hommes sont montés au temple pour prier. L’un était pharisien. Il se tenait debout et énumérait toutes ses bonnes œuvres et remerciait Dieu de n’être pas comme les autres hommes. L’autre était un publicain, un collecteur d’impôts, que la plupart des gens n’aimaient pas. Il se tenait à distance. Il n’osait même pas lever les yeux."
+     },
+     {
+      "t": "quote",
+      "text": "Le publicain, se tenant à distance, n'osait même pas lever les yeux au ciel; mais il se frappait la poitrine, en disant: O Dieu, sois apaisé envers moi, qui suis un pécheur. Je vous le dis, celui-ci descendit dans sa maison justifié, plutôt que l'autre. Car quiconque s'élève sera abaissé, et celui qui s'abaisse sera élevé."
+     },
+     {
+      "t": "p",
+      "text": "Le pharisien avait beaucoup à dire, et il était déjà plein de lui-même. Le publicain avait une courte prière, et elle était vraie. Il est reparti avec ce que le pharisien n’a pas reçu. L’argile souple peut être façonnée. L’argile dure rentre à la maison telle qu’elle est venue."
+     }
+    ],
+    "show": "Luc 18:13–14"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, remontez sur le tour. Priez chaque matin et chaque soir. Dans chaque prière, posez une question : Seigneur, que veux-Tu que j’apprenne ou que je change ?"
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, trouvez l’endroit dur. Pensez à une personne à qui vous n’avez pas pardonné, ou à une habitude à laquelle vous n’avez pas voulu renoncer. Nommez-la au Seigneur. Demandez-Lui de l’adoucir."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, rendez un service discret. Choisissez quelque chose que vous pouvez faire pour quelqu’un cette semaine sans être remercié. Que cela reste entre vous et le Seigneur."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que le Seigneur est patient avec nous. Je sais qu’Il façonne notre vie avec grand soin, et qu’Il peut faire quelque chose de bon avec des choses faibles. J’ai senti qu’Il adoucissait mon cœur quand j’étais prêt à écouter. Je sais que Jésus-Christ est doux et humble de cœur, et qu’il est sûr de se reposer dans ses mains. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "De l’argile et le potier",
+   "invitations": [
+    "Je vous invite à prier chaque matin et chaque soir et à demander : « Seigneur, que veux-Tu que j’apprenne ou que je change ? »",
+    "Je vous invite à nommer au Seigneur une rancune ou une habitude et à Lui demander de l’adoucir.",
+    "Je vous invite à rendre un service discret sans être remercié."
+   ],
+   "blessings": [
+    "Vous serez façonné par le Seigneur.",
+    "Votre cœur s’adoucira.",
+    "Vous sentirez son approbation."
+   ],
+   "closingVerse": {
+    "ref": "Proverbs 3:5-6",
+    "text": "Confie-toi en l'Éternel de tout ton cœur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+    "show": "Proverbes 3:5–6"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Allez dehors par une nuit claire, loin des lumières de la ville. Levez les yeux. Vous verrez des milliers d’étoiles. La plupart, vous ne pouvez pas les voir en ville. Elles étaient là depuis toujours. Les lumières de la ville les noyaient simplement."
+    },
+    {
+     "t": "p",
+     "text": "Quelque chose de semblable arrive dans notre cœur. Le Seigneur parle toujours. Sa lumière est toujours là. Mais quand nos propres lumières sont trop vives, avec nos projets, notre orgueil et notre bruit, nous ne pouvons pas Le voir."
+    },
+    {
+     "t": "p",
+     "text": "L’humilité, c’est comme éteindre les lumières. Rien de nouveau n’apparaît. Ce qui était toujours là devient clair."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, nous parlerons de la façon de baisser nos propres lumières, afin de voir ce que Dieu nous montrait."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous sommes petits. Ce n’est pas une insulte. C’est simplement vrai, et c’est un soulagement. Nous ne sommes pas le centre, et nous n’avons pas à soutenir le ciel. Dieu le fait. Notre part est de lever les yeux, de faire confiance et de suivre."
+    },
+    {
+     "t": "p",
+     "text": "L’humilité, c’est nous voir et voir Dieu tels que nous sommes vraiment. Il est grand et aimant. Nous sommes ses enfants, petits et très aimés. Quand nous voyons cela, la peur et la comparaison s’estompent, et la paix grandit à leur place."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six choses. Premièrement, l’enfant que le Sauveur a désigné. Deuxièmement, l’éblouissement de l’orgueil. Troisièmement, comment la faiblesse laisse entrer la lumière. Quatrièmement, comment rester assez dans l’obscurité pour voir. Cinquièmement, comment l’humilité nous rend bons. Et sixièmement, le Sauveur, qui est la lumière que nous cherchons."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Jésus a un jour répondu à une question sur la grandeur en plaçant un enfant au milieu de la pièce."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 18:3–4",
+       "show": "Matthieu 18:3–4",
+       "text": "et dit: Je vous le dis en vérité, si vous ne vous convertissez et si vous ne devenez comme les petits enfants, vous n'entrerez pas dans le royaume des cieux. C'est pourquoi, quiconque se rendra humble comme ce petit enfant sera le plus grand dans le royaume des cieux."
+      },
+      {
+       "t": "p",
+       "text": "Les enfants lèvent les yeux tout le temps. Ils doivent le faire. Tout ce dont ils ont besoin est au-dessus de leur tête. Ils demandent, ils font confiance et ils s’émerveillent. Le Seigneur nous demande de garder cette attitude, même adultes."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a enseigné à quoi ressemble ce genre de vie."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 3:19",
+       "show": "Mosiah 3:19",
+       "text": "Car l’homme naturel est ennemi de Dieu, et l’est depuis la chute d’Adam, et le sera pour toujours et à jamais, à moins qu’il ne se rende aux persuasions de l’Esprit-Saint, et ne se dépouille de l’homme naturel, et ne devienne un saint par l’expiation du Christ, le Seigneur, et ne devienne semblable à un enfant, soumis, doux, humble, patient, plein d’amour, disposé à se soumettre à tout ce que le Seigneur juge bon de lui infliger, tout comme un enfant se soumet à son père."
+      },
+      {
+       "t": "p",
+       "text": "Il dit que l’homme naturel est ennemi de Dieu tant qu’il ne se rend pas. C’est une affirmation forte. Mais la sortie est douce. Nous nous rendons aux persuasions du Saint-Esprit. Nous ne nous battons pas pour devenir saints. Nous nous laissons attirer."
+      },
+      {
+       "t": "p",
+       "text": "Le président Ezra Taft Benson, président de l’Église, a donné le remède. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’antidote de l’orgueil est l’humilité, la douceur, la soumission (voir Alma 7:23). C’est le cœur brisé et l’esprit contrit (voir 3 Néphi 9:20 ; 12:19 ; D&C 20:37 ; 59:8 ; Psaumes 34:18 ; Ésaïe 57:15 ; 66:2)."
+      },
+      {
+       "t": "p",
+       "text": "Un cœur brisé et un esprit contrit. Ce ne sont pas des signes de défaite. Ils sont le ciel sombre qui laisse paraître les étoiles. Quand nous ne sommes pas pleins de nous-mêmes, nous avons de la place pour Le voir."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "L’orgueil est l’éblouissement. Il éclipse tout le reste, et il nous empêche de voir ce qui compte."
+      },
+      {
+       "t": "p",
+       "text": "Salomon nous a avertis de l’endroit où mène l’éblouissement."
+      },
+      {
+       "t": "verse",
+       "ref": "Proverbs 16:18",
+       "show": "Proverbes 16:18",
+       "text": "L'arrogance précède la ruine, Et l'orgueil précède la chute."
+      },
+      {
+       "t": "p",
+       "text": "Quand notre propre lumière nous éblouit, nous trébuchons. Nous ne voyons pas la marche. Une chute vient, et nous sommes surpris, parce que nous pensions voir."
+      },
+      {
+       "t": "p",
+       "text": "Jacques nous dit ce que Dieu fait à ce sujet."
+      },
+      {
+       "t": "verse",
+       "ref": "James 4:6",
+       "show": "Jacques 4:6",
+       "text": "Il accorde, au contraire, une grâce plus excellente; c'est pourquoi l'Écriture dit: Dieu résiste aux orgueilleux, Mais il fait grâce aux humbles."
+      },
+      {
+       "t": "p",
+       "text": "Dieu résiste aux orgueilleux. Voyez-y une douce poussée en arrière. Il ne laissera pas notre petite lumière prendre la place de sa grande lumière. Mais aux humbles Il donne plus de grâce. Quand nous entrons dans l’obscurité, Il la remplit."
+      },
+      {
+       "t": "p",
+       "text": "Le président Dieter F. Uchtdorf a bien décrit l’éblouissement. Dans son discours « Pride and the Priesthood » (titre original anglais), à la conférence générale d’octobre 2010, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’au fond l’orgueil est un péché de comparaison. Il commence généralement par l’idée que nous sommes merveilleux et que nous avons accompli de grandes choses, mais il semble toujours finir par la conclusion que nous sommes meilleurs que les autres. C’est le péché de celui qui remercie Dieu d’être plus spécial que les autres. Au fond, il y a le désir d’être admiré ou envié. C’est le péché de l’autoglorification."
+      },
+      {
+       "t": "p",
+       "text": "Voici quelque chose à méditer. Les étoiles ne se comparent pas entre elles. Chacune brille simplement là où elle est. Quand nous cessons de nous mesurer aux autres, nous pouvons briller aussi, sans avoir besoin d’éclipser personne."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Vous pourriez penser que nos faiblesses sont la partie de nous qui bloque la lumière. Le Seigneur enseigne le contraire. Ce sont elles qui laissent entrer la lumière."
+      },
+      {
+       "t": "verse",
+       "ref": "Ether 12:27",
+       "show": "Éther 12:27",
+       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+      },
+      {
+       "t": "p",
+       "text": "Je donne aux hommes de la faiblesse afin qu’ils soient humbles. C’est un don bienveillant. Notre faiblesse nous rappelle de lever les yeux. Si nous étions forts en tout, nous ne sentirions jamais le besoin. Mais parce que nous ne le sommes pas, nous nous tournons vers Lui, et sa grâce suffit."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a aussi donné une parole directe à ceux qui veulent être guidés."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 112:10",
+       "show": "Doctrine et Alliances 112:10",
+       "text": "Sois humble, et le Seigneur, ton Dieu, te conduira par la main et te donnera la réponse à tes prières."
+      },
+      {
+       "t": "p",
+       "text": "Autrefois, les voyageurs traversaient déserts et mers en suivant les étoiles. Ils n’avaient pas fait les étoiles. Ils levaient simplement les yeux et suivaient. De la même façon, le Seigneur conduit les humbles par la main et répond aux prières. Nous n’avons pas besoin d’être brillants. Nous avons besoin d’être disposés."
+      },
+      {
+       "t": "p",
+       "text": "Elder Richard G. Scott, du Collège des douze apôtres, a dit quelque chose à ceux qui se sentent bloqués. Dans son discours « To Be Healed » (titre original anglais), à la conférence générale d’avril 1994, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur apportera un soulagement par un pouvoir divin quand nous chercherons la délivrance avec humilité et foi en Jésus-Christ. Il a mis en garde contre des phrases comme « Personne ne me comprend ; je n’arrive pas à m’en sortir ni à obtenir l’aide dont j’ai besoin ». Ces phrases se retournent contre nous. Personne ne peut nous aider sans foi et sans effort de notre part, et notre croissance personnelle l’exige."
+      },
+      {
+       "t": "p",
+       "text": "Le ciel nocturne est toujours là, mais il faut sortir pour le voir. C’est cela, l’effort. L’humilité et la foi nous font sortir, et ensuite le pouvoir divin fait le reste."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Comment restons-nous assez dans l’obscurité pour voir les étoiles ? Nous choisissons de nous éloigner de notre propre éblouissement, exprès et souvent."
+      },
+      {
+       "t": "p",
+       "text": "Alma a enseigné que cela peut être un choix ou quelque chose qui nous arrive."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 32:14–16",
+       "show": "Alma 32:14–16",
+       "text": "Et maintenant, comme je vous l’ai dit, parce que vous avez été forcés d’être humbles, vous êtes bénis; ne pensez-vous pas que ceux qui s’humilient vraiment à cause de la parole sont encore plus bénis? Oui, celui qui s’humilie vraiment, et se repent de ses péchés, et persévère jusqu’à la fin, celui-là sera béni — oui, beaucoup plus béni que ceux qui sont forcés d’être humbles à cause de leur extrême pauvreté. C’est pourquoi, bénis sont ceux qui s’humilient sans être forcés d’être humbles; ou plutôt, en d’autres termes, béni est celui qui croit en la parole de Dieu et est baptisé sans obstination de cœur, oui, sans être amené à connaître la parole, ou même forcé de connaître, avant de croire."
+      },
+      {
+       "t": "p",
+       "text": "Parfois c’est une panne de courant qui fait lever les yeux vers les étoiles. On remarque ce qu’on avait manqué. Les temps difficiles peuvent faire cela pour nous. Mais Alma dit qu’il y a une plus grande bénédiction pour ceux qui baissent eux-mêmes les lumières."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson nous a appelés à faire le choix. Dans son discours « Beware of Pride » (titre original anglais), à la conférence générale d’avril 1989, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que Dieu aura un peuple humble. Nous pouvons choisir d’être humbles, ou nous pouvons y être contraints. Il a rappelé qu’Alma a dit que bénis sont ceux qui s’humilient sans être forcés d’être humbles (voir Alma 32:16), et il nous a exhortés à choisir d’être humbles."
+      },
+      {
+       "t": "p",
+       "text": "À quoi ressemblerait le choix pour vous cette semaine ? Cela peut être aussi simple que de poser votre téléphone et de rester dix minutes en silence. Cela peut être demander conseil à quelqu’un et l’écouter vraiment."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a expliqué ce qui bloque l’Esprit. Dans son discours « Prayer » (titre original anglais), à la conférence générale d’octobre 2001, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’orgueil crée en nous un bruit qui rend la voix douce de l’Esprit difficile à entendre. Bientôt, dans notre vanité, nous ne tendons même plus l’oreille pour l’entendre. Nous pouvons vite en venir à penser que nous n’en avons pas besoin."
+      },
+      {
+       "t": "p",
+       "text": "Le bruit et l’éblouissement sont les deux faces d’une même chose. Les deux cachent ce qui est calme et constant. Quand nous choisissons le calme, nous entendons l’Esprit. Et quand nous L’entendons, nous découvrons qu’Il parlait depuis toujours."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand nous nous voyons correctement, nous voyons aussi les autres correctement. Chaque personne est un enfant de Dieu, aussi petit et aimé que nous."
+      },
+      {
+       "t": "p",
+       "text": "Paul a enseigné aux Philippiens comment se traiter les uns les autres."
+      },
+      {
+       "t": "verse",
+       "ref": "Philippians 2:3–5",
+       "show": "Philippiens 2:3–5",
+       "text": "Ne faites rien par esprit de parti ou par vaine gloire, mais que l'humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. Ayez en vous les sentiments qui étaient en Jésus-Christ,"
+      },
+      {
+       "t": "p",
+       "text": "Que chacun ne considère pas seulement ses propres intérêts. Si nous surveillons toujours notre petite lumière, nous manquons les autres. L’humilité nous permet de regarder autour de nous. Nous voyons que la personne à côté de nous a une histoire, un combat et un don."
+      },
+      {
+       "t": "p",
+       "text": "Le président Uchtdorf a montré ce que l’orgueil fait à l’amour. Dans son discours « Pride and the Priesthood » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que, lorsque notre cœur est rempli d’orgueil, nous commettons un péché grave, car nous violons les deux grands commandements (voir Matthieu 22:36–40). Au lieu d’adorer Dieu et d’aimer notre prochain, nous révélons le véritable objet de notre adoration et de notre amour : l’image que nous voyons dans le miroir."
+      },
+      {
+       "t": "p",
+       "text": "Quand l’éblouissement est là, la seule chose que nous pouvons voir est le miroir. Mais quand les lumières baissent, nous voyons Dieu au-dessus de nous et notre prochain à côté de nous. C’est le bon ordre, et c’est là que vit l’amour."
+      },
+      {
+       "t": "p",
+       "text": "Le président Benson a ensuite donné deux façons de mettre cela en pratique. Dans « Beware of Pride » (titre original anglais), il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous pouvons choisir de nous humilier en pardonnant à ceux qui nous ont offensés (voir 3 Néphi 13:11, 14 ; D&C 64:10). Nous pouvons choisir de nous humilier en rendant un service désintéressé (voir Mosiah 2:16–17)."
+      },
+      {
+       "t": "p",
+       "text": "Pardonnez à quelqu’un. Servez quelqu’un. Rien n’a besoin d’être grand. Un message gentil, un trajet, un repas, des excuses discrètes. Ces petits actes sont la manière de vivre des personnes humbles."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Et la lumière que nous cherchons est le Sauveur. Les étoiles pointent vers Lui."
+      },
+      {
+       "t": "p",
+       "text": "Il a dit de Lui-même quelque chose que nous devrions garder près de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "Matthew 11:28–30",
+       "show": "Matthieu 11:28–30",
+       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+      },
+      {
+       "t": "p",
+       "text": "La plus grande lumière de l’univers dit qu’Il est doux et humble de cœur. Il ne nous aveugle pas. Il nous attire doucement. Et Il offre le repos, dont la plupart d’entre nous ont besoin."
+      },
+      {
+       "t": "p",
+       "text": "Pierre a donné une promesse à quiconque répond à cette invitation."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Peter 5:6",
+       "show": "1 Pierre 5:6",
+       "text": "Humiliez-vous donc sous la puissante main de Dieu, afin qu'il vous élève au temps convenable;"
+      },
+      {
+       "t": "p",
+       "text": "Sous la puissante main de Dieu. Cette main tient les étoiles en place. Elle peut nous tenir aussi. Et Il nous élèvera au temps convenable. Nous n’avons pas besoin de grimper. Nous avons seulement besoin de lever les yeux et de faire confiance."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait davantage confiance à la puissance du Seigneur qu’à la sienne. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Le centenier",
+    "ref": "Matthew 8:8–10",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Un centenier romain est venu à Jésus à Capernaüm. C’était un chef de soldats, habitué à donner des ordres. Mais son serviteur était très malade, et il ne pouvait rien faire. Alors il est venu à Jésus. Jésus a offert d’aller chez lui. Le centenier a refusé."
+     },
+     {
+      "t": "quote",
+      "text": "Le centenier répondit: Seigneur, je ne suis pas digne que tu entres sous mon toit; mais dis seulement un mot, et mon serviteur sera guéri. Car, moi qui suis soumis à des supérieurs, j'ai des soldats sous mes ordres; et je dis à l'un: Va! et il va; à l'autre: Viens! et il vient; et à mon serviteur: Fais cela! et il le fait. Après l'avoir entendu, Jésus fut dans l'étonnement, et il dit à ceux qui le suivaient: Je vous le dis en vérité, même en Israël je n'ai pas trouvé une aussi grande foi."
+     },
+     {
+      "t": "p",
+      "text": "Voici un homme puissant qui connaissait la différence entre son autorité et celle du Sauveur. Il a dit : je ne suis pas digne. Et il a dit : dis seulement un mot. Le Seigneur a été dans l’admiration devant sa foi. L’humilité et la foi allaient ensemble. Il a levé les yeux et fait confiance, et il a vu ce dont il avait besoin."
+     }
+    ],
+    "show": "Matthieu 8:8–10"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, trouvez votre calme. Choisissez un moment chaque jour pour rester dix minutes sans écran. Utilisez-le pour prier et écouter."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, regardez quelqu’un d’autre. Choisissez une personne et posez-lui une vraie question sur sa vie. Puis écoutez toute la réponse sans attendre de parler."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, dites les mots du centenier. Quand vous affrontez quelque chose que vous ne pouvez pas réparer, dites : Seigneur, je ne suis pas digne, mais dis seulement un mot. Puis faites le pas suivant que vous savez faire."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu est grand et qu’Il connaît chacun de nous. Je sais que, lorsque nous sommes humbles, nous pouvons voir sa main dans notre vie. J’ai découvert que les étoiles étaient toujours là. Je n’avais qu’à lever les yeux. Je sais que Jésus-Christ est la lumière du monde, et qu’Il nous invite à venir à Lui et à nous reposer. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Le ciel nocturne et les étoiles",
+   "invitations": [
+    "Je vous invite à rester dix minutes chaque jour sans écran pour prier et écouter.",
+    "Je vous invite à poser à quelqu’un une vraie question et à écouter toute la réponse.",
+    "Je vous invite à dire : « Seigneur, je ne suis pas digne, mais dis seulement un mot », quand vous affrontez quelque chose que vous ne pouvez pas réparer."
+   ],
+   "blessings": [
+    "Vous entendrez l’Esprit plus clairement.",
+    "Quelqu’un se sentira valorisé.",
+    "Vous trouverez une force au-delà de la vôtre."
+   ],
+   "closingVerse": {
+    "ref": "John 13:15",
+    "text": "car je vous ai donné un exemple, afin que vous fassiez comme je vous ai fait.",
+    "show": "Jean 13:15"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Ezra Taft Benson",
+    "Talk": "« Beware of Pride » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1989 ; Ensign, mai 1989, 4–7"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Dieter F. Uchtdorf",
+    "Talk": "« Pride and the Priesthood » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2010 ; Ensign ou Liahona, novembre 2010, 56"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Richard G. Scott",
+    "Talk": "« To Be Healed » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1994 ; Ensign, mai 1994, 8"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Ezra Taft Benson",
+    "Talk": "« Beware of Pride » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1989 ; Ensign, mai 1989, 4–7"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Henry B. Eyring",
+    "Talk": "« Prayer » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2001 ; Ensign, novembre 2001, 16"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Dieter F. Uchtdorf",
+    "Talk": "« Pride and the Priesthood » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2010 ; Ensign ou Liahona, novembre 2010, 56"
+   },
+   {
+    "Point": "5",
+    "Speaker": "Ezra Taft Benson",
+    "Talk": "« Beware of Pride » (titre original anglais)",
+    "Source": "Conférence générale d’avril 1989 ; Ensign, mai 1989, 4–7"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Une tasse vide",
+    "Story": "Naaman",
+    "Reference": "2 Rois 5:13–14"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une porte basse",
+    "Story": "Marie",
+    "Reference": "Luc 1:38"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Du blé mûr qui se courbe",
+    "Story": "Jean-Baptiste",
+    "Reference": "Jean 3:30"
+   },
+   {
+    "Version": "4",
+    "Analogy": "De l’argile et le potier",
+    "Story": "Le pharisien et le publicain",
+    "Reference": "Luc 18:13–14"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Le ciel nocturne et les étoiles",
+    "Story": "Le centenier",
+    "Reference": "Matthieu 8:8–10"
+   }
+  ],
+  "verses": "Matthieu 18:3–4; Mosiah 3:19; Proverbes 16:18; Jacques 4:6; Éther 12:27; Doctrine et Alliances 112:10; Alma 32:14–16; Philippiens 2:3–5; Matthieu 11:28–30; 1 Pierre 5:6. Versets des récits : 2 Rois 5:13–14; Luc 1:38; Jean 3:30; Luc 18:13–14; Matthieu 8:8–10."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}
