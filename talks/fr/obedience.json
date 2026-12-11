@@ -1,0 +1,1827 @@
+{
+ "schema": 2,
+ "language": "fr",
+ "id": "obedience",
+ "title": "L’obéissance",
+ "phase": null,
+ "order": null,
+ "versions": [
+  {
+   "n": 1,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Imaginez une route étroite qui serpente sur une montagne escarpée. D’un côté, la paroi rocheuse. De l’autre, une longue chute. Le long de la route, il y a des panneaux. Virage serré. Ralentissez. Chutes de pierres. Pont coupé."
+    },
+    {
+     "t": "p",
+     "text": "Imaginez maintenant un conducteur qui dit : je n’ai pas besoin de panneaux. Je sais conduire. Je ferai à ma façon. Nous nous inquiéterions pour ce conducteur. Les panneaux ne sont pas là pour gâcher le voyage. Ils sont là parce que quelqu’un qui a vu toute la route veut que nous arrivions sains et saufs."
+    },
+    {
+     "t": "p",
+     "text": "Les commandements sont comme ces panneaux. Dieu a vu toute la route. Il connaît chaque virage. Et Il place ses panneaux parce qu’Il aime ceux qui l’empruntent."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, je veux parler de l’obéissance. C’est un mot que certains n’aiment pas. J’espère que nous le verrons sous un jour nouveau."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’obéissance ne consiste pas à être contrôlé. Elle consiste à faire confiance. Quand nous obéissons, nous disons : Père, je crois que Tu vois plus que moi. Je suivrai même quand je ne vois pas toute la route."
+    },
+    {
+     "t": "p",
+     "text": "Et elle ne consiste pas à être parfait. Elle consiste à choisir, encore et encore, de faire ce qu’Il demande. Chaque choix bâtit la foi, et la foi rend le choix suivant plus facile."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six choses. Premièrement, comment l’obéissance naît de l’amour. Deuxièmement, pourquoi Dieu la valorise plus que les dons. Troisièmement, ce qu’il faut pour obéir à tous les commandements. Quatrièmement, pourquoi les petits choix comptent. Cinquièmement, pourquoi nous suivons les prophètes vivants. Et sixièmement, la joie que l’obéissance apporte."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le Sauveur a donné une raison courte et simple d’obéir. Il n’a pas dit : parce que c’est moi qui commande. Il a dit quelque chose de beaucoup plus chaleureux."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:15",
+       "show": "Jean 14:15",
+       "text": "Si vous m'aimez, gardez mes commandements."
+      },
+      {
+       "t": "p",
+       "text": "C’est tout. L’obéissance est la façon dont l’amour se montre au quotidien. Nous n’obéissons pas pour gagner l’amour. Nous obéissons parce que nous le ressentons déjà."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a aussi enseigné que ses commandements ne sont pas arbitraires. Chacun est lié à une bénédiction."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 130:20–21",
+       "show": "Doctrine et Alliances 130:20–21",
+       "text": "Il y a une loi, irrévocablement décrétée dans les cieux avant la fondation de ce monde, sur laquelle reposent toutes les bénédictions; Et lorsque nous obtenons une bénédiction quelconque de Dieu, c’est par l’obéissance à cette loi sur laquelle elle repose."
+      },
+      {
+       "t": "p",
+       "text": "Pensez de nouveau aux panneaux de la route. Un panneau qui dit ralentissez est lié à quelque chose de réel. Un pont, un virage, une falaise. Le panneau et la sécurité vont ensemble. De la même façon, chaque commandement est lié à une bénédiction que Dieu veut que nous ayons."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président du Collège des douze apôtres, l’a dit simplement. Dans son discours « The Balm of Gilead » (titre original anglais), à la conférence générale d’octobre 1987, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’obéissance est un puissant remède spirituel et qu’elle est presque un remède universel."
+      },
+      {
+       "t": "p",
+       "text": "Un remède universel. C’est une affirmation forte. Mais pensez-y. Beaucoup de nos difficultés viennent du fait que nous ne suivons pas ce que nous savons déjà. Quand nous obéissons, nous sommes souvent guéris de façons que nous n’attendions pas."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que veut Dieu avant tout de nous ? Pas nos dons ni nos emplois du temps chargés. Il veut notre cœur."
+      },
+      {
+       "t": "p",
+       "text": "Samuel a dit cela au roi Saül, qui avait offert un sacrifice au lieu de faire ce que le Seigneur avait commandé."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 15:22",
+       "show": "1 Samuel 15:22",
+       "text": "Samuel dit: L'Éternel trouve-t-il du plaisir dans les holocaustes et les sacrifices, comme dans l'obéissance à la voix de l'Éternel? Voici, l'obéissance vaut mieux que les sacrifices, et l'observation de sa parole vaut mieux que la graisse des béliers."
+      },
+      {
+       "t": "p",
+       "text": "L’obéissance vaut mieux que les sacrifices. Saül avait une bonne raison pour ce qu’il avait fait, du moins le pensait-il. Mais le Seigneur ne voulait pas un don à la place de l’obéissance. Il voulait l’obéissance."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a aussi fait une promesse claire sur la façon dont cela fonctionne."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Moi, le Seigneur, je suis lié. C’est une chose remarquable à dire pour Dieu. Quand nous faisons ce qu’Il dit, Il est lié par sa propre parole à nous bénir. C’est une promesse sur laquelle nous pouvons nous appuyer. Et l’inverse est aussi vrai. Si nous ne le faisons pas, nous n’avons aucune promesse à réclamer."
+      },
+      {
+       "t": "p",
+       "text": "Le président Howard W. Hunter a enseigné ce que le Seigneur aime le plus. Dans son discours « Commitment to God » (titre original anglais), à la conférence générale d’octobre 1982, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur aime, plus que toute autre chose, une détermination inébranlable à obéir à son conseil."
+      },
+      {
+       "t": "p",
+       "text": "Une détermination inébranlable. Pas la perfection. Pas ne jamais échouer. Le Seigneur regarde notre direction et notre volonté. Si nous sommes décidés à Lui obéir, Il est content, même quand nous trébuchons en chemin."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Parfois nous aimons certains commandements plus que d’autres. Il est facile de garder ceux qui conviennent à notre journée, et de mettre de côté ceux qui nous demandent davantage."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a donné une image claire de cela. Dans son discours « Face the Future with Faith » (titre original anglais), à la conférence générale d’avril 2011, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on rencontrera des gens qui choisissent les commandements qu’ils garderont et ignorent ceux qu’ils choisissent d’enfreindre. Il a appelé cela l’approche « cafétéria » de l’obéissance. Cette façon de trier ne marche pas. Elle mène à la misère. Pour se préparer à rencontrer Dieu, on garde tous ses commandements. Il faut de la foi pour leur obéir, et garder ses commandements fortifiera cette foi."
+      },
+      {
+       "t": "p",
+       "text": "L’approche cafétéria. Nous savons tous comment cela marche. Un peu de ceci, rien de cela. Mais un panneau de route n’est utile que si nous les respectons tous. Un conducteur qui respecte la limitation de vitesse mais ignore l’avertissement du pont n’est pas en sécurité."
+      },
+      {
+       "t": "p",
+       "text": "Et remarquez la dernière ligne. Il faut de la foi pour obéir. Et obéir fortifie cette foi. La foi et l’obéissance se nourrissent l’une l’autre."
+      },
+      {
+       "t": "p",
+       "text": "Néphi nous a montré comment cela fonctionne. Quand ses frères murmuraient, il a répondu avec confiance."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 3:7",
+       "show": "1 Néphi 3:7",
+       "text": "Et il arriva que moi, Néphi, je dis à mon père: J’irai et je ferai la chose que le Seigneur a commandée, car je sais que le Seigneur ne donne pas de commandements aux enfants des hommes sans leur préparer la voie pour qu’ils puissent accomplir ce qu’il leur commande."
+      },
+      {
+       "t": "p",
+       "text": "Il préparera la voie. C’est la promesse qui se trouve derrière chaque commandement. Le Seigneur ne nous remet pas un panneau pour nous laisser seuls sur la montagne. Il prépare la voie."
+      },
+      {
+       "t": "p",
+       "text": "Les jeunes guerriers ammonites l’ont vécu aussi. Hélaman a écrit à leur sujet :"
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 57:21",
+       "show": "Alma 57:21",
+       "text": "Oui, et ils obéirent et s’appliquèrent à accomplir avec exactitude chaque commandement; oui, et il leur fut fait selon leur foi; et je me souvins des paroles qu’ils m’avaient dit que leurs mères leur avaient enseignées."
+      },
+      {
+       "t": "p",
+       "text": "Chaque commandement avec exactitude. Et il leur fut fait selon leur foi. Ces jeunes hommes n’étaient pas des gens parfaits. Mais c’étaient des gens qui faisaient confiance à Celui qui avait donné les panneaux."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "La plupart des routes que nous parcourons sont faites de petits pas. L’obéissance est pareille. Nous ne devenons pas fidèles en un seul grand moment. Nous devenons fidèles en de nombreux petits moments."
+      },
+      {
+       "t": "p",
+       "text": "Alma a enseigné cela à son fils Hélaman."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:6–7",
+       "show": "Alma 37:6–7",
+       "text": "Or, il se peut que tu penses que c’est là folie de ma part; mais voici, je te dis que c’est par des choses petites et simples que de grandes choses sont réalisées; et de petits moyens confondent, dans de nombreux cas, les sages. Et le Seigneur Dieu fait usage de moyens pour réaliser ses grands et éternels desseins; et c’est par de très petits moyens que le Seigneur confond les sages et réalise le salut de nombreuses âmes."
+      },
+      {
+       "t": "p",
+       "text": "Des choses petites et simples. Une courte prière. Une page d’Écritures. Une parole aimable. Un sabbat respecté. Rien de cela ne fera la une des journaux. Mais de grandes choses sont réalisées par elles."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a enseigné pourquoi les petites choses comptent. Dans son discours « Spiritual Preparedness: Start Early and Be Steady » (titre original anglais), à la conférence générale d’octobre 2005, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’un Père céleste aimant et son Fils bien-aimé nous ont donné toute l’aide qu’Ils peuvent pour réussir l’épreuve de la vie qui nous est présentée. Mais nous devons décider d’obéir, puis le faire. Nous bâtissons, avec le temps et par nos choix quotidiens, la foi nécessaire pour réussir les épreuves d’obéissance. Nous pouvons décider dès maintenant de faire rapidement tout ce que Dieu nous demande. Et nous pouvons décider d’être constants dans les petites épreuves d’obéissance, qui bâtissent la foi nécessaire pour traverser les grandes épreuves, qui viendront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "Commencer tôt. Être constant. Agir vite. Ce sont de bons mots pour un conducteur sur une route de montagne. Nous ne pouvons pas attendre d’être au bord de la falaise pour décider si nous respectons le panneau. Nous décidons bien avant, dans les petits choix quotidiens. Alors, quand la grande épreuve vient, nous sommes prêts."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il y a encore une sorte de panneau. Ce sont ceux que tiennent les serviteurs du Seigneur, les prophètes et les apôtres. Ce sont eux qui voient plus loin sur la route."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a dit ceci de ses serviteurs."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 1:38",
+       "show": "Doctrine et Alliances 1:38",
+       "text": "Ce que moi, le Seigneur, ai dit, je l’ai dit, et je ne m’en excuse pas; et même si les cieux et la terre passent, ma parole ne passera pas, mais s’accomplira entièrement, que ce soit par ma voix ou par la voix de mes serviteurs, c’est la même chose."
+      },
+      {
+       "t": "p",
+       "text": "Que ce soit par ma voix ou par la voix de mes serviteurs, c’est la même chose. C’est un grand réconfort. Nous n’avons pas à deviner ce que le Seigneur veut pour nous aujourd’hui. Il parle par des prophètes vivants."
+      },
+      {
+       "t": "p",
+       "text": "Elder David R. Stone, des soixante-dix, a raconté qu’un ouragan approchait d’une ville des Caraïbes, et l’a comparé aux tempêtes de l’esprit. Dans son discours « Spiritual Hurricanes » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons aussi nos gardiens des ouragans spirituels, ceux dont l’appel est de veiller et d’avertir, pour nous aider à éviter les dommages, la destruction et même la mort spirituels. Nos sentinelles sur la tour nous sont connues comme apôtres et prophètes. Ils sont nos yeux spirituels dans le ciel, et ils savent, par l’inspiration, la perspicacité et une intelligence pure, la trajectoire que ces tempêtes peuvent prendre. Ils continuent d’élever la voix pour nous avertir des conséquences tragiques des violations délibérées et gratuites des commandements du Seigneur. Ignorer intentionnellement leurs avertissements, c’est s’exposer à la misère, au chagrin et à la ruine. Les suivre, c’est suivre les serviteurs choisis du Seigneur vers des pâturages spirituels de paix et d’abondance."
+      },
+      {
+       "t": "p",
+       "text": "Des yeux spirituels dans le ciel. Ils peuvent voir la tempête avant qu’elle ne nous atteigne. Quand ils parlent, ce n’est pas pour nous contrôler. C’est pour nous protéger. Et les suivre, c’est marcher vers la paix et l’abondance."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Où tout cela mène-t-il ? À la joie. C’est peut-être la plus grande surprise de l’obéissance."
+      },
+      {
+       "t": "p",
+       "text": "Le Sauveur en a parlé lors de la dernière Cène."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:10–11",
+       "show": "Jean 15:10–11",
+       "text": "Si vous gardez mes commandements, vous demeurerez dans mon amour, de même que j'ai gardé les commandements de mon Père, et que je demeure dans son amour. Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Il a obéi à son Père, et Il demeure dans son amour. Il nous invite à faire de même, afin que sa joie soit en nous. Pas un devoir. Pas un poids. De la joie."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a dit la même chose vers la fin de son grand discours."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "L’état béni et bienheureux. C’est là que mène la route de montagne, et cela vaut la montée."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a obéi sans comprendre pourquoi. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Noé construit l’arche",
+    "ref": "Genesis 6:22",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "On a demandé à Noé de construire un grand bateau, loin de toute mer, alors qu’aucune pluie semblable n’était jamais tombée. Les gens ont dû s’interroger sur lui. Il n’avait pas toutes les réponses. Il avait un commandement. Et il l’a suivi."
+     },
+     {
+      "t": "quote",
+      "text": "C'est ce que fit Noé: il exécuta tout ce que Dieu lui avait ordonné."
+     },
+     {
+      "t": "p",
+      "text": "Selon tout ce que Dieu lui avait commandé. Pas une partie. Pas les parties faciles. Tout. Et parce qu’il a obéi, sa famille a été sauvée. Noé a suivi un panneau bien avant la tempête, et cela a fait toute la différence."
+     }
+    ],
+    "show": "Genèse 6:22"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, choisissez un panneau. Pensez à un commandement que vous ne gardez qu’en partie. Décidez de le garder pleinement cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, commencez petit. Choisissez un petit acte quotidien d’obéissance, comme une prière du matin ou une page d’Écritures. Faites-le chaque jour pendant sept jours."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, écoutez les prophètes. Lisez ou regardez un discours de la dernière conférence générale. Notez une chose que le Seigneur vous demande de faire par son serviteur, et faites-la."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu nous aime et que ses commandements sont un don. Je sais que, lorsque nous les suivons, Il nous bénit. J’ai ressenti la joie et la paix qui viennent du fait d’essayer de faire ce qu’Il demande. Je sais que Jésus-Christ a gardé tous les commandements et qu’Il nous invite à Le suivre. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Des panneaux sur une route de montagne",
+   "invitations": [
+    "Je vous invite à choisir un commandement que vous ne gardez qu’en partie et à le garder pleinement cette semaine.",
+    "Je vous invite à faire un petit acte d’obéissance chaque jour pendant sept jours, comme une prière du matin ou une page d’Écritures.",
+    "Je vous invite à lire ou regarder un discours de la dernière conférence générale et à agir selon une chose qu’il demande."
+   ],
+   "blessings": [
+    "Vous sentirez l’Esprit plus fortement.",
+    "Vous gagnerez en force par de petits pas.",
+    "Vous serez guidé par ses serviteurs."
+   ],
+   "closingVerse": {
+    "ref": "Joshua 1:8",
+    "text": "Que ce livre de la loi ne s'éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras.",
+    "show": "Josué 1:8"
+   }
+  },
+  {
+   "n": 2,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Ma grand-mère avait une recette de pain. Elle était écrite au crayon sur une fiche usée. Farine, eau, levure, sel et un peu de sucre. Pétrir pendant tant de temps. Laisser lever pendant tant de temps. Cuire à telle chaleur."
+    },
+    {
+     "t": "p",
+     "text": "Une fois, quelqu’un a essayé de l’améliorer. Il a omis le sel. Il a sauté le temps de levée. Il a monté le four pour gagner quelques minutes. Le pain est sorti plat et dur. Il ne ressemblait en rien au sien."
+    },
+    {
+     "t": "p",
+     "text": "La recette n’était pas une règle faite pour limiter quelqu’un. C’était la sagesse d’une femme qui avait fait ce pain mille fois. Elle savait ce qui marchait."
+    },
+    {
+     "t": "p",
+     "text": "Les commandements de Dieu sont comme cela. Ils viennent de Celui qui sait exactement ce qui fait lever une vie, et ce qui la fait retomber à plat."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Obéir, c’est suivre les instructions du Seigneur, même quand nous ferions autrement. Cela repose sur la confiance. Nous croyons qu’Il connaît les ingrédients d’une bonne vie mieux que nous."
+    },
+    {
+     "t": "p",
+     "text": "Et c’est une pratique quotidienne. Nous l’apprenons comme un cuisinier apprend une recette. En la refaisant encore et encore, jusqu’à ce qu’elle fasse partie de nous."
+    },
+    {
+     "t": "p",
+     "text": "Dans ce discours, nous verrons six parties. Premièrement, l’amour qui est derrière l’obéissance. Deuxièmement, ce que le Seigneur valorise le plus. Troisièmement, pourquoi nous ne pouvons pas sauter d’étapes. Quatrièmement, pourquoi les petites choses comptent. Cinquièmement, pourquoi le Seigneur nous donne des prophètes. Et sixièmement, la joie à la fin."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Quand Jésus a parlé de Lui obéir, Il l’a lié à quelque chose de personnel."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:15",
+       "show": "Jean 14:15",
+       "text": "Si vous m'aimez, gardez mes commandements."
+      },
+      {
+       "t": "p",
+       "text": "Si vous m’aimez. Pas si vous Me craignez. Pas si vous y êtes obligés. L’amour est le point de départ. Un enfant qui aime un parent veut lui plaire. Nous gardons les commandements parce que nous aimons Celui qui les a donnés."
+      },
+      {
+       "t": "p",
+       "text": "Et Il nous a dit qu’il y a une raison derrière chaque instruction."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 130:20–21",
+       "show": "Doctrine et Alliances 130:20–21",
+       "text": "Il y a une loi, irrévocablement décrétée dans les cieux avant la fondation de ce monde, sur laquelle reposent toutes les bénédictions; Et lorsque nous obtenons une bénédiction quelconque de Dieu, c’est par l’obéissance à cette loi sur laquelle elle repose."
+      },
+      {
+       "t": "p",
+       "text": "Pourquoi le pain a-t-il besoin de levure ? Parce que c’est la levure qui le fait lever. La règle et le résultat sont liés. De la même façon, chaque commandement est lié à une bénédiction. Dieu n’a pas fait des règles arbitraires. Il a inscrit des lois dans le fonctionnement de la vie."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président du Collège des douze apôtres, a parlé de la guérison que cela apporte. Dans son discours « The Balm of Gilead » (titre original anglais), à la conférence générale d’octobre 1987, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’obéissance est un puissant remède spirituel et qu’elle est presque un remède universel."
+      },
+      {
+       "t": "p",
+       "text": "Un médicament ne marche que si on le prend. Nous pouvons lire l’étiquette toute la journée, cela ne servira à rien tant que nous ne suivons pas les indications. L’obéissance, c’est prendre le médicament."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Certains croient qu’en faisant assez de bonnes choses, ils peuvent sauter les instructions difficiles. Les Écritures parlent clairement à ce sujet."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Samuel l’a dit au roi Saül."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 15:22",
+       "show": "1 Samuel 15:22",
+       "text": "Samuel dit: L'Éternel trouve-t-il du plaisir dans les holocaustes et les sacrifices, comme dans l'obéissance à la voix de l'Éternel? Voici, l'obéissance vaut mieux que les sacrifices, et l'observation de sa parole vaut mieux que la graisse des béliers."
+      },
+      {
+       "t": "p",
+       "text": "Saül avait gardé les meilleurs animaux pour les offrir au Seigneur. Cela semblait généreux. Mais on lui avait dit de faire autre chose. Samuel lui a dit qu’écouter Dieu compte plus que Lui offrir autre chose."
+      },
+      {
+       "t": "p",
+       "text": "Comme le cuisinier qui ajoute une épice préférée qui n’est pas dans la recette, nous remplaçons parfois ce que Dieu a demandé par nos propres idées. Cela peut sembler bon. Mais ce n’est pas ce qu’Il a demandé."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a fait une promesse sur ce qu’Il fait quand nous Le suivons."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Il est lié. Quand nous faisons ce qu’Il dit, Il tiendra parole. Nous pouvons compter là-dessus chaque fois."
+      },
+      {
+       "t": "p",
+       "text": "Le président Howard W. Hunter a enseigné ce qui plaît au Seigneur. Dans son discours « Commitment to God » (titre original anglais), à la conférence générale d’octobre 1982, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur aime, plus que toute autre chose, une détermination inébranlable à obéir à son conseil."
+      },
+      {
+       "t": "p",
+       "text": "Une détermination inébranlable. C’est ce qu’a un bon boulanger. Même quand le premier pain rate, il recommence. Le Seigneur ne demande pas un pain parfait. Il demande un cœur qui continue d’essayer."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "On ne peut pas omettre la moitié des ingrédients et s’attendre à ce que le pain lève. C’est la même chose pour les commandements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, a mis en garde contre cela. Dans son discours « Face the Future with Faith » (titre original anglais), à la conférence générale d’avril 2011, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on rencontrera des gens qui choisissent les commandements qu’ils garderont et ignorent ceux qu’ils choisissent d’enfreindre. Il a appelé cela l’approche « cafétéria » de l’obéissance. Cette façon de trier ne marche pas. Elle mène à la misère. Pour se préparer à rencontrer Dieu, on garde tous ses commandements. Il faut de la foi pour leur obéir, et garder ses commandements fortifiera cette foi."
+      },
+      {
+       "t": "p",
+       "text": "Trier ne marchera pas. C’est tentant, parce que certains commandements sont faciles et d’autres non. Mais la recette est une seule recette. Quand nous en gardons certains et pas d’autres, nous obtenons quelque chose qui ne correspond pas à ce que Dieu voulait."
+      },
+      {
+       "t": "p",
+       "text": "Mais regardez la partie pleine d’espérance. Garder ses commandements fortifie notre foi. Chacun que nous suivons rend le suivant plus facile."
+      },
+      {
+       "t": "p",
+       "text": "Néphi avait cette sorte de foi, et il l’a dite avec assurance."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 3:7",
+       "show": "1 Néphi 3:7",
+       "text": "Et il arriva que moi, Néphi, je dis à mon père: J’irai et je ferai la chose que le Seigneur a commandée, car je sais que le Seigneur ne donne pas de commandements aux enfants des hommes sans leur préparer la voie pour qu’ils puissent accomplir ce qu’il leur commande."
+      },
+      {
+       "t": "p",
+       "text": "Il préparera la voie. Le Seigneur ne nous donne jamais une recette sans nous donner aussi les moyens de la suivre."
+      },
+      {
+       "t": "p",
+       "text": "Les jeunes soldats ammonites étaient connus pour cette sorte de foi."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 57:21",
+       "show": "Alma 57:21",
+       "text": "Oui, et ils obéirent et s’appliquèrent à accomplir avec exactitude chaque commandement; oui, et il leur fut fait selon leur foi; et je me souvins des paroles qu’ils m’avaient dit que leurs mères leur avaient enseignées."
+      },
+      {
+       "t": "p",
+       "text": "Leurs mères le leur avaient enseigné. Ces jeunes hommes avaient appris à faire confiance en observant ceux qui les aimaient. Chaque commandement, avec exactitude. C’est le genre de boulanger qui fait du pain qui lève."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Il suffit d’une pincée de sel. Pourtant, sans elle, tout le pain a un goût fade. Les petites choses décident souvent de ce que devient l’ensemble."
+      },
+      {
+       "t": "p",
+       "text": "Alma a enseigné cela à son fils."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:6–7",
+       "show": "Alma 37:6–7",
+       "text": "Or, il se peut que tu penses que c’est là folie de ma part; mais voici, je te dis que c’est par des choses petites et simples que de grandes choses sont réalisées; et de petits moyens confondent, dans de nombreux cas, les sages. Et le Seigneur Dieu fait usage de moyens pour réaliser ses grands et éternels desseins; et c’est par de très petits moyens que le Seigneur confond les sages et réalise le salut de nombreuses âmes."
+      },
+      {
+       "t": "p",
+       "text": "De petits moyens. Nous pouvons penser qu’une courte prière, un verset d’Écritures ou une petite gentillesse ne comptent pas beaucoup. Le Seigneur dit le contraire. C’est par des choses petites et simples que de grandes choses sont réalisées."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, nous a dit comment cela bâtit la foi. Dans son discours « Spiritual Preparedness: Start Early and Be Steady » (titre original anglais), à la conférence générale d’octobre 2005, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’un Père céleste aimant et son Fils bien-aimé nous ont donné toute l’aide qu’Ils peuvent pour réussir l’épreuve de la vie qui nous est présentée. Mais nous devons décider d’obéir, puis le faire. Nous bâtissons, avec le temps et par nos choix quotidiens, la foi nécessaire pour réussir les épreuves d’obéissance. Nous pouvons décider dès maintenant de faire rapidement tout ce que Dieu nous demande. Et nous pouvons décider d’être constants dans les petites épreuves d’obéissance, qui bâtissent la foi nécessaire pour traverser les grandes épreuves, qui viendront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "Il dit la même chose qu’un bon boulanger. On n’attend pas le jour du grand dîner pour apprendre à faire du pain. On s’exerce chaque semaine. Alors, quand le jour vient, nos mains savent quoi faire."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une bonne recette est transmise par quelqu’un qui l’a faite de nombreuses fois. De la même façon, le Seigneur nous donne des prophètes vivants qui peuvent nous guider aujourd’hui."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 1:38",
+       "show": "Doctrine et Alliances 1:38",
+       "text": "Ce que moi, le Seigneur, ai dit, je l’ai dit, et je ne m’en excuse pas; et même si les cieux et la terre passent, ma parole ne passera pas, mais s’accomplira entièrement, que ce soit par ma voix ou par la voix de mes serviteurs, c’est la même chose."
+      },
+      {
+       "t": "p",
+       "text": "Quand les prophètes parlent par l’Esprit, c’est comme si le Seigneur parlait. C’est un don remarquable. Nous ne sommes pas laissés seuls pour nous débrouiller."
+      },
+      {
+       "t": "p",
+       "text": "Elder David R. Stone, des soixante-dix, a décrit ce que les prophètes font pour nous. Dans son discours « Spiritual Hurricanes » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons aussi nos gardiens des ouragans spirituels, ceux dont l’appel est de veiller et d’avertir, pour nous aider à éviter les dommages, la destruction et même la mort spirituels. Nos sentinelles sur la tour nous sont connues comme apôtres et prophètes. Ils sont nos yeux spirituels dans le ciel, et ils savent, par l’inspiration, la perspicacité et une intelligence pure, la trajectoire que ces tempêtes peuvent prendre. Ils continuent d’élever la voix pour nous avertir des conséquences tragiques des violations délibérées et gratuites des commandements du Seigneur. Ignorer intentionnellement leurs avertissements, c’est s’exposer à la misère, au chagrin et à la ruine. Les suivre, c’est suivre les serviteurs choisis du Seigneur vers des pâturages spirituels de paix et d’abondance."
+      },
+      {
+       "t": "p",
+       "text": "Des sentinelles sur la tour. Elles veillent sur nous. Quand elles donnent un avertissement, c’est parce qu’elles nous aiment et qu’elles voient ce qui vient. Et quand nous suivons, nous trouvons la paix et l’abondance."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Et quel est le fruit de tout cela ? Le Sauveur l’appelle la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:10–11",
+       "show": "Jean 15:10–11",
+       "text": "Si vous gardez mes commandements, vous demeurerez dans mon amour, de même que j'ai gardé les commandements de mon Père, et que je demeure dans son amour. Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Une joie parfaite. C’est ce qu’Il veut pour nous. Pensez à une cuisine remplie de l’odeur du pain frais et à une famille réunie autour de la table. C’est l’image d’une vie où les instructions du Seigneur ont été suivies."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a parlé de la même bénédiction."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "Bénis en tout, tant dans le temporel que dans le spirituel. Un bonheur sans fin. C’est une table à laquelle il vaut la peine de s’asseoir."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a suivi une instruction et en a vu le résultat. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Néphi et les plaques",
+    "ref": "1 Nephi 4:6",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Néphi et ses frères sont retournés à Jérusalem pour prendre les plaques d’airain. Ils avaient essayé et échoué. Néphi y est allé seul, de nuit, dans la ville. Il n’avait aucun plan. Il avait seulement le commandement et sa foi que le Seigneur préparerait la voie."
+     },
+     {
+      "t": "quote",
+      "text": "Et j’étais conduit par l’Esprit, ne sachant pas d’avance ce que j’allais faire."
+     },
+     {
+      "t": "p",
+      "text": "Ne sachant pas d’avance. C’est ce que l’obéissance fait souvent ressentir. Nous avons l’instruction, mais pas toute l’image. Néphi a fait le premier pas, et l’Esprit lui a montré le suivant. C’est ainsi qu’on suit la recette, une étape à la fois."
+     }
+    ],
+    "show": "1 Néphi 4:6"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, lisez la recette. Passez dix minutes à lire les commandements ou un discours sur l’un d’eux. Demandez ce que le Seigneur enseigne."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, gardez toute la recette. Choisissez un commandement que vous avez tendance à négliger. Cette semaine, gardez-le pleinement et voyez ce qui arrive."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, faites le pas suivant. Y a-t-il quelque chose que le Seigneur vous a demandé et que vous ne comprenez pas entièrement ? Faites un pas, comme Néphi, et faites confiance que l’Esprit vous montrera le suivant."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les commandements du Seigneur viennent de l’amour. Je sais qu’Il ne nous demande jamais quelque chose sans préparer la voie. J’ai constaté que, lorsque je Le suis, même dans les petites choses, ma vie est meilleure. Je sais que Jésus-Christ est notre Sauveur et qu’Il a gardé tous les commandements pour nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une recette de pain",
+   "invitations": [
+    "Je vous invite à passer dix minutes à lire sur un commandement.",
+    "Je vous invite à garder pleinement cette semaine un commandement que vous avez tendance à négliger.",
+    "Je vous invite à faire un pas que le Seigneur vous a demandé, comme Néphi, même si vous ne comprenez pas tout."
+   ],
+   "blessings": [
+    "Vous comprendrez pourquoi Il le demande.",
+    "Vous verrez les bénédictions.",
+    "L’Esprit vous montrera le pas suivant."
+   ],
+   "closingVerse": {
+    "ref": "Deuteronomy 7:9",
+    "text": "Sache donc que c'est l'Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu'à la millième génération envers ceux qui l'aiment et qui observent ses commandements.",
+    "show": "Deutéronome 7:9"
+   }
+  },
+  {
+   "n": 3,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Un train est une machine lourde. Il peut tirer cent wagons à travers tout un pays. Mais il ne peut le faire que sur une seule chose. Les rails."
+    },
+    {
+     "t": "p",
+     "text": "Sortez un train de ses rails et qu’obtenez-vous ? Un très gros et très lourd problème. Les rails ne limitent pas le train. Ce sont eux qui lui permettent d’aller n’importe où."
+    },
+    {
+     "t": "p",
+     "text": "Certains pensent que les commandements sont comme des clôtures. Elles nous enferment. Mais je pense qu’ils sont plutôt comme des rails. Ce sont eux qui nous portent en avant, plus loin et plus vite que nous ne pourrions aller seuls."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, nous parlerons de l’obéissance, et de la raison pour laquelle les rails du Seigneur sont un don."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Quand nous choisissons d’obéir, nous choisissons de rester sur la voie qui mène à la maison. Ce n’est pas toujours le terrain le plus facile. Mais c’est celui qui va là où nous voulons aller."
+    },
+    {
+     "t": "p",
+     "text": "L’obéissance n’est pas un mot froid. Elle commence par l’amour et finit par la joie. Entre les deux, elle nous demande de faire confiance à Dieu quand nous ne voyons pas le bout de la ligne."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six choses. Premièrement, pourquoi nous obéissons. Deuxièmement, ce que Dieu prise. Troisièmement, pourquoi nous gardons toute la voie et pas seulement une partie. Quatrièmement, pourquoi les petites traverses comptent. Cinquièmement, comment les prophètes guident le chemin. Et sixièmement, où mène la voie."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Pourquoi restons-nous sur la voie ? Jésus a donné la raison en une courte phrase."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:15",
+       "show": "Jean 14:15",
+       "text": "Si vous m'aimez, gardez mes commandements."
+      },
+      {
+       "t": "p",
+       "text": "Cela commence par l’amour. Nous n’obéissons pas par crainte d’être punis. Nous obéissons parce que nous L’aimons et que nous voulons être avec Lui."
+      },
+      {
+       "t": "p",
+       "text": "Il a aussi enseigné que chaque commandement est lié à une bénédiction."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 130:20–21",
+       "show": "Doctrine et Alliances 130:20–21",
+       "text": "Il y a une loi, irrévocablement décrétée dans les cieux avant la fondation de ce monde, sur laquelle reposent toutes les bénédictions; Et lorsque nous obtenons une bénédiction quelconque de Dieu, c’est par l’obéissance à cette loi sur laquelle elle repose."
+      },
+      {
+       "t": "p",
+       "text": "« Reposent » veut dire sont fondées sur. Chaque bénédiction repose sur une loi. La voie repose sur le sol qui la porte, et le train repose sur la voie. Si nous voulons la bénédiction, nous restons sur la loi qui la porte."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président du Collège des douze apôtres, a parlé du pouvoir de guérison de cela. Dans son discours « The Balm of Gilead » (titre original anglais), à la conférence générale d’octobre 1987, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’obéissance est un puissant remède spirituel et qu’elle est presque un remède universel."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup d’entre nous portent des fardeaux qu’ils ont essayé de régler de façon compliquée. Souvent, la réponse est plus simple. Nous retournons sur la voie."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que prise Dieu ? Étonnamment, ce ne sont pas nos offrandes impressionnantes. C’est notre volonté de suivre."
+      },
+      {
+       "t": "p",
+       "text": "Le prophète Samuel a parlé au roi Saül après que Saül eut suivi sa propre voie."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 15:22",
+       "show": "1 Samuel 15:22",
+       "text": "Samuel dit: L'Éternel trouve-t-il du plaisir dans les holocaustes et les sacrifices, comme dans l'obéissance à la voix de l'Éternel? Voici, l'obéissance vaut mieux que les sacrifices, et l'observation de sa parole vaut mieux que la graisse des béliers."
+      },
+      {
+       "t": "p",
+       "text": "Saül était roi. Il aurait pu faire beaucoup de choses grandioses pour Dieu. Mais les choses grandioses ne compensent pas le fait de quitter la voie. Le Seigneur voulait qu’il écoute."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur nous a aussi dit ce qui arrive des deux côtés de ce choix."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Il y a une promesse sur la voie. Quand nous faisons ce qu’Il dit, Il est lié. Hors de la voie, il n’y a pas de promesse. C’est aussi clair que cela."
+      },
+      {
+       "t": "p",
+       "text": "Le président Howard W. Hunter a expliqué ce que le Seigneur recherche. Dans son discours « Commitment to God » (titre original anglais), à la conférence générale d’octobre 1982, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur aime, plus que toute autre chose, une détermination inébranlable à obéir à son conseil."
+      },
+      {
+       "t": "p",
+       "text": "Une locomotive n’a pas besoin d’être rapide pour rester sur la voie. Elle doit continuer dans la bonne direction. Le Seigneur aime notre détermination. C’est l’orientation constante de notre volonté, jour après jour."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une voie avec des trous n’est pas une voie. Un train ne traversera pas un pont brisé. Pourtant, certains d’entre nous essaient de garder une partie des commandements et d’en sauter d’autres."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, l’a nommé. Dans son discours « Face the Future with Faith » (titre original anglais), à la conférence générale d’avril 2011, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on rencontrera des gens qui choisissent les commandements qu’ils garderont et ignorent ceux qu’ils choisissent d’enfreindre. Il a appelé cela l’approche « cafétéria » de l’obéissance. Cette façon de trier ne marche pas. Elle mène à la misère. Pour se préparer à rencontrer Dieu, on garde tous ses commandements. Il faut de la foi pour leur obéir, et garder ses commandements fortifiera cette foi."
+      },
+      {
+       "t": "p",
+       "text": "Cela ne marchera pas. C’est un langage direct, et il est dit avec bonté. C’est un avertissement de quelqu’un qui a vu où mène une voie brisée. Mais la fin de sa déclaration est une promesse. Garder les commandements fortifie notre foi. Plus nous restons sur les rails, plus nous leur faisons confiance."
+      },
+      {
+       "t": "p",
+       "text": "Néphi leur a fait confiance. Il l’a dit quand la tâche paraissait trop grande."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 3:7",
+       "show": "1 Néphi 3:7",
+       "text": "Et il arriva que moi, Néphi, je dis à mon père: J’irai et je ferai la chose que le Seigneur a commandée, car je sais que le Seigneur ne donne pas de commandements aux enfants des hommes sans leur préparer la voie pour qu’ils puissent accomplir ce qu’il leur commande."
+      },
+      {
+       "t": "p",
+       "text": "Il préparera la voie. Les constructeurs de chemins de fer posent des rails à travers montagnes et rivières. Le Seigneur fait de même pour nous. Il construit la voie avant que nous y arrivions."
+      },
+      {
+       "t": "p",
+       "text": "Et les jeunes soldats d’Hélaman ont suivi cette voie."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 57:21",
+       "show": "Alma 57:21",
+       "text": "Oui, et ils obéirent et s’appliquèrent à accomplir avec exactitude chaque commandement; oui, et il leur fut fait selon leur foi; et je me souvins des paroles qu’ils m’avaient dit que leurs mères leur avaient enseignées."
+      },
+      {
+       "t": "p",
+       "text": "Chaque commandement. Avec exactitude. Pas une partie de la voie. Toute. Et il leur fut fait selon leur foi."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un chemin de fer tient grâce à des milliers de petites pointes. Personne ne les remarque. Mais si assez d’entre elles se desserrent, le train peut dérailler."
+      },
+      {
+       "t": "p",
+       "text": "Alma nous a instruits sur les petites choses."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:6–7",
+       "show": "Alma 37:6–7",
+       "text": "Or, il se peut que tu penses que c’est là folie de ma part; mais voici, je te dis que c’est par des choses petites et simples que de grandes choses sont réalisées; et de petits moyens confondent, dans de nombreux cas, les sages. Et le Seigneur Dieu fait usage de moyens pour réaliser ses grands et éternels desseins; et c’est par de très petits moyens que le Seigneur confond les sages et réalise le salut de nombreuses âmes."
+      },
+      {
+       "t": "p",
+       "text": "Par de très petits moyens. Nos habitudes quotidiennes sont les pointes. Prier chaque jour. Lire la parole. Respecter le sabbat. Payer la dîme. Être honnête dans les petites choses. Aucune ne paraît grande. Mais elles tiennent la voie ensemble."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a décrit comment ces petites choses nous portent à travers les grandes épreuves. Dans son discours « Spiritual Preparedness: Start Early and Be Steady » (titre original anglais), à la conférence générale d’octobre 2005, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’un Père céleste aimant et son Fils bien-aimé nous ont donné toute l’aide qu’Ils peuvent pour réussir l’épreuve de la vie qui nous est présentée. Mais nous devons décider d’obéir, puis le faire. Nous bâtissons, avec le temps et par nos choix quotidiens, la foi nécessaire pour réussir les épreuves d’obéissance. Nous pouvons décider dès maintenant de faire rapidement tout ce que Dieu nous demande. Et nous pouvons décider d’être constants dans les petites épreuves d’obéissance, qui bâtissent la foi nécessaire pour traverser les grandes épreuves, qui viendront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "Les grandes épreuves viendront sûrement. Un train n’attend pas la tempête pour vérifier sa voie. La voie doit être solide avant que la tempête n’arrive. Nos choix quotidiens la rendent solide."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un train a quelqu’un à l’avant qui surveille la voie devant lui. Dans le royaume du Seigneur, les prophètes et les apôtres font quelque chose de semblable."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 1:38",
+       "show": "Doctrine et Alliances 1:38",
+       "text": "Ce que moi, le Seigneur, ai dit, je l’ai dit, et je ne m’en excuse pas; et même si les cieux et la terre passent, ma parole ne passera pas, mais s’accomplira entièrement, que ce soit par ma voix ou par la voix de mes serviteurs, c’est la même chose."
+      },
+      {
+       "t": "p",
+       "text": "C’est la même chose. Les paroles des serviteurs du Seigneur, quand elles sont données par l’Esprit, portent sa voix. Cela veut dire que nous n’avons pas à deviner dans quelle direction la voie tourne."
+      },
+      {
+       "t": "p",
+       "text": "Elder David R. Stone, des soixante-dix, a parlé de la façon dont les prophètes veillent au danger. Dans son discours « Spiritual Hurricanes » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons aussi nos gardiens des ouragans spirituels, ceux dont l’appel est de veiller et d’avertir, pour nous aider à éviter les dommages, la destruction et même la mort spirituels. Nos sentinelles sur la tour nous sont connues comme apôtres et prophètes. Ils sont nos yeux spirituels dans le ciel, et ils savent, par l’inspiration, la perspicacité et une intelligence pure, la trajectoire que ces tempêtes peuvent prendre. Ils continuent d’élever la voix pour nous avertir des conséquences tragiques des violations délibérées et gratuites des commandements du Seigneur. Ignorer intentionnellement leurs avertissements, c’est s’exposer à la misère, au chagrin et à la ruine. Les suivre, c’est suivre les serviteurs choisis du Seigneur vers des pâturages spirituels de paix et d’abondance."
+      },
+      {
+       "t": "p",
+       "text": "Des pâturages spirituels de paix et d’abondance. C’est la destination de la ligne. Et les prophètes nous orientent vers elle."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Où la voie se termine-t-elle ? En un lieu de joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:10–11",
+       "show": "Jean 15:10–11",
+       "text": "Si vous gardez mes commandements, vous demeurerez dans mon amour, de même que j'ai gardé les commandements de mon Père, et que je demeure dans son amour. Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Pourquoi Jésus a-t-Il dit tout cela ? Pour que sa joie demeure en nous et que notre joie soit parfaite. Tout le but des commandements est la joie."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a rappelé la même vérité à son peuple."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "S’ils tiennent bon avec fidélité jusqu’à la fin. Le train roule jusqu’à la maison. Et là, Dieu attend dans un état de bonheur sans fin."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il est resté sur la voie alors que c’était difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Abraham se lève de bon matin",
+    "ref": "Genesis 22:3",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Dieu a demandé à Abraham la chose la plus difficile qu’on puisse demander à un père. Offrir son fils Isaac. Abraham n’a pas discuté. Il n’a pas attendu. Les Écritures nous disent ce qu’il a fait."
+     },
+     {
+      "t": "quote",
+      "text": "Abraham se leva de bon matin, sella son âne, et prit avec lui deux serviteurs et son fils Isaac. Il fendit du bois pour l'holocauste, et partit pour aller au lieu que Dieu lui avait dit."
+     },
+     {
+      "t": "p",
+      "text": "Il se leva de bon matin. Il n’a pas tardé. Il s’est préparé, et il est parti. Abraham ne savait pas comment cela finirait. Il savait seulement que Dieu l’avait demandé. Son obéissance a été rapide et entière, et Dieu l’a honorée. Le Seigneur a pourvu à un moyen, comme Il le fait toujours."
+     }
+    ],
+    "show": "Genèse 22:3"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, vérifiez votre voie. Demandez-vous : quel commandement suis-je le plus susceptible de sauter ? Écrivez-le. Cette semaine, gardez-le."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, serrez les pointes. Choisissez deux petites habitudes quotidiennes, comme la prière et la lecture des Écritures. Faites les deux chaque jour cette semaine, quelle que soit votre charge."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, levez-vous de bon matin. Quand le Seigneur vous incite à faire quelque chose, faites-le vite. N’attendez pas un meilleur moment."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les commandements de Dieu sont un don. Ils nous portent jusqu’à la maison. Je sais qu’Il prépare la voie pour tout ce qu’Il nous demande. J’ai ressenti son amour quand j’ai essayé de Le suivre, même dans les moments difficiles. Je sais que Jésus-Christ est la voie, et que, si nous Le suivons, nous trouverons la joie. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Un train sur ses rails",
+   "invitations": [
+    "Je vous invite à écrire le commandement que vous êtes le plus susceptible de sauter et à le garder cette semaine.",
+    "Je vous invite à faire chaque jour deux petites habitudes, comme la prière et la lecture des Écritures.",
+    "Je vous invite à agir vite quand le Seigneur vous incite."
+   ],
+   "blessings": [
+    "Vous resterez sur la bonne voie.",
+    "Vous grandirez en force.",
+    "Vous sentirez l’Esprit proche."
+   ],
+   "closingVerse": {
+    "ref": "Daniel 3:17-18",
+    "text": "Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi. Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n'adorerons pas la statue d'or que tu as élevée.",
+    "show": "Daniel 3:17–18"
+   }
+  },
+  {
+   "n": 4,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Avant chaque vol, un pilote parcourt une liste de contrôle. Peu importe depuis combien d’années il vole. Peu importe combien de milliers d’heures il a à son actif. Il lit quand même la liste, point par point, à voix haute."
+    },
+    {
+     "t": "p",
+     "text": "Pourquoi ? Parce que la liste a été écrite par des gens qui ont appris de leurs erreurs. Chaque ligne existe parce qu’à un moment, sauter cette étape a coûté quelque chose. Les meilleurs pilotes ne sont pas ceux qui se croient trop habiles pour la liste. Ce sont ceux qui la suivent à chaque fois."
+    },
+    {
+     "t": "p",
+     "text": "Le Seigneur nous a donné une liste de contrôle, nous aussi. Nous les appelons les commandements. Ils n’ont pas été écrits pour nous ralentir. Ils ont été donnés par Celui qui voit ce que nous ne voyons pas, et qui veut que nous atterrissions sains et saufs."
+    },
+    {
+     "t": "p",
+     "text": "Parlons de ce que signifie les suivre."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "L’obéissance, c’est la confiance en action. Nous faisons ce que Dieu demande, pas à pas, parce que nous croyons qu’Il sait ce que nous ne savons pas. Et ce faisant, notre confiance grandit."
+    },
+    {
+     "t": "p",
+     "text": "C’est aussi un choix quotidien. Un bon pilote ne décide pas une fois pour toutes de suivre la liste. Il la suit à chaque vol. Nous faisons de même, un jour à la fois."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six choses. Premièrement, l’amour derrière les commandements. Deuxièmement, ce que Dieu valorise le plus. Troisièmement, pourquoi nous ne pouvons pas en choisir seulement certains. Quatrièmement, comment de petits pas nous préparent à de grandes épreuves. Cinquièmement, comment les prophètes nous aident à voir devant. Et sixièmement, la joie qui vient."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le Sauveur nous a dit pourquoi nous gardons ses commandements, et ce n’est pas ce que certains attendent."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:15",
+       "show": "Jean 14:15",
+       "text": "Si vous m'aimez, gardez mes commandements."
+      },
+      {
+       "t": "p",
+       "text": "L’amour vient en premier. Un pilote qui aime ses passagers ne sautera pas la liste de contrôle. Un disciple qui aime le Seigneur ne sautera pas sa parole."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a enseigné que chaque commandement est lié à un résultat."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 130:20–21",
+       "show": "Doctrine et Alliances 130:20–21",
+       "text": "Il y a une loi, irrévocablement décrétée dans les cieux avant la fondation de ce monde, sur laquelle reposent toutes les bénédictions; Et lorsque nous obtenons une bénédiction quelconque de Dieu, c’est par l’obéissance à cette loi sur laquelle elle repose."
+      },
+      {
+       "t": "p",
+       "text": "Il y a une loi derrière chaque bénédiction. La portance vient de la forme de l’aile. La sécurité vient des étapes de la liste. De la même façon, les bénédictions viennent des lois que Dieu a établies. Nous ne pouvons pas recevoir la bénédiction et ignorer la loi sur laquelle elle repose."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président du Collège des douze apôtres, a décrit ce que l’obéissance fait pour nous. Dans son discours « The Balm of Gilead » (titre original anglais), à la conférence générale d’octobre 1987, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’obéissance est un puissant remède spirituel et qu’elle est presque un remède universel."
+      },
+      {
+       "t": "p",
+       "text": "Beaucoup de nos problèmes ont une racine spirituelle. Et l’obéissance, simple et constante, va jusqu’à cette racine."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Que le Seigneur valorise-t-Il plus que tout ce que nous pouvons Lui donner ? La réponse peut vous surprendre."
+      },
+      {
+       "t": "p",
+       "text": "Samuel l’a dit au roi Saül."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 15:22",
+       "show": "1 Samuel 15:22",
+       "text": "Samuel dit: L'Éternel trouve-t-il du plaisir dans les holocaustes et les sacrifices, comme dans l'obéissance à la voix de l'Éternel? Voici, l'obéissance vaut mieux que les sacrifices, et l'observation de sa parole vaut mieux que la graisse des béliers."
+      },
+      {
+       "t": "p",
+       "text": "Écouter. Écouter, puis agir. C’est mieux que la plus grande offrande. Un pilote qui impressionne la foule par une voltige élégante mais ignore la tour ne durera pas longtemps. Celui qui écoute, si."
+      },
+      {
+       "t": "p",
+       "text": "Le Seigneur a fait une promesse à ce sujet."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous faisons ce qu’Il dit, Il est lié de nous bénir. C’est une promesse sur laquelle nous pouvons bâtir. Elle est aussi ferme que le sol."
+      },
+      {
+       "t": "p",
+       "text": "Le président Howard W. Hunter a nommé ce que le Seigneur aime. Dans son discours « Commitment to God » (titre original anglais), à la conférence générale d’octobre 1982, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur aime, plus que toute autre chose, une détermination inébranlable à obéir à son conseil."
+      },
+      {
+       "t": "p",
+       "text": "Inébranlable. Cela veut dire constant. Un bon pilote tient son cap même quand le vent le pousse. Nous tenons notre cap de la même façon, par la détermination."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un pilote ne peut pas décider de sauter le contrôle du carburant parce qu’il paraît petit. Chaque point de la liste compte. C’est la même chose pour les commandements."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, nous a donné un avertissement. Dans son discours « Face the Future with Faith » (titre original anglais), à la conférence générale d’avril 2011, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on rencontrera des gens qui choisissent les commandements qu’ils garderont et ignorent ceux qu’ils choisissent d’enfreindre. Il a appelé cela l’approche « cafétéria » de l’obéissance. Cette façon de trier ne marche pas. Elle mène à la misère. Pour se préparer à rencontrer Dieu, on garde tous ses commandements. Il faut de la foi pour leur obéir, et garder ses commandements fortifiera cette foi."
+      },
+      {
+       "t": "p",
+       "text": "Elle mène à la misère. C’est une phrase dure. Mais elle est vraie. Un vol avec un contrôle sauté est un vol à risque. Une vie avec un commandement ignoré est une vie qui porte un poids qu’elle n’avait pas besoin de porter."
+      },
+      {
+       "t": "p",
+       "text": "Puis vient la bonne nouvelle. Obéir bâtit la foi. Chaque pas rend le suivant plus facile."
+      },
+      {
+       "t": "p",
+       "text": "Néphi faisait confiance ainsi. Il a dit à son père :"
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 3:7",
+       "show": "1 Néphi 3:7",
+       "text": "Et il arriva que moi, Néphi, je dis à mon père: J’irai et je ferai la chose que le Seigneur a commandée, car je sais que le Seigneur ne donne pas de commandements aux enfants des hommes sans leur préparer la voie pour qu’ils puissent accomplir ce qu’il leur commande."
+      },
+      {
+       "t": "p",
+       "text": "Il préparera la voie. Le Seigneur ne nous donne pas une liste de contrôle pour nous laisser ensuite. Il nous accompagne à chaque étape."
+      },
+      {
+       "t": "p",
+       "text": "Les jeunes guerriers l’ont vécu aussi."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 57:21",
+       "show": "Alma 57:21",
+       "text": "Oui, et ils obéirent et s’appliquèrent à accomplir avec exactitude chaque commandement; oui, et il leur fut fait selon leur foi; et je me souvins des paroles qu’ils m’avaient dit que leurs mères leur avaient enseignées."
+      },
+      {
+       "t": "p",
+       "text": "Avec exactitude. Ils n’ont pas modifié les instructions. Ils les ont suivies telles qu’elles étaient données."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Les pilotes s’entraînent sur simulateur bien avant de faire face à une vraie urgence. Ils répètent de petits exercices encore et encore. Quand la vraie situation arrive, leurs mains savent quoi faire."
+      },
+      {
+       "t": "p",
+       "text": "Alma a enseigné la même idée à son fils."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:6–7",
+       "show": "Alma 37:6–7",
+       "text": "Or, il se peut que tu penses que c’est là folie de ma part; mais voici, je te dis que c’est par des choses petites et simples que de grandes choses sont réalisées; et de petits moyens confondent, dans de nombreux cas, les sages. Et le Seigneur Dieu fait usage de moyens pour réaliser ses grands et éternels desseins; et c’est par de très petits moyens que le Seigneur confond les sages et réalise le salut de nombreuses âmes."
+      },
+      {
+       "t": "p",
+       "text": "De petits moyens. Une prière dite le matin. Un passage d’Écritures lu le soir. Une promesse tenue quand personne ne regarde. Des exercices, en quelque sorte. Ils paraissent petits. Mais ils nous préparent au jour de l’épreuve."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a enseigné cela. Dans son discours « Spiritual Preparedness: Start Early and Be Steady » (titre original anglais), à la conférence générale d’octobre 2005, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’un Père céleste aimant et son Fils bien-aimé nous ont donné toute l’aide qu’Ils peuvent pour réussir l’épreuve de la vie qui nous est présentée. Mais nous devons décider d’obéir, puis le faire. Nous bâtissons, avec le temps et par nos choix quotidiens, la foi nécessaire pour réussir les épreuves d’obéissance. Nous pouvons décider dès maintenant de faire rapidement tout ce que Dieu nous demande. Et nous pouvons décider d’être constants dans les petites épreuves d’obéissance, qui bâtissent la foi nécessaire pour traverser les grandes épreuves, qui viendront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "Décidez maintenant. Agissez vite. Soyez constants. Si nous attendons l’urgence pour commencer à nous entraîner, il est tard. Mais si nous nous entraînons maintenant, nous serons prêts."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un pilote est guidé par la tour de contrôle, qui voit tout le ciel. Le Seigneur nous a aussi placé des guides."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 1:38",
+       "show": "Doctrine et Alliances 1:38",
+       "text": "Ce que moi, le Seigneur, ai dit, je l’ai dit, et je ne m’en excuse pas; et même si les cieux et la terre passent, ma parole ne passera pas, mais s’accomplira entièrement, que ce soit par ma voix ou par la voix de mes serviteurs, c’est la même chose."
+      },
+      {
+       "t": "p",
+       "text": "Par la voix de mes serviteurs, c’est la même chose. Quand ils parlent portés par l’Esprit, nous entendons le Seigneur. Un pilote qui ignore la tour est en danger. Un membre qui ignore les prophètes l’est aussi."
+      },
+      {
+       "t": "p",
+       "text": "Elder David R. Stone, des soixante-dix, a enseigné cela clairement. Dans son discours « Spiritual Hurricanes » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons aussi nos gardiens des ouragans spirituels, ceux dont l’appel est de veiller et d’avertir, pour nous aider à éviter les dommages, la destruction et même la mort spirituels. Nos sentinelles sur la tour nous sont connues comme apôtres et prophètes. Ils sont nos yeux spirituels dans le ciel, et ils savent, par l’inspiration, la perspicacité et une intelligence pure, la trajectoire que ces tempêtes peuvent prendre. Ils continuent d’élever la voix pour nous avertir des conséquences tragiques des violations délibérées et gratuites des commandements du Seigneur. Ignorer intentionnellement leurs avertissements, c’est s’exposer à la misère, au chagrin et à la ruine. Les suivre, c’est suivre les serviteurs choisis du Seigneur vers des pâturages spirituels de paix et d’abondance."
+      },
+      {
+       "t": "p",
+       "text": "Des sentinelles sur la tour. C’est exactement leur rôle. Elles voient le temps qui vient. Elles nous avertissent par amour. Et quand nous suivons, nous atterrissons dans la paix."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le but de chaque vol est un atterrissage sûr, et pour les fidèles, c’est la joie."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:10–11",
+       "show": "Jean 15:10–11",
+       "text": "Si vous gardez mes commandements, vous demeurerez dans mon amour, de même que j'ai gardé les commandements de mon Père, et que je demeure dans son amour. Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Demeurez dans mon amour. C’est là que mène l’obéissance. Nous restons près de Lui, et sa joie reste avec nous."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a désigné la même destination."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "Le ciel, et un bonheur sans fin. C’est la destination vers laquelle nous volons."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a suivi une instruction qui n’avait pas de sens au début. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Josué et les murailles de Jéricho",
+    "ref": "Joshua 6:20",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Le Seigneur a dit à Josué comment prendre la ville de Jéricho. Faire le tour des murailles une fois par jour pendant six jours. Le septième jour, en faire le tour sept fois, sonner des trompettes et pousser des cris. Ce n’était pas la façon dont les armées combattent. Cela a dû paraître étrange. Mais le peuple a fait exactement ce qu’on lui avait dit."
+     },
+     {
+      "t": "quote",
+      "text": "Le peuple poussa des cris, et les sacrificateurs sonnèrent des trompettes. Lorsque le peuple entendit le son de la trompette, il poussa de grands cris, et la muraille s'écroula; le peuple monta dans la ville, chacun devant soi. Ils s'emparèrent de la ville,"
+     },
+     {
+      "t": "p",
+      "text": "La muraille s’écroula. Non à cause de la force, mais à cause de l’obéissance. Le peuple a suivi des instructions qui ne ressemblaient pas à un plan. Il a fait confiance à Dieu, et Dieu a fait le travail."
+     }
+    ],
+    "show": "Josué 6:20"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, lisez votre liste de contrôle. Passez quelques minutes à dresser la liste des commandements que vous essayez de vivre. Marquez ceux que vous avez laissés aller."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, faites un exercice. Choisissez un petit acte, comme une prière quotidienne à la même heure chaque jour, et gardez-le toute la semaine."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, écoutez la tour. Trouvez le dernier message du prophète ou des apôtres. Lisez-le, et choisissez une chose à faire."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que Dieu voit tout le ciel, et pas moi. Je sais que ses commandements sont donnés par amour. J’ai constaté que, lorsque je Le suis, même quand je ne comprends pas, Il me conduit en sécurité. Je sais que Jésus-Christ est Celui qui a gardé tous les commandements pour nous, et qu’Il est notre guide vers la maison. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "La liste de contrôle d’un pilote",
+   "invitations": [
+    "Je vous invite à dresser la liste des commandements que vous essayez de vivre et à marquer ceux que vous avez laissés aller.",
+    "Je vous invite à garder un petit acte, comme une prière quotidienne à la même heure, pendant toute la semaine.",
+    "Je vous invite à lire le dernier message du prophète ou d’un apôtre et à choisir une chose à faire."
+   ],
+   "blessings": [
+    "Vous serez préparé.",
+    "Vous bâtirez une habitude de foi.",
+    "Vous serez guidé."
+   ],
+   "closingVerse": {
+    "ref": "Acts 5:29",
+    "text": "Pierre et les apôtres répondirent: Il faut obéir à Dieu plutôt qu'aux hommes.",
+    "show": "Actes 5:29"
+   }
+  },
+  {
+   "n": 5,
+   "opening": [
+    {
+     "t": "p",
+     "text": "Une vigne laissée à elle-même s’étale sur le sol. Ses feuilles se salissent. Ses fruits deviennent petits et aigres. Mais donnez à cette même vigne un treillis, et elle grimpe. Elle atteint le soleil. Elle devient lourde de doux raisins."
+    },
+    {
+     "t": "p",
+     "text": "La vigne ne perd rien avec le treillis. Elle y gagne. Le bois et le fil ne la retiennent pas. Ils la soutiennent."
+    },
+    {
+     "t": "p",
+     "text": "Je pense que les commandements fonctionnent ainsi. Ils ne sont pas une cage. Ils sont un treillis. Ils donnent à notre vie quelque chose à gravir, pour que nous puissions grandir vers la lumière."
+    },
+    {
+     "t": "p",
+     "text": "Aujourd’hui, nous parlerons de l’obéissance et de la façon dont elle nous aide à grandir."
+    }
+   ],
+   "mainMessage": [
+    {
+     "t": "p",
+     "text": "Nous obéissons parce que nous aimons Dieu et parce que nous croyons que sa voie mène à la vie. Les commandements nous élèvent. Ils donnent forme à notre croissance."
+    },
+    {
+     "t": "p",
+     "text": "L’obéissance est aussi un chemin vers la liberté. Une vigne sur un treillis peut atteindre le soleil. Celui qui suit la voie du Seigneur est libre de beaucoup de choses qui lient les autres."
+    },
+    {
+     "t": "p",
+     "text": "Nous verrons six choses. Premièrement, l’amour à la racine. Deuxièmement, ce que le Seigneur veut de nous. Troisièmement, pourquoi nous gardons tout. Quatrièmement, comment de petits actes nous aident à grandir. Cinquièmement, comment les prophètes nous guident. Et sixièmement, le fruit qui vient."
+    }
+   ],
+   "points": [
+    {
+     "n": 1,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Jésus nous a dit ce qui se trouve à la racine de l’obéissance."
+      },
+      {
+       "t": "verse",
+       "ref": "John 14:15",
+       "show": "Jean 14:15",
+       "text": "Si vous m'aimez, gardez mes commandements."
+      },
+      {
+       "t": "p",
+       "text": "Cela commence par l’amour. La vigne pousse vers celui qui lui donne la lumière. Nous grandissons vers le Seigneur parce que nous L’aimons."
+      },
+      {
+       "t": "p",
+       "text": "Il a aussi révélé que les bénédictions sont liées à des lois."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 130:20–21",
+       "show": "Doctrine et Alliances 130:20–21",
+       "text": "Il y a une loi, irrévocablement décrétée dans les cieux avant la fondation de ce monde, sur laquelle reposent toutes les bénédictions; Et lorsque nous obtenons une bénédiction quelconque de Dieu, c’est par l’obéissance à cette loi sur laquelle elle repose."
+      },
+      {
+       "t": "p",
+       "text": "Il y a une loi de croissance. De l’eau, du soleil et un soutien. Un jardinier ne l’invente pas. Il l’apprend et la suit. De la même façon, le Seigneur nous a dit les lois de la croissance spirituelle, et quand nous les suivons, nous recevons la bénédiction."
+      },
+      {
+       "t": "p",
+       "text": "Le président Boyd K. Packer, président du Collège des douze apôtres, a parlé de ce que cela fait pour nous. Dans son discours « The Balm of Gilead » (titre original anglais), à la conférence générale d’octobre 1987, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’obéissance est un puissant remède spirituel et qu’elle est presque un remède universel."
+      },
+      {
+       "t": "p",
+       "text": "Une vigne malade est souvent aidée par des choses simples. Une bonne terre, de l’eau et un treillis. Une âme fatiguée est souvent aidée par des choses simples aussi. L’obéissance est l’une des meilleures."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Le Seigneur ne veut pas d’une offrande tape-à-l’œil. Il veut un cœur qui écoute."
+      },
+      {
+       "t": "p",
+       "text": "C’est ce que Samuel a dit à Saül."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Samuel 15:22",
+       "show": "1 Samuel 15:22",
+       "text": "Samuel dit: L'Éternel trouve-t-il du plaisir dans les holocaustes et les sacrifices, comme dans l'obéissance à la voix de l'Éternel? Voici, l'obéissance vaut mieux que les sacrifices, et l'observation de sa parole vaut mieux que la graisse des béliers."
+      },
+      {
+       "t": "p",
+       "text": "L’obéissance vaut mieux que les sacrifices. Un jardinier préférerait voir une vigne grimper plutôt que d’en recevoir un bouquet. Le Seigneur veut que nous grandissions de la façon qu’Il a prévue."
+      },
+      {
+       "t": "p",
+       "text": "Il nous a aussi fait une promesse."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 82:10",
+       "show": "Doctrine et Alliances 82:10",
+       "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse."
+      },
+      {
+       "t": "p",
+       "text": "Quand nous suivons, Il est lié de bénir. C’est notre assurance. Nous pouvons bâtir dessus."
+      },
+      {
+       "t": "p",
+       "text": "Le président Howard W. Hunter a enseigné ce qui Lui plaît. Dans son discours « Commitment to God » (titre original anglais), à la conférence générale d’octobre 1982, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que le Seigneur aime, plus que toute autre chose, une détermination inébranlable à obéir à son conseil."
+      },
+      {
+       "t": "p",
+       "text": "Inébranlable. Comme une vigne qui continue de s’élever, même après qu’une tempête l’a courbée. Le Seigneur aime ce genre de détermination."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une vigne ne peut pas choisir de ne grimper qu’une partie du chemin. Si le treillis est à moitié construit, la vigne retombe. Il en va de même de notre obéissance."
+      },
+      {
+       "t": "p",
+       "text": "Elder Russell M. Nelson, du Collège des douze apôtres, en a parlé. Dans son discours « Face the Future with Faith » (titre original anglais), à la conférence générale d’avril 2011, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que l’on rencontrera des gens qui choisissent les commandements qu’ils garderont et ignorent ceux qu’ils choisissent d’enfreindre. Il a appelé cela l’approche « cafétéria » de l’obéissance. Cette façon de trier ne marche pas. Elle mène à la misère. Pour se préparer à rencontrer Dieu, on garde tous ses commandements. Il faut de la foi pour leur obéir, et garder ses commandements fortifiera cette foi."
+      },
+      {
+       "t": "p",
+       "text": "Choisir à la carte. Nous ne le faisons peut-être pas exprès. Nous trouvons simplement certains commandements plus faciles que d’autres. Mais le treillis ne fonctionne que si chaque partie est en place."
+      },
+      {
+       "t": "p",
+       "text": "La partie encourageante est la dernière ligne. Garder ses commandements fortifie notre foi. Nous n’avons pas besoin d’être forts d’abord. Nous devenons forts en grimpant."
+      },
+      {
+       "t": "p",
+       "text": "Néphi nous a donné un grand exemple."
+      },
+      {
+       "t": "verse",
+       "ref": "1 Nephi 3:7",
+       "show": "1 Néphi 3:7",
+       "text": "Et il arriva que moi, Néphi, je dis à mon père: J’irai et je ferai la chose que le Seigneur a commandée, car je sais que le Seigneur ne donne pas de commandements aux enfants des hommes sans leur préparer la voie pour qu’ils puissent accomplir ce qu’il leur commande."
+      },
+      {
+       "t": "p",
+       "text": "Une voie est préparée. Le treillis est déjà en place quand la vigne commence à pousser. Le Seigneur l’a construit avant que nous commencions."
+      },
+      {
+       "t": "p",
+       "text": "Et les jeunes guerriers d’Hélaman l’ont suivi."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 57:21",
+       "show": "Alma 57:21",
+       "text": "Oui, et ils obéirent et s’appliquèrent à accomplir avec exactitude chaque commandement; oui, et il leur fut fait selon leur foi; et je me souvins des paroles qu’ils m’avaient dit que leurs mères leur avaient enseignées."
+      },
+      {
+       "t": "p",
+       "text": "Leurs mères le leur avaient enseigné, et ils s’y sont tenus. Leur foi avait un bon treillis à gravir."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Une vigne ne grimpe pas en un jour. Elle grandit un peu chaque matin. Au fil d’une saison, ces petits centimètres deviennent une voûte."
+      },
+      {
+       "t": "p",
+       "text": "Alma a enseigné à son fils ce genre de croissance."
+      },
+      {
+       "t": "verse",
+       "ref": "Alma 37:6–7",
+       "show": "Alma 37:6–7",
+       "text": "Or, il se peut que tu penses que c’est là folie de ma part; mais voici, je te dis que c’est par des choses petites et simples que de grandes choses sont réalisées; et de petits moyens confondent, dans de nombreux cas, les sages. Et le Seigneur Dieu fait usage de moyens pour réaliser ses grands et éternels desseins; et c’est par de très petits moyens que le Seigneur confond les sages et réalise le salut de nombreuses âmes."
+      },
+      {
+       "t": "p",
+       "text": "Des choses petites et simples. Un peu chaque jour. C’est ainsi qu’une vie de foi se bâtit. Nous n’avons pas besoin de moments spectaculaires. Nous avons besoin de moments fidèles."
+      },
+      {
+       "t": "p",
+       "text": "Le président Henry B. Eyring, de la Première Présidence, a enseigné cela clairement. Dans son discours « Spiritual Preparedness: Start Early and Be Steady » (titre original anglais), à la conférence générale d’octobre 2005, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné qu’un Père céleste aimant et son Fils bien-aimé nous ont donné toute l’aide qu’Ils peuvent pour réussir l’épreuve de la vie qui nous est présentée. Mais nous devons décider d’obéir, puis le faire. Nous bâtissons, avec le temps et par nos choix quotidiens, la foi nécessaire pour réussir les épreuves d’obéissance. Nous pouvons décider dès maintenant de faire rapidement tout ce que Dieu nous demande. Et nous pouvons décider d’être constants dans les petites épreuves d’obéissance, qui bâtissent la foi nécessaire pour traverser les grandes épreuves, qui viendront sûrement."
+      },
+      {
+       "t": "p",
+       "text": "Avec le temps et par nos choix quotidiens. C’est le schéma. Une vigne aux racines profondes et bien accrochée à son treillis peut affronter les vents. Les grandes épreuves viendront sûrement, et la foi que nous avons bâtie par de petits moyens tiendra."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Un jardinier connaît la vigne mieux que la vigne ne se connaît. Le Seigneur nous connaît mieux que nous ne nous connaissons. Il nous donne des prophètes pour nous montrer comment grandir."
+      },
+      {
+       "t": "verse",
+       "ref": "D&C 1:38",
+       "show": "Doctrine et Alliances 1:38",
+       "text": "Ce que moi, le Seigneur, ai dit, je l’ai dit, et je ne m’en excuse pas; et même si les cieux et la terre passent, ma parole ne passera pas, mais s’accomplira entièrement, que ce soit par ma voix ou par la voix de mes serviteurs, c’est la même chose."
+      },
+      {
+       "t": "p",
+       "text": "La voix de mes serviteurs. C’est la même chose. C’est un grand don. Nous pouvons faire confiance à la direction qui vient des dirigeants choisis du Seigneur."
+      },
+      {
+       "t": "p",
+       "text": "Elder David R. Stone, des soixante-dix, a enseigné comment les prophètes nous protègent. Dans son discours « Spiritual Hurricanes » (titre original anglais), à la conférence générale d’octobre 1999, il a enseigné ceci :"
+      },
+      {
+       "t": "p",
+       "text": "Il a enseigné que nous avons aussi nos gardiens des ouragans spirituels, ceux dont l’appel est de veiller et d’avertir, pour nous aider à éviter les dommages, la destruction et même la mort spirituels. Nos sentinelles sur la tour nous sont connues comme apôtres et prophètes. Ils sont nos yeux spirituels dans le ciel, et ils savent, par l’inspiration, la perspicacité et une intelligence pure, la trajectoire que ces tempêtes peuvent prendre. Ils continuent d’élever la voix pour nous avertir des conséquences tragiques des violations délibérées et gratuites des commandements du Seigneur. Ignorer intentionnellement leurs avertissements, c’est s’exposer à la misère, au chagrin et à la ruine. Les suivre, c’est suivre les serviteurs choisis du Seigneur vers des pâturages spirituels de paix et d’abondance."
+      },
+      {
+       "t": "p",
+       "text": "Un jardinier voit venir la tempête et attache la vigne plus serré au treillis. Les prophètes font de même pour nous. Ils avertissent pour que nous puissions tenir ferme. Et à la fin, nous trouvons des pâturages de paix et d’abondance."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Et quel est le fruit ? La joie, que le Sauveur veut pour chacun de nous."
+      },
+      {
+       "t": "verse",
+       "ref": "John 15:10–11",
+       "show": "Jean 15:10–11",
+       "text": "Si vous gardez mes commandements, vous demeurerez dans mon amour, de même que j'ai gardé les commandements de mon Père, et que je demeure dans son amour. Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit parfaite."
+      },
+      {
+       "t": "p",
+       "text": "Dans le même chapitre, Jésus parle de la vigne et des sarments. Il dit que nous devons demeurer en Lui. Demeurer, c’est rester près. Quand nous gardons ses commandements, nous restons près, et sa joie demeure en nous."
+      },
+      {
+       "t": "p",
+       "text": "Le roi Benjamin a parlé aussi de ce fruit."
+      },
+      {
+       "t": "verse",
+       "ref": "Mosiah 2:41",
+       "show": "Mosiah 2:41",
+       "text": "Et de plus, je désirerais que vous méditiez sur l’état béni et bienheureux de ceux qui gardent les commandements de Dieu. Car voici, ils sont bénis en tout, tant dans le temporel que dans le spirituel; et s’ils tiennent bon avec fidélité jusqu’à la fin, ils sont reçus dans le ciel, afin de pouvoir ainsi demeurer avec Dieu dans un état de bonheur sans fin. Oh! souvenez-vous, souvenez-vous que ces choses sont vraies; car le Seigneur Dieu l’a dit."
+      },
+      {
+       "t": "p",
+       "text": "Béni et heureux. Voilà à quoi ressemble une vie bien poussée."
+      }
+     ]
+    }
+   ],
+   "story": {
+    "prompt": "Le membre raconte un moment vrai où il a fait quelque chose simplement parce que le Seigneur l’avait demandé. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+    "title": "Les noces de Cana",
+    "ref": "John 2:5–8",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "À un mariage à Cana, la famille a manqué de vin. Marie a dit aux serviteurs d’aller vers son fils. Elle leur a donné une seule instruction."
+     },
+     {
+      "t": "quote",
+      "text": "Sa mère dit aux serviteurs: Faites ce qu'il vous dira. Or, il y avait là six vases de pierre, destinés aux purifications des Juifs, et contenant chacun deux ou trois mesures. Jésus leur dit: Remplissez d'eau ces vases. Et ils les remplirent jusqu'au bord. Puisez maintenant, leur dit-il, et portez-en à l'ordonnateur du repas. Et ils en portèrent."
+     },
+     {
+      "t": "p",
+      "text": "On a demandé aux serviteurs de remplir des jarres d’eau. C’était une demande étrange alors qu’il fallait du vin. Mais ils les ont remplies jusqu’au bord. Pas à moitié. Puis ils ont fait la chose suivante qu’Il a demandée. L’eau est devenue du vin. Ils n’ont pas compris comment, mais ils ont fait ce qu’on leur avait dit. Et ils ont fait partie du miracle."
+     }
+    ],
+    "show": "Jean 2:5–8"
+   },
+   "application": [
+    {
+     "t": "p",
+     "text": "Voici quelques étapes pour cette semaine."
+    },
+    {
+     "t": "p",
+     "text": "Premièrement, construisez votre treillis. Écrivez trois habitudes quotidiennes qui vous aident à grandir spirituellement. Gardez les trois toute la semaine."
+    },
+    {
+     "t": "p",
+     "text": "Deuxièmement, remplissez les jarres jusqu’au bord. Pensez à une chose que le Seigneur vous a demandée et que vous n’avez faite qu’à moitié. Cette semaine, faites-la pleinement."
+    },
+    {
+     "t": "p",
+     "text": "Troisièmement, suivez le guide. Lisez un discours récent d’un prophète ou d’un apôtre. Demandez au Seigneur ce qu’Il veut que vous en fassiez, et agissez selon la réponse."
+    }
+   ],
+   "testimony": {
+    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Je sais que les commandements du Seigneur sont un don et qu’ils nous aident à grandir. Je sais que, lorsque nous faisons ce qu’Il demande, même de petites choses, Il fait de grandes choses avec elles. J’ai ressenti la joie qui vient du fait de Le suivre. Je sais que Jésus-Christ est la vraie vigne, et qu’Il nous invite à demeurer en Lui. Je dis ces choses au nom de Jésus-Christ. Amen."
+     }
+    ]
+   },
+   "analogy": "Une vigne sur un treillis",
+   "invitations": [
+    "Je vous invite à écrire trois habitudes quotidiennes qui vous aident à grandir spirituellement et à garder les trois cette semaine.",
+    "Je vous invite à faire pleinement une chose que le Seigneur vous a demandée et que vous n’avez faite qu’à moitié.",
+    "Je vous invite à lire un discours récent d’un prophète ou d’un apôtre et à agir selon ce que vous apprenez."
+   ],
+   "blessings": [
+    "Vous grandirez.",
+    "Vous sentirez sa paix.",
+    "Vous recevrez une direction."
+   ],
+   "closingVerse": {
+    "ref": "Matthew 7:24-25",
+    "text": "C'est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc. La pluie est tombée, les torrents sont venus, les vents ont soufflé et se sont jetés contre cette maison: elle n'est point tombée, parce qu'elle était fondée sur le roc.",
+    "show": "Matthieu 7:24–25"
+   }
+  }
+ ],
+ "sources": {
+  "leaderQuotes": [
+   {
+    "Point": "1",
+    "Speaker": "Boyd K. Packer",
+    "Talk": "« The Balm of Gilead » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1987 ; Ensign, novembre 1987, 18"
+   },
+   {
+    "Point": "2",
+    "Speaker": "Howard W. Hunter",
+    "Talk": "« Commitment to God » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1982 ; Ensign, novembre 1982, 58"
+   },
+   {
+    "Point": "3",
+    "Speaker": "Russell M. Nelson",
+    "Talk": "« Face the Future with Faith » (titre original anglais)",
+    "Source": "Conférence générale d’avril 2011 ; Ensign ou Liahona, mai 2011, 34"
+   },
+   {
+    "Point": "4",
+    "Speaker": "Henry B. Eyring",
+    "Talk": "« Spiritual Preparedness: Start Early and Be Steady » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 2005 ; Ensign, novembre 2005, 38, 40"
+   },
+   {
+    "Point": "5",
+    "Speaker": "David R. Stone",
+    "Talk": "« Spiritual Hurricanes » (titre original anglais)",
+    "Source": "Conférence générale d’octobre 1999 ; Ensign, novembre 1999, 31–32"
+   }
+  ],
+  "stories": [
+   {
+    "Version": "1",
+    "Analogy": "Des panneaux sur une route de montagne",
+    "Story": "Noé construit l’arche",
+    "Reference": "Genèse 6:22"
+   },
+   {
+    "Version": "2",
+    "Analogy": "Une recette de pain",
+    "Story": "Néphi et les plaques",
+    "Reference": "1 Néphi 4:6"
+   },
+   {
+    "Version": "3",
+    "Analogy": "Un train sur ses rails",
+    "Story": "Abraham se lève de bon matin",
+    "Reference": "Genèse 22:3"
+   },
+   {
+    "Version": "4",
+    "Analogy": "La liste de contrôle d’un pilote",
+    "Story": "Josué et les murailles de Jéricho",
+    "Reference": "Josué 6:20"
+   },
+   {
+    "Version": "5",
+    "Analogy": "Une vigne sur un treillis",
+    "Story": "Les noces de Cana",
+    "Reference": "Jean 2:5–8"
+   }
+  ],
+  "verses": "Jean 14:15; Doctrine et Alliances 130:20–21; 1 Samuel 15:22; Doctrine et Alliances 82:10; 1 Néphi 3:7; Alma 57:21; Alma 37:6–7; Doctrine et Alliances 1:38; Jean 15:10–11; Mosiah 2:41. Versets des récits : Genèse 6:22; 1 Néphi 4:6; Genèse 22:3; Josué 6:20; Jean 2:5–8."
+ },
+ "structure": [
+  "Ouverture et salutation",
+  "Message central",
+  "Fondement scripturaire",
+  "Enseignements des prophètes",
+  "Expérience à l’appui",
+  "Application pratique",
+  "Invitation à agir",
+  "Témoignage personnel",
+  "Bénédictions promises",
+  "Conclusion"
+ ]
+}

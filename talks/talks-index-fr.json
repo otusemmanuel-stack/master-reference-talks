@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 35,
- "count": 81,
+ "indexVersion": 36,
+ "count": 83,
  "talks": [
   {
    "id": "becoming-like-jesus-christ",
@@ -651,6 +651,22 @@
    "order": null,
    "file": "fr/humility.json",
    "bytes": 112946
+  },
+  {
+   "id": "obedience",
+   "title": "L’obéissance",
+   "phase": null,
+   "order": null,
+   "file": "fr/obedience.json",
+   "bytes": 98506
+  },
+  {
+   "id": "repentance",
+   "title": "Le repentir",
+   "phase": null,
+   "order": null,
+   "file": "fr/repentance.json",
+   "bytes": 109660
   }
  ]
 }
