@@ -1,1565 +1,1565 @@
 {
- "schema": 2,
- "language": "fr",
- "id": "gratitude",
- "title": "La gratitude",
- "phase": 3,
- "order": 5,
- "versions": [
-  {
-   "n": 1,
-   "opening": [
+  "schema": 2,
+  "language": "fr",
+  "id": "gratitude",
+  "title": "La gratitude",
+  "phase": 3,
+  "order": 5,
+  "versions": [
     {
-     "t": "p",
-     "text": "Beaucoup d’entre nous ont écrit dans leur tête une lettre de remerciement sans jamais l’envoyer. Nous en avions l’intention. Nous étions reconnaissants. Mais la vie a continué, et la lettre est restée non écrite."
+      "n": 1,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Beaucoup d’entre nous ont écrit dans leur tête une lettre de remerciement sans jamais l’envoyer. Nous en avions l’intention. Nous étions reconnaissants. Mais la vie a continué, et la lettre est restée non écrite."
+        },
+        {
+          "t": "p",
+          "text": "La gratitude, c’est un peu cela. Nous la ressentons, mais nous ne l’exprimons pas toujours. J’aimerais parler de la gratitude et de l’importance qu’elle a pour Dieu."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Tout ce que nous avons de bon vient de Dieu. Il nous demande de rendre grâces, et pas seulement pour les grandes choses. La gratitude nous ouvre les yeux sur ses dons. Elle nous élève dans les moments difficiles. Elle nous rapproche du Sauveur. Et elle nous pousse à mieux vivre. Un cœur reconnaissant est un cœur heureux."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Tout ce que nous avons vient de Lui."
+            },
+            {
+              "t": "p",
+              "text": "Le roi Benjamin a enseigné à son peuple que, même s’il rendait à Dieu toutes ses actions de grâces, il lui serait encore redevable. Il nous crée, nous conserve et nous prête le souffle à chaque instant. Et le Seigneur nous a commandé de Le remercier en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:20–21",
+              "show": "Mosiah 2:20–21",
+              "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 59:7",
+              "show": "Doctrine et Alliances 59:7",
+              "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « O How Great the Plan of Our God! » (titre original anglais) à la conférence générale d’octobre 2016."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que nous sommes entourés d’une richesse étonnante de lumière et de vérité, et il se demande si nous apprécions vraiment ce que nous avons."
+            },
+            {
+              "t": "p",
+              "text": "Nous avons plus que nous ne le remarquons."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous Le remercions surtout pour son Fils."
+            },
+            {
+              "t": "p",
+              "text": "Paul a appelé le Sauveur le don inexprimable de Dieu. Alma a enseigné que nous devons vivre chaque jour dans l’action de grâces pour les nombreuses miséricordes et bénédictions que Dieu nous accorde. La plus grande est l’expiation."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 9:15",
+              "show": "2 Corinthiens 9:15",
+              "text": "Grâces soient rendues à Dieu pour son don ineffable!"
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 34:38",
+              "show": "Alma 34:38",
+              "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
+            },
+            {
+              "t": "p",
+              "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
+            },
+            {
+              "t": "p",
+              "text": "Notre plus profonde gratitude revient à Jésus-Christ."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La gratitude grandit quand nous nous souvenons."
+            },
+            {
+              "t": "p",
+              "text": "Il est facile d’oublier ce que nous avons reçu. Jacob, frère de Néphi, a rappelé au peuple de se souvenir des paroles de Dieu, de prier le jour et de rendre grâces la nuit. David a dit à son âme de n’oublier aucun des bienfaits du Seigneur."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 9:52",
+              "show": "2 Néphi 9:52",
+              "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 103:1–2",
+              "show": "Psaumes 103:1–2",
+              "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
+            },
+            {
+              "t": "p",
+              "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
+            },
+            {
+              "t": "p",
+              "text": "Quand nous cherchons la main de Dieu, nous la trouvons."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous rendons grâces en toute circonstance."
+            },
+            {
+              "t": "p",
+              "text": "C’est plus difficile. Paul a dit : rendez grâces en toutes choses, car c’est la volonté de Dieu. Le Seigneur a dit aux saints, en un temps difficile, d’être consolés, de se réjouir et de rendre grâces en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "1 Thessalonians 5:18",
+              "show": "1 Thessaloniciens 5:18",
+              "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 98:1",
+              "show": "Doctrine et Alliances 98:1",
+              "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+            },
+            {
+              "t": "p",
+              "text": "La gratitude ne nie pas les difficultés. Elle y voit aussi de l’aide."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La gratitude apporte des bénédictions."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur a dit que celui qui reçoit toutes choses avec reconnaissance sera rendu glorieux. Paul a enseigné que toutes choses concourent au bien de ceux qui aiment Dieu. En regardant en arrière, nous voyons souvent combien c’était vrai."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 78:19",
+              "show": "Doctrine et Alliances 78:19",
+              "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
+            },
+            {
+              "t": "verse",
+              "ref": "Romans 8:28",
+              "show": "Romains 8:28",
+              "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+            },
+            {
+              "t": "p",
+              "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
+            },
+            {
+              "t": "p",
+              "text": "Certains remerciements ne viennent que lorsque nous regardons en arrière."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La gratitude façonne notre façon de vivre."
+            },
+            {
+              "t": "p",
+              "text": "Paul a dit aux Colossiens de laisser la paix de Dieu régner dans leur cœur et d’être reconnaissants. Quoi que nous fassions, nous le faisons au nom de Jésus-Christ, en rendant grâces. David a dit d’entrer dans ses portes avec des louanges."
+            },
+            {
+              "t": "verse",
+              "ref": "Colossians 3:15–17",
+              "show": "Colossiens 3:15–17",
+              "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 100:4",
+              "show": "Psaumes 100:4",
+              "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
+            },
+            {
+              "t": "p",
+              "text": "Un cœur reconnaissant veut Le suivre."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Un lépreux revient rendre grâces",
+        "ref": "Luke 17:11–19",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Dix lépreux ont crié à Jésus-Christ pour obtenir miséricorde. Il les a tous guéris. Mais un seul est revenu."
+          },
+          {
+            "t": "quote",
+            "text": "Jésus, se rendant à Jérusalem, passait entre la Samarie et la Galilée. Comme il entrait dans un village, dix lépreux vinrent à sa rencontre. Se tenant à distance, ils élevèrent la voix, et dirent: Jésus, maître, aie pitié de nous! Dès qu'il les eut vus, il leur dit: Allez vous montrer aux sacrificateurs. Et, pendant qu'ils y allaient, il arriva qu'ils furent guéris. L'un d'eux, se voyant guéri, revint sur ses pas, glorifiant Dieu à haute voix. Il tomba sur sa face aux pieds de Jésus, et lui rendit grâces. C'était un Samaritain. Jésus, prenant la parole, dit: Les dix n'ont-ils pas été guéris? Et les neuf autres, où sont-ils? Ne s'est-il trouvé que cet étranger pour revenir et donner gloire à Dieu? Puis il lui dit: Lève-toi, va; ta foi t'a sauvé."
+          },
+          {
+            "t": "p",
+            "text": "Neuf ont été guéris. Un a été rendu entier. La gratitude a fait plus que ce qu’une bénédiction pouvait faire. Elle a transformé un homme guéri en un homme changé."
+          }
+        ],
+        "show": "Luc 17:11–19"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, écrivez cette semaine une lettre de remerciement, et envoyez-la. Choisissez quelqu’un qui vous a aidé. Deuxièmement, chaque soir, nommez trois choses dont vous êtes reconnaissant. Dites-les dans votre prière. Troisièmement, remerciez le Sauveur avec vos propres mots, pour une chose précise qu’Il a faite pour vous."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que tout ce qui est bon vient de Dieu. Je sais que la gratitude rend mon cœur léger. Je sais que Jésus-Christ est le plus grand don qui nous ait été fait. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Une lettre de remerciement jamais envoyée",
+      "invitations": [
+        "Je vous invite à écrire cette semaine une lettre de remerciement et à l’envoyer à quelqu’un qui vous a aidé.",
+        "Je vous invite à nommer chaque soir trois choses dont vous êtes reconnaissant et à les dire dans votre prière.",
+        "Je vous invite à remercier le Sauveur avec vos propres mots pour une chose précise qu’Il a faite pour vous."
+      ],
+      "blessings": [
+        "Quelqu’un se sentira apprécié.",
+        "Vous commencerez à remarquer davantage de bénédictions.",
+        "Votre amour pour le Sauveur s’approfondira."
+      ],
+      "closingVerse": {
+        "ref": "Nehemiah 8:10",
+        "text": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Éternel sera votre force.",
+        "show": "Néhémie 8:10"
+      }
     },
     {
-     "t": "p",
-     "text": "La gratitude, c’est un peu cela. Nous la ressentons, mais nous ne l’exprimons pas toujours. J’aimerais parler de la gratitude et de l’importance qu’elle a pour Dieu."
+      "n": 2,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Imaginez que vous ouvriez votre garde-manger et le voyiez bien garni. Vous n’y penseriez guère. Mais si l’on vous disait qu’un voisin l’a rempli gratuitement, vous ressentiriez autre chose. Vous voudriez dire merci."
+        },
+        {
+          "t": "p",
+          "text": "Nous vivons dans un garde-manger bien garni. Dieu l’a rempli. J’aimerais parler de la gratitude."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Notre Père qui est aux cieux nous donne tout ce que nous avons. On nous demande de Le remercier, toujours. Le plus grand don est son Fils. La gratitude grandit quand nous remarquons, et elle grandit aussi dans les moments difficiles. Une personne reconnaissante en est changée. Elle vit plus près du Sauveur."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le garde-manger a été rempli par Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Le roi Benjamin a rappelé à son peuple que Dieu l’a créé, le conserve de jour en jour et lui prête le souffle. Même s’il rendait toutes ses actions de grâces, il lui serait encore redevable. C’est pourquoi le Seigneur commande : remercie le Seigneur ton Dieu en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:20–21",
+              "show": "Mosiah 2:20–21",
+              "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 59:7",
+              "show": "Doctrine et Alliances 59:7",
+              "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « O How Great the Plan of Our God! » (titre original anglais) à la conférence générale d’octobre 2016."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que nous sommes entourés d’une richesse étonnante de lumière et de vérité, et il se demande si nous apprécions vraiment ce que nous avons."
+            },
+            {
+              "t": "p",
+              "text": "Nous avons plus que nous ne le remarquons."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le meilleur don sur l’étagère."
+            },
+            {
+              "t": "p",
+              "text": "De tous les dons de Dieu, il y en a un qui se distingue. Paul l’a appelé inexprimable. Alma nous a enseigné à vivre chaque jour dans l’action de grâces pour les miséricordes et les bénédictions que nous recevons."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 9:15",
+              "show": "2 Corinthiens 9:15",
+              "text": "Grâces soient rendues à Dieu pour son don ineffable!"
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 34:38",
+              "show": "Alma 34:38",
+              "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
+            },
+            {
+              "t": "p",
+              "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
+            },
+            {
+              "t": "p",
+              "text": "Il a tout donné. Nous pouvons donner nos remerciements."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Regardez dans le garde-manger."
+            },
+            {
+              "t": "p",
+              "text": "Nous oublions ce qui est déjà là. Jacob a enseigné au peuple à se souvenir des paroles de Dieu, à prier le jour et à rendre grâces la nuit. David a dit à son âme de ne pas oublier aucun de ses bienfaits."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 9:52",
+              "show": "2 Néphi 9:52",
+              "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 103:1–2",
+              "show": "Psaumes 103:1–2",
+              "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
+            },
+            {
+              "t": "p",
+              "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
+            },
+            {
+              "t": "p",
+              "text": "Plus nous regardons, plus nous voyons."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Même quand les étagères semblent vides."
+            },
+            {
+              "t": "p",
+              "text": "Rendre grâces quand tout va bien est facile. Paul a dit de rendre grâces en toutes choses. Le Seigneur a dit à ses saints, en un temps d’épreuve, de laisser leur cœur être consolé et de rendre grâces en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "1 Thessalonians 5:18",
+              "show": "1 Thessaloniciens 5:18",
+              "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 98:1",
+              "show": "Doctrine et Alliances 98:1",
+              "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+            },
+            {
+              "t": "p",
+              "text": "Même les jours maigres, on peut trouver de l’aide."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Un cœur reconnaissant reçoit davantage."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur a dit que celui qui reçoit toutes choses avec reconnaissance sera rendu glorieux. Paul a enseigné que toutes choses concourent au bien de ceux qui aiment Dieu. Souvent, nous ne le voyons que plus tard."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 78:19",
+              "show": "Doctrine et Alliances 78:19",
+              "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
+            },
+            {
+              "t": "verse",
+              "ref": "Romans 8:28",
+              "show": "Romains 8:28",
+              "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+            },
+            {
+              "t": "p",
+              "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
+            },
+            {
+              "t": "p",
+              "text": "Plus tard, nous voyons que le garde-manger avait été rempli pour une raison."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La reconnaissance devient notre manière de vivre."
+            },
+            {
+              "t": "p",
+              "text": "Paul a écrit aux Colossiens de laisser la paix de Dieu régner dans leur cœur et d’être reconnaissants. David a dit : entrez dans ses portes avec des louanges."
+            },
+            {
+              "t": "verse",
+              "ref": "Colossians 3:15–17",
+              "show": "Colossiens 3:15–17",
+              "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 100:4",
+              "show": "Psaumes 100:4",
+              "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
+            },
+            {
+              "t": "p",
+              "text": "La gratitude mène au changement."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Paul et Silas chantent en prison",
+        "ref": "Acts 16:25–26",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Paul et Silas avaient été battus et jetés en prison. Leurs pieds étaient pris dans des ceps. Il était minuit. Qu’ont-ils fait ?"
+          },
+          {
+            "t": "quote",
+            "text": "Vers le milieu de la nuit, Paul et Silas priaient et chantaient les louanges de Dieu, et les prisonniers les entendaient. Tout à coup il se fit un grand tremblement de terre, en sorte que les fondements de la prison furent ébranlés; au même instant, toutes les portes s'ouvrirent, et les liens de tous les prisonniers furent rompus."
+          },
+          {
+            "t": "p",
+            "text": "Ils ont loué Dieu dans le pire endroit et à la pire heure. Leur gratitude ne dépendait pas du décor. Elle dépendait de qui est Dieu. Quand nous rendons grâces dans les moments sombres, nous faisons de la place à la lumière."
+          }
+        ],
+        "show": "Actes 16:25–26"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, faites une « liste du garde-manger » de dix bénédictions que vous négligez d’ordinaire. Incluez les petites. Deuxièmement, remerciez Dieu pour une chose difficile qui vous a appris quelque chose. Troisièmement, rendez grâces à voix haute lors de votre prochain repas en famille. Laissez chacun partager une chose."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Dieu nous a bénis plus que nous ne pouvons compter. Je sais que la gratitude m’ouvre les yeux sur sa main. Je sais que Jésus-Christ est son plus grand don. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un garde-manger bien garni",
+      "invitations": [
+        "Je vous invite à faire une liste de dix bénédictions que vous négligez d’ordinaire, y compris les petites.",
+        "Je vous invite à remercier Dieu pour une chose difficile qui vous a appris quelque chose.",
+        "Je vous invite à rendre grâces à voix haute lors de votre prochain repas en famille et à laisser chacun partager une chose."
+      ],
+      "blessings": [
+        "Vous verrez combien vous avez reçu.",
+        "Les choses difficiles prendront un sens nouveau.",
+        "Votre famille partagera la gratitude."
+      ],
+      "closingVerse": {
+        "ref": "Lamentations 3:21-23",
+        "text": "Voici ce que je veux repasser en mon cœur, Ce qui me donnera de l'espérance. Les bontés de l'Éternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme; Elles se renouvellent chaque matin. Oh! que ta fidélité est grande!",
+        "show": "Lamentations 3:21–23"
+      }
+    },
+    {
+      "n": 3,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Une paire de lunettes ne change pas ce qui est devant vous. Elle change la netteté avec laquelle vous le voyez. La gratitude agit de la même façon."
+        },
+        {
+          "t": "p",
+          "text": "Les bénédictions ont toujours été là. Quand nous mettons des yeux reconnaissants, nous commençons à les voir. Aujourd’hui, je veux parler de la gratitude comme manière de voir."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Dieu nous donne la vie, le souffle et son Fils. Il nous demande de Le remercier. Quand nous le faisons, nous voyons plus clairement. Nous remarquons sa main dans les bons jours comme dans les difficiles. Nous nous rapprochons de Jésus-Christ. Et nous commençons à vivre d’une manière qui montre ce que nous ressentons."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Voyez d’où tout vient."
+            },
+            {
+              "t": "p",
+              "text": "Le roi Benjamin a dit que Dieu nous a faits et nous soutient d’un instant à l’autre. Rien de ce que nous avons n’est vraiment venu de nous seuls. Alors le Seigneur nous demande une chose simple : Le remercier en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:20–21",
+              "show": "Mosiah 2:20–21",
+              "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 59:7",
+              "show": "Doctrine et Alliances 59:7",
+              "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « O How Great the Plan of Our God! » (titre original anglais) à la conférence générale d’octobre 2016."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que nous sommes entourés d’une richesse étonnante de lumière et de vérité, et il se demande si nous apprécions vraiment ce que nous avons."
+            },
+            {
+              "t": "p",
+              "text": "Nous avons plus que nous ne le remarquons."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Voyez le plus grand don."
+            },
+            {
+              "t": "p",
+              "text": "Paul trouvait à peine les mots pour ce que Dieu nous a donné en son Fils. Il l’a appelé inexprimable. Alma nous a demandé de vivre chaque jour dans l’action de grâces pour les miséricordes de Dieu."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 9:15",
+              "show": "2 Corinthiens 9:15",
+              "text": "Grâces soient rendues à Dieu pour son don ineffable!"
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 34:38",
+              "show": "Alma 34:38",
+              "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
+            },
+            {
+              "t": "p",
+              "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
+            },
+            {
+              "t": "p",
+              "text": "Le Sauveur n’a pas fait demi-tour. Nous pouvons nous tourner vers Lui avec reconnaissance."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Voyez ce que vous avez oublié."
+            },
+            {
+              "t": "p",
+              "text": "La mémoire s’efface. C’est pourquoi on nous dit de nous souvenir. Jacob nous a demandé de rendre grâces chaque nuit. David a dit à son âme de bénir le Seigneur et de n’oublier aucun de ses bienfaits."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 9:52",
+              "show": "2 Néphi 9:52",
+              "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 103:1–2",
+              "show": "Psaumes 103:1–2",
+              "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
+            },
+            {
+              "t": "p",
+              "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
+            },
+            {
+              "t": "p",
+              "text": "Se souvenir est une habitude spirituelle."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Voyez l’aide dans les moments difficiles."
+            },
+            {
+              "t": "p",
+              "text": "Il faut plus d’efforts pour être reconnaissant quand la vie est lourde. Pourtant, les Écritures n’omettent pas les jours difficiles. Paul a dit de rendre grâces en toutes choses. Le Seigneur a dit à ses amis éprouvés d’être consolés et de rendre grâces en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "1 Thessalonians 5:18",
+              "show": "1 Thessaloniciens 5:18",
+              "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 98:1",
+              "show": "Doctrine et Alliances 98:1",
+              "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+            },
+            {
+              "t": "p",
+              "text": "La gratitude n’efface pas l’épreuve. Elle nous montre qui nous aide à la traverser."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Voyez le but plus tard."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur a dit que ceux qui sont reconnaissants seront rendus glorieux. Paul a dit que toutes choses concourent au bien. Nous ne voyons souvent pas comment sur le moment. Mais nous pouvons regarder en arrière."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 78:19",
+              "show": "Doctrine et Alliances 78:19",
+              "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
+            },
+            {
+              "t": "verse",
+              "ref": "Romans 8:28",
+              "show": "Romains 8:28",
+              "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+            },
+            {
+              "t": "p",
+              "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
+            },
+            {
+              "t": "p",
+              "text": "C’est souvent avec le recul que la gratitude commence."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Vivez ce que vous voyez."
+            },
+            {
+              "t": "p",
+              "text": "Voir ne suffit pas. Paul a dit aux Colossiens d’être reconnaissants et de tout faire au nom du Seigneur Jésus. David nous a invités à venir devant Dieu avec des louanges."
+            },
+            {
+              "t": "verse",
+              "ref": "Colossians 3:15–17",
+              "show": "Colossiens 3:15–17",
+              "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 100:4",
+              "show": "Psaumes 100:4",
+              "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
+            },
+            {
+              "t": "p",
+              "text": "Les personnes reconnaissantes veulent devenir de meilleures personnes."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Jonas rend grâces du fond de l’abîme",
+        "ref": "Jonah 2:7–9",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Jonas a fui devant Dieu. Il s’est retrouvé dans le ventre d’un grand poisson, sans issue. Et là, il s’est repenti et est revenu."
+          },
+          {
+            "t": "quote",
+            "text": "Quand mon âme était abattue au dedans de moi, Je me suis souvenu de l'Éternel, Et ma prière est parvenue jusqu'à toi, Dans ton saint temple. Ceux qui s'attachent à de vaines idoles Éloignent d'eux la miséricorde. Pour moi, je t'offrirai des sacrifices avec un cri d'actions de grâces, J'accomplirai les vœux que j'ai faits: Le salut vient de l'Éternel."
+          },
+          {
+            "t": "p",
+            "text": "L’action de grâces de Jonas est venue avant sa délivrance. Il s’est souvenu de Dieu, et il a rendu grâces alors qu’il était encore dans l’obscurité. La gratitude peut être le premier pas du retour."
+          }
+        ],
+        "show": "Jonas 2:7–9"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, choisissez une bénédiction par jour cette semaine et regardez-la de près. Remarquez d’où elle vient. Deuxièmement, quand vous vous sentez découragé, demandez à Dieu : « Quelle aide ai-je manquée ? » Troisièmement, dites merci en personne à quelqu’un avant la fin de la semaine."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Dieu nous voit et nous aime. Je sais que, lorsque je rends grâces, je Le vois plus clairement. Je sais que Jésus-Christ a tout donné pour nous. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Une paire de lunettes",
+      "invitations": [
+        "Je vous invite à choisir une bénédiction par jour cette semaine et à la regarder de près.",
+        "Je vous invite à demander à Dieu : « Quelle aide ai-je manquée ? » quand vous vous sentez découragé.",
+        "Je vous invite à dire merci en personne à quelqu’un avant la fin de la semaine."
+      ],
+      "blessings": [
+        "Vous verrez d’où viennent vos bénédictions.",
+        "Le découragement perdra son emprise.",
+        "Quelqu’un sera encouragé."
+      ],
+      "closingVerse": {
+        "ref": "2 Nephi 4:16",
+        "text": "Voici, mon âme fait ses délices des choses du Seigneur, et mon cœur médite continuellement les choses que j’ai vues et entendues.",
+        "show": "2 Néphi 4:16"
+      }
+    },
+    {
+      "n": 4,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Certaines familles gardent un bocal sur le comptoir de la cuisine. Chaque jour, quelqu’un écrit une bonne chose sur un petit papier et le glisse dedans. À la fin de l’année, ils les lisent tous."
+        },
+        {
+          "t": "p",
+          "text": "Ce bocal est un petit acte de gratitude. Aujourd’hui, j’aimerais parler de la raison pour laquelle Dieu veut que nous soyons reconnaissants, et de ce que cela fait pour nous."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Nous devons à Dieu plus que nous ne pouvons rendre. Il nous demande de rendre grâces, et cette habitude nous change. Elle nous aide à nous souvenir. Elle nous affermit dans les moments difficiles. Elle nous oriente vers le Sauveur. Et elle façonne notre façon de traiter les autres."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La dette que nous ne pouvons pas rembourser."
+            },
+            {
+              "t": "p",
+              "text": "Le roi Benjamin a enseigné que, même si nous rendions à Dieu toutes nos actions de grâces, nous Lui serions encore redevables. Chaque souffle est un prêt de sa part. C’est pourquoi le Seigneur dit : remerciez-Le en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:20–21",
+              "show": "Mosiah 2:20–21",
+              "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 59:7",
+              "show": "Doctrine et Alliances 59:7",
+              "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « O How Great the Plan of Our God! » (titre original anglais) à la conférence générale d’octobre 2016."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que nous sommes entourés d’une richesse étonnante de lumière et de vérité, et il se demande si nous apprécions vraiment ce que nous avons."
+            },
+            {
+              "t": "p",
+              "text": "Nous avons plus que nous ne le remarquons."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le don qui a réglé la dette."
+            },
+            {
+              "t": "p",
+              "text": "Un don pèse plus que tous les autres. Paul l’a appelé inexprimable. Alma a dit que nous devrions vivre chaque jour dans l’action de grâces pour les miséricordes de Dieu."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 9:15",
+              "show": "2 Corinthiens 9:15",
+              "text": "Grâces soient rendues à Dieu pour son don ineffable!"
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 34:38",
+              "show": "Alma 34:38",
+              "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
+            },
+            {
+              "t": "p",
+              "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
+            },
+            {
+              "t": "p",
+              "text": "Il n’a pas fait demi-tour. Cela mérite toute une vie de remerciements."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Gardez une trace dans votre cœur."
+            },
+            {
+              "t": "p",
+              "text": "Nous oublions si vite. Jacob nous a demandé de nous souvenir des paroles de Dieu, de prier le jour et de rendre grâces la nuit. David a dit à son âme de n’oublier aucun des bienfaits du Seigneur."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 9:52",
+              "show": "2 Néphi 9:52",
+              "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 103:1–2",
+              "show": "Psaumes 103:1–2",
+              "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
+            },
+            {
+              "t": "p",
+              "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
+            },
+            {
+              "t": "p",
+              "text": "Une trace écrite aide le cœur à se souvenir."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Des remerciements aussi sur les pages difficiles."
+            },
+            {
+              "t": "p",
+              "text": "Le bocal contient des papiers des jours faciles et des jours difficiles. Paul a dit de rendre grâces en toutes choses. Le Seigneur a dit à ses saints d’être consolés et de rendre grâces en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "1 Thessalonians 5:18",
+              "show": "1 Thessaloniciens 5:18",
+              "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 98:1",
+              "show": "Doctrine et Alliances 98:1",
+              "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+            },
+            {
+              "t": "p",
+              "text": "Les jours difficiles recèlent de petites miséricordes. Nous pouvons aussi les noter."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Ce que le bocal montre à la fin de l’année."
+            },
+            {
+              "t": "p",
+              "text": "Quand nous relisons les papiers plus tard, nous voyons un schéma. Le Seigneur a dit que ceux qui sont reconnaissants seront rendus glorieux. Paul a dit que toutes choses concourent au bien de ceux qui aiment Dieu."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 78:19",
+              "show": "Doctrine et Alliances 78:19",
+              "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
+            },
+            {
+              "t": "verse",
+              "ref": "Romans 8:28",
+              "show": "Romains 8:28",
+              "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+            },
+            {
+              "t": "p",
+              "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
+            },
+            {
+              "t": "p",
+              "text": "Ce schéma montre un Dieu qui était attentif."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Reconnaissants en paroles et en actes."
+            },
+            {
+              "t": "p",
+              "text": "La gratitude ne reste pas dans un bocal. Paul a dit aux Colossiens d’être reconnaissants et de tout faire au nom du Seigneur Jésus. David a dit d’entrer dans ses portes avec des louanges."
+            },
+            {
+              "t": "verse",
+              "ref": "Colossians 3:15–17",
+              "show": "Colossiens 3:15–17",
+              "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 100:4",
+              "show": "Psaumes 100:4",
+              "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
+            },
+            {
+              "t": "p",
+              "text": "La gratitude passe du cœur aux mains."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Jésus rend grâces avant de nourrir la foule",
+        "ref": "John 6:11",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une foule avait faim. Les disciples avaient cinq pains et deux petits poissons. Jésus-Christ a fait quelque chose avant de les nourrir."
+          },
+          {
+            "t": "quote",
+            "text": "Jésus prit les pains, rendit grâces, et les distribua à ceux qui étaient assis; il leur donna de même des poissons, autant qu'ils en voulurent."
+          },
+          {
+            "t": "p",
+            "text": "Il a d’abord rendu grâces. Il n’a pas attendu d’avoir en abondance. Il a rendu grâces pour ce qu’Il avait, et cela a suffi pour tous. La gratitude peut transformer un peu en assez."
+          }
+        ],
+        "show": "Jean 6:11"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, commencez un bocal de gratitude cette semaine. Ajoutez un papier chaque jour. Deuxièmement, lisez-les à voix haute avec votre famille un dimanche. Troisièmement, quand vous recevez un peu, remerciez Dieu avant de demander davantage."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Dieu entend nos remerciements. Je sais qu’Il donne plus que nous ne le remarquons. Je sais que Jésus-Christ a donné sa vie pour nous, et j’en suis reconnaissant. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un bocal de gratitude",
+      "invitations": [
+        "Je vous invite à commencer un bocal de gratitude cette semaine et à y ajouter un papier chaque jour.",
+        "Je vous invite à lire les papiers à voix haute avec votre famille le dimanche.",
+        "Je vous invite à remercier Dieu pour un peu avant de demander davantage."
+      ],
+      "blessings": [
+        "La gratitude deviendra une habitude.",
+        "Votre famille se rapprochera.",
+        "Vous découvrirez que vous avez plus que vous ne le pensiez."
+      ],
+      "closingVerse": {
+        "ref": "Psalms 103:11-13",
+        "text": "Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions. Comme un père a compassion de ses enfants, L'Éternel a compassion de ceux qui le craignent.",
+        "show": "Psaumes 103:11–13"
+      }
+    },
+    {
+      "n": 5,
+      "opening": [
+        {
+          "t": "p",
+          "text": "À une table bien mise, quelqu’un a fait un effort. La nourriture est chaude. Les assiettes sont disposées. Avant de manger, beaucoup de familles font une pause pour rendre grâces. Cette pause est petite, mais elle dit quelque chose. Elle dit que nous savons d’où vient le repas."
+        },
+        {
+          "t": "p",
+          "text": "J’aimerais parler de cette pause et de la vie avec un cœur reconnaissant."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Dieu est le donateur de tout ce que nous avons. Il demande notre gratitude, et Il a donné son Fils pour nous. Quand nous nous souvenons, nous grandissons. Quand nous rendons grâces dans les épreuves, nous trouvons de l’aide. Et avec le temps, la gratitude façonne notre façon de vivre et de servir."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quelqu’un a préparé la table."
+            },
+            {
+              "t": "p",
+              "text": "Le roi Benjamin a enseigné que Dieu nous a faits, nous garde en vie et nous soutient à chaque instant. Nous ne pourrons jamais Le rembourser. Pourtant, le Seigneur nous demande de Le remercier en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:20–21",
+              "show": "Mosiah 2:20–21",
+              "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 59:7",
+              "show": "Doctrine et Alliances 59:7",
+              "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Le président Dieter F. Uchtdorf, deuxième conseiller dans la Première Présidence, a donné cet enseignement dans son discours « O How Great the Plan of Our God! » (titre original anglais) à la conférence générale d’octobre 2016."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que nous sommes entourés d’une richesse étonnante de lumière et de vérité, et il se demande si nous apprécions vraiment ce que nous avons."
+            },
+            {
+              "t": "p",
+              "text": "Nous avons plus que nous ne le remarquons."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La part la plus coûteuse du repas."
+            },
+            {
+              "t": "p",
+              "text": "Le meilleur don est venu au plus haut prix. Paul l’a appelé inexprimable. Alma nous a demandé de vivre chaque jour dans l’action de grâces pour les miséricordes et les bénédictions de Dieu."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 9:15",
+              "show": "2 Corinthiens 9:15",
+              "text": "Grâces soient rendues à Dieu pour son don ineffable!"
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 34:38",
+              "show": "Alma 34:38",
+              "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
+            },
+            {
+              "t": "p",
+              "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
+            },
+            {
+              "t": "p",
+              "text": "Il l’a payé en entier. Notre gratitude est le moins que nous puissions offrir."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Faire une pause et se souvenir."
+            },
+            {
+              "t": "p",
+              "text": "Une bénédiction sur le repas est une manière de se souvenir. Jacob nous a demandé de rendre grâces à Dieu chaque nuit. David a dit à son âme de ne pas oublier ses bienfaits."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 9:52",
+              "show": "2 Néphi 9:52",
+              "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 103:1–2",
+              "show": "Psaumes 103:1–2",
+              "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
+            },
+            {
+              "t": "p",
+              "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
+            },
+            {
+              "t": "p",
+              "text": "Une petite pause peut faire grandir une grande foi."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Rendre grâces quand la table est vide."
+            },
+            {
+              "t": "p",
+              "text": "Certaines périodes sont maigres. Les Écritures nous appellent pourtant à rendre grâces. Paul a dit de rendre grâces en toutes choses. Le Seigneur a dit à ses amis d’être consolés et de rendre grâces en toutes choses."
+            },
+            {
+              "t": "verse",
+              "ref": "1 Thessalonians 5:18",
+              "show": "1 Thessaloniciens 5:18",
+              "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 98:1",
+              "show": "Doctrine et Alliances 98:1",
+              "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
+            },
+            {
+              "t": "p",
+              "text": "L’aide est souvent là avant que nous la voyions."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Pourquoi le repas a été préparé."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur a dit que ceux qui sont reconnaissants seront rendus glorieux. Paul a dit que toutes choses concourent au bien de ceux qui aiment Dieu. Il se peut que nous ne voyions pas aujourd’hui le tableau complet. Souvent, nous le voyons plus tard."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 78:19",
+              "show": "Doctrine et Alliances 78:19",
+              "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
+            },
+            {
+              "t": "verse",
+              "ref": "Romans 8:28",
+              "show": "Romains 8:28",
+              "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
+            },
+            {
+              "t": "p",
+              "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
+            },
+            {
+              "t": "p",
+              "text": "Un jour, nous verrons peut-être toute la table, et nous dirons merci."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quitter la table changé."
+            },
+            {
+              "t": "p",
+              "text": "La gratitude devrait nous renvoyer meilleurs que nous ne sommes entrés. Paul a dit aux Colossiens d’être reconnaissants et de tout faire au nom du Seigneur Jésus. David a dit d’entrer dans ses portes avec des louanges."
+            },
+            {
+              "t": "verse",
+              "ref": "Colossians 3:15–17",
+              "show": "Colossiens 3:15–17",
+              "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
+            },
+            {
+              "t": "verse",
+              "ref": "Psalm 100:4",
+              "show": "Psaumes 100:4",
+              "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
+            },
+            {
+              "t": "p",
+              "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
+            },
+            {
+              "t": "p",
+              "text": "Un cœur reconnaissant veut faire mieux."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "La famille de Léhi rend grâces",
+        "ref": "1 Nephi 5:8–9",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Les fils de Léhi étaient retournés à Jérusalem chercher les plaques d’airain. Leur mère, Sariah, craignait qu’ils soient perdus. Puis ils sont revenus."
+          },
+          {
+            "t": "quote",
+            "text": "Et elle parla, disant: Maintenant je sais avec certitude que le Seigneur a commandé à mon mari de fuir dans le désert; oui, et je sais aussi avec certitude que le Seigneur a protégé mes fils, et les a délivrés des mains de Laban, et leur a donné du pouvoir pour leur permettre d’accomplir ce que le Seigneur leur a commandé. Et c’est dans ce genre de langage qu’elle parla. Et il arriva qu’ils se réjouirent extrêmement et offrirent des sacrifices et des holocaustes au Seigneur; et ils rendirent grâces au Dieu d’Israël."
+          },
+          {
+            "t": "p",
+            "text": "D’abord, ils ont rendu grâces. Ensuite, ils ont sondé les Écritures. La gratitude est venue avant l’étape suivante. Elle a préparé leur cœur à apprendre."
+          }
+        ],
+        "show": "1 Néphi 5:8–9"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, faites une pause avant un repas chaque jour et rendez grâces avec sincérité. Soyez précis. Deuxièmement, écrivez un court mot de remerciement à Dieu, en énumérant ce que vous avez reçu ce mois-ci. Troisièmement, cherchez une personne à servir cette semaine, comme manière de montrer votre gratitude."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Dieu est le donateur de tout bon don. Je sais qu’un cœur reconnaissant trouve la paix. Je sais que Jésus-Christ vit et nous aime. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Une table avec une bénédiction",
+      "invitations": [
+        "Je vous invite à faire une pause avant un repas chaque jour et à rendre grâces avec sincérité et de façon précise.",
+        "Je vous invite à écrire un court mot de remerciement à Dieu, en énumérant ce que vous avez reçu ce mois-ci.",
+        "Je vous invite à chercher une personne à servir cette semaine, comme manière de montrer votre gratitude."
+      ],
+      "blessings": [
+        "Votre gratitude deviendra réelle et précise.",
+        "Vous verrez les miséricordes du mois.",
+        "Le service approfondira votre gratitude."
+      ],
+      "closingVerse": {
+        "ref": "Mosiah 2:17",
+        "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu.",
+        "show": "Mosiah 2:17"
+      }
     }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Tout ce que nous avons de bon vient de Dieu. Il nous demande de rendre grâces, et pas seulement pour les grandes choses. La gratitude nous ouvre les yeux sur ses dons. Elle nous élève dans les moments difficiles. Elle nous rapproche du Sauveur. Et elle nous pousse à mieux vivre. Un cœur reconnaissant est un cœur heureux."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Tout ce que nous avons vient de Lui."
-      },
-      {
-       "t": "p",
-       "text": "Le roi Benjamin a enseigné à son peuple que, même s’il rendait à Dieu toutes ses actions de grâces, il lui serait encore redevable. Il nous crée, nous conserve et nous prête le souffle à chaque instant. Et le Seigneur nous a commandé de Le remercier en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:20–21",
-       "show": "Mosiah 2:20–21",
-       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 59:7",
-       "show": "Doctrine et Alliances 59:7",
-       "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley a dit ceci. C’est imprimé dans Teachings of Gordon B. Hinckley, page 216. C’est un livre, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que les enfants grandiront avec un sens de la reconnaissance, après avoir entendu leurs parents exprimer dans la prière leur gratitude pour des bénédictions grandes et petites. Ils grandiront avec la foi en le Dieu vivant."
-      },
-      {
-       "t": "p",
-       "text": "La gratitude pour les petites choses reste de la gratitude."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous Le remercions surtout pour son Fils."
-      },
-      {
-       "t": "p",
-       "text": "Paul a appelé le Sauveur le don inexprimable de Dieu. Alma a enseigné que nous devons vivre chaque jour dans l’action de grâces pour les nombreuses miséricordes et bénédictions que Dieu nous accorde. La plus grande est l’expiation."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 9:15",
-       "show": "2 Corinthiens 9:15",
-       "text": "Grâces soient rendues à Dieu pour son don ineffable!"
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 34:38",
-       "show": "Alma 34:38",
-       "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
-      },
-      {
-       "t": "p",
-       "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
-      },
-      {
-       "t": "p",
-       "text": "Notre plus profonde gratitude revient à Jésus-Christ."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La gratitude grandit quand nous nous souvenons."
-      },
-      {
-       "t": "p",
-       "text": "Il est facile d’oublier ce que nous avons reçu. Jacob, frère de Néphi, a rappelé au peuple de se souvenir des paroles de Dieu, de prier le jour et de rendre grâces la nuit. David a dit à son âme de n’oublier aucun des bienfaits du Seigneur."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 9:52",
-       "show": "2 Néphi 9:52",
-       "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 103:1–2",
-       "show": "Psaumes 103:1–2",
-       "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
-      },
-      {
-       "t": "p",
-       "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
-      },
-      {
-       "t": "p",
-       "text": "Quand nous cherchons la main de Dieu, nous la trouvons."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous rendons grâces en toute circonstance."
-      },
-      {
-       "t": "p",
-       "text": "C’est plus difficile. Paul a dit : rendez grâces en toutes choses, car c’est la volonté de Dieu. Le Seigneur a dit aux saints, en un temps difficile, d’être consolés, de se réjouir et de rendre grâces en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "1 Thessalonians 5:18",
-       "show": "1 Thessaloniciens 5:18",
-       "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 98:1",
-       "show": "Doctrine et Alliances 98:1",
-       "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
-      },
-      {
-       "t": "p",
-       "text": "La gratitude ne nie pas les difficultés. Elle y voit aussi de l’aide."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La gratitude apporte des bénédictions."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur a dit que celui qui reçoit toutes choses avec reconnaissance sera rendu glorieux. Paul a enseigné que toutes choses concourent au bien de ceux qui aiment Dieu. En regardant en arrière, nous voyons souvent combien c’était vrai."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 78:19",
-       "show": "Doctrine et Alliances 78:19",
-       "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
-      },
-      {
-       "t": "verse",
-       "ref": "Romans 8:28",
-       "show": "Romains 8:28",
-       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
-      },
-      {
-       "t": "p",
-       "text": "Certains remerciements ne viennent que lorsque nous regardons en arrière."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La gratitude façonne notre façon de vivre."
-      },
-      {
-       "t": "p",
-       "text": "Paul a dit aux Colossiens de laisser la paix de Dieu régner dans leur cœur et d’être reconnaissants. Quoi que nous fassions, nous le faisons au nom de Jésus-Christ, en rendant grâces. David a dit d’entrer dans ses portes avec des louanges."
-      },
-      {
-       "t": "verse",
-       "ref": "Colossians 3:15–17",
-       "show": "Colossiens 3:15–17",
-       "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 100:4",
-       "show": "Psaumes 100:4",
-       "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
-      },
-      {
-       "t": "p",
-       "text": "Un cœur reconnaissant veut Le suivre."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Un lépreux revient rendre grâces",
-    "ref": "Luke 17:11–19",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Dix lépreux ont crié à Jésus-Christ pour obtenir miséricorde. Il les a tous guéris. Mais un seul est revenu."
-     },
-     {
-      "t": "quote",
-      "text": "Jésus, se rendant à Jérusalem, passait entre la Samarie et la Galilée. Comme il entrait dans un village, dix lépreux vinrent à sa rencontre. Se tenant à distance, ils élevèrent la voix, et dirent: Jésus, maître, aie pitié de nous! Dès qu'il les eut vus, il leur dit: Allez vous montrer aux sacrificateurs. Et, pendant qu'ils y allaient, il arriva qu'ils furent guéris. L'un d'eux, se voyant guéri, revint sur ses pas, glorifiant Dieu à haute voix. Il tomba sur sa face aux pieds de Jésus, et lui rendit grâces. C'était un Samaritain. Jésus, prenant la parole, dit: Les dix n'ont-ils pas été guéris? Et les neuf autres, où sont-ils? Ne s'est-il trouvé que cet étranger pour revenir et donner gloire à Dieu? Puis il lui dit: Lève-toi, va; ta foi t'a sauvé."
-     },
-     {
-      "t": "p",
-      "text": "Neuf ont été guéris. Un a été rendu entier. La gratitude a fait plus que ce qu’une bénédiction pouvait faire. Elle a transformé un homme guéri en un homme changé."
-     }
-    ],
-    "show": "Luc 17:11–19"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, écrivez cette semaine une lettre de remerciement, et envoyez-la. Choisissez quelqu’un qui vous a aidé. Deuxièmement, chaque soir, nommez trois choses dont vous êtes reconnaissant. Dites-les dans votre prière. Troisièmement, remerciez le Sauveur avec vos propres mots, pour une chose précise qu’Il a faite pour vous."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que tout ce qui est bon vient de Dieu. Je sais que la gratitude rend mon cœur léger. Je sais que Jésus-Christ est le plus grand don qui nous ait été fait. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Une lettre de remerciement jamais envoyée",
-   "invitations": [
-    "Je vous invite à écrire cette semaine une lettre de remerciement et à l’envoyer à quelqu’un qui vous a aidé.",
-    "Je vous invite à nommer chaque soir trois choses dont vous êtes reconnaissant et à les dire dans votre prière.",
-    "Je vous invite à remercier le Sauveur avec vos propres mots pour une chose précise qu’Il a faite pour vous."
-   ],
-   "blessings": [
-    "Quelqu’un se sentira apprécié.",
-    "Vous commencerez à remarquer davantage de bénédictions.",
-    "Votre amour pour le Sauveur s’approfondira."
-   ],
-   "closingVerse": {
-    "ref": "Nehemiah 8:10",
-    "text": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Éternel sera votre force.",
-    "show": "Néhémie 8:10"
-   }
-  },
-  {
-   "n": 2,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Imaginez que vous ouvriez votre garde-manger et le voyiez bien garni. Vous n’y penseriez guère. Mais si l’on vous disait qu’un voisin l’a rempli gratuitement, vous ressentiriez autre chose. Vous voudriez dire merci."
-    },
-    {
-     "t": "p",
-     "text": "Nous vivons dans un garde-manger bien garni. Dieu l’a rempli. J’aimerais parler de la gratitude."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Notre Père qui est aux cieux nous donne tout ce que nous avons. On nous demande de Le remercier, toujours. Le plus grand don est son Fils. La gratitude grandit quand nous remarquons, et elle grandit aussi dans les moments difficiles. Une personne reconnaissante en est changée. Elle vit plus près du Sauveur."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le garde-manger a été rempli par Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Le roi Benjamin a rappelé à son peuple que Dieu l’a créé, le conserve de jour en jour et lui prête le souffle. Même s’il rendait toutes ses actions de grâces, il lui serait encore redevable. C’est pourquoi le Seigneur commande : remercie le Seigneur ton Dieu en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:20–21",
-       "show": "Mosiah 2:20–21",
-       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 59:7",
-       "show": "Doctrine et Alliances 59:7",
-       "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley a dit ceci. C’est imprimé dans Teachings of Gordon B. Hinckley, page 216. C’est un livre, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que les enfants grandiront avec un sens de la reconnaissance, après avoir entendu leurs parents exprimer dans la prière leur gratitude pour des bénédictions grandes et petites. Ils grandiront avec la foi en le Dieu vivant."
-      },
-      {
-       "t": "p",
-       "text": "Un foyer reconnaissant élève des enfants reconnaissants."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le meilleur don sur l’étagère."
-      },
-      {
-       "t": "p",
-       "text": "De tous les dons de Dieu, il y en a un qui se distingue. Paul l’a appelé inexprimable. Alma nous a enseigné à vivre chaque jour dans l’action de grâces pour les miséricordes et les bénédictions que nous recevons."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 9:15",
-       "show": "2 Corinthiens 9:15",
-       "text": "Grâces soient rendues à Dieu pour son don ineffable!"
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 34:38",
-       "show": "Alma 34:38",
-       "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
-      },
-      {
-       "t": "p",
-       "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
-      },
-      {
-       "t": "p",
-       "text": "Il a tout donné. Nous pouvons donner nos remerciements."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Regardez dans le garde-manger."
-      },
-      {
-       "t": "p",
-       "text": "Nous oublions ce qui est déjà là. Jacob a enseigné au peuple à se souvenir des paroles de Dieu, à prier le jour et à rendre grâces la nuit. David a dit à son âme de ne pas oublier aucun de ses bienfaits."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 9:52",
-       "show": "2 Néphi 9:52",
-       "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 103:1–2",
-       "show": "Psaumes 103:1–2",
-       "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
-      },
-      {
-       "t": "p",
-       "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
-      },
-      {
-       "t": "p",
-       "text": "Plus nous regardons, plus nous voyons."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Même quand les étagères semblent vides."
-      },
-      {
-       "t": "p",
-       "text": "Rendre grâces quand tout va bien est facile. Paul a dit de rendre grâces en toutes choses. Le Seigneur a dit à ses saints, en un temps d’épreuve, de laisser leur cœur être consolé et de rendre grâces en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "1 Thessalonians 5:18",
-       "show": "1 Thessaloniciens 5:18",
-       "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 98:1",
-       "show": "Doctrine et Alliances 98:1",
-       "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
-      },
-      {
-       "t": "p",
-       "text": "Même les jours maigres, on peut trouver de l’aide."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Un cœur reconnaissant reçoit davantage."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur a dit que celui qui reçoit toutes choses avec reconnaissance sera rendu glorieux. Paul a enseigné que toutes choses concourent au bien de ceux qui aiment Dieu. Souvent, nous ne le voyons que plus tard."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 78:19",
-       "show": "Doctrine et Alliances 78:19",
-       "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
-      },
-      {
-       "t": "verse",
-       "ref": "Romans 8:28",
-       "show": "Romains 8:28",
-       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
-      },
-      {
-       "t": "p",
-       "text": "Plus tard, nous voyons que le garde-manger avait été rempli pour une raison."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La reconnaissance devient notre manière de vivre."
-      },
-      {
-       "t": "p",
-       "text": "Paul a écrit aux Colossiens de laisser la paix de Dieu régner dans leur cœur et d’être reconnaissants. David a dit : entrez dans ses portes avec des louanges."
-      },
-      {
-       "t": "verse",
-       "ref": "Colossians 3:15–17",
-       "show": "Colossiens 3:15–17",
-       "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 100:4",
-       "show": "Psaumes 100:4",
-       "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
-      },
-      {
-       "t": "p",
-       "text": "La gratitude mène au changement."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Paul et Silas chantent en prison",
-    "ref": "Acts 16:25–26",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Paul et Silas avaient été battus et jetés en prison. Leurs pieds étaient pris dans des ceps. Il était minuit. Qu’ont-ils fait ?"
-     },
-     {
-      "t": "quote",
-      "text": "Vers le milieu de la nuit, Paul et Silas priaient et chantaient les louanges de Dieu, et les prisonniers les entendaient. Tout à coup il se fit un grand tremblement de terre, en sorte que les fondements de la prison furent ébranlés; au même instant, toutes les portes s'ouvrirent, et les liens de tous les prisonniers furent rompus."
-     },
-     {
-      "t": "p",
-      "text": "Ils ont loué Dieu dans le pire endroit et à la pire heure. Leur gratitude ne dépendait pas du décor. Elle dépendait de qui est Dieu. Quand nous rendons grâces dans les moments sombres, nous faisons de la place à la lumière."
-     }
-    ],
-    "show": "Actes 16:25–26"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, faites une « liste du garde-manger » de dix bénédictions que vous négligez d’ordinaire. Incluez les petites. Deuxièmement, remerciez Dieu pour une chose difficile qui vous a appris quelque chose. Troisièmement, rendez grâces à voix haute lors de votre prochain repas en famille. Laissez chacun partager une chose."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Dieu nous a bénis plus que nous ne pouvons compter. Je sais que la gratitude m’ouvre les yeux sur sa main. Je sais que Jésus-Christ est son plus grand don. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un garde-manger bien garni",
-   "invitations": [
-    "Je vous invite à faire une liste de dix bénédictions que vous négligez d’ordinaire, y compris les petites.",
-    "Je vous invite à remercier Dieu pour une chose difficile qui vous a appris quelque chose.",
-    "Je vous invite à rendre grâces à voix haute lors de votre prochain repas en famille et à laisser chacun partager une chose."
-   ],
-   "blessings": [
-    "Vous verrez combien vous avez reçu.",
-    "Les choses difficiles prendront un sens nouveau.",
-    "Votre famille partagera la gratitude."
-   ],
-   "closingVerse": {
-    "ref": "Lamentations 3:21-23",
-    "text": "Voici ce que je veux repasser en mon cœur, Ce qui me donnera de l'espérance. Les bontés de l'Éternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme; Elles se renouvellent chaque matin. Oh! que ta fidélité est grande!",
-    "show": "Lamentations 3:21–23"
-   }
-  },
-  {
-   "n": 3,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Une paire de lunettes ne change pas ce qui est devant vous. Elle change la netteté avec laquelle vous le voyez. La gratitude agit de la même façon."
-    },
-    {
-     "t": "p",
-     "text": "Les bénédictions ont toujours été là. Quand nous mettons des yeux reconnaissants, nous commençons à les voir. Aujourd’hui, je veux parler de la gratitude comme manière de voir."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Dieu nous donne la vie, le souffle et son Fils. Il nous demande de Le remercier. Quand nous le faisons, nous voyons plus clairement. Nous remarquons sa main dans les bons jours comme dans les difficiles. Nous nous rapprochons de Jésus-Christ. Et nous commençons à vivre d’une manière qui montre ce que nous ressentons."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Voyez d’où tout vient."
-      },
-      {
-       "t": "p",
-       "text": "Le roi Benjamin a dit que Dieu nous a faits et nous soutient d’un instant à l’autre. Rien de ce que nous avons n’est vraiment venu de nous seuls. Alors le Seigneur nous demande une chose simple : Le remercier en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:20–21",
-       "show": "Mosiah 2:20–21",
-       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 59:7",
-       "show": "Doctrine et Alliances 59:7",
-       "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley a dit ceci. C’est imprimé dans Teachings of Gordon B. Hinckley, page 216. C’est un livre, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que les enfants grandiront avec un sens de la reconnaissance, après avoir entendu leurs parents exprimer dans la prière leur gratitude pour des bénédictions grandes et petites. Ils grandiront avec la foi en le Dieu vivant."
-      },
-      {
-       "t": "p",
-       "text": "Les enfants apprennent la reconnaissance en l’entendant."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Voyez le plus grand don."
-      },
-      {
-       "t": "p",
-       "text": "Paul trouvait à peine les mots pour ce que Dieu nous a donné en son Fils. Il l’a appelé inexprimable. Alma nous a demandé de vivre chaque jour dans l’action de grâces pour les miséricordes de Dieu."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 9:15",
-       "show": "2 Corinthiens 9:15",
-       "text": "Grâces soient rendues à Dieu pour son don ineffable!"
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 34:38",
-       "show": "Alma 34:38",
-       "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
-      },
-      {
-       "t": "p",
-       "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
-      },
-      {
-       "t": "p",
-       "text": "Le Sauveur n’a pas fait demi-tour. Nous pouvons nous tourner vers Lui avec reconnaissance."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Voyez ce que vous avez oublié."
-      },
-      {
-       "t": "p",
-       "text": "La mémoire s’efface. C’est pourquoi on nous dit de nous souvenir. Jacob nous a demandé de rendre grâces chaque nuit. David a dit à son âme de bénir le Seigneur et de n’oublier aucun de ses bienfaits."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 9:52",
-       "show": "2 Néphi 9:52",
-       "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 103:1–2",
-       "show": "Psaumes 103:1–2",
-       "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
-      },
-      {
-       "t": "p",
-       "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
-      },
-      {
-       "t": "p",
-       "text": "Se souvenir est une habitude spirituelle."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Voyez l’aide dans les moments difficiles."
-      },
-      {
-       "t": "p",
-       "text": "Il faut plus d’efforts pour être reconnaissant quand la vie est lourde. Pourtant, les Écritures n’omettent pas les jours difficiles. Paul a dit de rendre grâces en toutes choses. Le Seigneur a dit à ses amis éprouvés d’être consolés et de rendre grâces en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "1 Thessalonians 5:18",
-       "show": "1 Thessaloniciens 5:18",
-       "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 98:1",
-       "show": "Doctrine et Alliances 98:1",
-       "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
-      },
-      {
-       "t": "p",
-       "text": "La gratitude n’efface pas l’épreuve. Elle nous montre qui nous aide à la traverser."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Voyez le but plus tard."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur a dit que ceux qui sont reconnaissants seront rendus glorieux. Paul a dit que toutes choses concourent au bien. Nous ne voyons souvent pas comment sur le moment. Mais nous pouvons regarder en arrière."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 78:19",
-       "show": "Doctrine et Alliances 78:19",
-       "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
-      },
-      {
-       "t": "verse",
-       "ref": "Romans 8:28",
-       "show": "Romains 8:28",
-       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
-      },
-      {
-       "t": "p",
-       "text": "C’est souvent avec le recul que la gratitude commence."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Vivez ce que vous voyez."
-      },
-      {
-       "t": "p",
-       "text": "Voir ne suffit pas. Paul a dit aux Colossiens d’être reconnaissants et de tout faire au nom du Seigneur Jésus. David nous a invités à venir devant Dieu avec des louanges."
-      },
-      {
-       "t": "verse",
-       "ref": "Colossians 3:15–17",
-       "show": "Colossiens 3:15–17",
-       "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 100:4",
-       "show": "Psaumes 100:4",
-       "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
-      },
-      {
-       "t": "p",
-       "text": "Les personnes reconnaissantes veulent devenir de meilleures personnes."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jonas rend grâces du fond de l’abîme",
-    "ref": "Jonah 2:7–9",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Jonas a fui devant Dieu. Il s’est retrouvé dans le ventre d’un grand poisson, sans issue. Et là, il s’est repenti et est revenu."
-     },
-     {
-      "t": "quote",
-      "text": "Quand mon âme était abattue au dedans de moi, Je me suis souvenu de l'Éternel, Et ma prière est parvenue jusqu'à toi, Dans ton saint temple. Ceux qui s'attachent à de vaines idoles Éloignent d'eux la miséricorde. Pour moi, je t'offrirai des sacrifices avec un cri d'actions de grâces, J'accomplirai les vœux que j'ai faits: Le salut vient de l'Éternel."
-     },
-     {
-      "t": "p",
-      "text": "L’action de grâces de Jonas est venue avant sa délivrance. Il s’est souvenu de Dieu, et il a rendu grâces alors qu’il était encore dans l’obscurité. La gratitude peut être le premier pas du retour."
-     }
-    ],
-    "show": "Jonas 2:7–9"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, choisissez une bénédiction par jour cette semaine et regardez-la de près. Remarquez d’où elle vient. Deuxièmement, quand vous vous sentez découragé, demandez à Dieu : « Quelle aide ai-je manquée ? » Troisièmement, dites merci en personne à quelqu’un avant la fin de la semaine."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Dieu nous voit et nous aime. Je sais que, lorsque je rends grâces, je Le vois plus clairement. Je sais que Jésus-Christ a tout donné pour nous. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Une paire de lunettes",
-   "invitations": [
-    "Je vous invite à choisir une bénédiction par jour cette semaine et à la regarder de près.",
-    "Je vous invite à demander à Dieu : « Quelle aide ai-je manquée ? » quand vous vous sentez découragé.",
-    "Je vous invite à dire merci en personne à quelqu’un avant la fin de la semaine."
-   ],
-   "blessings": [
-    "Vous verrez d’où viennent vos bénédictions.",
-    "Le découragement perdra son emprise.",
-    "Quelqu’un sera encouragé."
-   ],
-   "closingVerse": {
-    "ref": "2 Nephi 4:16",
-    "text": "Voici, mon âme fait ses délices des choses du Seigneur, et mon cœur médite continuellement les choses que j’ai vues et entendues.",
-    "show": "2 Néphi 4:16"
-   }
-  },
-  {
-   "n": 4,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Certaines familles gardent un bocal sur le comptoir de la cuisine. Chaque jour, quelqu’un écrit une bonne chose sur un petit papier et le glisse dedans. À la fin de l’année, ils les lisent tous."
-    },
-    {
-     "t": "p",
-     "text": "Ce bocal est un petit acte de gratitude. Aujourd’hui, j’aimerais parler de la raison pour laquelle Dieu veut que nous soyons reconnaissants, et de ce que cela fait pour nous."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Nous devons à Dieu plus que nous ne pouvons rendre. Il nous demande de rendre grâces, et cette habitude nous change. Elle nous aide à nous souvenir. Elle nous affermit dans les moments difficiles. Elle nous oriente vers le Sauveur. Et elle façonne notre façon de traiter les autres."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La dette que nous ne pouvons pas rembourser."
-      },
-      {
-       "t": "p",
-       "text": "Le roi Benjamin a enseigné que, même si nous rendions à Dieu toutes nos actions de grâces, nous Lui serions encore redevables. Chaque souffle est un prêt de sa part. C’est pourquoi le Seigneur dit : remerciez-Le en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:20–21",
-       "show": "Mosiah 2:20–21",
-       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 59:7",
-       "show": "Doctrine et Alliances 59:7",
-       "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley a dit ceci. C’est imprimé dans Teachings of Gordon B. Hinckley, page 216. C’est un livre, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que les enfants grandiront avec un sens de la reconnaissance, après avoir entendu leurs parents exprimer dans la prière leur gratitude pour des bénédictions grandes et petites. Ils grandiront avec la foi en le Dieu vivant."
-      },
-      {
-       "t": "p",
-       "text": "Les parents peuvent commencer par une simple prière."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le don qui a réglé la dette."
-      },
-      {
-       "t": "p",
-       "text": "Un don pèse plus que tous les autres. Paul l’a appelé inexprimable. Alma a dit que nous devrions vivre chaque jour dans l’action de grâces pour les miséricordes de Dieu."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 9:15",
-       "show": "2 Corinthiens 9:15",
-       "text": "Grâces soient rendues à Dieu pour son don ineffable!"
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 34:38",
-       "show": "Alma 34:38",
-       "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
-      },
-      {
-       "t": "p",
-       "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
-      },
-      {
-       "t": "p",
-       "text": "Il n’a pas fait demi-tour. Cela mérite toute une vie de remerciements."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Gardez une trace dans votre cœur."
-      },
-      {
-       "t": "p",
-       "text": "Nous oublions si vite. Jacob nous a demandé de nous souvenir des paroles de Dieu, de prier le jour et de rendre grâces la nuit. David a dit à son âme de n’oublier aucun des bienfaits du Seigneur."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 9:52",
-       "show": "2 Néphi 9:52",
-       "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 103:1–2",
-       "show": "Psaumes 103:1–2",
-       "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
-      },
-      {
-       "t": "p",
-       "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
-      },
-      {
-       "t": "p",
-       "text": "Une trace écrite aide le cœur à se souvenir."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Des remerciements aussi sur les pages difficiles."
-      },
-      {
-       "t": "p",
-       "text": "Le bocal contient des papiers des jours faciles et des jours difficiles. Paul a dit de rendre grâces en toutes choses. Le Seigneur a dit à ses saints d’être consolés et de rendre grâces en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "1 Thessalonians 5:18",
-       "show": "1 Thessaloniciens 5:18",
-       "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 98:1",
-       "show": "Doctrine et Alliances 98:1",
-       "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
-      },
-      {
-       "t": "p",
-       "text": "Les jours difficiles recèlent de petites miséricordes. Nous pouvons aussi les noter."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Ce que le bocal montre à la fin de l’année."
-      },
-      {
-       "t": "p",
-       "text": "Quand nous relisons les papiers plus tard, nous voyons un schéma. Le Seigneur a dit que ceux qui sont reconnaissants seront rendus glorieux. Paul a dit que toutes choses concourent au bien de ceux qui aiment Dieu."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 78:19",
-       "show": "Doctrine et Alliances 78:19",
-       "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
-      },
-      {
-       "t": "verse",
-       "ref": "Romans 8:28",
-       "show": "Romains 8:28",
-       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
-      },
-      {
-       "t": "p",
-       "text": "Ce schéma montre un Dieu qui était attentif."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Reconnaissants en paroles et en actes."
-      },
-      {
-       "t": "p",
-       "text": "La gratitude ne reste pas dans un bocal. Paul a dit aux Colossiens d’être reconnaissants et de tout faire au nom du Seigneur Jésus. David a dit d’entrer dans ses portes avec des louanges."
-      },
-      {
-       "t": "verse",
-       "ref": "Colossians 3:15–17",
-       "show": "Colossiens 3:15–17",
-       "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 100:4",
-       "show": "Psaumes 100:4",
-       "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
-      },
-      {
-       "t": "p",
-       "text": "La gratitude passe du cœur aux mains."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus rend grâces avant de nourrir la foule",
-    "ref": "John 6:11",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Une foule avait faim. Les disciples avaient cinq pains et deux petits poissons. Jésus-Christ a fait quelque chose avant de les nourrir."
-     },
-     {
-      "t": "quote",
-      "text": "Jésus prit les pains, rendit grâces, et les distribua à ceux qui étaient assis; il leur donna de même des poissons, autant qu'ils en voulurent."
-     },
-     {
-      "t": "p",
-      "text": "Il a d’abord rendu grâces. Il n’a pas attendu d’avoir en abondance. Il a rendu grâces pour ce qu’Il avait, et cela a suffi pour tous. La gratitude peut transformer un peu en assez."
-     }
-    ],
-    "show": "Jean 6:11"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, commencez un bocal de gratitude cette semaine. Ajoutez un papier chaque jour. Deuxièmement, lisez-les à voix haute avec votre famille un dimanche. Troisièmement, quand vous recevez un peu, remerciez Dieu avant de demander davantage."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Dieu entend nos remerciements. Je sais qu’Il donne plus que nous ne le remarquons. Je sais que Jésus-Christ a donné sa vie pour nous, et j’en suis reconnaissant. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un bocal de gratitude",
-   "invitations": [
-    "Je vous invite à commencer un bocal de gratitude cette semaine et à y ajouter un papier chaque jour.",
-    "Je vous invite à lire les papiers à voix haute avec votre famille le dimanche.",
-    "Je vous invite à remercier Dieu pour un peu avant de demander davantage."
-   ],
-   "blessings": [
-    "La gratitude deviendra une habitude.",
-    "Votre famille se rapprochera.",
-    "Vous découvrirez que vous avez plus que vous ne le pensiez."
-   ],
-   "closingVerse": {
-    "ref": "Psalms 103:11-13",
-    "text": "Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions. Comme un père a compassion de ses enfants, L'Éternel a compassion de ceux qui le craignent.",
-    "show": "Psaumes 103:11–13"
-   }
-  },
-  {
-   "n": 5,
-   "opening": [
-    {
-     "t": "p",
-     "text": "À une table bien mise, quelqu’un a fait un effort. La nourriture est chaude. Les assiettes sont disposées. Avant de manger, beaucoup de familles font une pause pour rendre grâces. Cette pause est petite, mais elle dit quelque chose. Elle dit que nous savons d’où vient le repas."
-    },
-    {
-     "t": "p",
-     "text": "J’aimerais parler de cette pause et de la vie avec un cœur reconnaissant."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Dieu est le donateur de tout ce que nous avons. Il demande notre gratitude, et Il a donné son Fils pour nous. Quand nous nous souvenons, nous grandissons. Quand nous rendons grâces dans les épreuves, nous trouvons de l’aide. Et avec le temps, la gratitude façonne notre façon de vivre et de servir."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quelqu’un a préparé la table."
-      },
-      {
-       "t": "p",
-       "text": "Le roi Benjamin a enseigné que Dieu nous a faits, nous garde en vie et nous soutient à chaque instant. Nous ne pourrons jamais Le rembourser. Pourtant, le Seigneur nous demande de Le remercier en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:20–21",
-       "show": "Mosiah 2:20–21",
-       "text": "Je vous dis, mes frères, que si vous exprimiez tous les remerciements et toutes les louanges que votre âme tout entière a le pouvoir de posséder, à ce Dieu qui vous a créés, et vous a gardés et préservés, et a fait que vous vous réjouissiez, et vous a accordé de vivre en paix les uns avec les autres — Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 59:7",
-       "show": "Doctrine et Alliances 59:7",
-       "text": "Tu remercieras le Seigneur, ton Dieu, en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley a dit ceci. C’est imprimé dans Teachings of Gordon B. Hinckley, page 216. C’est un livre, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que les enfants grandiront avec un sens de la reconnaissance, après avoir entendu leurs parents exprimer dans la prière leur gratitude pour des bénédictions grandes et petites. Ils grandiront avec la foi en le Dieu vivant."
-      },
-      {
-       "t": "p",
-       "text": "Un foyer reconnaissant fait grandir des personnes reconnaissantes."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La part la plus coûteuse du repas."
-      },
-      {
-       "t": "p",
-       "text": "Le meilleur don est venu au plus haut prix. Paul l’a appelé inexprimable. Alma nous a demandé de vivre chaque jour dans l’action de grâces pour les miséricordes et les bénédictions de Dieu."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 9:15",
-       "show": "2 Corinthiens 9:15",
-       "text": "Grâces soient rendues à Dieu pour son don ineffable!"
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 34:38",
-       "show": "Alma 34:38",
-       "text": "que vous ne combattiez plus le Saint-Esprit, mais que vous le receviez et preniez sur vous le nom du Christ; que vous vous humiliiez jusqu’à la poussière, et adoriez Dieu, en quelque lieu que vous vous trouviez, en esprit et en vérité; et que vous viviez quotidiennement dans les actions de grâces pour les miséricordes et les nombreuses bénédictions qu’il vous accorde."
-      },
-      {
-       "t": "p",
-       "text": "Le président Thomas S. Monson a dit ceci dans son discours « At Parting » (titre original anglais) à la conférence générale d’avril 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné qu’au dernier moment, le Sauveur aurait pu faire demi-tour. Mais Il ne l’a pas fait. Il est descendu au-dessous de toutes choses afin de sauver toutes choses. Ce faisant, Il nous a donné la vie au-delà de cette existence mortelle et nous a rachetés de la Chute d’Adam. Le président Monson a exprimé sa reconnaissance envers le Sauveur jusqu’au plus profond de son âme. Il a dit que le Sauveur nous a enseigné comment vivre et comment mourir, et qu’Il a assuré notre salut."
-      },
-      {
-       "t": "p",
-       "text": "Il l’a payé en entier. Notre gratitude est le moins que nous puissions offrir."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Faire une pause et se souvenir."
-      },
-      {
-       "t": "p",
-       "text": "Une bénédiction sur le repas est une manière de se souvenir. Jacob nous a demandé de rendre grâces à Dieu chaque nuit. David a dit à son âme de ne pas oublier ses bienfaits."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 9:52",
-       "show": "2 Néphi 9:52",
-       "text": "Voici, mes frères bien-aimés, souvenez-vous des paroles de votre Dieu; priez-le continuellement le jour, et rendez grâces à son saint nom la nuit. Que votre cœur se réjouisse."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 103:1–2",
-       "show": "Psaumes 103:1–2",
-       "text": "De David. Mon âme, bénis l'Éternel! Que tout ce qui est en moi bénisse son saint nom! Mon âme, bénis l'Éternel, Et n'oublie aucun de ses bienfaits!"
-      },
-      {
-       "t": "p",
-       "text": "Le président Henry B. Eyring, de la Première Présidence, a dit ceci dans son discours « O Remember, Remember » (titre original anglais) à la conférence générale d’octobre 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné que bien plus que de la gratitude avait commencé à grandir dans son cœur. Son témoignage a grandi. Il est devenu de plus en plus certain que notre Père céleste entend et exauce les prières. Il a ressenti plus de gratitude pour l’adoucissement et l’affinement qui viennent de l’expiation du Sauveur Jésus-Christ. Et il a eu davantage confiance que le Saint-Esprit peut nous rappeler toutes choses, même celles que nous n’avions pas remarquées ou auxquelles nous n’avions pas prêté attention quand elles sont arrivées."
-      },
-      {
-       "t": "p",
-       "text": "Une petite pause peut faire grandir une grande foi."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Rendre grâces quand la table est vide."
-      },
-      {
-       "t": "p",
-       "text": "Certaines périodes sont maigres. Les Écritures nous appellent pourtant à rendre grâces. Paul a dit de rendre grâces en toutes choses. Le Seigneur a dit à ses amis d’être consolés et de rendre grâces en toutes choses."
-      },
-      {
-       "t": "verse",
-       "ref": "1 Thessalonians 5:18",
-       "show": "1 Thessaloniciens 5:18",
-       "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 98:1",
-       "show": "Doctrine et Alliances 98:1",
-       "text": "En vérité, je vous le dis, mes amis, ne craignez pas; que votre cœur soit réconforté; oui, réjouissez-vous à jamais et rendez grâces en toutes choses."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Pray Always » (titre original anglais) à la conférence générale d’octobre 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que, au cours d’une journée, nous remarquons des occasions où nous aurions normalement tendance à parler durement, et nous ne le faisons pas, ou bien où nous serions enclins à la colère, et nous ne le sommes pas. Nous discernons l’aide et la force du ciel et nous reconnaissons humblement les réponses à notre prière. Même à ce moment de reconnaissance, nous offrons une prière silencieuse de gratitude."
-      },
-      {
-       "t": "p",
-       "text": "L’aide est souvent là avant que nous la voyions."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Pourquoi le repas a été préparé."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur a dit que ceux qui sont reconnaissants seront rendus glorieux. Paul a dit que toutes choses concourent au bien de ceux qui aiment Dieu. Il se peut que nous ne voyions pas aujourd’hui le tableau complet. Souvent, nous le voyons plus tard."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 78:19",
-       "show": "Doctrine et Alliances 78:19",
-       "text": "Et celui qui reçoit tout avec gratitude sera rendu glorieux, et les choses de cette terre lui seront ajoutées, et ce, au centuple, oui, davantage."
-      },
-      {
-       "t": "verse",
-       "ref": "Romans 8:28",
-       "show": "Romains 8:28",
-       "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a écrit ceci dans son article « Education for Real Life » (titre original anglais), paru dans l’Ensign d’octobre 2002. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que notre vie est soigneusement surveillée. Le Seigneur sait à la fois ce qu’Il aura besoin que nous fassions et ce que nous aurons besoin de savoir. Il est bon et Il sait tout. Nous pouvons donc nous attendre avec confiance à ce qu’Il nous ait préparé des occasions d’apprendre en vue du service que nous rendrons. Nous ne reconnaîtrons pas parfaitement ces occasions. Mais quand nous mettons les choses spirituelles en premier dans notre vie, nous serons bénis de nous sentir dirigés vers certains apprentissages et nous serons motivés à travailler davantage. Nous reconnaîtrons plus tard que notre capacité de servir a augmenté, et nous en serons reconnaissants."
-      },
-      {
-       "t": "p",
-       "text": "Un jour, nous verrons peut-être toute la table, et nous dirons merci."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quitter la table changé."
-      },
-      {
-       "t": "p",
-       "text": "La gratitude devrait nous renvoyer meilleurs que nous ne sommes entrés. Paul a dit aux Colossiens d’être reconnaissants et de tout faire au nom du Seigneur Jésus. David a dit d’entrer dans ses portes avec des louanges."
-      },
-      {
-       "t": "verse",
-       "ref": "Colossians 3:15–17",
-       "show": "Colossiens 3:15–17",
-       "text": "Et que la paix de Christ, à laquelle vous avez été appelés pour former un seul corps, règne dans vos cœurs. Et soyez reconnaissants. Que la parole de Christ habite parmi vous abondamment; instruisez-vous et exhortez-vous les uns les autres en toute sagesse, par des psaumes, par des hymnes, par des cantiques spirituels, chantant à Dieu dans vos cœurs sous l'inspiration de la grâce. Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père."
-      },
-      {
-       "t": "verse",
-       "ref": "Psalm 100:4",
-       "show": "Psaumes 100:4",
-       "text": "Entrez dans ses portes avec des louanges, Dans ses parvis avec des cantiques! Célébrez-le, bénissez son nom!"
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Divine Gift of Repentance » (titre original anglais) à la conférence générale d’octobre 2011."
-      },
-      {
-       "t": "p",
-       "text": "Il a témoigné avec gratitude que les souffrances incompréhensibles, la mort et la Résurrection de notre Seigneur amènent la condition du repentir. Le don divin du repentir est la clé du bonheur ici-bas et dans l’au-delà. Avec les paroles du Sauveur, avec une profonde humilité et beaucoup d’amour, il a invité tout le monde à se repentir, car le royaume des cieux est proche. Il sait qu’en acceptant cette invitation, nous trouverons la joie maintenant et pour toujours."
-      },
-      {
-       "t": "p",
-       "text": "Un cœur reconnaissant veut faire mieux."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il s’est senti reconnaissant envers Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "La famille de Léhi rend grâces",
-    "ref": "1 Nephi 5:8–9",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Les fils de Léhi étaient retournés à Jérusalem chercher les plaques d’airain. Leur mère, Sariah, craignait qu’ils soient perdus. Puis ils sont revenus."
-     },
-     {
-      "t": "quote",
-      "text": "Et elle parla, disant: Maintenant je sais avec certitude que le Seigneur a commandé à mon mari de fuir dans le désert; oui, et je sais aussi avec certitude que le Seigneur a protégé mes fils, et les a délivrés des mains de Laban, et leur a donné du pouvoir pour leur permettre d’accomplir ce que le Seigneur leur a commandé. Et c’est dans ce genre de langage qu’elle parla. Et il arriva qu’ils se réjouirent extrêmement et offrirent des sacrifices et des holocaustes au Seigneur; et ils rendirent grâces au Dieu d’Israël."
-     },
-     {
-      "t": "p",
-      "text": "D’abord, ils ont rendu grâces. Ensuite, ils ont sondé les Écritures. La gratitude est venue avant l’étape suivante. Elle a préparé leur cœur à apprendre."
-     }
-    ],
-    "show": "1 Néphi 5:8–9"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, faites une pause avant un repas chaque jour et rendez grâces avec sincérité. Soyez précis. Deuxièmement, écrivez un court mot de remerciement à Dieu, en énumérant ce que vous avez reçu ce mois-ci. Troisièmement, cherchez une personne à servir cette semaine, comme manière de montrer votre gratitude."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Dieu est le donateur de tout bon don. Je sais qu’un cœur reconnaissant trouve la paix. Je sais que Jésus-Christ vit et nous aime. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Une table avec une bénédiction",
-   "invitations": [
-    "Je vous invite à faire une pause avant un repas chaque jour et à rendre grâces avec sincérité et de façon précise.",
-    "Je vous invite à écrire un court mot de remerciement à Dieu, en énumérant ce que vous avez reçu ce mois-ci.",
-    "Je vous invite à chercher une personne à servir cette semaine, comme manière de montrer votre gratitude."
-   ],
-   "blessings": [
-    "Votre gratitude deviendra réelle et précise.",
-    "Vous verrez les miséricordes du mois.",
-    "Le service approfondira votre gratitude."
-   ],
-   "closingVerse": {
-    "ref": "Mosiah 2:17",
-    "text": "Et voici, je vous dis ces choses afin que vous appreniez la sagesse; afin que vous appreniez que lorsque vous êtes au service de vos semblables, vous êtes simplement au service de votre Dieu.",
-    "show": "Mosiah 2:17"
-   }
-  }
- ],
- "sources": {
-  "leaderQuotes": [
-   {
-    "Point": "1",
-    "Speaker": "Président Gordon B. Hinckley",
-    "Talk": "Teachings of Gordon B. Hinckley, 216 (livre)",
-    "Source": "Livre, et non un discours de conférence"
-   },
-   {
-    "Point": "2",
-    "Speaker": "Président Thomas S. Monson",
-    "Talk": "« At Parting » (titre original anglais)",
-    "Source": "Conférence générale d’avril 2011 (Ensign, mai 2011, 114)"
-   },
-   {
-    "Point": "3",
-    "Speaker": "Président Henry B. Eyring",
-    "Talk": "« O Remember, Remember » (titre original anglais)",
-    "Source": "Conférence générale d’octobre 2007 (Ensign ou Liahona, nov. 2007, 67)"
-   },
-   {
-    "Point": "4",
-    "Speaker": "Elder David A. Bednar",
-    "Talk": "« Pray Always » (titre original anglais)",
-    "Source": "Conférence générale d’octobre 2008 (Ensign ou Liahona, nov. 2008, 41–42)"
-   },
-   {
-    "Point": "5",
-    "Speaker": "Elder Henry B. Eyring",
-    "Talk": "« Education for Real Life » (titre original anglais)",
-    "Source": "Ensign, oct. 2002, 18–19 (article de magazine, et non un discours de conférence)"
-   },
-   {
-    "Point": "6",
-    "Speaker": "Elder D. Todd Christofferson",
-    "Talk": "« The Divine Gift of Repentance » (titre original anglais)",
-    "Source": "Conférence générale d’octobre 2011 (Ensign ou Liahona, nov. 2011, 41)"
-   }
   ],
-  "stories": [
-   {
-    "Version": "1",
-    "Analogy": "Une lettre de remerciement jamais envoyée",
-    "Story": "Un lépreux revient rendre grâces",
-    "Reference": "Luc 17:11–19"
-   },
-   {
-    "Version": "2",
-    "Analogy": "Un garde-manger bien garni",
-    "Story": "Paul et Silas chantent en prison",
-    "Reference": "Actes 16:25–26"
-   },
-   {
-    "Version": "3",
-    "Analogy": "Une paire de lunettes",
-    "Story": "Jonas rend grâces du fond de l’abîme",
-    "Reference": "Jonas 2:7–9"
-   },
-   {
-    "Version": "4",
-    "Analogy": "Un bocal de gratitude",
-    "Story": "Jésus rend grâces avant de nourrir la foule",
-    "Reference": "Jean 6:11"
-   },
-   {
-    "Version": "5",
-    "Analogy": "Une table avec une bénédiction",
-    "Story": "La famille de Léhi rend grâces",
-    "Reference": "1 Néphi 5:8–9"
-   }
-  ],
-  "verses": "Mosiah 2:20–21; Doctrine et Alliances 59:7; 2 Corinthiens 9:15; Alma 34:38; 2 Néphi 9:52; Psalm 103:1–2; 1 Thessaloniciens 5:18; Doctrine et Alliances 98:1; Doctrine et Alliances 78:19; Romains 8:28; Colossiens 3:15–17; Psalm 100:4."
- },
- "structure": [
-  "Ouverture et salutation",
-  "Message central",
-  "Fondement scripturaire",
-  "Enseignements des prophètes",
-  "Expérience à l’appui",
-  "Application pratique",
-  "Invitation à agir",
-  "Témoignage personnel",
-  "Bénédictions promises",
-  "Conclusion"
- ]
+  "sources": {
+    "leaderQuotes": [
+      {
+        "Point": "1",
+        "Speaker": "Président Gordon B. Hinckley",
+        "Talk": "Teachings of Gordon B. Hinckley, 216 (livre)",
+        "Source": "Livre, et non un discours de conférence"
+      },
+      {
+        "Point": "2",
+        "Speaker": "Président Thomas S. Monson",
+        "Talk": "« At Parting » (titre original anglais)",
+        "Source": "Conférence générale d’avril 2011 (Ensign, mai 2011, 114)"
+      },
+      {
+        "Point": "3",
+        "Speaker": "Président Henry B. Eyring",
+        "Talk": "« O Remember, Remember » (titre original anglais)",
+        "Source": "Conférence générale d’octobre 2007 (Ensign ou Liahona, nov. 2007, 67)"
+      },
+      {
+        "Point": "4",
+        "Speaker": "Elder David A. Bednar",
+        "Talk": "« Pray Always » (titre original anglais)",
+        "Source": "Conférence générale d’octobre 2008 (Ensign ou Liahona, nov. 2008, 41–42)"
+      },
+      {
+        "Point": "5",
+        "Speaker": "Elder Henry B. Eyring",
+        "Talk": "« Education for Real Life » (titre original anglais)",
+        "Source": "Ensign, oct. 2002, 18–19 (article de magazine, et non un discours de conférence)"
+      },
+      {
+        "Point": "6",
+        "Speaker": "Elder D. Todd Christofferson",
+        "Talk": "« The Divine Gift of Repentance » (titre original anglais)",
+        "Source": "Conférence générale d’octobre 2011 (Ensign ou Liahona, nov. 2011, 41)"
+      }
+    ],
+    "stories": [
+      {
+        "Version": "1",
+        "Analogy": "Une lettre de remerciement jamais envoyée",
+        "Story": "Un lépreux revient rendre grâces",
+        "Reference": "Luc 17:11–19"
+      },
+      {
+        "Version": "2",
+        "Analogy": "Un garde-manger bien garni",
+        "Story": "Paul et Silas chantent en prison",
+        "Reference": "Actes 16:25–26"
+      },
+      {
+        "Version": "3",
+        "Analogy": "Une paire de lunettes",
+        "Story": "Jonas rend grâces du fond de l’abîme",
+        "Reference": "Jonas 2:7–9"
+      },
+      {
+        "Version": "4",
+        "Analogy": "Un bocal de gratitude",
+        "Story": "Jésus rend grâces avant de nourrir la foule",
+        "Reference": "Jean 6:11"
+      },
+      {
+        "Version": "5",
+        "Analogy": "Une table avec une bénédiction",
+        "Story": "La famille de Léhi rend grâces",
+        "Reference": "1 Néphi 5:8–9"
+      }
+    ],
+    "verses": "Mosiah 2:20–21; Doctrine et Alliances 59:7; 2 Corinthiens 9:15; Alma 34:38; 2 Néphi 9:52; Psalm 103:1–2; 1 Thessaloniciens 5:18; Doctrine et Alliances 98:1; Doctrine et Alliances 78:19; Romains 8:28; Colossiens 3:15–17; Psalm 100:4."
+  },
+  "structure": [
+    "Ouverture et salutation",
+    "Message central",
+    "Fondement scripturaire",
+    "Enseignements des prophètes",
+    "Expérience à l’appui",
+    "Application pratique",
+    "Invitation à agir",
+    "Témoignage personnel",
+    "Bénédictions promises",
+    "Conclusion"
+  ]
 }

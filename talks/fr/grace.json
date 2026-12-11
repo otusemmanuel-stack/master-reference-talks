@@ -1,1573 +1,1573 @@
 {
- "schema": 2,
- "language": "fr",
- "id": "grace",
- "title": "La grâce",
- "phase": null,
- "order": null,
- "versions": [
-  {
-   "n": 1,
-   "opening": [
+  "schema": 2,
+  "language": "fr",
+  "id": "grace",
+  "title": "La grâce",
+  "phase": null,
+  "order": null,
+  "versions": [
     {
-     "t": "p",
-     "text": "Pensez au plus beau cadeau que vous ayez jamais reçu. C’était peut-être un vélo, un livre ou un manteau un jour de grand froid. L’avez-vous payé ? Probablement pas. Quelqu’un vous l’a donné parce qu’il vous aimait. Vous pouviez dire merci. Vous pouviez bien l’utiliser. Mais vous ne pouviez pas l’acheter, car alors ce ne serait plus un cadeau."
+      "n": 1,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Pensez au plus beau cadeau que vous ayez jamais reçu. C’était peut-être un vélo, un livre ou un manteau un jour de grand froid. L’avez-vous payé ? Probablement pas. Quelqu’un vous l’a donné parce qu’il vous aimait. Vous pouviez dire merci. Vous pouviez bien l’utiliser. Mais vous ne pouviez pas l’acheter, car alors ce ne serait plus un cadeau."
+        },
+        {
+          "t": "p",
+          "text": "La grâce est ainsi. C’est un don de Dieu, et elle vient par Jésus-Christ."
+        },
+        {
+          "t": "p",
+          "text": "J’aimerais parler de la grâce."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "La grâce est l’aide et la miséricorde que Dieu nous donne par son Fils. C’est un don. Nous ne pouvons pas la mériter. Mais nous ne la recevons pas non plus de façon passive. Nous venons au Christ, nous nous repentons, nous faisons des efforts, et sa grâce comble ce qui nous manque. Elle nous pardonne. Elle nous change. Elle nous fortifie quand nous sommes faibles. La grâce, c’est ainsi que nous rentrons à la maison."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La grâce est un don, et elle est pour tous."
+            },
+            {
+              "t": "p",
+              "text": "Paul a dit aux Éphésiens que nous sommes sauvés par la grâce, par la foi, et que c’est le don de Dieu. Il a aussi enseigné à Tite que la grâce de Dieu a été manifestée à tous les hommes. Personne n’est laissé de côté."
+            },
+            {
+              "t": "verse",
+              "ref": "Ephesians 2:8–9",
+              "show": "Éphésiens 2:8–9",
+              "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
+            },
+            {
+              "t": "verse",
+              "ref": "Titus 2:11",
+              "show": "Tite 2:11",
+              "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
+            },
+            {
+              "t": "p",
+              "text": "Sa grâce est pour tous. Cela vous inclut."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous ne pouvons pas la mériter."
+            },
+            {
+              "t": "p",
+              "text": "Nous devons faire de bonnes œuvres. Mais aucune quantité de bonnes œuvres ne peut payer ce que le Sauveur a fait. Le roi Benjamin a dit que, même si nous servions Dieu de toute notre âme, nous serions encore des serviteurs inutiles. Nous Lui devons tout. Et Léhi a enseigné à son fils Jacob que nul ne peut demeurer en la présence de Dieu si ce n’est par les mérites, la miséricorde et la grâce du saint Messie."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:21",
+              "show": "Mosiah 2:21",
+              "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:8",
+              "show": "2 Néphi 2:8",
+              "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit cet enseignement dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
+            },
+            {
+              "t": "p",
+              "text": "Ce n’est pas une mauvaise nouvelle. C’est la raison pour laquelle nous avons besoin de Lui, et la raison pour laquelle nous pouvons avoir de l’espérance."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La grâce couvre ce que nous ne pouvons pas réparer."
+            },
+            {
+              "t": "p",
+              "text": "Chacun de nous fait des erreurs. Certaines sont petites. D’autres sont lourdes. Nous ne pouvons pas les défaire par nous-mêmes. Mais Néphi a enseigné que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Nous faisons notre part. Nous venons au Christ et nous faisons des efforts. Et sa grâce fait ce que nous ne pouvons pas."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 25:23",
+              "show": "2 Néphi 25:23",
+              "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
+            },
+            {
+              "t": "verse",
+              "ref": "Moroni 10:32",
+              "show": "Moroni 10:32",
+              "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit cet enseignement dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Sans la grâce, nous serions perdus. Avec elle, nous pouvons rentrer à la maison."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La grâce nous change."
+            },
+            {
+              "t": "p",
+              "text": "La grâce ne fait pas que pardonner. Elle nous change aussi. Le peuple du roi Benjamin a dit que l’Esprit avait produit un grand changement dans son cœur. Il n’avait plus de disposition à faire le mal, mais à faire continuellement le bien. Alma a demandé aux gens de son temps s’ils avaient éprouvé ce même changement."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 5:2",
+              "show": "Mosiah 5:2",
+              "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 5:14",
+              "show": "Alma 5:14",
+              "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
+            },
+            {
+              "t": "p",
+              "text": "La grâce ne nous laisse pas les mêmes. Elle nous rend nouveaux."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La grâce nous donne de la force dans notre faiblesse."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur a dit à Moroni qu’Il donne de la faiblesse aux hommes afin qu’ils soient humbles. Et s’ils viennent à Lui avec foi, Il rendra fortes les choses qui sont faibles. Paul a entendu la même chose. Quand il a demandé au Seigneur d’être soulagé, le Seigneur a répondu que sa grâce suffisait."
+            },
+            {
+              "t": "verse",
+              "ref": "Ether 12:27",
+              "show": "Éther 12:27",
+              "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 12:9",
+              "show": "2 Corinthiens 12:9",
+              "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
+            },
+            {
+              "t": "p",
+              "text": "Frère Tad R. Callister a donné cet enseignement dans son discours « The Atonement of Jesus Christ » (titre original anglais) à la conférence générale d’avril 2019."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’en raison de son expiation, le Sauveur dispose de pouvoirs habilitants, parfois appelés grâce, qui peuvent nous aider à surmonter nos faiblesses et nos imperfections et à devenir plus semblables à Lui."
+            },
+            {
+              "t": "p",
+              "text": "La grâce n’est pas seulement une sortie de difficulté. C’est la force de la traverser."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La grâce allège notre fardeau et nous relève un pas à la fois."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur invite tous ceux qui sont fatigués à venir à Lui. Il offre du repos. Il a aussi montré, dans sa propre vie, que la croissance se fait un pas à la fois. Jean a dit qu’Il est allé de grâce en grâce jusqu’à ce qu’Il reçoive une plénitude. Nous pouvons suivre ce modèle nous aussi."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 93:12–13",
+              "show": "Doctrine et Alliances 93:12–13",
+              "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
+            },
+            {
+              "t": "verse",
+              "ref": "Matthew 11:28–30",
+              "show": "Matthieu 11:28–30",
+              "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+            },
+            {
+              "t": "p",
+              "text": "Frère Bradley R. Wilcox, deuxième conseiller dans la présidence générale des Jeunes Gens, a donné cet enseignement dans son discours « Worthiness Is Not Flawlessness » (titre original anglais) à la conférence générale d’octobre 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, lorsque nous avons l’impression d’avoir échoué trop de fois pour continuer à essayer, nous devons nous souvenir que l’expiation du Christ et la grâce qu’elle rend possible sont réelles."
+            },
+            {
+              "t": "p",
+              "text": "Nous n’avons pas à tout porter. Nous pouvons Le laisser nous aider."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Le fils prodigue",
+        "ref": "Luke 15:20–24",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un jeune homme avait quitté la maison et gaspillé ce qu’il avait reçu. Quand il a enfin décidé de revenir, il avait prévu de demander à être un serviteur. Mais il n’a jamais pu finir son discours."
+          },
+          {
+            "t": "quote",
+            "text": "Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa. Le fils lui dit: Mon père, j'ai péché contre le ciel et contre toi, je ne suis plus digne d'être appelé ton fils. Mais le père dit à ses serviteurs: Apportez vite la plus belle robe, et l'en revêtez; mettez-lui un anneau au doigt, et des souliers aux pieds. Amenez le veau gras, et tuez-le. Mangeons et réjouissons-nous; car mon fils que voici était mort, et il est revenu à la vie; il était perdu, et il est retrouvé. Et ils commencèrent à se réjouir."
+          },
+          {
+            "t": "p",
+            "text": "Le fils n’a rien fait pour mériter la robe, l’anneau ou le festin. Il est seulement rentré. Le père l’a vu de loin et a couru. Voilà à quoi ressemble la grâce. Dieu court à notre rencontre quand nous nous tournons vers Lui."
+          }
+        ],
+        "show": "Luc 15:20–24"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, écrivez une chose que vous essayez de réparer par vous-même. Offrez-la au Seigneur dans la prière et demandez son aide. Deuxièmement, laissez quelqu’un vous faire un cadeau cette semaine, comme une gentillesse ou un compliment, et dites simplement merci. Exercez-vous à recevoir. Troisièmement, remerciez le Sauveur pour sa grâce, dans une prière ou lors de la Sainte-Cène."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que la grâce est réelle. Je sais que Jésus-Christ la donne librement à tous ceux qui viennent à Lui. Je sais que je ne peux pas me sauver moi-même, et que Lui le peut. Je sais que sa grâce me pardonne, me change et m’aide. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un don que l’on ne peut pas acheter",
+      "invitations": [
+        "Je vous invite à écrire une chose que vous essayez de réparer par vous-même et à l’offrir au Seigneur.",
+        "Je vous invite à laisser quelqu’un vous faire un cadeau cette semaine et à dire merci.",
+        "Je vous invite à remercier le Sauveur pour sa grâce dans la prière ou lors de la Sainte-Cène."
+      ],
+      "blessings": [
+        "Vous recevrez son aide.",
+        "Vous apprendrez à recevoir.",
+        "Votre gratitude grandira."
+      ],
+      "closingVerse": {
+        "ref": "Romans 8:38-39",
+        "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur.",
+        "show": "Romains 8:38–39"
+      }
     },
     {
-     "t": "p",
-     "text": "La grâce est ainsi. C’est un don de Dieu, et elle vient par Jésus-Christ."
+      "n": 2,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Imaginez-vous au bord d’un profond canyon. De l’autre côté se trouve l’endroit où vous voulez être. Vous cherchez un moyen de traverser. Vous ne pouvez pas sauter. Vous ne pouvez pas descendre puis remonter. Vous pouvez passer des années à chercher un passage. Mais alors quelqu’un vous montre un pont qui était déjà construit pour vous."
+        },
+        {
+          "t": "p",
+          "text": "Voilà une image de la grâce. Jésus-Christ a construit un pont au-dessus de ce que nous ne pouvions pas franchir. J’aimerais parler de ce que cela signifie pour nous."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "La grâce est l’aide divine qui nous vient par Jésus-Christ. C’est un don. Nous ne pouvons pas mériter notre retour vers Dieu. Mais on nous demande de marcher sur le pont. Nous le faisons en croyant en Lui, en nous repentant et en Le suivant. Ce faisant, sa grâce nous pardonne, nous change et nous donne de la force."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le pont est ouvert à tous."
+            },
+            {
+              "t": "p",
+              "text": "Paul a écrit que la grâce est un don de Dieu, et non quelque chose que nous pouvons mériter et dont nous pouvons nous vanter. Il a aussi écrit que la grâce de Dieu a été manifestée à tous les hommes. Il n’y a personne pour qui le pont n’ait été construit."
+            },
+            {
+              "t": "verse",
+              "ref": "Ephesians 2:8–9",
+              "show": "Éphésiens 2:8–9",
+              "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
+            },
+            {
+              "t": "verse",
+              "ref": "Titus 2:11",
+              "show": "Tite 2:11",
+              "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a enseigné cela dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
+            },
+            {
+              "t": "p",
+              "text": "Il y a de la place sur le pont pour tout le monde."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous ne pouvions pas le construire nous-mêmes."
+            },
+            {
+              "t": "p",
+              "text": "Personne ne peut sauter le canyon. De la même façon, personne ne peut compenser ses propres péchés par de bonnes œuvres seules. Le roi Benjamin a enseigné que, même si nous donnions tout à Dieu, nous serions encore des serviteurs inutiles. Et Léhi a enseigné à son fils Jacob que nul ne peut venir en la présence de Dieu si ce n’est par les mérites, la miséricorde et la grâce du saint Messie."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:21",
+              "show": "Mosiah 2:21",
+              "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:8",
+              "show": "2 Néphi 2:8",
+              "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a enseigné cela dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
+            },
+            {
+              "t": "p",
+              "text": "C’est pourquoi nous avons besoin d’un Sauveur. Nous ne pouvons pas traverser seuls."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous marchons quand même."
+            },
+            {
+              "t": "p",
+              "text": "Un pont ne sert à rien si l’on refuse de s’y engager. Néphi a dit que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Nous faisons ce que nous pouvons. Nous venons au Christ. Nous aimons Dieu et nous nous refusons ce qui nous éloigne de Lui. Et sa grâce suffit pour ce qui reste."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 25:23",
+              "show": "2 Néphi 25:23",
+              "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
+            },
+            {
+              "t": "verse",
+              "ref": "Moroni 10:32",
+              "show": "Moroni 10:32",
+              "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a enseigné cela dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Nos pas comptent. Mais le pont est le sien."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Traverser nous change."
+            },
+            {
+              "t": "p",
+              "text": "Ceux qui traversent le canyon ne sont plus les mêmes de l’autre côté. La grâce change notre cœur. Le peuple du roi Benjamin a dit qu’il n’avait plus de disposition à faire le mal, mais à faire toujours le bien. Alma a demandé si nous avons éprouvé le même changement."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 5:2",
+              "show": "Mosiah 5:2",
+              "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 5:14",
+              "show": "Alma 5:14",
+              "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a enseigné cela dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
+            },
+            {
+              "t": "p",
+              "text": "La grâce n’est pas seulement un sauvetage. C’est une renaissance."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Il donne la force pour la marche."
+            },
+            {
+              "t": "p",
+              "text": "Le chemin pour traverser peut être long. Certains d’entre nous se sentent faibles. Le Seigneur a dit à Moroni qu’Il rendrait fortes les choses faibles pour ceux qui s’humilient et ont la foi. Il a dit à Paul que sa grâce suffisait. La force n’est pas la nôtre. Elle est donnée."
+            },
+            {
+              "t": "verse",
+              "ref": "Ether 12:27",
+              "show": "Éther 12:27",
+              "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 12:9",
+              "show": "2 Corinthiens 12:9",
+              "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
+            },
+            {
+              "t": "p",
+              "text": "Frère Tad R. Callister a donné cet enseignement dans son discours « The Atonement of Jesus Christ » (titre original anglais) à la conférence générale d’avril 2019."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’en raison de son expiation, le Sauveur dispose de pouvoirs habilitants, parfois appelés grâce, qui peuvent nous aider à surmonter nos faiblesses et nos imperfections et à devenir plus semblables à Lui."
+            },
+            {
+              "t": "p",
+              "text": "Nous pouvons prier pour recevoir de la force, et pas seulement pour être soulagés."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Il porte ce qui est trop lourd."
+            },
+            {
+              "t": "p",
+              "text": "Certains fardeaux sont trop lourds pour une seule personne. Le Sauveur a dit de venir à Lui si nous sommes fatigués, et qu’Il nous donnerait du repos. Jean a enseigné que le Sauveur Lui-même est allé de grâce en grâce. La croissance prend du temps. La grâce est là à chaque pas."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 93:12–13",
+              "show": "Doctrine et Alliances 93:12–13",
+              "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
+            },
+            {
+              "t": "verse",
+              "ref": "Matthew 11:28–30",
+              "show": "Matthieu 11:28–30",
+              "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+            },
+            {
+              "t": "p",
+              "text": "Frère Bradley R. Wilcox, deuxième conseiller dans la présidence générale des Jeunes Gens, a donné cet enseignement dans son discours « Worthiness Is Not Flawlessness » (titre original anglais) à la conférence générale d’octobre 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, lorsque nous avons l’impression d’avoir échoué trop de fois pour continuer à essayer, nous devons nous souvenir que l’expiation du Christ et la grâce qu’elle rend possible sont réelles."
+            },
+            {
+              "t": "p",
+              "text": "Sans délai. Nous n’avons pas besoin d’attendre d’aller mieux."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "La femme amenée à Jésus",
+        "ref": "John 8:7–11",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un groupe d’hommes ont amené une femme à Jésus. Ils voulaient Le piéger. Ils ont dit que la loi de Moïse demandait qu’elle soit lapidée. Jésus leur a répondu."
+          },
+          {
+            "t": "quote",
+            "text": "Comme ils continuaient à l'interroger, il se releva et leur dit: Que celui de vous qui est sans péché jette le premier la pierre contre elle. Et s'étant de nouveau baissé, il écrivait sur la terre. Quand ils entendirent cela, accusés par leur conscience, ils se retirèrent un à un, depuis les plus âgés jusqu'aux derniers; et Jésus resta seul avec la femme qui était là au milieu. Alors s'étant relevé, et ne voyant plus que la femme, Jésus lui dit: Femme, où sont ceux qui t'accusaient? Personne ne t'a-t-il condamnée? Elle répondit: Non, Seigneur. Et Jésus lui dit: Je ne te condamne pas non plus: va, et ne pèche plus."
+          },
+          {
+            "t": "p",
+            "text": "Le Sauveur n’a pas excusé le péché. Il a dit : « va, et ne pèche plus. » Mais Il ne l’a pas condamnée non plus. Il lui a donné un moyen d’avancer. Voilà la grâce. Elle nous rencontre là où nous sommes, et elle nous indique un meilleur chemin."
+          }
+        ],
+        "show": "Jean 8:7–11"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, pensez à l’endroit où vous vous sentez bloqué au bord d’un canyon. Dites-le au Seigneur. Demandez-Lui de vous montrer le premier pas. Deuxièmement, faites preuve de grâce envers quelqu’un cette semaine. Donnez à quelqu’un une seconde chance, ou laissez passer une petite offense. Troisièmement, remerciez le Sauveur pour le pont. Faites-le dans la prière, ou écrivez-le."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Jésus-Christ nous a ouvert un chemin. Je sais que sa grâce suffit. Je sais qu’Il ne condamne pas ceux qui viennent à Lui, mais leur donne un chemin pour avancer. Je sais qu’Il nous relève et nous change. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un pont au-dessus d’un canyon",
+      "invitations": [
+        "Je vous invite à dire au Seigneur où vous vous sentez bloqué et à demander le premier pas.",
+        "Je vous invite à donner à quelqu’un une seconde chance cette semaine.",
+        "Je vous invite à remercier le Sauveur pour le pont dans la prière."
+      ],
+      "blessings": [
+        "On vous montrera le pas suivant.",
+        "Vous ressentirez vous-même la miséricorde.",
+        "Votre cœur sera plus léger."
+      ],
+      "closingVerse": {
+        "ref": "Isaiah 1:18",
+        "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine.",
+        "show": "Ésaïe 1:18"
+      }
     },
     {
-     "t": "p",
-     "text": "J’aimerais parler de la grâce."
+      "n": 3,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Supposez que vous ayez une grosse dette, bien plus que vous ne pourrez jamais payer. Vous ne dormez pas la nuit. Vous savez que vous ne pouvez pas la régler. Puis un ami entre et dit : « Je l’ai payée. » Vous n’êtes pas soudain libre d’ignorer ce qui s’est passé. Mais vous êtes libre du poids. Et vous voulez faire quelque chose pour l’ami qui a payé."
+        },
+        {
+          "t": "p",
+          "text": "C’est proche de ce que Jésus-Christ a fait pour nous. Son don s’appelle la grâce. J’aimerais en parler aujourd’hui."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "La grâce est l’amour et la puissance de Dieu, donnés par Jésus-Christ. Nous ne pouvons pas la mériter, et nous ne pouvons pas nous en passer. Elle nous pardonne quand nous nous repentons. Elle nous aide à changer. Elle nous donne de la force quand nous sommes faibles. Nous répondons par la gratitude, par l’effort et par le désir de Le suivre."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "L’offre est pour chaque personne."
+            },
+            {
+              "t": "p",
+              "text": "Paul a enseigné que le salut vient par la grâce, par la foi, et que c’est un don. Il a aussi écrit que la grâce de Dieu a été manifestée à tous les hommes. Elle n’appartient pas à quelques-uns. C’est une porte ouverte."
+            },
+            {
+              "t": "verse",
+              "ref": "Ephesians 2:8–9",
+              "show": "Éphésiens 2:8–9",
+              "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
+            },
+            {
+              "t": "verse",
+              "ref": "Titus 2:11",
+              "show": "Tite 2:11",
+              "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
+            },
+            {
+              "t": "p",
+              "text": "Personne n’est exclu de l’offre."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La dette est trop grande pour nous."
+            },
+            {
+              "t": "p",
+              "text": "Si vous deviez plus que vous ne pourrez jamais rembourser, aucun plan de paiement n’aiderait. Le roi Benjamin a dit que nous serions des serviteurs inutiles même si nous donnions à Dieu notre âme tout entière. Léhi a enseigné à Jacob que nul ne peut demeurer en la présence de Dieu si ce n’est par les mérites, la miséricorde et la grâce du Messie."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:21",
+              "show": "Mosiah 2:21",
+              "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:8",
+              "show": "2 Néphi 2:8",
+              "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
+            },
+            {
+              "t": "p",
+              "text": "Cela peut paraître lourd. Mais c’est la première étape vers le soulagement."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous faisons tout ce que nous pouvons, et Il fait le reste."
+            },
+            {
+              "t": "p",
+              "text": "Si un ami paie notre dette, nous ne haussons pas les épaules en nous éloignant. Nous disons merci. Nous essayons de vivre autrement. Néphi a enseigné que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Et Moroni nous a invités à venir au Christ et à aimer Dieu de tout notre pouvoir. Alors, a-t-il dit, sa grâce nous suffit."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 25:23",
+              "show": "2 Néphi 25:23",
+              "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
+            },
+            {
+              "t": "verse",
+              "ref": "Moroni 10:32",
+              "show": "Moroni 10:32",
+              "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "La gratitude est la bonne réponse. Elle nous conduit à vivre autrement."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La grâce façonne ce que nous devenons."
+            },
+            {
+              "t": "p",
+              "text": "Une personne dont la dette a été payée se sent souvent différente. Plus légère. Plus reconnaissante. Le peuple du roi Benjamin l’a ressenti. Il a dit que l’Esprit avait produit un grand changement dans son cœur, et qu’il n’avait plus de disposition à faire le mal. Alma a demandé si nous avons éprouvé la même chose."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 5:2",
+              "show": "Mosiah 5:2",
+              "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 5:14",
+              "show": "Alma 5:14",
+              "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
+            },
+            {
+              "t": "p",
+              "text": "Le vrai don n’est pas seulement un compte effacé. C’est un cœur changé."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La grâce nous aide là où nous sommes faibles."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur a dit à Moroni qu’Il donne de la faiblesse aux hommes afin qu’ils se tournent vers Lui. S’ils s’humilient et ont la foi, Il rendra fortes les choses faibles. Paul a appris la même chose. Le Seigneur lui a dit que sa grâce suffisait."
+            },
+            {
+              "t": "verse",
+              "ref": "Ether 12:27",
+              "show": "Éther 12:27",
+              "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 12:9",
+              "show": "2 Corinthiens 12:9",
+              "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
+            },
+            {
+              "t": "p",
+              "text": "Frère Tad R. Callister a donné cet enseignement dans son discours « The Atonement of Jesus Christ » (titre original anglais) à la conférence générale d’avril 2019."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’en raison de son expiation, le Sauveur dispose de pouvoirs habilitants, parfois appelés grâce, qui peuvent nous aider à surmonter nos faiblesses et nos imperfections et à devenir plus semblables à Lui."
+            },
+            {
+              "t": "p",
+              "text": "Nous pouvons demander de la force pour affronter nos difficultés, et pas seulement pour qu’elles disparaissent."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "La grâce allège le fardeau et nous fait continuer de grandir."
+            },
+            {
+              "t": "p",
+              "text": "Le Sauveur a invité tous ceux qui sont fatigués à venir à Lui. Il a promis du repos. Jean nous dit aussi que même Jésus a reçu une plénitude pas à pas, de grâce en grâce. Nous n’avons pas à être parfaits pour être aimés."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 93:12–13",
+              "show": "Doctrine et Alliances 93:12–13",
+              "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
+            },
+            {
+              "t": "verse",
+              "ref": "Matthew 11:28–30",
+              "show": "Matthieu 11:28–30",
+              "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+            },
+            {
+              "t": "p",
+              "text": "Frère Bradley R. Wilcox, deuxième conseiller dans la présidence générale des Jeunes Gens, a donné cet enseignement dans son discours « Worthiness Is Not Flawlessness » (titre original anglais) à la conférence générale d’octobre 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, lorsque nous avons l’impression d’avoir échoué trop de fois pour continuer à essayer, nous devons nous souvenir que l’expiation du Christ et la grâce qu’elle rend possible sont réelles."
+            },
+            {
+              "t": "p",
+              "text": "Nous avons le droit d’être en progrès."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Le voleur sur la croix",
+        "ref": "Luke 23:39–43",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Deux malfaiteurs ont été crucifiés à côté de Jésus. L’un L’a insulté. L’autre a pris la parole."
+          },
+          {
+            "t": "quote",
+            "text": "L'un des malfaiteurs crucifiés l'injuriait, disant: N'es-tu pas le Christ? Sauve-toi toi-même, et sauve-nous! Mais l'autre le reprenait, et disait: Ne crains-tu pas Dieu, toi qui subis la même condamnation? Pour nous, c'est justice, car nous recevons ce qu'ont mérité nos crimes; mais celui-ci n'a rien fait de mal. Et il dit à Jésus: Souviens-toi de moi, quand tu viendras dans ton règne. Jésus lui répondit: Je te le dis en vérité, aujourd'hui tu seras avec moi dans le paradis."
+          },
+          {
+            "t": "p",
+            "text": "Cet homme n’avait pas le temps de rembourser une dette. Il n’avait pas une longue liste de bonnes œuvres à montrer. Ce qu’il avait, c’était l’honnêteté. Il a dit ce qui était vrai, et il s’est tourné vers le Sauveur. Et le Sauveur lui a répondu avec miséricorde. Nous ne connaissons pas la suite de son histoire. Mais nous savons que le Seigneur ne s’est pas détourné."
+          }
+        ],
+        "show": "Luc 23:39–43"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, pensez à une dette que vous portez et que seul le Sauveur peut payer, comme une erreur que vous ne pouvez pas défaire. Apportez-la-Lui dans la prière. Deuxièmement, montrez-Lui votre gratitude cette semaine par un acte de service, accompli en son nom. Troisièmement, si quelqu’un vous doit quelque chose, comme des excuses ou un service, offrez-lui la grâce que vous espérez recevoir."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Jésus-Christ a payé un prix que je ne pourrais jamais payer. Je sais que sa grâce est réelle et qu’elle est pour tous. Je sais que, lorsque je me tourne vers Lui, Il répond par la miséricorde. Je sais qu’Il pardonne et qu’Il guérit. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Une dette payée par un ami",
+      "invitations": [
+        "Je vous invite à apporter dans la prière au Sauveur une dette que Lui seul peut payer.",
+        "Je vous invite à montrer votre gratitude par un acte de service en son nom.",
+        "Je vous invite à offrir la grâce à quelqu’un qui vous doit des excuses ou un service."
+      ],
+      "blessings": [
+        "Vous serez libéré du poids.",
+        "Vous servirez avec joie.",
+        "Vous deviendrez plus semblable à Lui."
+      ],
+      "closingVerse": {
+        "ref": "Alma 7:11-12",
+        "text": "Et il ira, subissant des souffrances, et des afflictions, et des tentations de toute espèce; et cela, afin que s’accomplisse la parole qui dit qu’il prendra sur lui les souffrances et les maladies de son peuple. Et il prendra sur lui la mort, afin de détacher les liens de la mort qui lient son peuple; et il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités.",
+        "show": "Alma 7:11–12"
+      }
+    },
+    {
+      "n": 4,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Imaginez une personne au fond d’une fosse profonde. Les parois sont lisses. Elle essaie de grimper et glisse. Elle crie, et personne n’entend. Puis une échelle descend d’en haut. Quelqu’un la tient en haut. La personne dans la fosse doit encore grimper. Mais maintenant, il y a un moyen."
+        },
+        {
+          "t": "p",
+          "text": "Voilà une image de la grâce. J’aimerais en parler aujourd’hui."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "La grâce est l’aide de Dieu, donnée par Jésus-Christ. Nous ne pouvons pas sortir seuls de la fosse. Jésus descend l’échelle. Nous grimpons, et Il la tient fermement. Sa grâce nous pardonne, nous change et nous fortifie. C’est un don, et il est offert à chacun de nous."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "L’échelle est descendue pour tous."
+            },
+            {
+              "t": "p",
+              "text": "Paul a écrit que nous sommes sauvés par la grâce, par la foi, et que c’est le don de Dieu. Il a aussi écrit que la grâce de Dieu a été manifestée à tous. Personne n’est trop profond dans la fosse pour que l’échelle l’atteigne."
+            },
+            {
+              "t": "verse",
+              "ref": "Ephesians 2:8–9",
+              "show": "Éphésiens 2:8–9",
+              "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
+            },
+            {
+              "t": "verse",
+              "ref": "Titus 2:11",
+              "show": "Tite 2:11",
+              "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a enseigné cela dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
+            },
+            {
+              "t": "p",
+              "text": "Sa grâce est pour tous. Elle atteint chaque fosse."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous ne pouvons pas sortir seuls."
+            },
+            {
+              "t": "p",
+              "text": "Des parois lisses n’offrent aucune prise. Nous ne pouvons pas nous hisser hors de la fosse par nos seuls efforts. Le roi Benjamin a dit que, même si nous servions Dieu de toute notre âme, nous serions encore des serviteurs inutiles. Et Léhi a enseigné à Jacob que nul ne peut demeurer en la présence de Dieu sans les mérites, la miséricorde et la grâce du Messie."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:21",
+              "show": "Mosiah 2:21",
+              "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:8",
+              "show": "2 Néphi 2:8",
+              "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a enseigné cela dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
+            },
+            {
+              "t": "p",
+              "text": "Nous avons besoin de l’échelle. C’est la vérité honnête."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous grimpons, et Il tient l’échelle."
+            },
+            {
+              "t": "p",
+              "text": "La personne dans la fosse doit saisir l’échelle et grimper. Néphi a enseigné que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Nous venons au Christ. Nous nous détournons de ce qui nous tire vers le bas. Et sa grâce suffit. Elle tient l’échelle fermement."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 25:23",
+              "show": "2 Néphi 25:23",
+              "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
+            },
+            {
+              "t": "verse",
+              "ref": "Moroni 10:32",
+              "show": "Moroni 10:32",
+              "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a enseigné cela dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Nous faisons notre part. Il la rend possible."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous sortons différents."
+            },
+            {
+              "t": "p",
+              "text": "Une personne qui est sortie d’une fosse n’y retourne pas. Le peuple du roi Benjamin a dit que l’Esprit avait produit un grand changement dans son cœur. Il n’avait plus de disposition à faire le mal, mais à faire continuellement le bien. Alma nous a demandé si nous avons éprouvé ce changement."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 5:2",
+              "show": "Mosiah 5:2",
+              "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 5:14",
+              "show": "Alma 5:14",
+              "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a enseigné cela dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
+            },
+            {
+              "t": "p",
+              "text": "La grâce ne fait pas que nous sortir de la fosse. Elle nous rend nouveaux."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Il nous donne de la force pour chaque barreau."
+            },
+            {
+              "t": "p",
+              "text": "Certains barreaux sont difficiles à atteindre. Nous pouvons nous sentir trop fatigués ou trop faibles. Le Seigneur a dit à Moroni que, si nous nous humilions et avons la foi, Il rendra fortes les choses faibles. Il a dit à Paul que sa grâce suffit. La force est à Lui de la donner."
+            },
+            {
+              "t": "verse",
+              "ref": "Ether 12:27",
+              "show": "Éther 12:27",
+              "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 12:9",
+              "show": "2 Corinthiens 12:9",
+              "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
+            },
+            {
+              "t": "p",
+              "text": "Frère Tad R. Callister a donné cet enseignement dans son discours « The Atonement of Jesus Christ » (titre original anglais) à la conférence générale d’avril 2019."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’en raison de son expiation, le Sauveur dispose de pouvoirs habilitants, parfois appelés grâce, qui peuvent nous aider à surmonter nos faiblesses et nos imperfections et à devenir plus semblables à Lui."
+            },
+            {
+              "t": "p",
+              "text": "Priez pour avoir la force de grimper. Il vous la donnera."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous pouvons déposer ce qui est trop lourd."
+            },
+            {
+              "t": "p",
+              "text": "Certains sortent de la fosse en portant un lourd sac. Le Sauveur nous invite à le déposer. Il dit que son joug est doux et que son fardeau est léger. Il nous montre aussi que la croissance est graduelle. Même Lui est allé de grâce en grâce."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 93:12–13",
+              "show": "Doctrine et Alliances 93:12–13",
+              "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
+            },
+            {
+              "t": "verse",
+              "ref": "Matthew 11:28–30",
+              "show": "Matthieu 11:28–30",
+              "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+            },
+            {
+              "t": "p",
+              "text": "Frère Bradley R. Wilcox, deuxième conseiller dans la présidence générale des Jeunes Gens, a donné cet enseignement dans son discours « Worthiness Is Not Flawlessness » (titre original anglais) à la conférence générale d’octobre 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, lorsque nous avons l’impression d’avoir échoué trop de fois pour continuer à essayer, nous devons nous souvenir que l’expiation du Christ et la grâce qu’elle rend possible sont réelles."
+            },
+            {
+              "t": "p",
+              "text": "Nous pouvons déposer le fardeau. Il le portera avec nous."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Le cri de miséricorde d’Alma",
+        "ref": "Alma 36:17–20",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Alma le Jeune avait autrefois combattu l’Église. Plus tard, il a été rempli de douleur pour ce qu’il avait fait. Il a raconté à son fils Hélaman ce qui s’était passé à l’heure la plus sombre."
+          },
+          {
+            "t": "quote",
+            "text": "Et il arriva que comme j’étais ainsi torturé par le tourment, tandis que j’étais déchiré par le souvenir de mes nombreux péchés, voici, je me souvins aussi d’avoir entendu mon père prophétiser au peuple concernant la venue d’un certain Jésus-Christ, un Fils de Dieu, pour expier les péchés du monde. Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur: Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort. Et alors, voici, lorsque je pensai cela, je ne pus plus me souvenir de mes souffrances; oui, je n’étais plus déchiré par le souvenir de mes péchés. Et oh quelle joie, et quelle lumière merveilleuse je vis! Oui, mon âme était remplie d’une joie aussi extrême que l’avait été ma souffrance."
+          },
+          {
+            "t": "p",
+            "text": "Alma ne pouvait pas sortir seul de cette fosse. Mais son esprit s’est « emparé » du Sauveur. Il a demandé miséricorde. Et l’échelle est descendue. La douleur s’est changée en joie. Quand nous tendons la main vers Jésus, la grâce nous répond."
+          }
+        ],
+        "show": "Alma 36:17–20"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, nommez la fosse dans laquelle vous vous sentez bloqué. Puis dites la courte prière d’Alma avec vos propres mots : « Jésus, sois miséricordieux envers moi. » Deuxièmement, faites un petit pas cette semaine pour grimper, comme vous repentir d’une habitude ou parler à un évêque ou président de branche. Troisièmement, tenez l’échelle pour quelqu’un d’autre. Encouragez une personne qui se sent bloquée."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Jésus-Christ descend l’échelle pour chacun de nous. Je sais que, lorsque je tends la main vers Lui, Il me tient. Je sais que sa grâce me donne une force que je n’avais pas. Je sais qu’Il est miséricordieux et qu’Il m’aime. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Une échelle descendue dans une fosse",
+      "invitations": [
+        "Je vous invite à nommer la fosse dans laquelle vous vous sentez bloqué et à prier : « Jésus, sois miséricordieux envers moi. »",
+        "Je vous invite à faire un petit pas pour grimper, comme vous repentir d’une habitude ou parler avec votre évêque ou président de branche.",
+        "Je vous invite à encourager quelqu’un qui se sent bloqué."
+      ],
+      "blessings": [
+        "Vous serez relevé.",
+        "Vous sentirez l’aide du Sauveur.",
+        "Vous aiderez quelqu’un d’autre à grimper."
+      ],
+      "closingVerse": {
+        "ref": "Psalm 103:8-12",
+        "text": "L'Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté; Il ne conteste pas sans cesse, Il ne garde pas sa colère à toujours; Il ne nous traite pas selon nos péchés, Il ne nous punit pas selon nos iniquités. Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions.",
+        "show": "Psaumes 103:8–12"
+      }
+    },
+    {
+      "n": 5,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Vous souvenez-vous d’avoir appris à faire du vélo ? Un parent courait à côté de vous, une main sur l’arrière de la selle. Vous vaciliez. Vous pédaliez. Vous sentiez la main vous stabiliser. Puis, à un moment, la main n’était plus là, et vous ne l’avez même pas remarqué. Vous rouliez."
+        },
+        {
+          "t": "p",
+          "text": "La grâce est comme cette main. Elle ne pédale pas pour nous. Mais elle nous stabilise, encore et encore, jusqu’à ce que nous puissions aller plus loin que nous le pensions."
+        },
+        {
+          "t": "p",
+          "text": "J’aimerais parler de la grâce de Jésus-Christ."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "La grâce est l’aide et la force qui viennent de Dieu par son Fils. C’est un don que nous ne pouvons pas mériter. Elle nous pardonne quand nous nous repentons. Elle change notre cœur. Et elle nous donne la force de faire ce que nous ne pourrions pas faire seuls. Nous faisons notre part, et Il fait la part que nous ne pouvons pas faire."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le don est offert à tous."
+            },
+            {
+              "t": "p",
+              "text": "Paul a écrit que nous sommes sauvés par la grâce, par la foi, et que c’est le don de Dieu. Il a aussi enseigné que la grâce de Dieu a été manifestée à tous les hommes. Personne n’est laissé seul pour apprendre à rouler."
+            },
+            {
+              "t": "verse",
+              "ref": "Ephesians 2:8–9",
+              "show": "Éphésiens 2:8–9",
+              "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
+            },
+            {
+              "t": "verse",
+              "ref": "Titus 2:11",
+              "show": "Tite 2:11",
+              "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
+            },
+            {
+              "t": "p",
+              "text": "Chaque enfant se voit offrir la main qui stabilise."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous ne pouvons pas le faire seuls."
+            },
+            {
+              "t": "p",
+              "text": "Aucun enfant n’apprend à rouler sans aide. Et personne ne peut rembourser pleinement ce que Jésus a fait pour nous. Le roi Benjamin a enseigné que nous serions des serviteurs inutiles même si nous donnions à Dieu notre âme tout entière. Léhi a enseigné à Jacob que nous ne pouvons vivre en la présence de Dieu que par les mérites, la miséricorde et la grâce du saint Messie."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 2:21",
+              "show": "Mosiah 2:21",
+              "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:8",
+              "show": "2 Néphi 2:8",
+              "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
+            },
+            {
+              "t": "p",
+              "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit cet enseignement dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
+            },
+            {
+              "t": "p",
+              "text": "Il n’y a aucune honte à avoir besoin de la main sur la selle."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Nous pédalons, et Il stabilise."
+            },
+            {
+              "t": "p",
+              "text": "L’enfant doit quand même pédaler. Néphi a enseigné que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Nous faisons de notre mieux pour venir au Christ et vivre comme Il l’a enseigné. Et ce faisant, sa grâce nous suffit."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 25:23",
+              "show": "2 Néphi 25:23",
+              "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
+            },
+            {
+              "t": "verse",
+              "ref": "Moroni 10:32",
+              "show": "Moroni 10:32",
+              "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit cet enseignement dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
+            },
+            {
+              "t": "p",
+              "text": "L’effort compte. La main qui nous tient aussi."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Avec le temps, nous sommes changés."
+            },
+            {
+              "t": "p",
+              "text": "Un enfant qui apprend à rouler n’est plus le même enfant. Quelque chose a changé. La grâce agit ainsi dans le cœur. Le peuple du roi Benjamin a dit que l’Esprit avait produit un grand changement en lui. Il n’avait plus de disposition à faire le mal. Alma nous a demandé si nous avons éprouvé ce même changement."
+            },
+            {
+              "t": "verse",
+              "ref": "Mosiah 5:2",
+              "show": "Mosiah 5:2",
+              "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
+            },
+            {
+              "t": "verse",
+              "ref": "Alma 5:14",
+              "show": "Alma 5:14",
+              "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
+            },
+            {
+              "t": "p",
+              "text": "Le don n’est pas seulement une aide. C’est un être nouveau."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Il nous aide là où nous vacillons."
+            },
+            {
+              "t": "p",
+              "text": "Nous vacillons tous quelque part. Le Seigneur a dit à Moroni qu’Il donne de la faiblesse aux hommes afin qu’ils viennent à Lui. Et s’ils s’humilient et ont la foi, Il rend fortes les choses faibles. Paul a entendu la même chose. Sa grâce suffisait."
+            },
+            {
+              "t": "verse",
+              "ref": "Ether 12:27",
+              "show": "Éther 12:27",
+              "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Corinthians 12:9",
+              "show": "2 Corinthiens 12:9",
+              "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
+            },
+            {
+              "t": "p",
+              "text": "Frère Tad R. Callister a donné cet enseignement dans son discours « The Atonement of Jesus Christ » (titre original anglais) à la conférence générale d’avril 2019."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’en raison de son expiation, le Sauveur dispose de pouvoirs habilitants, parfois appelés grâce, qui peuvent nous aider à surmonter nos faiblesses et nos imperfections et à devenir plus semblables à Lui."
+            },
+            {
+              "t": "p",
+              "text": "C’est une bonne prière. « Donne-moi de la force. »"
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Il partage le fardeau."
+            },
+            {
+              "t": "p",
+              "text": "Le Sauveur a invité tous ceux qui sont fatigués à venir à Lui et à trouver du repos. Il ne nous demande pas de tout porter. Il a aussi montré que la croissance se fait par étapes. Jean nous dit que Jésus est allé de grâce en grâce. Nous le pouvons aussi."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 93:12–13",
+              "show": "Doctrine et Alliances 93:12–13",
+              "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
+            },
+            {
+              "t": "verse",
+              "ref": "Matthew 11:28–30",
+              "show": "Matthieu 11:28–30",
+              "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
+            },
+            {
+              "t": "p",
+              "text": "Frère Bradley R. Wilcox, deuxième conseiller dans la présidence générale des Jeunes Gens, a donné cet enseignement dans son discours « Worthiness Is Not Flawlessness » (titre original anglais) à la conférence générale d’octobre 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que, lorsque nous avons l’impression d’avoir échoué trop de fois pour continuer à essayer, nous devons nous souvenir que l’expiation du Christ et la grâce qu’elle rend possible sont réelles."
+            },
+            {
+              "t": "p",
+              "text": "Laissez-Le partager votre fardeau. C’est ce que fait la grâce."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Jésus rétablit Pierre",
+        "ref": "John 21:15–17",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Pierre avait dit qu’il ne quitterait jamais le Seigneur. Puis, la nuit de l’arrestation, il a nié trois fois Le connaître. Après la Résurrection, Jésus a rencontré Pierre au bord de la mer."
+          },
+          {
+            "t": "quote",
+            "text": "Après qu'ils eurent mangé, Jésus dit à Simon Pierre: Simon, fils de Jonas, m'aimes-tu plus que ne m'aiment ceux-ci? Il lui répondit: Oui, Seigneur, tu sais que je t'aime. Jésus lui dit: Pais mes agneaux. Il lui dit une seconde fois: Simon, fils de Jonas, m'aimes-tu? Pierre lui répondit: Oui, Seigneur, tu sais que je t'aime. Jésus lui dit: Pais mes brebis. Il lui dit pour la troisième fois: Simon, fils de Jonas, m'aimes-tu? Pierre fut attristé de ce qu'il lui avait dit pour la troisième fois: M'aimes-tu? Et il lui répondit: Seigneur, tu sais toutes choses, tu sais que je t'aime. Jésus lui dit: Pais mes brebis."
+          },
+          {
+            "t": "p",
+            "text": "Pierre L’avait renié trois fois. Trois fois le Sauveur l’a interrogé sur son amour, et trois fois Il lui a donné du travail à faire. Il n’a pas fait honte à Pierre. Il lui a de nouveau fait confiance. Voilà la grâce. Elle nous donne une autre chance, et un but."
+          }
+        ],
+        "show": "Jean 21:15–17"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, pensez à un endroit où vous continuez de vaciller. Demandez de la force au Seigneur et faites un petit pas. Deuxièmement, donnez à quelqu’un d’autre une seconde chance cette semaine. Troisièmement, posez-vous la question du Sauveur : « M’aimes-tu ? » Puis pensez à une façon de le montrer en nourrissant quelqu’un, de la manière dont il en a besoin."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Jésus-Christ a une main ferme. Je sais que sa grâce est un don, et que je ne peux pas m’en passer. Je sais qu’elle me pardonne, me change et me fortifie. Je sais qu’Il nous fait confiance, même après que nous sommes tombés. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un parent qui stabilise le vélo d’un enfant",
+      "invitations": [
+        "Je vous invite à demander de la force au Seigneur là où vous continuez de vaciller.",
+        "Je vous invite à donner à quelqu’un d’autre une seconde chance cette semaine.",
+        "Je vous invite à montrer votre amour pour Lui en aidant quelqu’un de la manière dont il en a besoin."
+      ],
+      "blessings": [
+        "Vous serez stabilisé.",
+        "Vous sentirez sa main.",
+        "Votre amour grandira."
+      ],
+      "closingVerse": {
+        "ref": "1 John 4:19",
+        "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier.",
+        "show": "1 Jean 4:19"
+      }
     }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "La grâce est l’aide et la miséricorde que Dieu nous donne par son Fils. C’est un don. Nous ne pouvons pas la mériter. Mais nous ne la recevons pas non plus de façon passive. Nous venons au Christ, nous nous repentons, nous faisons des efforts, et sa grâce comble ce qui nous manque. Elle nous pardonne. Elle nous change. Elle nous fortifie quand nous sommes faibles. La grâce, c’est ainsi que nous rentrons à la maison."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La grâce est un don, et elle est pour tous."
-      },
-      {
-       "t": "p",
-       "text": "Paul a dit aux Éphésiens que nous sommes sauvés par la grâce, par la foi, et que c’est le don de Dieu. Il a aussi enseigné à Tite que la grâce de Dieu a été manifestée à tous les hommes. Personne n’est laissé de côté."
-      },
-      {
-       "t": "verse",
-       "ref": "Ephesians 2:8–9",
-       "show": "Éphésiens 2:8–9",
-       "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
-      },
-      {
-       "t": "verse",
-       "ref": "Titus 2:11",
-       "show": "Tite 2:11",
-       "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
-      },
-      {
-       "t": "p",
-       "text": "Sa grâce est pour tous. Cela vous inclut."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous ne pouvons pas la mériter."
-      },
-      {
-       "t": "p",
-       "text": "Nous devons faire de bonnes œuvres. Mais aucune quantité de bonnes œuvres ne peut payer ce que le Sauveur a fait. Le roi Benjamin a dit que, même si nous servions Dieu de toute notre âme, nous serions encore des serviteurs inutiles. Nous Lui devons tout. Et Léhi a enseigné à son fils Jacob que nul ne peut demeurer en la présence de Dieu si ce n’est par les mérites, la miséricorde et la grâce du saint Messie."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:21",
-       "show": "Mosiah 2:21",
-       "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:8",
-       "show": "2 Néphi 2:8",
-       "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit cet enseignement dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
-      },
-      {
-       "t": "p",
-       "text": "Ce n’est pas une mauvaise nouvelle. C’est la raison pour laquelle nous avons besoin de Lui, et la raison pour laquelle nous pouvons avoir de l’espérance."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La grâce couvre ce que nous ne pouvons pas réparer."
-      },
-      {
-       "t": "p",
-       "text": "Chacun de nous fait des erreurs. Certaines sont petites. D’autres sont lourdes. Nous ne pouvons pas les défaire par nous-mêmes. Mais Néphi a enseigné que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Nous faisons notre part. Nous venons au Christ et nous faisons des efforts. Et sa grâce fait ce que nous ne pouvons pas."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 25:23",
-       "show": "2 Néphi 25:23",
-       "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
-      },
-      {
-       "t": "verse",
-       "ref": "Moroni 10:32",
-       "show": "Moroni 10:32",
-       "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit cet enseignement dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Sans la grâce, nous serions perdus. Avec elle, nous pouvons rentrer à la maison."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La grâce nous change."
-      },
-      {
-       "t": "p",
-       "text": "La grâce ne fait pas que pardonner. Elle nous change aussi. Le peuple du roi Benjamin a dit que l’Esprit avait produit un grand changement dans son cœur. Il n’avait plus de disposition à faire le mal, mais à faire continuellement le bien. Alma a demandé aux gens de son temps s’ils avaient éprouvé ce même changement."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 5:2",
-       "show": "Mosiah 5:2",
-       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 5:14",
-       "show": "Alma 5:14",
-       "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
-      },
-      {
-       "t": "p",
-       "text": "La grâce ne nous laisse pas les mêmes. Elle nous rend nouveaux."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La grâce nous donne de la force dans notre faiblesse."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur a dit à Moroni qu’Il donne de la faiblesse aux hommes afin qu’ils soient humbles. Et s’ils viennent à Lui avec foi, Il rendra fortes les choses qui sont faibles. Paul a entendu la même chose. Quand il a demandé au Seigneur d’être soulagé, le Seigneur a répondu que sa grâce suffisait."
-      },
-      {
-       "t": "verse",
-       "ref": "Ether 12:27",
-       "show": "Éther 12:27",
-       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 12:9",
-       "show": "2 Corinthiens 12:9",
-       "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
-      },
-      {
-       "t": "p",
-       "text": "David A. Bednar, alors président de l’Université Brigham Young–Idaho et aujourd’hui membre du Collège des douze apôtres, a donné cet enseignement dans son allocution de dévotion à l’Université Brigham Young « In the Strength of the Lord » (titre original anglais), le 23 octobre 2001. C’est une allocution de dévotion, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’il trouve particulièrement intéressant que Néphi n’ait pas prié pour que ses circonstances soient changées. Néphi a prié pour recevoir la force de changer ses circonstances. Il a suggéré que Néphi a prié ainsi précisément parce qu’il connaissait, comprenait et avait vécu le pouvoir habilitant de l’Expiation du Sauveur."
-      },
-      {
-       "t": "p",
-       "text": "La grâce n’est pas seulement une sortie de difficulté. C’est la force de la traverser."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La grâce allège notre fardeau et nous relève un pas à la fois."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur invite tous ceux qui sont fatigués à venir à Lui. Il offre du repos. Il a aussi montré, dans sa propre vie, que la croissance se fait un pas à la fois. Jean a dit qu’Il est allé de grâce en grâce jusqu’à ce qu’Il reçoive une plénitude. Nous pouvons suivre ce modèle nous aussi."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 93:12–13",
-       "show": "Doctrine et Alliances 93:12–13",
-       "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
-      },
-      {
-       "t": "verse",
-       "ref": "Matthew 11:28–30",
-       "show": "Matthieu 11:28–30",
-       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
-      },
-      {
-       "t": "p",
-       "text": "Elder Donald L. Hallstrom, des soixante-dix, a donné ce conseil dans son discours « Turn to the Lord » (titre original anglais) à la conférence générale d’avril 2010."
-      },
-      {
-       "t": "p",
-       "text": "Il a exhorté à se tourner vers le Seigneur sans délai, à exercer toute la foi que nous avons en Lui, à Le laisser partager notre fardeau et à permettre à sa grâce d’alléger notre charge. Il a dit de ne jamais laisser une circonstance terrestre nous rendre spirituellement incapables."
-      },
-      {
-       "t": "p",
-       "text": "Nous n’avons pas à tout porter. Nous pouvons Le laisser nous aider."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Le fils prodigue",
-    "ref": "Luke 15:20–24",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Un jeune homme avait quitté la maison et gaspillé ce qu’il avait reçu. Quand il a enfin décidé de revenir, il avait prévu de demander à être un serviteur. Mais il n’a jamais pu finir son discours."
-     },
-     {
-      "t": "quote",
-      "text": "Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa. Le fils lui dit: Mon père, j'ai péché contre le ciel et contre toi, je ne suis plus digne d'être appelé ton fils. Mais le père dit à ses serviteurs: Apportez vite la plus belle robe, et l'en revêtez; mettez-lui un anneau au doigt, et des souliers aux pieds. Amenez le veau gras, et tuez-le. Mangeons et réjouissons-nous; car mon fils que voici était mort, et il est revenu à la vie; il était perdu, et il est retrouvé. Et ils commencèrent à se réjouir."
-     },
-     {
-      "t": "p",
-      "text": "Le fils n’a rien fait pour mériter la robe, l’anneau ou le festin. Il est seulement rentré. Le père l’a vu de loin et a couru. Voilà à quoi ressemble la grâce. Dieu court à notre rencontre quand nous nous tournons vers Lui."
-     }
-    ],
-    "show": "Luc 15:20–24"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, écrivez une chose que vous essayez de réparer par vous-même. Offrez-la au Seigneur dans la prière et demandez son aide. Deuxièmement, laissez quelqu’un vous faire un cadeau cette semaine, comme une gentillesse ou un compliment, et dites simplement merci. Exercez-vous à recevoir. Troisièmement, remerciez le Sauveur pour sa grâce, dans une prière ou lors de la Sainte-Cène."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que la grâce est réelle. Je sais que Jésus-Christ la donne librement à tous ceux qui viennent à Lui. Je sais que je ne peux pas me sauver moi-même, et que Lui le peut. Je sais que sa grâce me pardonne, me change et m’aide. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un don que l’on ne peut pas acheter",
-   "invitations": [
-    "Je vous invite à écrire une chose que vous essayez de réparer par vous-même et à l’offrir au Seigneur.",
-    "Je vous invite à laisser quelqu’un vous faire un cadeau cette semaine et à dire merci.",
-    "Je vous invite à remercier le Sauveur pour sa grâce dans la prière ou lors de la Sainte-Cène."
-   ],
-   "blessings": [
-    "Vous recevrez son aide.",
-    "Vous apprendrez à recevoir.",
-    "Votre gratitude grandira."
-   ],
-   "closingVerse": {
-    "ref": "Romans 8:38-39",
-    "text": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur.",
-    "show": "Romains 8:38–39"
-   }
-  },
-  {
-   "n": 2,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Imaginez-vous au bord d’un profond canyon. De l’autre côté se trouve l’endroit où vous voulez être. Vous cherchez un moyen de traverser. Vous ne pouvez pas sauter. Vous ne pouvez pas descendre puis remonter. Vous pouvez passer des années à chercher un passage. Mais alors quelqu’un vous montre un pont qui était déjà construit pour vous."
-    },
-    {
-     "t": "p",
-     "text": "Voilà une image de la grâce. Jésus-Christ a construit un pont au-dessus de ce que nous ne pouvions pas franchir. J’aimerais parler de ce que cela signifie pour nous."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "La grâce est l’aide divine qui nous vient par Jésus-Christ. C’est un don. Nous ne pouvons pas mériter notre retour vers Dieu. Mais on nous demande de marcher sur le pont. Nous le faisons en croyant en Lui, en nous repentant et en Le suivant. Ce faisant, sa grâce nous pardonne, nous change et nous donne de la force."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le pont est ouvert à tous."
-      },
-      {
-       "t": "p",
-       "text": "Paul a écrit que la grâce est un don de Dieu, et non quelque chose que nous pouvons mériter et dont nous pouvons nous vanter. Il a aussi écrit que la grâce de Dieu a été manifestée à tous les hommes. Il n’y a personne pour qui le pont n’ait été construit."
-      },
-      {
-       "t": "verse",
-       "ref": "Ephesians 2:8–9",
-       "show": "Éphésiens 2:8–9",
-       "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
-      },
-      {
-       "t": "verse",
-       "ref": "Titus 2:11",
-       "show": "Tite 2:11",
-       "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a enseigné cela dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
-      },
-      {
-       "t": "p",
-       "text": "Il y a de la place sur le pont pour tout le monde."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous ne pouvions pas le construire nous-mêmes."
-      },
-      {
-       "t": "p",
-       "text": "Personne ne peut sauter le canyon. De la même façon, personne ne peut compenser ses propres péchés par de bonnes œuvres seules. Le roi Benjamin a enseigné que, même si nous donnions tout à Dieu, nous serions encore des serviteurs inutiles. Et Léhi a enseigné à son fils Jacob que nul ne peut venir en la présence de Dieu si ce n’est par les mérites, la miséricorde et la grâce du saint Messie."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:21",
-       "show": "Mosiah 2:21",
-       "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:8",
-       "show": "2 Néphi 2:8",
-       "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a enseigné cela dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
-      },
-      {
-       "t": "p",
-       "text": "C’est pourquoi nous avons besoin d’un Sauveur. Nous ne pouvons pas traverser seuls."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous marchons quand même."
-      },
-      {
-       "t": "p",
-       "text": "Un pont ne sert à rien si l’on refuse de s’y engager. Néphi a dit que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Nous faisons ce que nous pouvons. Nous venons au Christ. Nous aimons Dieu et nous nous refusons ce qui nous éloigne de Lui. Et sa grâce suffit pour ce qui reste."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 25:23",
-       "show": "2 Néphi 25:23",
-       "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
-      },
-      {
-       "t": "verse",
-       "ref": "Moroni 10:32",
-       "show": "Moroni 10:32",
-       "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a enseigné cela dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Nos pas comptent. Mais le pont est le sien."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Traverser nous change."
-      },
-      {
-       "t": "p",
-       "text": "Ceux qui traversent le canyon ne sont plus les mêmes de l’autre côté. La grâce change notre cœur. Le peuple du roi Benjamin a dit qu’il n’avait plus de disposition à faire le mal, mais à faire toujours le bien. Alma a demandé si nous avons éprouvé le même changement."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 5:2",
-       "show": "Mosiah 5:2",
-       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 5:14",
-       "show": "Alma 5:14",
-       "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a enseigné cela dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
-      },
-      {
-       "t": "p",
-       "text": "La grâce n’est pas seulement un sauvetage. C’est une renaissance."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Il donne la force pour la marche."
-      },
-      {
-       "t": "p",
-       "text": "Le chemin pour traverser peut être long. Certains d’entre nous se sentent faibles. Le Seigneur a dit à Moroni qu’Il rendrait fortes les choses faibles pour ceux qui s’humilient et ont la foi. Il a dit à Paul que sa grâce suffisait. La force n’est pas la nôtre. Elle est donnée."
-      },
-      {
-       "t": "verse",
-       "ref": "Ether 12:27",
-       "show": "Éther 12:27",
-       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 12:9",
-       "show": "2 Corinthiens 12:9",
-       "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
-      },
-      {
-       "t": "p",
-       "text": "David A. Bednar, alors président de l’Université Brigham Young–Idaho et aujourd’hui membre du Collège des douze apôtres, a enseigné cela dans son allocution de dévotion à l’Université Brigham Young « In the Strength of the Lord » (titre original anglais), le 23 octobre 2001. C’est une allocution de dévotion, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’il trouve particulièrement intéressant que Néphi n’ait pas prié pour que ses circonstances soient changées. Néphi a prié pour recevoir la force de changer ses circonstances. Il a suggéré que Néphi a prié ainsi précisément parce qu’il connaissait, comprenait et avait vécu le pouvoir habilitant de l’Expiation du Sauveur."
-      },
-      {
-       "t": "p",
-       "text": "Nous pouvons prier pour recevoir de la force, et pas seulement pour être soulagés."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Il porte ce qui est trop lourd."
-      },
-      {
-       "t": "p",
-       "text": "Certains fardeaux sont trop lourds pour une seule personne. Le Sauveur a dit de venir à Lui si nous sommes fatigués, et qu’Il nous donnerait du repos. Jean a enseigné que le Sauveur Lui-même est allé de grâce en grâce. La croissance prend du temps. La grâce est là à chaque pas."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 93:12–13",
-       "show": "Doctrine et Alliances 93:12–13",
-       "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
-      },
-      {
-       "t": "verse",
-       "ref": "Matthew 11:28–30",
-       "show": "Matthieu 11:28–30",
-       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
-      },
-      {
-       "t": "p",
-       "text": "Elder Donald L. Hallstrom, des soixante-dix, a donné ce conseil dans son discours « Turn to the Lord » (titre original anglais) à la conférence générale d’avril 2010."
-      },
-      {
-       "t": "p",
-       "text": "Il a exhorté à se tourner vers le Seigneur sans délai, à exercer toute la foi que nous avons en Lui, à Le laisser partager notre fardeau et à permettre à sa grâce d’alléger notre charge. Il a dit de ne jamais laisser une circonstance terrestre nous rendre spirituellement incapables."
-      },
-      {
-       "t": "p",
-       "text": "Sans délai. Nous n’avons pas besoin d’attendre d’aller mieux."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "La femme amenée à Jésus",
-    "ref": "John 8:7–11",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Un groupe d’hommes ont amené une femme à Jésus. Ils voulaient Le piéger. Ils ont dit que la loi de Moïse demandait qu’elle soit lapidée. Jésus leur a répondu."
-     },
-     {
-      "t": "quote",
-      "text": "Comme ils continuaient à l'interroger, il se releva et leur dit: Que celui de vous qui est sans péché jette le premier la pierre contre elle. Et s'étant de nouveau baissé, il écrivait sur la terre. Quand ils entendirent cela, accusés par leur conscience, ils se retirèrent un à un, depuis les plus âgés jusqu'aux derniers; et Jésus resta seul avec la femme qui était là au milieu. Alors s'étant relevé, et ne voyant plus que la femme, Jésus lui dit: Femme, où sont ceux qui t'accusaient? Personne ne t'a-t-il condamnée? Elle répondit: Non, Seigneur. Et Jésus lui dit: Je ne te condamne pas non plus: va, et ne pèche plus."
-     },
-     {
-      "t": "p",
-      "text": "Le Sauveur n’a pas excusé le péché. Il a dit : « va, et ne pèche plus. » Mais Il ne l’a pas condamnée non plus. Il lui a donné un moyen d’avancer. Voilà la grâce. Elle nous rencontre là où nous sommes, et elle nous indique un meilleur chemin."
-     }
-    ],
-    "show": "Jean 8:7–11"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, pensez à l’endroit où vous vous sentez bloqué au bord d’un canyon. Dites-le au Seigneur. Demandez-Lui de vous montrer le premier pas. Deuxièmement, faites preuve de grâce envers quelqu’un cette semaine. Donnez à quelqu’un une seconde chance, ou laissez passer une petite offense. Troisièmement, remerciez le Sauveur pour le pont. Faites-le dans la prière, ou écrivez-le."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Jésus-Christ nous a ouvert un chemin. Je sais que sa grâce suffit. Je sais qu’Il ne condamne pas ceux qui viennent à Lui, mais leur donne un chemin pour avancer. Je sais qu’Il nous relève et nous change. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un pont au-dessus d’un canyon",
-   "invitations": [
-    "Je vous invite à dire au Seigneur où vous vous sentez bloqué et à demander le premier pas.",
-    "Je vous invite à donner à quelqu’un une seconde chance cette semaine.",
-    "Je vous invite à remercier le Sauveur pour le pont dans la prière."
-   ],
-   "blessings": [
-    "On vous montrera le pas suivant.",
-    "Vous ressentirez vous-même la miséricorde.",
-    "Votre cœur sera plus léger."
-   ],
-   "closingVerse": {
-    "ref": "Isaiah 1:18",
-    "text": "Venez et plaidons! dit l'Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige; S'ils sont rouges comme la pourpre, ils deviendront comme la laine.",
-    "show": "Ésaïe 1:18"
-   }
-  },
-  {
-   "n": 3,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Supposez que vous ayez une grosse dette, bien plus que vous ne pourrez jamais payer. Vous ne dormez pas la nuit. Vous savez que vous ne pouvez pas la régler. Puis un ami entre et dit : « Je l’ai payée. » Vous n’êtes pas soudain libre d’ignorer ce qui s’est passé. Mais vous êtes libre du poids. Et vous voulez faire quelque chose pour l’ami qui a payé."
-    },
-    {
-     "t": "p",
-     "text": "C’est proche de ce que Jésus-Christ a fait pour nous. Son don s’appelle la grâce. J’aimerais en parler aujourd’hui."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "La grâce est l’amour et la puissance de Dieu, donnés par Jésus-Christ. Nous ne pouvons pas la mériter, et nous ne pouvons pas nous en passer. Elle nous pardonne quand nous nous repentons. Elle nous aide à changer. Elle nous donne de la force quand nous sommes faibles. Nous répondons par la gratitude, par l’effort et par le désir de Le suivre."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "L’offre est pour chaque personne."
-      },
-      {
-       "t": "p",
-       "text": "Paul a enseigné que le salut vient par la grâce, par la foi, et que c’est un don. Il a aussi écrit que la grâce de Dieu a été manifestée à tous les hommes. Elle n’appartient pas à quelques-uns. C’est une porte ouverte."
-      },
-      {
-       "t": "verse",
-       "ref": "Ephesians 2:8–9",
-       "show": "Éphésiens 2:8–9",
-       "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
-      },
-      {
-       "t": "verse",
-       "ref": "Titus 2:11",
-       "show": "Tite 2:11",
-       "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
-      },
-      {
-       "t": "p",
-       "text": "Personne n’est exclu de l’offre."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La dette est trop grande pour nous."
-      },
-      {
-       "t": "p",
-       "text": "Si vous deviez plus que vous ne pourrez jamais rembourser, aucun plan de paiement n’aiderait. Le roi Benjamin a dit que nous serions des serviteurs inutiles même si nous donnions à Dieu notre âme tout entière. Léhi a enseigné à Jacob que nul ne peut demeurer en la présence de Dieu si ce n’est par les mérites, la miséricorde et la grâce du Messie."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:21",
-       "show": "Mosiah 2:21",
-       "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:8",
-       "show": "2 Néphi 2:8",
-       "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
-      },
-      {
-       "t": "p",
-       "text": "Cela peut paraître lourd. Mais c’est la première étape vers le soulagement."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous faisons tout ce que nous pouvons, et Il fait le reste."
-      },
-      {
-       "t": "p",
-       "text": "Si un ami paie notre dette, nous ne haussons pas les épaules en nous éloignant. Nous disons merci. Nous essayons de vivre autrement. Néphi a enseigné que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Et Moroni nous a invités à venir au Christ et à aimer Dieu de tout notre pouvoir. Alors, a-t-il dit, sa grâce nous suffit."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 25:23",
-       "show": "2 Néphi 25:23",
-       "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
-      },
-      {
-       "t": "verse",
-       "ref": "Moroni 10:32",
-       "show": "Moroni 10:32",
-       "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a donné cet enseignement dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "La gratitude est la bonne réponse. Elle nous conduit à vivre autrement."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La grâce façonne ce que nous devenons."
-      },
-      {
-       "t": "p",
-       "text": "Une personne dont la dette a été payée se sent souvent différente. Plus légère. Plus reconnaissante. Le peuple du roi Benjamin l’a ressenti. Il a dit que l’Esprit avait produit un grand changement dans son cœur, et qu’il n’avait plus de disposition à faire le mal. Alma a demandé si nous avons éprouvé la même chose."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 5:2",
-       "show": "Mosiah 5:2",
-       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 5:14",
-       "show": "Alma 5:14",
-       "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
-      },
-      {
-       "t": "p",
-       "text": "Le vrai don n’est pas seulement un compte effacé. C’est un cœur changé."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La grâce nous aide là où nous sommes faibles."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur a dit à Moroni qu’Il donne de la faiblesse aux hommes afin qu’ils se tournent vers Lui. S’ils s’humilient et ont la foi, Il rendra fortes les choses faibles. Paul a appris la même chose. Le Seigneur lui a dit que sa grâce suffisait."
-      },
-      {
-       "t": "verse",
-       "ref": "Ether 12:27",
-       "show": "Éther 12:27",
-       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 12:9",
-       "show": "2 Corinthiens 12:9",
-       "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
-      },
-      {
-       "t": "p",
-       "text": "David A. Bednar, alors président de l’Université Brigham Young–Idaho et aujourd’hui membre du Collège des douze apôtres, a donné cet enseignement dans son allocution de dévotion à l’Université Brigham Young « In the Strength of the Lord » (titre original anglais), le 23 octobre 2001. C’est une allocution de dévotion, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’il trouve particulièrement intéressant que Néphi n’ait pas prié pour que ses circonstances soient changées. Néphi a prié pour recevoir la force de changer ses circonstances. Il a suggéré que Néphi a prié ainsi précisément parce qu’il connaissait, comprenait et avait vécu le pouvoir habilitant de l’Expiation du Sauveur."
-      },
-      {
-       "t": "p",
-       "text": "Nous pouvons demander de la force pour affronter nos difficultés, et pas seulement pour qu’elles disparaissent."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "La grâce allège le fardeau et nous fait continuer de grandir."
-      },
-      {
-       "t": "p",
-       "text": "Le Sauveur a invité tous ceux qui sont fatigués à venir à Lui. Il a promis du repos. Jean nous dit aussi que même Jésus a reçu une plénitude pas à pas, de grâce en grâce. Nous n’avons pas à être parfaits pour être aimés."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 93:12–13",
-       "show": "Doctrine et Alliances 93:12–13",
-       "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
-      },
-      {
-       "t": "verse",
-       "ref": "Matthew 11:28–30",
-       "show": "Matthieu 11:28–30",
-       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
-      },
-      {
-       "t": "p",
-       "text": "Elder Donald L. Hallstrom, des soixante-dix, a donné ce conseil dans son discours « Turn to the Lord » (titre original anglais) à la conférence générale d’avril 2010."
-      },
-      {
-       "t": "p",
-       "text": "Il a exhorté à se tourner vers le Seigneur sans délai, à exercer toute la foi que nous avons en Lui, à Le laisser partager notre fardeau et à permettre à sa grâce d’alléger notre charge. Il a dit de ne jamais laisser une circonstance terrestre nous rendre spirituellement incapables."
-      },
-      {
-       "t": "p",
-       "text": "Nous avons le droit d’être en progrès."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Le voleur sur la croix",
-    "ref": "Luke 23:39–43",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Deux malfaiteurs ont été crucifiés à côté de Jésus. L’un L’a insulté. L’autre a pris la parole."
-     },
-     {
-      "t": "quote",
-      "text": "L'un des malfaiteurs crucifiés l'injuriait, disant: N'es-tu pas le Christ? Sauve-toi toi-même, et sauve-nous! Mais l'autre le reprenait, et disait: Ne crains-tu pas Dieu, toi qui subis la même condamnation? Pour nous, c'est justice, car nous recevons ce qu'ont mérité nos crimes; mais celui-ci n'a rien fait de mal. Et il dit à Jésus: Souviens-toi de moi, quand tu viendras dans ton règne. Jésus lui répondit: Je te le dis en vérité, aujourd'hui tu seras avec moi dans le paradis."
-     },
-     {
-      "t": "p",
-      "text": "Cet homme n’avait pas le temps de rembourser une dette. Il n’avait pas une longue liste de bonnes œuvres à montrer. Ce qu’il avait, c’était l’honnêteté. Il a dit ce qui était vrai, et il s’est tourné vers le Sauveur. Et le Sauveur lui a répondu avec miséricorde. Nous ne connaissons pas la suite de son histoire. Mais nous savons que le Seigneur ne s’est pas détourné."
-     }
-    ],
-    "show": "Luc 23:39–43"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, pensez à une dette que vous portez et que seul le Sauveur peut payer, comme une erreur que vous ne pouvez pas défaire. Apportez-la-Lui dans la prière. Deuxièmement, montrez-Lui votre gratitude cette semaine par un acte de service, accompli en son nom. Troisièmement, si quelqu’un vous doit quelque chose, comme des excuses ou un service, offrez-lui la grâce que vous espérez recevoir."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Jésus-Christ a payé un prix que je ne pourrais jamais payer. Je sais que sa grâce est réelle et qu’elle est pour tous. Je sais que, lorsque je me tourne vers Lui, Il répond par la miséricorde. Je sais qu’Il pardonne et qu’Il guérit. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Une dette payée par un ami",
-   "invitations": [
-    "Je vous invite à apporter dans la prière au Sauveur une dette que Lui seul peut payer.",
-    "Je vous invite à montrer votre gratitude par un acte de service en son nom.",
-    "Je vous invite à offrir la grâce à quelqu’un qui vous doit des excuses ou un service."
-   ],
-   "blessings": [
-    "Vous serez libéré du poids.",
-    "Vous servirez avec joie.",
-    "Vous deviendrez plus semblable à Lui."
-   ],
-   "closingVerse": {
-    "ref": "Alma 7:11-12",
-    "text": "Et il ira, subissant des souffrances, et des afflictions, et des tentations de toute espèce; et cela, afin que s’accomplisse la parole qui dit qu’il prendra sur lui les souffrances et les maladies de son peuple. Et il prendra sur lui la mort, afin de détacher les liens de la mort qui lient son peuple; et il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités.",
-    "show": "Alma 7:11–12"
-   }
-  },
-  {
-   "n": 4,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Imaginez une personne au fond d’une fosse profonde. Les parois sont lisses. Elle essaie de grimper et glisse. Elle crie, et personne n’entend. Puis une échelle descend d’en haut. Quelqu’un la tient en haut. La personne dans la fosse doit encore grimper. Mais maintenant, il y a un moyen."
-    },
-    {
-     "t": "p",
-     "text": "Voilà une image de la grâce. J’aimerais en parler aujourd’hui."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "La grâce est l’aide de Dieu, donnée par Jésus-Christ. Nous ne pouvons pas sortir seuls de la fosse. Jésus descend l’échelle. Nous grimpons, et Il la tient fermement. Sa grâce nous pardonne, nous change et nous fortifie. C’est un don, et il est offert à chacun de nous."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "L’échelle est descendue pour tous."
-      },
-      {
-       "t": "p",
-       "text": "Paul a écrit que nous sommes sauvés par la grâce, par la foi, et que c’est le don de Dieu. Il a aussi écrit que la grâce de Dieu a été manifestée à tous. Personne n’est trop profond dans la fosse pour que l’échelle l’atteigne."
-      },
-      {
-       "t": "verse",
-       "ref": "Ephesians 2:8–9",
-       "show": "Éphésiens 2:8–9",
-       "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
-      },
-      {
-       "t": "verse",
-       "ref": "Titus 2:11",
-       "show": "Tite 2:11",
-       "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a enseigné cela dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
-      },
-      {
-       "t": "p",
-       "text": "Sa grâce est pour tous. Elle atteint chaque fosse."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous ne pouvons pas sortir seuls."
-      },
-      {
-       "t": "p",
-       "text": "Des parois lisses n’offrent aucune prise. Nous ne pouvons pas nous hisser hors de la fosse par nos seuls efforts. Le roi Benjamin a dit que, même si nous servions Dieu de toute notre âme, nous serions encore des serviteurs inutiles. Et Léhi a enseigné à Jacob que nul ne peut demeurer en la présence de Dieu sans les mérites, la miséricorde et la grâce du Messie."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:21",
-       "show": "Mosiah 2:21",
-       "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:8",
-       "show": "2 Néphi 2:8",
-       "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a enseigné cela dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
-      },
-      {
-       "t": "p",
-       "text": "Nous avons besoin de l’échelle. C’est la vérité honnête."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous grimpons, et Il tient l’échelle."
-      },
-      {
-       "t": "p",
-       "text": "La personne dans la fosse doit saisir l’échelle et grimper. Néphi a enseigné que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Nous venons au Christ. Nous nous détournons de ce qui nous tire vers le bas. Et sa grâce suffit. Elle tient l’échelle fermement."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 25:23",
-       "show": "2 Néphi 25:23",
-       "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
-      },
-      {
-       "t": "verse",
-       "ref": "Moroni 10:32",
-       "show": "Moroni 10:32",
-       "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a enseigné cela dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Nous faisons notre part. Il la rend possible."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous sortons différents."
-      },
-      {
-       "t": "p",
-       "text": "Une personne qui est sortie d’une fosse n’y retourne pas. Le peuple du roi Benjamin a dit que l’Esprit avait produit un grand changement dans son cœur. Il n’avait plus de disposition à faire le mal, mais à faire continuellement le bien. Alma nous a demandé si nous avons éprouvé ce changement."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 5:2",
-       "show": "Mosiah 5:2",
-       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 5:14",
-       "show": "Alma 5:14",
-       "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a enseigné cela dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
-      },
-      {
-       "t": "p",
-       "text": "La grâce ne fait pas que nous sortir de la fosse. Elle nous rend nouveaux."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Il nous donne de la force pour chaque barreau."
-      },
-      {
-       "t": "p",
-       "text": "Certains barreaux sont difficiles à atteindre. Nous pouvons nous sentir trop fatigués ou trop faibles. Le Seigneur a dit à Moroni que, si nous nous humilions et avons la foi, Il rendra fortes les choses faibles. Il a dit à Paul que sa grâce suffit. La force est à Lui de la donner."
-      },
-      {
-       "t": "verse",
-       "ref": "Ether 12:27",
-       "show": "Éther 12:27",
-       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 12:9",
-       "show": "2 Corinthiens 12:9",
-       "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
-      },
-      {
-       "t": "p",
-       "text": "David A. Bednar, alors président de l’Université Brigham Young–Idaho et aujourd’hui membre du Collège des douze apôtres, a enseigné cela dans son allocution de dévotion à l’Université Brigham Young « In the Strength of the Lord » (titre original anglais), le 23 octobre 2001. C’est une allocution de dévotion, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’il trouve particulièrement intéressant que Néphi n’ait pas prié pour que ses circonstances soient changées. Néphi a prié pour recevoir la force de changer ses circonstances. Il a suggéré que Néphi a prié ainsi précisément parce qu’il connaissait, comprenait et avait vécu le pouvoir habilitant de l’Expiation du Sauveur."
-      },
-      {
-       "t": "p",
-       "text": "Priez pour avoir la force de grimper. Il vous la donnera."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous pouvons déposer ce qui est trop lourd."
-      },
-      {
-       "t": "p",
-       "text": "Certains sortent de la fosse en portant un lourd sac. Le Sauveur nous invite à le déposer. Il dit que son joug est doux et que son fardeau est léger. Il nous montre aussi que la croissance est graduelle. Même Lui est allé de grâce en grâce."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 93:12–13",
-       "show": "Doctrine et Alliances 93:12–13",
-       "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
-      },
-      {
-       "t": "verse",
-       "ref": "Matthew 11:28–30",
-       "show": "Matthieu 11:28–30",
-       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
-      },
-      {
-       "t": "p",
-       "text": "Elder Donald L. Hallstrom, des soixante-dix, a enseigné cela dans son discours « Turn to the Lord » (titre original anglais) à la conférence générale d’avril 2010."
-      },
-      {
-       "t": "p",
-       "text": "Il a exhorté à se tourner vers le Seigneur sans délai, à exercer toute la foi que nous avons en Lui, à Le laisser partager notre fardeau et à permettre à sa grâce d’alléger notre charge. Il a dit de ne jamais laisser une circonstance terrestre nous rendre spirituellement incapables."
-      },
-      {
-       "t": "p",
-       "text": "Nous pouvons déposer le fardeau. Il le portera avec nous."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Le cri de miséricorde d’Alma",
-    "ref": "Alma 36:17–20",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Alma le Jeune avait autrefois combattu l’Église. Plus tard, il a été rempli de douleur pour ce qu’il avait fait. Il a raconté à son fils Hélaman ce qui s’était passé à l’heure la plus sombre."
-     },
-     {
-      "t": "quote",
-      "text": "Et il arriva que comme j’étais ainsi torturé par le tourment, tandis que j’étais déchiré par le souvenir de mes nombreux péchés, voici, je me souvins aussi d’avoir entendu mon père prophétiser au peuple concernant la venue d’un certain Jésus-Christ, un Fils de Dieu, pour expier les péchés du monde. Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur: Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort. Et alors, voici, lorsque je pensai cela, je ne pus plus me souvenir de mes souffrances; oui, je n’étais plus déchiré par le souvenir de mes péchés. Et oh quelle joie, et quelle lumière merveilleuse je vis! Oui, mon âme était remplie d’une joie aussi extrême que l’avait été ma souffrance."
-     },
-     {
-      "t": "p",
-      "text": "Alma ne pouvait pas sortir seul de cette fosse. Mais son esprit s’est « emparé » du Sauveur. Il a demandé miséricorde. Et l’échelle est descendue. La douleur s’est changée en joie. Quand nous tendons la main vers Jésus, la grâce nous répond."
-     }
-    ],
-    "show": "Alma 36:17–20"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, nommez la fosse dans laquelle vous vous sentez bloqué. Puis dites la courte prière d’Alma avec vos propres mots : « Jésus, sois miséricordieux envers moi. » Deuxièmement, faites un petit pas cette semaine pour grimper, comme vous repentir d’une habitude ou parler à un évêque ou président de branche. Troisièmement, tenez l’échelle pour quelqu’un d’autre. Encouragez une personne qui se sent bloquée."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Jésus-Christ descend l’échelle pour chacun de nous. Je sais que, lorsque je tends la main vers Lui, Il me tient. Je sais que sa grâce me donne une force que je n’avais pas. Je sais qu’Il est miséricordieux et qu’Il m’aime. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Une échelle descendue dans une fosse",
-   "invitations": [
-    "Je vous invite à nommer la fosse dans laquelle vous vous sentez bloqué et à prier : « Jésus, sois miséricordieux envers moi. »",
-    "Je vous invite à faire un petit pas pour grimper, comme vous repentir d’une habitude ou parler avec votre évêque ou président de branche.",
-    "Je vous invite à encourager quelqu’un qui se sent bloqué."
-   ],
-   "blessings": [
-    "Vous serez relevé.",
-    "Vous sentirez l’aide du Sauveur.",
-    "Vous aiderez quelqu’un d’autre à grimper."
-   ],
-   "closingVerse": {
-    "ref": "Psalm 103:8-12",
-    "text": "L'Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté; Il ne conteste pas sans cesse, Il ne garde pas sa colère à toujours; Il ne nous traite pas selon nos péchés, Il ne nous punit pas selon nos iniquités. Mais autant les cieux sont élevés au-dessus de la terre, Autant sa bonté est grande pour ceux qui le craignent; Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions.",
-    "show": "Psaumes 103:8–12"
-   }
-  },
-  {
-   "n": 5,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Vous souvenez-vous d’avoir appris à faire du vélo ? Un parent courait à côté de vous, une main sur l’arrière de la selle. Vous vaciliez. Vous pédaliez. Vous sentiez la main vous stabiliser. Puis, à un moment, la main n’était plus là, et vous ne l’avez même pas remarqué. Vous rouliez."
-    },
-    {
-     "t": "p",
-     "text": "La grâce est comme cette main. Elle ne pédale pas pour nous. Mais elle nous stabilise, encore et encore, jusqu’à ce que nous puissions aller plus loin que nous le pensions."
-    },
-    {
-     "t": "p",
-     "text": "J’aimerais parler de la grâce de Jésus-Christ."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "La grâce est l’aide et la force qui viennent de Dieu par son Fils. C’est un don que nous ne pouvons pas mériter. Elle nous pardonne quand nous nous repentons. Elle change notre cœur. Et elle nous donne la force de faire ce que nous ne pourrions pas faire seuls. Nous faisons notre part, et Il fait la part que nous ne pouvons pas faire."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le don est offert à tous."
-      },
-      {
-       "t": "p",
-       "text": "Paul a écrit que nous sommes sauvés par la grâce, par la foi, et que c’est le don de Dieu. Il a aussi enseigné que la grâce de Dieu a été manifestée à tous les hommes. Personne n’est laissé seul pour apprendre à rouler."
-      },
-      {
-       "t": "verse",
-       "ref": "Ephesians 2:8–9",
-       "show": "Éphésiens 2:8–9",
-       "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie."
-      },
-      {
-       "t": "verse",
-       "ref": "Titus 2:11",
-       "show": "Tite 2:11",
-       "text": "Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a donné cet enseignement dans son discours « All Men Everywhere » (titre original anglais) à la conférence générale d’avril 2006."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que ces enseignements, selon lesquels le pouvoir de résurrection et de purification de l’Expiation est pour tous, contredisent l’affirmation que la grâce de Dieu ne sauve qu’un petit nombre d’élus. Sa grâce est pour tous. Ces enseignements du Livre de Mormon élargissent notre vision et notre compréhension de l’amour universel de Dieu et de l’effet universel de son Expiation pour tous les hommes partout."
-      },
-      {
-       "t": "p",
-       "text": "Chaque enfant se voit offrir la main qui stabilise."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous ne pouvons pas le faire seuls."
-      },
-      {
-       "t": "p",
-       "text": "Aucun enfant n’apprend à rouler sans aide. Et personne ne peut rembourser pleinement ce que Jésus a fait pour nous. Le roi Benjamin a enseigné que nous serions des serviteurs inutiles même si nous donnions à Dieu notre âme tout entière. Léhi a enseigné à Jacob que nous ne pouvons vivre en la présence de Dieu que par les mérites, la miséricorde et la grâce du saint Messie."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 2:21",
-       "show": "Mosiah 2:21",
-       "text": "Je vous dis que si vous le serviez, lui qui vous a créés depuis le commencement, et vous préserve de jour en jour, en vous prêtant le souffle afin que vous viviez, et ayez le mouvement, et agissiez selon votre volonté, vous soutenant même d’un moment à l’autre — je dis, si vous le serviez de votre âme tout entière, vous ne seriez encore que des serviteurs inutiles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:8",
-       "show": "2 Néphi 2:8",
-       "text": "C’est pourquoi il est très important de faire connaître ces choses aux habitants de la terre, afin qu’ils sachent qu’il n’y a aucune chair qui puisse demeurer en la présence de Dieu, si ce n’est par les mérites, et la miséricorde, et la grâce du saint Messie, qui donne sa vie selon la chair et la reprend par le pouvoir de l’Esprit, afin de réaliser la résurrection des morts, étant le premier à ressusciter."
-      },
-      {
-       "t": "p",
-       "text": "Elder Dallin H. Oaks, du Collège des douze apôtres, a écrit cet enseignement dans son article « Another Testament of Jesus Christ » (titre original anglais), paru dans l’Ensign de mars 1994. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’après toute notre obéissance et toutes nos bonnes œuvres, nous ne pouvons être sauvés de la mort ni des effets de nos péchés personnels sans la grâce que l’expiation de Jésus-Christ nous offre. Le Livre de Mormon le dit clairement : « le salut ne vient pas par la loi seule » (Mosiah 13:28). Autrement dit, le salut ne vient pas simplement de l’observance des commandements. Même ceux qui essaient d’obéir à Dieu et de Le servir de tout leur cœur, de toute leur force, de toute leur pensée et de toute leur âme sont des « serviteurs inutiles » (Mosiah 2:21). L’homme ne peut pas gagner lui-même son salut."
-      },
-      {
-       "t": "p",
-       "text": "Il n’y a aucune honte à avoir besoin de la main sur la selle."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Nous pédalons, et Il stabilise."
-      },
-      {
-       "t": "p",
-       "text": "L’enfant doit quand même pédaler. Néphi a enseigné que nous sommes sauvés par la grâce, après tout ce que nous pouvons faire. Nous faisons de notre mieux pour venir au Christ et vivre comme Il l’a enseigné. Et ce faisant, sa grâce nous suffit."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 25:23",
-       "show": "2 Néphi 25:23",
-       "text": "Car nous travaillons diligemment à écrire, pour persuader nos enfants, et aussi nos frères, de croire au Christ et d’être réconciliés avec Dieu; car nous savons que c’est par la grâce que nous sommes sauvés, après tout ce que nous pouvons faire."
-      },
-      {
-       "t": "verse",
-       "ref": "Moroni 10:32",
-       "show": "Moroni 10:32",
-       "text": "Oui, venez au Christ, et soyez rendus parfaits en lui, et refusez-vous toute impiété; et si vous vous refusez toute impiété et aimez Dieu de tout votre pouvoir, de toute votre pensée et de toute votre force, alors sa grâce vous suffit, afin que par sa grâce vous soyez parfaits dans le Christ; et si, par la grâce de Dieu, vous êtes parfaits dans le Christ, vous ne pouvez en aucune façon nier le pouvoir de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit cet enseignement dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, de même que la mort nous condamnerait et rendrait notre libre arbitre dénué de sens sans la rédemption du Christ, nos péchés et nos mauvais choix nous laisseraient perdus à jamais sans sa grâce. Il n’y aurait aucun moyen de nous relever pleinement de nos erreurs, et, étant impurs, nous ne pourrions jamais vivre de nouveau en la présence de Dieu."
-      },
-      {
-       "t": "p",
-       "text": "L’effort compte. La main qui nous tient aussi."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Avec le temps, nous sommes changés."
-      },
-      {
-       "t": "p",
-       "text": "Un enfant qui apprend à rouler n’est plus le même enfant. Quelque chose a changé. La grâce agit ainsi dans le cœur. Le peuple du roi Benjamin a dit que l’Esprit avait produit un grand changement en lui. Il n’avait plus de disposition à faire le mal. Alma nous a demandé si nous avons éprouvé ce même changement."
-      },
-      {
-       "t": "verse",
-       "ref": "Mosiah 5:2",
-       "show": "Mosiah 5:2",
-       "text": "Et tous s’écrièrent d’une seule voix, disant: Oui, nous croyons toutes les paroles que tu nous as dites; et aussi, nous savons qu’elles sont sûres et vraies, à cause de l’Esprit du Seigneur Omnipotent, qui a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal, mais à faire continuellement le bien."
-      },
-      {
-       "t": "verse",
-       "ref": "Alma 5:14",
-       "show": "Alma 5:14",
-       "text": "Et maintenant, voici, je vous demande, mes frères de l’Église, êtes-vous nés spirituellement de Dieu? Votre visage est-il empreint de son image? Avez-vous éprouvé ce grand changement dans votre cœur?"
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « Ye Must Be Born Again » (titre original anglais) à la conférence générale d’avril 2007."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que l’essence de l’Évangile de Jésus-Christ comporte un changement fondamental et permanent de notre nature même, rendu possible par notre confiance dans « les mérites, et la miséricorde, et la grâce du saint Messie » (2 Néphi 2:8). En choisissant de suivre le Maître, nous choisissons d’être changés, de renaître spirituellement."
-      },
-      {
-       "t": "p",
-       "text": "Le don n’est pas seulement une aide. C’est un être nouveau."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Il nous aide là où nous vacillons."
-      },
-      {
-       "t": "p",
-       "text": "Nous vacillons tous quelque part. Le Seigneur a dit à Moroni qu’Il donne de la faiblesse aux hommes afin qu’ils viennent à Lui. Et s’ils s’humilient et ont la foi, Il rend fortes les choses faibles. Paul a entendu la même chose. Sa grâce suffisait."
-      },
-      {
-       "t": "verse",
-       "ref": "Ether 12:27",
-       "show": "Éther 12:27",
-       "text": "et si les hommes viennent à moi, je leur montrerai leur faiblesse. Je donne aux hommes de la faiblesse afin qu’ils soient humbles; et ma grâce suffit à tous les hommes qui s’humilient devant moi; car s’ils s’humilient devant moi, et ont foi en moi, alors je rendrai fortes pour eux les choses qui sont faibles."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Corinthians 12:9",
-       "show": "2 Corinthiens 12:9",
-       "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi."
-      },
-      {
-       "t": "p",
-       "text": "David A. Bednar, alors président de l’Université Brigham Young–Idaho et aujourd’hui membre du Collège des douze apôtres, a donné cet enseignement dans son allocution de dévotion à l’Université Brigham Young « In the Strength of the Lord » (titre original anglais), le 23 octobre 2001. C’est une allocution de dévotion, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné qu’il trouve particulièrement intéressant que Néphi n’ait pas prié pour que ses circonstances soient changées. Néphi a prié pour recevoir la force de changer ses circonstances. Il a suggéré que Néphi a prié ainsi précisément parce qu’il connaissait, comprenait et avait vécu le pouvoir habilitant de l’Expiation du Sauveur."
-      },
-      {
-       "t": "p",
-       "text": "C’est une bonne prière. « Donne-moi de la force. »"
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Il partage le fardeau."
-      },
-      {
-       "t": "p",
-       "text": "Le Sauveur a invité tous ceux qui sont fatigués à venir à Lui et à trouver du repos. Il ne nous demande pas de tout porter. Il a aussi montré que la croissance se fait par étapes. Jean nous dit que Jésus est allé de grâce en grâce. Nous le pouvons aussi."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 93:12–13",
-       "show": "Doctrine et Alliances 93:12–13",
-       "text": "Et moi, Jean, je vis qu’il ne recevait pas la plénitude dès l’abord, mais qu’il reçut grâce sur grâce; et il ne reçut pas la plénitude dès l’abord, mais continua de grâce en grâce, jusqu’à ce qu’il reçût une plénitude;"
-      },
-      {
-       "t": "verse",
-       "ref": "Matthew 11:28–30",
-       "show": "Matthieu 11:28–30",
-       "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur; et vous trouverez du repos pour vos âmes. Car mon joug est doux, et mon fardeau léger."
-      },
-      {
-       "t": "p",
-       "text": "Elder Donald L. Hallstrom, des soixante-dix, a donné ce conseil dans son discours « Turn to the Lord » (titre original anglais) à la conférence générale d’avril 2010."
-      },
-      {
-       "t": "p",
-       "text": "Il a exhorté à se tourner vers le Seigneur sans délai, à exercer toute la foi que nous avons en Lui, à Le laisser partager notre fardeau et à permettre à sa grâce d’alléger notre charge. Il a dit de ne jamais laisser une circonstance terrestre nous rendre spirituellement incapables."
-      },
-      {
-       "t": "p",
-       "text": "Laissez-Le partager votre fardeau. C’est ce que fait la grâce."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a connu la grâce. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus rétablit Pierre",
-    "ref": "John 21:15–17",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Pierre avait dit qu’il ne quitterait jamais le Seigneur. Puis, la nuit de l’arrestation, il a nié trois fois Le connaître. Après la Résurrection, Jésus a rencontré Pierre au bord de la mer."
-     },
-     {
-      "t": "quote",
-      "text": "Après qu'ils eurent mangé, Jésus dit à Simon Pierre: Simon, fils de Jonas, m'aimes-tu plus que ne m'aiment ceux-ci? Il lui répondit: Oui, Seigneur, tu sais que je t'aime. Jésus lui dit: Pais mes agneaux. Il lui dit une seconde fois: Simon, fils de Jonas, m'aimes-tu? Pierre lui répondit: Oui, Seigneur, tu sais que je t'aime. Jésus lui dit: Pais mes brebis. Il lui dit pour la troisième fois: Simon, fils de Jonas, m'aimes-tu? Pierre fut attristé de ce qu'il lui avait dit pour la troisième fois: M'aimes-tu? Et il lui répondit: Seigneur, tu sais toutes choses, tu sais que je t'aime. Jésus lui dit: Pais mes brebis."
-     },
-     {
-      "t": "p",
-      "text": "Pierre L’avait renié trois fois. Trois fois le Sauveur l’a interrogé sur son amour, et trois fois Il lui a donné du travail à faire. Il n’a pas fait honte à Pierre. Il lui a de nouveau fait confiance. Voilà la grâce. Elle nous donne une autre chance, et un but."
-     }
-    ],
-    "show": "Jean 21:15–17"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, pensez à un endroit où vous continuez de vaciller. Demandez de la force au Seigneur et faites un petit pas. Deuxièmement, donnez à quelqu’un d’autre une seconde chance cette semaine. Troisièmement, posez-vous la question du Sauveur : « M’aimes-tu ? » Puis pensez à une façon de le montrer en nourrissant quelqu’un, de la manière dont il en a besoin."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Jésus-Christ a une main ferme. Je sais que sa grâce est un don, et que je ne peux pas m’en passer. Je sais qu’elle me pardonne, me change et me fortifie. Je sais qu’Il nous fait confiance, même après que nous sommes tombés. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un parent qui stabilise le vélo d’un enfant",
-   "invitations": [
-    "Je vous invite à demander de la force au Seigneur là où vous continuez de vaciller.",
-    "Je vous invite à donner à quelqu’un d’autre une seconde chance cette semaine.",
-    "Je vous invite à montrer votre amour pour Lui en aidant quelqu’un de la manière dont il en a besoin."
-   ],
-   "blessings": [
-    "Vous serez stabilisé.",
-    "Vous sentirez sa main.",
-    "Votre amour grandira."
-   ],
-   "closingVerse": {
-    "ref": "1 John 4:19",
-    "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier.",
-    "show": "1 Jean 4:19"
-   }
-  }
- ],
- "sources": {
-  "leaderQuotes": [
-   {
-    "Point": "1",
-    "Speaker": "Elder Dallin H. Oaks",
-    "Talk": "« All Men Everywhere » (titre original anglais)",
-    "Source": "Conférence générale d’avril 2006 ; Ensign ou Liahona, mai 2006, 77"
-   },
-   {
-    "Point": "2",
-    "Speaker": "Elder Dallin H. Oaks",
-    "Talk": "« Another Testament of Jesus Christ » (titre original anglais)",
-    "Source": "Article de magazine, et non discours de conférence ; Ensign, mars 1994, 67"
-   },
-   {
-    "Point": "3",
-    "Speaker": "Elder D. Todd Christofferson",
-    "Talk": "« Moral Agency » (titre original anglais)",
-    "Source": "Article de magazine, et non discours de conférence ; Ensign, juin 2009, 50"
-   },
-   {
-    "Point": "4",
-    "Speaker": "Elder David A. Bednar",
-    "Talk": "« Ye Must Be Born Again » (titre original anglais)",
-    "Source": "Conférence générale d’avril 2007 ; Ensign ou Liahona, mai 2007, 20"
-   },
-   {
-    "Point": "5",
-    "Speaker": "David A. Bednar (alors président de l’Université BYU–Idaho)",
-    "Talk": "« In the Strength of the Lord » (titre original anglais)",
-    "Source": "Allocution de dévotion à l’Université Brigham Young, 23 octobre 2001, 4 ; pas un discours de conférence"
-   },
-   {
-    "Point": "6",
-    "Speaker": "Elder Donald L. Hallstrom",
-    "Talk": "« Turn to the Lord » (titre original anglais)",
-    "Source": "Conférence générale d’avril 2010 ; Ensign ou Liahona, mai 2010, 80"
-   }
   ],
-  "stories": [
-   {
-    "Version": "1",
-    "Analogy": "Un don que l’on ne peut pas acheter",
-    "Story": "Le fils prodigue",
-    "Reference": "Luc 15:20–24"
-   },
-   {
-    "Version": "2",
-    "Analogy": "Un pont au-dessus d’un canyon",
-    "Story": "La femme amenée à Jésus",
-    "Reference": "Jean 8:7–11"
-   },
-   {
-    "Version": "3",
-    "Analogy": "Une dette payée par un ami",
-    "Story": "Le voleur sur la croix",
-    "Reference": "Luc 23:39–43"
-   },
-   {
-    "Version": "4",
-    "Analogy": "Une échelle descendue dans une fosse",
-    "Story": "Le cri de miséricorde d’Alma",
-    "Reference": "Alma 36:17–20"
-   },
-   {
-    "Version": "5",
-    "Analogy": "Un parent qui stabilise le vélo d’un enfant",
-    "Story": "Jésus rétablit Pierre",
-    "Reference": "Jean 21:15–17"
-   }
-  ],
-  "verses": "Éphésiens 2:8–9; Tite 2:11; Mosiah 2:21; 2 Néphi 2:8; 2 Néphi 25:23; Moroni 10:32; Mosiah 5:2; Alma 5:14; Éther 12:27; 2 Corinthiens 12:9; Doctrine et Alliances 93:12–13; Matthieu 11:28–30. Versets des récits : Luc 15:20–24; Jean 8:7–11; Luc 23:39–43; Alma 36:17–20; Jean 21:15–17."
- },
- "structure": [
-  "Ouverture et salutation",
-  "Message central",
-  "Fondement scripturaire",
-  "Enseignements des prophètes",
-  "Expérience à l’appui",
-  "Application pratique",
-  "Invitation à agir",
-  "Témoignage personnel",
-  "Bénédictions promises",
-  "Conclusion"
- ]
+  "sources": {
+    "leaderQuotes": [
+      {
+        "Point": "1",
+        "Speaker": "Elder Dallin H. Oaks",
+        "Talk": "« All Men Everywhere » (titre original anglais)",
+        "Source": "Conférence générale d’avril 2006 ; Ensign ou Liahona, mai 2006, 77"
+      },
+      {
+        "Point": "2",
+        "Speaker": "Elder Dallin H. Oaks",
+        "Talk": "« Another Testament of Jesus Christ » (titre original anglais)",
+        "Source": "Article de magazine, et non discours de conférence ; Ensign, mars 1994, 67"
+      },
+      {
+        "Point": "3",
+        "Speaker": "Elder D. Todd Christofferson",
+        "Talk": "« Moral Agency » (titre original anglais)",
+        "Source": "Article de magazine, et non discours de conférence ; Ensign, juin 2009, 50"
+      },
+      {
+        "Point": "4",
+        "Speaker": "Elder David A. Bednar",
+        "Talk": "« Ye Must Be Born Again » (titre original anglais)",
+        "Source": "Conférence générale d’avril 2007 ; Ensign ou Liahona, mai 2007, 20"
+      },
+      {
+        "Point": "5",
+        "Speaker": "David A. Bednar (alors président de l’Université BYU–Idaho)",
+        "Talk": "« In the Strength of the Lord » (titre original anglais)",
+        "Source": "Allocution de dévotion à l’Université Brigham Young, 23 octobre 2001, 4 ; pas un discours de conférence"
+      },
+      {
+        "Point": "6",
+        "Speaker": "Elder Donald L. Hallstrom",
+        "Talk": "« Turn to the Lord » (titre original anglais)",
+        "Source": "Conférence générale d’avril 2010 ; Ensign ou Liahona, mai 2010, 80"
+      }
+    ],
+    "stories": [
+      {
+        "Version": "1",
+        "Analogy": "Un don que l’on ne peut pas acheter",
+        "Story": "Le fils prodigue",
+        "Reference": "Luc 15:20–24"
+      },
+      {
+        "Version": "2",
+        "Analogy": "Un pont au-dessus d’un canyon",
+        "Story": "La femme amenée à Jésus",
+        "Reference": "Jean 8:7–11"
+      },
+      {
+        "Version": "3",
+        "Analogy": "Une dette payée par un ami",
+        "Story": "Le voleur sur la croix",
+        "Reference": "Luc 23:39–43"
+      },
+      {
+        "Version": "4",
+        "Analogy": "Une échelle descendue dans une fosse",
+        "Story": "Le cri de miséricorde d’Alma",
+        "Reference": "Alma 36:17–20"
+      },
+      {
+        "Version": "5",
+        "Analogy": "Un parent qui stabilise le vélo d’un enfant",
+        "Story": "Jésus rétablit Pierre",
+        "Reference": "Jean 21:15–17"
+      }
+    ],
+    "verses": "Éphésiens 2:8–9; Tite 2:11; Mosiah 2:21; 2 Néphi 2:8; 2 Néphi 25:23; Moroni 10:32; Mosiah 5:2; Alma 5:14; Éther 12:27; 2 Corinthiens 12:9; Doctrine et Alliances 93:12–13; Matthieu 11:28–30. Versets des récits : Luc 15:20–24; Jean 8:7–11; Luc 23:39–43; Alma 36:17–20; Jean 21:15–17."
+  },
+  "structure": [
+    "Ouverture et salutation",
+    "Message central",
+    "Fondement scripturaire",
+    "Enseignements des prophètes",
+    "Expérience à l’appui",
+    "Application pratique",
+    "Invitation à agir",
+    "Témoignage personnel",
+    "Bénédictions promises",
+    "Conclusion"
+  ]
 }

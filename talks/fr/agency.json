@@ -1,1565 +1,1565 @@
 {
- "schema": 2,
- "language": "fr",
- "id": "agency",
- "title": "Le libre arbitre",
- "phase": 3,
- "order": 7,
- "versions": [
-  {
-   "n": 1,
-   "opening": [
+  "schema": 2,
+  "language": "fr",
+  "id": "agency",
+  "title": "Le libre arbitre",
+  "phase": 3,
+  "order": 7,
+  "versions": [
     {
-     "t": "p",
-     "text": "Imaginez un carrefour avec des panneaux qui indiquent trois directions. Personne ne vous pousse. Personne ne vous tire. Le choix vous appartient. Cela peut être exaltant, et un peu lourd."
+      "n": 1,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Imaginez un carrefour avec des panneaux qui indiquent trois directions. Personne ne vous pousse. Personne ne vous tire. Le choix vous appartient. Cela peut être exaltant, et un peu lourd."
+        },
+        {
+          "t": "p",
+          "text": "Dieu nous a donné ce choix exprès. Cela s’appelle le libre arbitre. Aujourd’hui, je veux parler de ce que c’est et de son importance."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Le libre arbitre est le pouvoir, donné par Dieu, de choisir par nous-mêmes. Il faisait partie de son plan dès le début. Il ne nous forcera pas, même à faire le bien. Nos choix ont des conséquences. Grâce à l’expiation de Jésus-Christ, nous pouvons nous relever des mauvais choix. Et Il nous demande d’agir, et pas seulement d’attendre."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le libre arbitre est un don."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a enseigné à son fils Jacob que nous sommes libres de choisir la liberté et la vie éternelle, ou la captivité et la mort. Josué a posé le même choix à Israël. Il a choisi le premier, pour lui-même et pour sa famille."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26–27",
+              "show": "2 Néphi 2:26–27",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "verse",
+              "ref": "Joshua 24:15",
+              "show": "Josué 24:15",
+              "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « They Are Their Own Judges » (titre original anglais) à la conférence générale d’octobre 2025."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ce que les Doctrine et Alliances appellent le « libre arbitre moral » est central dans le plan de Dieu pour réaliser l’immortalité et la vie éternelle de ses fils et de ses filles."
+            },
+            {
+              "t": "p",
+              "text": "C’est un don, et il est central dans le plan de Dieu."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le libre arbitre a été défendu dès le commencement."
+            },
+            {
+              "t": "p",
+              "text": "Dans la vie qui a précédé celle-ci, Satan voulait nous enlever notre choix. Jésus-Christ a dit : Père, que ta volonté soit faite. Le Seigneur nous a dit plus tard qu’Il nous a donné la capacité d’agir par nous-mêmes."
+            },
+            {
+              "t": "verse",
+              "ref": "Moses 4:2–3",
+              "show": "Moïse 4:2–3",
+              "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 29:35",
+              "show": "Doctrine et Alliances 29:35",
+              "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
+            },
+            {
+              "t": "p",
+              "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
+            },
+            {
+              "t": "p",
+              "text": "Le combat pour le libre arbitre n’a pas pris fin. Il continue dans nos choix de chaque jour."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Dieu ne nous forcera pas."
+            },
+            {
+              "t": "p",
+              "text": "Même Dieu, avec toute sa puissance, ne forcera pas notre cœur. Le Sauveur se tient à la porte et frappe. Il ne l’enfonce pas. Samuel le Lamanite a enseigné que nous sommes libres d’agir par nous-mêmes."
+            },
+            {
+              "t": "verse",
+              "ref": "Revelation 3:20",
+              "show": "Apocalypse 3:20",
+              "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
+            },
+            {
+              "t": "verse",
+              "ref": "Helaman 14:30",
+              "show": "Hélaman 14:30",
+              "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
+            },
+            {
+              "t": "p",
+              "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
+            },
+            {
+              "t": "p",
+              "text": "La porte n’a de poignée que de notre côté."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le libre arbitre a besoin d’un Sauveur."
+            },
+            {
+              "t": "p",
+              "text": "Nous sommes libres de choisir. Mais nous ne choisirons pas toujours bien. Jacob a dit à son peuple de se réjouir dans son cœur, car il était libre d’agir par lui-même. Et l’expiation est ce qui rend cette liberté sûre."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 10:23",
+              "show": "2 Néphi 10:23",
+              "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:27",
+              "show": "2 Néphi 2:27",
+              "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
+            },
+            {
+              "t": "p",
+              "text": "Un mauvais tournant ne doit pas forcément être la fin du chemin."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "On nous demande de réfléchir et d’agir."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur ne veut pas nous commander en toutes choses. Un serviteur qui a besoin qu’on lui dise tout n’est pas sage. Quand Oliver Cowdery a voulu une réponse, on lui a dit d’y réfléchir dans son esprit, puis de demander."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 9:7–8",
+              "show": "Doctrine et Alliances 9:7–8",
+              "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:26–28",
+              "show": "Doctrine et Alliances 58:26–28",
+              "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+            },
+            {
+              "t": "p",
+              "text": "Dieu nous a donné un esprit pour que nous l’utilisions. Il est heureux quand nous le faisons."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Choisir d’agir, et non de subir."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a dit que nous sommes libres d’agir par nous-mêmes et non de subir l’action. C’est un appel à bouger. Le Seigneur a dit aussi que le pouvoir est en nous, si nous l’utilisons pour le bien."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26",
+              "show": "2 Néphi 2:26",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:27–28",
+              "show": "Doctrine et Alliances 58:27–28",
+              "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Principles of My Gospel » (titre original anglais) à la conférence générale d’avril 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’un principe de l’Évangile est une ligne directrice fondée sur la doctrine pour l’exercice juste du libre arbitre moral."
+            },
+            {
+              "t": "p",
+              "text": "Le libre arbitre ne concerne pas seulement ce que nous évitons. Il concerne ce que nous faisons."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Le fils qui rentra en lui-même",
+        "ref": "Luke 15:17–20",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un jeune homme a quitté la maison avec son héritage et l’a dépensé entièrement. Puis il s’est retrouvé à garder des porcs. Il avait touché le fond."
+          },
+          {
+            "t": "quote",
+            "text": "Étant rentré en lui-même, il se dit: Combien de mercenaires chez mon père ont du pain en abondance, et moi, ici, je meurs de faim! Je me lèverai, j'irai vers mon père, et je lui dirai: Mon père, j'ai péché contre le ciel et contre toi, je ne suis plus digne d'être appelé ton fils; traite-moi comme l'un de tes mercenaires. Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa."
+          },
+          {
+            "t": "p",
+            "text": "Ses choix l’avaient emmené loin de la maison. Mais son choix de revenir l’a ramené. Au carrefour, il s’est tourné vers son père. Et son père guettait déjà la route."
+          }
+        ],
+        "show": "Luc 15:17–20"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, nommez un choix que vous devez faire cette semaine. Réfléchissez-y, puis priez à ce sujet. Deuxièmement, examinez une habitude qui fait des choix à votre place, et décidez volontairement de la garder ou non. Troisièmement, si vous avez fait un mauvais choix, apportez-le au Sauveur et recommencez."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Dieu nous a donné le droit de choisir. Je sais qu’Il respecte ce droit et nous aime dans chacun de nos choix. Je sais que, par Jésus-Christ, nous pouvons nous relever de nos erreurs. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un carrefour",
+      "invitations": [
+        "Je vous invite à nommer un choix que vous devez faire cette semaine, à y réfléchir et à prier à ce sujet.",
+        "Je vous invite à examiner une habitude qui fait des choix à votre place, et à décider volontairement de la garder ou non.",
+        "Je vous invite à apporter un mauvais choix au Sauveur et à recommencer."
+      ],
+      "blessings": [
+        "Vous déciderez avec plus de paix.",
+        "Vous reprendrez ce qu’une habitude choisissait à votre place.",
+        "Vous découvrirez qu’Il est prêt à pardonner et à vous aider à recommencer."
+      ],
+      "closingVerse": {
+        "ref": "Proverbs 4:26",
+        "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;",
+        "show": "Proverbes 4:26"
+      }
     },
     {
-     "t": "p",
-     "text": "Dieu nous a donné ce choix exprès. Cela s’appelle le libre arbitre. Aujourd’hui, je veux parler de ce que c’est et de son importance."
+      "n": 2,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Quand vous conduisez une voiture, vous tenez le volant. Vous décidez quand tourner. Si vous lâchez, la voiture avance encore, mais elle ne va plus où vous voulez."
+        },
+        {
+          "t": "p",
+          "text": "Le libre arbitre ressemble à ce volant. Dieu l’a mis entre nos mains. J’aimerais parler de ce que signifie bien le tenir."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Dieu a donné à chacun de nous le pouvoir de diriger. Il l’a fait par dessein. Il l’a défendu avant notre venue sur la terre. Il ne nous prendra pas le volant. Nous ferons des erreurs, et le Sauveur peut nous remettre sur la bonne voie. Nous sommes faits pour conduire, et pas seulement pour être passagers."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le volant est un don."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a enseigné que nous sommes libres de choisir. Josué a dit à Israël de choisir ce jour-là qui il voulait servir, et il a dit ce que lui choisirait."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26–27",
+              "show": "2 Néphi 2:26–27",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "verse",
+              "ref": "Joshua 24:15",
+              "show": "Josué 24:15",
+              "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « They Are Their Own Judges » (titre original anglais) à la conférence générale d’octobre 2025."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ce que les Doctrine et Alliances appellent le « libre arbitre moral » est central dans le plan de Dieu pour réaliser l’immortalité et la vie éternelle de ses fils et de ses filles."
+            },
+            {
+              "t": "p",
+              "text": "C’est un don, et il est central dans le plan de Dieu."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quelqu’un a essayé de prendre le volant."
+            },
+            {
+              "t": "p",
+              "text": "Avant notre naissance, un plan a été proposé qui aurait supprimé notre choix. Jésus-Christ a dit : Père, que ta volonté soit faite. Satan s’est rebellé et a cherché à détruire le libre arbitre. Dieu nous a donné le libre arbitre, et le Seigneur dit que nous sommes agents par nous-mêmes."
+            },
+            {
+              "t": "verse",
+              "ref": "Moses 4:2–3",
+              "show": "Moïse 4:2–3",
+              "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 29:35",
+              "show": "Doctrine et Alliances 29:35",
+              "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
+            },
+            {
+              "t": "p",
+              "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
+            },
+            {
+              "t": "p",
+              "text": "La lutte pour savoir qui tient le volant n’est pas terminée. Mais nous sommes en train de gagner."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Dieu garde ses mains loin du volant."
+            },
+            {
+              "t": "p",
+              "text": "Dieu est un guide plein d’amour, et non un conducteur qui saisit le volant. Le Sauveur frappe à la porte de notre cœur. Samuel a dit aux Néphites que Dieu les avait rendus libres."
+            },
+            {
+              "t": "verse",
+              "ref": "Revelation 3:20",
+              "show": "Apocalypse 3:20",
+              "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
+            },
+            {
+              "t": "verse",
+              "ref": "Helaman 14:30",
+              "show": "Hélaman 14:30",
+              "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
+            },
+            {
+              "t": "p",
+              "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
+            },
+            {
+              "t": "p",
+              "text": "Il invite. Nous décidons."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quand nous dérivons hors de la route."
+            },
+            {
+              "t": "p",
+              "text": "Tout le monde dérive parfois. Jacob a enseigné que nous sommes libres d’agir par nous-mêmes. L’expiation est ce qui nous permet de revenir sur la route."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 10:23",
+              "show": "2 Néphi 10:23",
+              "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:27",
+              "show": "2 Néphi 2:27",
+              "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
+            },
+            {
+              "t": "p",
+              "text": "Le Sauveur nous aide à redresser."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Un conducteur qui réfléchit à l’avance."
+            },
+            {
+              "t": "p",
+              "text": "Un bon conducteur regarde la route devant lui et prend des décisions. Le Seigneur a dit qu’il n’est pas sage d’être contraint en toutes choses. Il a demandé à Oliver Cowdery d’étudier la question dans son esprit, puis de demander."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 9:7–8",
+              "show": "Doctrine et Alliances 9:7–8",
+              "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:26–28",
+              "show": "Doctrine et Alliances 58:26–28",
+              "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+            },
+            {
+              "t": "p",
+              "text": "Réfléchissez. Puis demandez. Puis agissez."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Conduisez, ne soyez pas seulement passager."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a enseigné que nous sommes libres d’agir et non de subir l’action. Le Seigneur a dit que les hommes doivent s’engager avec zèle dans une bonne cause. Les bons conducteurs sont engagés."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26",
+              "show": "2 Néphi 2:26",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:27–28",
+              "show": "Doctrine et Alliances 58:27–28",
+              "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Principles of My Gospel » (titre original anglais) à la conférence générale d’avril 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’un principe de l’Évangile est une ligne directrice fondée sur la doctrine pour l’exercice juste du libre arbitre moral."
+            },
+            {
+              "t": "p",
+              "text": "Bien diriger demande des efforts."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Daniel prend une résolution dans son cœur",
+        "ref": "Daniel 1:8",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Daniel était un jeune homme dans un pays étranger, à la cour du roi. Tout le monde mangeait la nourriture du roi. Il avait un choix à faire."
+          },
+          {
+            "t": "quote",
+            "text": "Daniel résolut de ne pas se souiller par les mets du roi et par le vin dont le roi buvait, et il pria le chef des eunuques de ne pas l'obliger à se souiller."
+          },
+          {
+            "t": "p",
+            "text": "Daniel a décidé avant que la pression arrive. Il a pris une résolution dans son cœur. Puis il a demandé poliment une autre solution. Un choix fait tôt est plus facile à tenir."
+          }
+        ],
+        "show": "Daniel 1:8"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, décidez dès maintenant de ce que vous ferez dans un moment difficile que vous savez devoir arriver. Deuxièmement, priez au sujet d’un choix que vous repoussez. Troisièmement, remerciez Dieu cette semaine pour la liberté de choisir, et utilisez-la pour le bien."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Dieu nous a donné le libre arbitre parce qu’Il nous aime. Je sais qu’Il ne nous l’a jamais retiré. Je sais que Jésus-Christ peut nous aider à redresser quand nous dérivons. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un volant",
+      "invitations": [
+        "Je vous invite à décider dès maintenant de ce que vous ferez dans un moment difficile que vous savez devoir arriver.",
+        "Je vous invite à prier au sujet d’un choix que vous repoussez.",
+        "Je vous invite à remercier Dieu cette semaine pour la liberté de choisir et à l’utiliser pour le bien."
+      ],
+      "blessings": [
+        "Vous serez prêt quand le moment viendra.",
+        "Vous sentirez l’Esprit guider votre choix.",
+        "Vous apprécierez davantage votre libre arbitre et l’utiliserez bien."
+      ],
+      "closingVerse": {
+        "ref": "Romans 6:16",
+        "text": "Ne savez-vous pas qu'en vous livrant à quelqu'un comme esclaves pour lui obéir, vous êtes esclaves de celui à qui vous obéissez, soit du péché qui conduit à la mort, soit de l'obéissance qui conduit à la justice?",
+        "show": "Romains 6:16"
+      }
+    },
+    {
+      "n": 3,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Un jardin ne se plante pas tout seul. Quelqu’un choisit les graines. Quelqu’un arrache les mauvaises herbes. Quelqu’un arrose. Si personne ne le fait, les mauvaises herbes poussent quand même."
+        },
+        {
+          "t": "p",
+          "text": "Notre vie est ainsi. Dieu nous a remis les graines. Aujourd’hui, je veux parler du libre arbitre, et de ce que nous choisissons de planter."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Le libre arbitre est le pouvoir que Dieu nous a donné de choisir. Il l’a donné avant la fondation du monde, et Il le protège. Il ne plantera pas à notre place. Chaque graine que nous choisissons devient quelque chose. Quand nous plantons mal, le Sauveur peut nous aider à refaire le sol. Et Il nous invite à nous activer dans de bons jardins."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Les graines, c’est à nous de les choisir."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a enseigné que, grâce au Sauveur, nous sommes libres d’agir par nous-mêmes. Nous pouvons choisir la liberté et la vie éternelle, ou la captivité et la mort. Josué a demandé à Israël de choisir, et il a choisi de servir le Seigneur."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26–27",
+              "show": "2 Néphi 2:26–27",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "verse",
+              "ref": "Joshua 24:15",
+              "show": "Josué 24:15",
+              "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « They Are Their Own Judges » (titre original anglais) à la conférence générale d’octobre 2025."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ce que les Doctrine et Alliances appellent le « libre arbitre moral » est central dans le plan de Dieu pour réaliser l’immortalité et la vie éternelle de ses fils et de ses filles."
+            },
+            {
+              "t": "p",
+              "text": "C’est un don, et il est central dans le plan de Dieu."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quelqu’un a voulu enlever le jardin."
+            },
+            {
+              "t": "p",
+              "text": "Dans le monde prémortel, Satan a cherché à détruire notre libre arbitre. Jésus-Christ a dit : Père, que ta volonté soit faite. Le Seigneur nous dit qu’Il nous a faits agents par nous-mêmes."
+            },
+            {
+              "t": "verse",
+              "ref": "Moses 4:2–3",
+              "show": "Moïse 4:2–3",
+              "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 29:35",
+              "show": "Doctrine et Alliances 29:35",
+              "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
+            },
+            {
+              "t": "p",
+              "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
+            },
+            {
+              "t": "p",
+              "text": "Le jardin a toujours mérité d’être protégé."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Dieu ne forcera pas le sol."
+            },
+            {
+              "t": "p",
+              "text": "Dieu n’est pas un jardinier qui passe outre notre volonté. Le Sauveur frappe. Il attend que nous ouvrions. Samuel a dit que Dieu avait rendu le peuple libre."
+            },
+            {
+              "t": "verse",
+              "ref": "Revelation 3:20",
+              "show": "Apocalypse 3:20",
+              "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
+            },
+            {
+              "t": "verse",
+              "ref": "Helaman 14:30",
+              "show": "Hélaman 14:30",
+              "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
+            },
+            {
+              "t": "p",
+              "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
+            },
+            {
+              "t": "p",
+              "text": "Nous sommes les gardiens de notre propre cœur."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quand les mauvaises herbes envahissent tout."
+            },
+            {
+              "t": "p",
+              "text": "Tout jardinier a connu une mauvaise saison. Jacob nous a dit de nous réjouir dans notre cœur, car nous sommes libres de choisir. L’expiation nous permet de nettoyer le champ et de recommencer."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 10:23",
+              "show": "2 Néphi 10:23",
+              "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:27",
+              "show": "2 Néphi 2:27",
+              "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
+            },
+            {
+              "t": "p",
+              "text": "Une mauvaise saison n’est pas la dernière."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Un jardinier étudie le sol."
+            },
+            {
+              "t": "p",
+              "text": "Les bons jardiniers réfléchissent avant de planter. Le Seigneur a dit de ne pas nous attendre à ce qu’Il commande tout. Il a dit à Oliver Cowdery d’y réfléchir dans son esprit, puis de demander."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 9:7–8",
+              "show": "Doctrine et Alliances 9:7–8",
+              "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:26–28",
+              "show": "Doctrine et Alliances 58:26–28",
+              "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+            },
+            {
+              "t": "p",
+              "text": "Nous plantons avec réflexion, puis nous prions sur la semence."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le jardin a besoin d’ouvriers."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur a dit que les hommes doivent s’engager avec zèle dans une bonne cause. Léhi a dit que nous sommes libres d’agir et non de subir l’action. Un jardin pousse pour ceux qui y travaillent."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26",
+              "show": "2 Néphi 2:26",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:27–28",
+              "show": "Doctrine et Alliances 58:27–28",
+              "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Principles of My Gospel » (titre original anglais) à la conférence générale d’avril 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’un principe de l’Évangile est une ligne directrice fondée sur la doctrine pour l’exercice juste du libre arbitre moral."
+            },
+            {
+              "t": "p",
+              "text": "Les bons fruits demandent un travail régulier."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Le jeune homme riche choisit",
+        "ref": "Matthew 19:20–22",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un jeune homme est venu à Jésus-Christ et Lui a demandé ce qui lui manquait encore. Il avait observé les commandements depuis sa jeunesse."
+          },
+          {
+            "t": "quote",
+            "text": "Le jeune homme lui dit: J'ai observé toutes ces choses; que me manque-t-il encore? Jésus lui dit: Si tu veux être parfait, va, vends ce que tu possèdes, donne-le aux pauvres, et tu auras un trésor dans le ciel. Puis viens, et suis-moi. Après avoir entendu ces paroles, le jeune homme s'en alla tout triste; car il avait de grands biens."
+          },
+          {
+            "t": "p",
+            "text": "Le Sauveur ne l’a pas forcé. Il l’a invité. Le jeune homme a dû choisir, et il s’est éloigné. Ce récit montre combien le choix est réel. Il montre aussi que l’invitation du Sauveur était pleine d’amour."
+          }
+        ],
+        "show": "Matthieu 19:20–22"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, demandez-vous ce que vous « plantez » dans vos habitudes quotidiennes. Arrachez une mauvaise herbe. Deuxièmement, plantez cette semaine une bonne graine, comme une prière quotidienne ou un acte de bonté. Troisièmement, si le Sauveur vous a invité à faire quelque chose de difficile, ne vous éloignez pas attristé. Dites oui."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Dieu nous a donné le libre arbitre par amour. Je sais qu’Il ne nous forcera jamais et qu’Il ne cesse jamais d’inviter. Je sais que Jésus-Christ peut faire repousser n’importe quel jardin. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un jardin",
+      "invitations": [
+        "Je vous invite à vous demander ce que vous « plantez » dans vos habitudes quotidiennes et à arracher une mauvaise herbe.",
+        "Je vous invite à planter cette semaine une bonne graine, comme une prière quotidienne ou un acte de bonté.",
+        "Je vous invite à dire oui si le Sauveur vous a invité à faire quelque chose de difficile."
+      ],
+      "blessings": [
+        "Vos habitudes commenceront à porter de meilleurs fruits.",
+        "Les bonnes graines deviendront des habitudes durables.",
+        "Vous trouverez de la joie à Le suivre."
+      ],
+      "closingVerse": {
+        "ref": "Matthew 6:33",
+        "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
+        "show": "Matthieu 6:33"
+      }
+    },
+    {
+      "n": 4,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Imaginez que quelqu’un vous remette un cadeau. Il est à vous. Vous pouvez l’ouvrir, ou le laisser sur l’étagère. Personne ne l’ouvrira à votre place."
+        },
+        {
+          "t": "p",
+          "text": "Le libre arbitre est un cadeau de ce genre. Dieu l’a donné à chacun de nous. J’aimerais parler de la manière de l’ouvrir et de bien l’utiliser."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Dieu nous a donné le don du choix. Il l’a protégé au commencement. Il ne le reprend pas, même quand nous choisissons mal. L’expiation du Sauveur fait qu’un mauvais choix n’est pas la fin. Et Il nous demande d’utiliser ce don en agissant pour de bonnes causes."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le don est réel, et il est à nous."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a enseigné que nous sommes libres de choisir la liberté et la vie éternelle, ou la captivité et la mort. Josué a appelé Israël à choisir, et il a clairement exposé son propre choix."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26–27",
+              "show": "2 Néphi 2:26–27",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "verse",
+              "ref": "Joshua 24:15",
+              "show": "Josué 24:15",
+              "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « They Are Their Own Judges » (titre original anglais) à la conférence générale d’octobre 2025."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ce que les Doctrine et Alliances appellent le « libre arbitre moral » est central dans le plan de Dieu pour réaliser l’immortalité et la vie éternelle de ses fils et de ses filles."
+            },
+            {
+              "t": "p",
+              "text": "C’est un don, et il est central dans le plan de Dieu."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Le don a été protégé."
+            },
+            {
+              "t": "p",
+              "text": "Avant cette vie, Satan voulait nous enlever ce don. Jésus-Christ a dit : Père, que ta volonté soit faite. Dieu nous avait donné le libre arbitre, et le Seigneur a dit que nous sommes agents par nous-mêmes."
+            },
+            {
+              "t": "verse",
+              "ref": "Moses 4:2–3",
+              "show": "Moïse 4:2–3",
+              "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 29:35",
+              "show": "Doctrine et Alliances 29:35",
+              "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
+            },
+            {
+              "t": "p",
+              "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
+            },
+            {
+              "t": "p",
+              "text": "Un don qui vaut autant mérite qu’on en prenne soin."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Il ne l’ouvrira pas à notre place."
+            },
+            {
+              "t": "p",
+              "text": "Le Sauveur se tient à la porte et frappe. Il ne la force pas. Samuel le Lamanite a dit que Dieu avait rendu le peuple libre."
+            },
+            {
+              "t": "verse",
+              "ref": "Revelation 3:20",
+              "show": "Apocalypse 3:20",
+              "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
+            },
+            {
+              "t": "verse",
+              "ref": "Helaman 14:30",
+              "show": "Hélaman 14:30",
+              "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
+            },
+            {
+              "t": "p",
+              "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
+            },
+            {
+              "t": "p",
+              "text": "Il nous respecte assez pour attendre."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quand nous faisons un mauvais usage du don."
+            },
+            {
+              "t": "p",
+              "text": "Cela nous arrive à tous parfois. Jacob a dit à son peuple de se réjouir, car il était libre d’agir par lui-même. L’expiation fait qu’un mauvais usage n’est pas forcément définitif."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 10:23",
+              "show": "2 Néphi 10:23",
+              "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:27",
+              "show": "2 Néphi 2:27",
+              "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
+            },
+            {
+              "t": "p",
+              "text": "Le don peut être rétabli."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Utilisez le don avec réflexion."
+            },
+            {
+              "t": "p",
+              "text": "Le Seigneur a dit qu’un serviteur qu’il faut commander en toutes choses n’est pas sage. Il a dit à Oliver Cowdery d’y réfléchir dans son esprit, puis de demander."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 9:7–8",
+              "show": "Doctrine et Alliances 9:7–8",
+              "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:26–28",
+              "show": "Doctrine et Alliances 58:26–28",
+              "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+            },
+            {
+              "t": "p",
+              "text": "Il veut que nous réfléchissions, puis que nous demandions."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Un don est fait pour être utilisé."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a dit que nous sommes libres d’agir, et non de subir l’action. Le Seigneur a dit que nous devons nous engager avec zèle dans de bonnes causes. Un don laissé sur l’étagère ne sert à rien."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26",
+              "show": "2 Néphi 2:26",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:27–28",
+              "show": "Doctrine et Alliances 58:27–28",
+              "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Principles of My Gospel » (titre original anglais) à la conférence générale d’avril 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’un principe de l’Évangile est une ligne directrice fondée sur la doctrine pour l’exercice juste du libre arbitre moral."
+            },
+            {
+              "t": "p",
+              "text": "Le don grandit quand nous l’utilisons pour le bien."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Alma se souvient et choisit",
+        "ref": "Alma 36:17–18",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Alma le Jeune avait combattu l’Église. Il était dans une profonde détresse à cause de ses péchés. Puis il s’est souvenu de quelque chose."
+          },
+          {
+            "t": "quote",
+            "text": "Et il arriva que comme j’étais ainsi torturé par le tourment, tandis que j’étais déchiré par le souvenir de mes nombreux péchés, voici, je me souvins aussi d’avoir entendu mon père prophétiser au peuple concernant la venue d’un certain Jésus-Christ, un Fils de Dieu, pour expier les péchés du monde. Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur: Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort."
+          },
+          {
+            "t": "p",
+            "text": "Alma a choisi de se tourner vers le Sauveur. Son esprit s’est saisi d’une vérité, et il a agi selon elle. Ce choix a changé le reste de sa vie, et la vie de beaucoup d’autres."
+          }
+        ],
+        "show": "Alma 36:17–18"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, faites cette semaine un choix que vous savez juste, même s’il est petit. Deuxièmement, si vous attendiez que quelqu’un d’autre décide à votre place, décidez. Troisièmement, priez pour obtenir de l’aide afin d’utiliser votre libre arbitre d’une manière qui honore Dieu."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que le libre arbitre est l’un des plus grands dons de Dieu. Je sais qu’Il veut que nous l’utilisions pour choisir le bien. Je sais que Jésus-Christ ouvre le chemin du retour quand nous choisissons mal. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Un cadeau",
+      "invitations": [
+        "Je vous invite à faire cette semaine un choix que vous savez juste, même s’il est petit.",
+        "Je vous invite à décider par vous-même si vous attendiez que quelqu’un d’autre décide à votre place.",
+        "Je vous invite à prier pour obtenir de l’aide afin d’utiliser votre libre arbitre d’une manière qui honore Dieu."
+      ],
+      "blessings": [
+        "De petits choix justes vous fortifieront.",
+        "Vous agirez au lieu de subir.",
+        "Vous honorerez Dieu et sentirez son aide."
+      ],
+      "closingVerse": {
+        "ref": "D&C 82:10",
+        "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse.",
+        "show": "Doctrine et Alliances 82:10"
+      }
+    },
+    {
+      "n": 5,
+      "opening": [
+        {
+          "t": "p",
+          "text": "Un navire a un gouvernail. Il est petit par rapport au navire. Mais il décide de la direction de tout le navire. Tournez un peu le gouvernail, et le navire tourne."
+        },
+        {
+          "t": "p",
+          "text": "Nos choix sont comme ce gouvernail. Petits, mais ils dirigent toute notre vie. Aujourd’hui, je veux parler du libre arbitre, le pouvoir que Dieu nous a donné de choisir."
+        }
+      ],
+      "mainMessage": [
+        {
+          "t": "p",
+          "text": "Nous sommes libres de choisir. Dieu nous a donné cette liberté et l’a défendue. Il n’y passe pas outre. Nos choix mènent quelque part, et le Sauveur peut nous ramener quand nous dérivons. Il nous demande de diriger avec but, et pas seulement de flotter."
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Une petite chose qui dirige beaucoup."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a enseigné que nous sommes libres de choisir la liberté et la vie éternelle, ou la captivité et la mort. Josué a dit à Israël de choisir, et il a fait son propre choix pour sa famille."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26–27",
+              "show": "2 Néphi 2:26–27",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "verse",
+              "ref": "Joshua 24:15",
+              "show": "Josué 24:15",
+              "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « They Are Their Own Judges » (titre original anglais) à la conférence générale d’octobre 2025."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que ce que les Doctrine et Alliances appellent le « libre arbitre moral » est central dans le plan de Dieu pour réaliser l’immortalité et la vie éternelle de ses fils et de ses filles."
+            },
+            {
+              "t": "p",
+              "text": "C’est un don, et il est central dans le plan de Dieu."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quelqu’un a voulu diriger à notre place."
+            },
+            {
+              "t": "p",
+              "text": "Dans le monde prémortel, un plan a été proposé pour nous enlever nos choix. Jésus-Christ a dit : Père, que ta volonté soit faite. Le Seigneur dit qu’Il nous a faits agents par nous-mêmes."
+            },
+            {
+              "t": "verse",
+              "ref": "Moses 4:2–3",
+              "show": "Moïse 4:2–3",
+              "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 29:35",
+              "show": "Doctrine et Alliances 29:35",
+              "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
+            },
+            {
+              "t": "p",
+              "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
+            },
+            {
+              "t": "p",
+              "text": "On nous a donné le gouvernail exprès."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Il ne saisit pas le gouvernail."
+            },
+            {
+              "t": "p",
+              "text": "Dieu pourrait prendre le contrôle. Il ne le fait pas. Le Sauveur frappe à la porte. Samuel a enseigné que Dieu nous a rendus libres."
+            },
+            {
+              "t": "verse",
+              "ref": "Revelation 3:20",
+              "show": "Apocalypse 3:20",
+              "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
+            },
+            {
+              "t": "verse",
+              "ref": "Helaman 14:30",
+              "show": "Hélaman 14:30",
+              "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
+            },
+            {
+              "t": "p",
+              "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
+            },
+            {
+              "t": "p",
+              "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
+            },
+            {
+              "t": "p",
+              "text": "Il guide. Il ne saisit pas."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Quand nous nous écartons de la route."
+            },
+            {
+              "t": "p",
+              "text": "Tout navire dérive. Jacob a dit à son peuple de se réjouir, car il était libre d’agir par lui-même. L’expiation est la manière de faire demi-tour."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 10:23",
+              "show": "2 Néphi 10:23",
+              "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:27",
+              "show": "2 Néphi 2:27",
+              "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
+            },
+            {
+              "t": "p",
+              "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
+            },
+            {
+              "t": "p",
+              "text": "Un petit virage aujourd’hui change l’endroit où nous arriverons."
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Dirigez avec une carte."
+            },
+            {
+              "t": "p",
+              "text": "Les bons marins utilisent des cartes marines. Le Seigneur a dit à Oliver Cowdery d’y réfléchir dans son esprit, puis de demander. Il a dit qu’un serviteur contraint en toutes choses n’est pas sage."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 9:7–8",
+              "show": "Doctrine et Alliances 9:7–8",
+              "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:26–28",
+              "show": "Doctrine et Alliances 58:26–28",
+              "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
+            },
+            {
+              "t": "p",
+              "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
+            },
+            {
+              "t": "p",
+              "text": "Nous faisons le travail, et le Seigneur confirme."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Dirigez avec un but."
+            },
+            {
+              "t": "p",
+              "text": "Léhi a dit que nous devons agir et non subir l’action. Le Seigneur a dit que les hommes doivent s’engager avec zèle dans une bonne cause. Un navire que l’on dirige arrive quelque part."
+            },
+            {
+              "t": "verse",
+              "ref": "2 Nephi 2:26",
+              "show": "2 Néphi 2:26",
+              "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
+            },
+            {
+              "t": "verse",
+              "ref": "D&C 58:27–28",
+              "show": "Doctrine et Alliances 58:27–28",
+              "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
+            },
+            {
+              "t": "p",
+              "text": "Elder David A. Bednar, du Collège des douze apôtres, a donné cet enseignement dans son discours « The Principles of My Gospel » (titre original anglais) à la conférence générale d’avril 2021."
+            },
+            {
+              "t": "p",
+              "text": "Il a enseigné qu’un principe de l’Évangile est une ligne directrice fondée sur la doctrine pour l’exercice juste du libre arbitre moral."
+            },
+            {
+              "t": "p",
+              "text": "L’action est la manière de montrer ce que nous avons choisi."
+            }
+          ]
+        }
+      ],
+      "story": {
+        "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
+        "title": "Les pêcheurs laissent leurs filets",
+        "ref": "Matthew 4:18–20",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Pierre et André pêchaient quand Jésus-Christ est passé. Il leur a fait une brève invitation."
+          },
+          {
+            "t": "quote",
+            "text": "Comme il marchait le long de la mer de Galilée, il vit deux frères, Simon, appelé Pierre, et André, son frère, qui jetaient un filet dans la mer; car ils étaient pêcheurs. Il leur dit: Suivez-moi, et je vous ferai pêcheurs d'hommes. Aussitôt, ils laissèrent les filets, et le suivirent."
+          },
+          {
+            "t": "p",
+            "text": "Ils n’avaient pas de plan complet. Ils avaient une invitation, et ils ont choisi. Cela leur a coûté leurs filets. Cela leur a donné une vie nouvelle. Le libre arbitre nous permet de Lui dire oui."
+          }
+        ],
+        "show": "Matthieu 4:18–20"
+      },
+      "application": [
+        {
+          "t": "p",
+          "text": "Premièrement, demandez-vous dans quelle direction vos récents choix vous mènent. Ajustez une chose. Deuxièmement, faites un plan pour une décision cette semaine et priez à ce sujet. Troisièmement, acceptez une invitation du Sauveur que vous repoussez."
+        }
+      ],
+      "testimony": {
+        "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Je sais que Dieu nous confie le pouvoir de choisir. Je sais qu’Il ne nous force pas, et qu’Il est toujours prêt à guider. Je sais que Jésus-Christ nous donne le pouvoir de faire demi-tour. Je dis ces choses au nom de Jésus-Christ. Amen."
+          }
+        ]
+      },
+      "analogy": "Le gouvernail d’un navire",
+      "invitations": [
+        "Je vous invite à vous demander dans quelle direction vos récents choix vous mènent, et à ajuster une chose.",
+        "Je vous invite à faire un plan pour une décision cette semaine et à prier à ce sujet.",
+        "Je vous invite à accepter une invitation du Sauveur que vous repoussez."
+      ],
+      "blessings": [
+        "Vous dirigerez vers Lui.",
+        "Vous déciderez avec son aide.",
+        "Vous trouverez la paix en acceptant son invitation."
+      ],
+      "closingVerse": {
+        "ref": "John 14:15",
+        "text": "Si vous m'aimez, gardez mes commandements.",
+        "show": "Jean 14:15"
+      }
     }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Le libre arbitre est le pouvoir, donné par Dieu, de choisir par nous-mêmes. Il faisait partie de son plan dès le début. Il ne nous forcera pas, même à faire le bien. Nos choix ont des conséquences. Grâce à l’expiation de Jésus-Christ, nous pouvons nous relever des mauvais choix. Et Il nous demande d’agir, et pas seulement d’attendre."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le libre arbitre est un don."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a enseigné à son fils Jacob que nous sommes libres de choisir la liberté et la vie éternelle, ou la captivité et la mort. Josué a posé le même choix à Israël. Il a choisi le premier, pour lui-même et pour sa famille."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26–27",
-       "show": "2 Néphi 2:26–27",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "verse",
-       "ref": "Joshua 24:15",
-       "show": "Josué 24:15",
-       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Safety in Counsel » (titre original anglais) à la conférence générale d’avril 1997."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, lorsque nous rejetons le conseil qui vient de Dieu, nous ne choisissons pas d’être indépendants de toute influence extérieure. Nous choisissons une autre influence. Nous rejetons la protection d’un Père céleste parfaitement aimant, tout-puissant et omniscient, dont le but tout entier, comme celui de son Fils bien-aimé, est de nous donner la vie éternelle, de nous donner tout ce qu’Il a et de nous ramener à la maison, en familles, dans les bras de son amour. En rejetant son conseil, nous choisissons l’influence d’un autre pouvoir, dont le but est de nous rendre malheureux et dont le motif est la haine. Nous avons le libre arbitre moral comme don de Dieu. Plutôt que le droit de choisir d’être libre de toute influence, c’est le droit inaliénable de nous soumettre à celui de ces pouvoirs que nous choisissons."
-      },
-      {
-       "t": "p",
-       "text": "Nous choisissons toujours qui nous suivons."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le libre arbitre a été défendu dès le commencement."
-      },
-      {
-       "t": "p",
-       "text": "Dans la vie qui a précédé celle-ci, Satan voulait nous enlever notre choix. Jésus-Christ a dit : Père, que ta volonté soit faite. Le Seigneur nous a dit plus tard qu’Il nous a donné la capacité d’agir par nous-mêmes."
-      },
-      {
-       "t": "verse",
-       "ref": "Moses 4:2–3",
-       "show": "Moïse 4:2–3",
-       "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 29:35",
-       "show": "Doctrine et Alliances 29:35",
-       "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
-      },
-      {
-       "t": "p",
-       "text": "Le combat pour le libre arbitre n’a pas pris fin. Il continue dans nos choix de chaque jour."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Dieu ne nous forcera pas."
-      },
-      {
-       "t": "p",
-       "text": "Même Dieu, avec toute sa puissance, ne forcera pas notre cœur. Le Sauveur se tient à la porte et frappe. Il ne l’enfonce pas. Samuel le Lamanite a enseigné que nous sommes libres d’agir par nous-mêmes."
-      },
-      {
-       "t": "verse",
-       "ref": "Revelation 3:20",
-       "show": "Apocalypse 3:20",
-       "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
-      },
-      {
-       "t": "verse",
-       "ref": "Helaman 14:30",
-       "show": "Hélaman 14:30",
-       "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
-      },
-      {
-       "t": "p",
-       "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
-      },
-      {
-       "t": "p",
-       "text": "La porte n’a de poignée que de notre côté."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le libre arbitre a besoin d’un Sauveur."
-      },
-      {
-       "t": "p",
-       "text": "Nous sommes libres de choisir. Mais nous ne choisirons pas toujours bien. Jacob a dit à son peuple de se réjouir dans son cœur, car il était libre d’agir par lui-même. Et l’expiation est ce qui rend cette liberté sûre."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 10:23",
-       "show": "2 Néphi 10:23",
-       "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:27",
-       "show": "2 Néphi 2:27",
-       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
-      },
-      {
-       "t": "p",
-       "text": "Un mauvais tournant ne doit pas forcément être la fin du chemin."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "On nous demande de réfléchir et d’agir."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur ne veut pas nous commander en toutes choses. Un serviteur qui a besoin qu’on lui dise tout n’est pas sage. Quand Oliver Cowdery a voulu une réponse, on lui a dit d’y réfléchir dans son esprit, puis de demander."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 9:7–8",
-       "show": "Doctrine et Alliances 9:7–8",
-       "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:26–28",
-       "show": "Doctrine et Alliances 58:26–28",
-       "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
-      },
-      {
-       "t": "p",
-       "text": "Dieu nous a donné un esprit pour que nous l’utilisions. Il est heureux quand nous le faisons."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Choisir d’agir, et non de subir."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a dit que nous sommes libres d’agir par nous-mêmes et non de subir l’action. C’est un appel à bouger. Le Seigneur a dit aussi que le pouvoir est en nous, si nous l’utilisons pour le bien."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26",
-       "show": "2 Néphi 2:26",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:27–28",
-       "show": "Doctrine et Alliances 58:27–28",
-       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a écrit ceci dans son article « Seek Learning by Faith » (titre original anglais), paru dans l’Ensign de septembre 2007. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que celui qui apprend et exerce son libre arbitre en agissant conformément aux principes corrects ouvre son cœur au Saint-Esprit et invite son enseignement, son pouvoir de témoignage et son témoignage confirmateur. Apprendre par la foi exige un effort spirituel, mental et physique, et pas seulement une réception passive."
-      },
-      {
-       "t": "p",
-       "text": "Le libre arbitre ne concerne pas seulement ce que nous évitons. Il concerne ce que nous faisons."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Le fils qui rentra en lui-même",
-    "ref": "Luke 15:17–20",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Un jeune homme a quitté la maison avec son héritage et l’a dépensé entièrement. Puis il s’est retrouvé à garder des porcs. Il avait touché le fond."
-     },
-     {
-      "t": "quote",
-      "text": "Étant rentré en lui-même, il se dit: Combien de mercenaires chez mon père ont du pain en abondance, et moi, ici, je meurs de faim! Je me lèverai, j'irai vers mon père, et je lui dirai: Mon père, j'ai péché contre le ciel et contre toi, je ne suis plus digne d'être appelé ton fils; traite-moi comme l'un de tes mercenaires. Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa."
-     },
-     {
-      "t": "p",
-      "text": "Ses choix l’avaient emmené loin de la maison. Mais son choix de revenir l’a ramené. Au carrefour, il s’est tourné vers son père. Et son père guettait déjà la route."
-     }
-    ],
-    "show": "Luc 15:17–20"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, nommez un choix que vous devez faire cette semaine. Réfléchissez-y, puis priez à ce sujet. Deuxièmement, examinez une habitude qui fait des choix à votre place, et décidez volontairement de la garder ou non. Troisièmement, si vous avez fait un mauvais choix, apportez-le au Sauveur et recommencez."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Dieu nous a donné le droit de choisir. Je sais qu’Il respecte ce droit et nous aime dans chacun de nos choix. Je sais que, par Jésus-Christ, nous pouvons nous relever de nos erreurs. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un carrefour",
-   "invitations": [
-    "Je vous invite à nommer un choix que vous devez faire cette semaine, à y réfléchir et à prier à ce sujet.",
-    "Je vous invite à examiner une habitude qui fait des choix à votre place, et à décider volontairement de la garder ou non.",
-    "Je vous invite à apporter un mauvais choix au Sauveur et à recommencer."
-   ],
-   "blessings": [
-    "Vous déciderez avec plus de paix.",
-    "Vous reprendrez ce qu’une habitude choisissait à votre place.",
-    "Vous découvrirez qu’Il est prêt à pardonner et à vous aider à recommencer."
-   ],
-   "closingVerse": {
-    "ref": "Proverbs 4:26",
-    "text": "Considère le chemin par où tu passes, Et que toutes tes voies soient bien réglées;",
-    "show": "Proverbes 4:26"
-   }
-  },
-  {
-   "n": 2,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Quand vous conduisez une voiture, vous tenez le volant. Vous décidez quand tourner. Si vous lâchez, la voiture avance encore, mais elle ne va plus où vous voulez."
-    },
-    {
-     "t": "p",
-     "text": "Le libre arbitre ressemble à ce volant. Dieu l’a mis entre nos mains. J’aimerais parler de ce que signifie bien le tenir."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Dieu a donné à chacun de nous le pouvoir de diriger. Il l’a fait par dessein. Il l’a défendu avant notre venue sur la terre. Il ne nous prendra pas le volant. Nous ferons des erreurs, et le Sauveur peut nous remettre sur la bonne voie. Nous sommes faits pour conduire, et pas seulement pour être passagers."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le volant est un don."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a enseigné que nous sommes libres de choisir. Josué a dit à Israël de choisir ce jour-là qui il voulait servir, et il a dit ce que lui choisirait."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26–27",
-       "show": "2 Néphi 2:26–27",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "verse",
-       "ref": "Joshua 24:15",
-       "show": "Josué 24:15",
-       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Safety in Counsel » (titre original anglais) à la conférence générale d’avril 1997."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, lorsque nous rejetons le conseil qui vient de Dieu, nous ne choisissons pas d’être indépendants de toute influence extérieure. Nous choisissons une autre influence. Nous rejetons la protection d’un Père céleste parfaitement aimant, tout-puissant et omniscient, dont le but tout entier, comme celui de son Fils bien-aimé, est de nous donner la vie éternelle, de nous donner tout ce qu’Il a et de nous ramener à la maison, en familles, dans les bras de son amour. En rejetant son conseil, nous choisissons l’influence d’un autre pouvoir, dont le but est de nous rendre malheureux et dont le motif est la haine. Nous avons le libre arbitre moral comme don de Dieu. Plutôt que le droit de choisir d’être libre de toute influence, c’est le droit inaliénable de nous soumettre à celui de ces pouvoirs que nous choisissons."
-      },
-      {
-       "t": "p",
-       "text": "Nous ne choisissons pas d’être influencés ou non. Nous choisissons par qui."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quelqu’un a essayé de prendre le volant."
-      },
-      {
-       "t": "p",
-       "text": "Avant notre naissance, un plan a été proposé qui aurait supprimé notre choix. Jésus-Christ a dit : Père, que ta volonté soit faite. Satan s’est rebellé et a cherché à détruire le libre arbitre. Dieu nous a donné le libre arbitre, et le Seigneur dit que nous sommes agents par nous-mêmes."
-      },
-      {
-       "t": "verse",
-       "ref": "Moses 4:2–3",
-       "show": "Moïse 4:2–3",
-       "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 29:35",
-       "show": "Doctrine et Alliances 29:35",
-       "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
-      },
-      {
-       "t": "p",
-       "text": "La lutte pour savoir qui tient le volant n’est pas terminée. Mais nous sommes en train de gagner."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Dieu garde ses mains loin du volant."
-      },
-      {
-       "t": "p",
-       "text": "Dieu est un guide plein d’amour, et non un conducteur qui saisit le volant. Le Sauveur frappe à la porte de notre cœur. Samuel a dit aux Néphites que Dieu les avait rendus libres."
-      },
-      {
-       "t": "verse",
-       "ref": "Revelation 3:20",
-       "show": "Apocalypse 3:20",
-       "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
-      },
-      {
-       "t": "verse",
-       "ref": "Helaman 14:30",
-       "show": "Hélaman 14:30",
-       "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
-      },
-      {
-       "t": "p",
-       "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
-      },
-      {
-       "t": "p",
-       "text": "Il invite. Nous décidons."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quand nous dérivons hors de la route."
-      },
-      {
-       "t": "p",
-       "text": "Tout le monde dérive parfois. Jacob a enseigné que nous sommes libres d’agir par nous-mêmes. L’expiation est ce qui nous permet de revenir sur la route."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 10:23",
-       "show": "2 Néphi 10:23",
-       "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:27",
-       "show": "2 Néphi 2:27",
-       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
-      },
-      {
-       "t": "p",
-       "text": "Le Sauveur nous aide à redresser."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Un conducteur qui réfléchit à l’avance."
-      },
-      {
-       "t": "p",
-       "text": "Un bon conducteur regarde la route devant lui et prend des décisions. Le Seigneur a dit qu’il n’est pas sage d’être contraint en toutes choses. Il a demandé à Oliver Cowdery d’étudier la question dans son esprit, puis de demander."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 9:7–8",
-       "show": "Doctrine et Alliances 9:7–8",
-       "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:26–28",
-       "show": "Doctrine et Alliances 58:26–28",
-       "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
-      },
-      {
-       "t": "p",
-       "text": "Réfléchissez. Puis demandez. Puis agissez."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Conduisez, ne soyez pas seulement passager."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a enseigné que nous sommes libres d’agir et non de subir l’action. Le Seigneur a dit que les hommes doivent s’engager avec zèle dans une bonne cause. Les bons conducteurs sont engagés."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26",
-       "show": "2 Néphi 2:26",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:27–28",
-       "show": "Doctrine et Alliances 58:27–28",
-       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a écrit ceci dans son article « Seek Learning by Faith » (titre original anglais), paru dans l’Ensign de septembre 2007. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que celui qui apprend et exerce son libre arbitre en agissant conformément aux principes corrects ouvre son cœur au Saint-Esprit et invite son enseignement, son pouvoir de témoignage et son témoignage confirmateur. Apprendre par la foi exige un effort spirituel, mental et physique, et pas seulement une réception passive."
-      },
-      {
-       "t": "p",
-       "text": "Bien diriger demande des efforts."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Daniel prend une résolution dans son cœur",
-    "ref": "Daniel 1:8",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Daniel était un jeune homme dans un pays étranger, à la cour du roi. Tout le monde mangeait la nourriture du roi. Il avait un choix à faire."
-     },
-     {
-      "t": "quote",
-      "text": "Daniel résolut de ne pas se souiller par les mets du roi et par le vin dont le roi buvait, et il pria le chef des eunuques de ne pas l'obliger à se souiller."
-     },
-     {
-      "t": "p",
-      "text": "Daniel a décidé avant que la pression arrive. Il a pris une résolution dans son cœur. Puis il a demandé poliment une autre solution. Un choix fait tôt est plus facile à tenir."
-     }
-    ],
-    "show": "Daniel 1:8"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, décidez dès maintenant de ce que vous ferez dans un moment difficile que vous savez devoir arriver. Deuxièmement, priez au sujet d’un choix que vous repoussez. Troisièmement, remerciez Dieu cette semaine pour la liberté de choisir, et utilisez-la pour le bien."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Dieu nous a donné le libre arbitre parce qu’Il nous aime. Je sais qu’Il ne nous l’a jamais retiré. Je sais que Jésus-Christ peut nous aider à redresser quand nous dérivons. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un volant",
-   "invitations": [
-    "Je vous invite à décider dès maintenant de ce que vous ferez dans un moment difficile que vous savez devoir arriver.",
-    "Je vous invite à prier au sujet d’un choix que vous repoussez.",
-    "Je vous invite à remercier Dieu cette semaine pour la liberté de choisir et à l’utiliser pour le bien."
-   ],
-   "blessings": [
-    "Vous serez prêt quand le moment viendra.",
-    "Vous sentirez l’Esprit guider votre choix.",
-    "Vous apprécierez davantage votre libre arbitre et l’utiliserez bien."
-   ],
-   "closingVerse": {
-    "ref": "Romans 6:16",
-    "text": "Ne savez-vous pas qu'en vous livrant à quelqu'un comme esclaves pour lui obéir, vous êtes esclaves de celui à qui vous obéissez, soit du péché qui conduit à la mort, soit de l'obéissance qui conduit à la justice?",
-    "show": "Romains 6:16"
-   }
-  },
-  {
-   "n": 3,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Un jardin ne se plante pas tout seul. Quelqu’un choisit les graines. Quelqu’un arrache les mauvaises herbes. Quelqu’un arrose. Si personne ne le fait, les mauvaises herbes poussent quand même."
-    },
-    {
-     "t": "p",
-     "text": "Notre vie est ainsi. Dieu nous a remis les graines. Aujourd’hui, je veux parler du libre arbitre, et de ce que nous choisissons de planter."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Le libre arbitre est le pouvoir que Dieu nous a donné de choisir. Il l’a donné avant la fondation du monde, et Il le protège. Il ne plantera pas à notre place. Chaque graine que nous choisissons devient quelque chose. Quand nous plantons mal, le Sauveur peut nous aider à refaire le sol. Et Il nous invite à nous activer dans de bons jardins."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Les graines, c’est à nous de les choisir."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a enseigné que, grâce au Sauveur, nous sommes libres d’agir par nous-mêmes. Nous pouvons choisir la liberté et la vie éternelle, ou la captivité et la mort. Josué a demandé à Israël de choisir, et il a choisi de servir le Seigneur."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26–27",
-       "show": "2 Néphi 2:26–27",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "verse",
-       "ref": "Joshua 24:15",
-       "show": "Josué 24:15",
-       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Safety in Counsel » (titre original anglais) à la conférence générale d’avril 1997."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, lorsque nous rejetons le conseil qui vient de Dieu, nous ne choisissons pas d’être indépendants de toute influence extérieure. Nous choisissons une autre influence. Nous rejetons la protection d’un Père céleste parfaitement aimant, tout-puissant et omniscient, dont le but tout entier, comme celui de son Fils bien-aimé, est de nous donner la vie éternelle, de nous donner tout ce qu’Il a et de nous ramener à la maison, en familles, dans les bras de son amour. En rejetant son conseil, nous choisissons l’influence d’un autre pouvoir, dont le but est de nous rendre malheureux et dont le motif est la haine. Nous avons le libre arbitre moral comme don de Dieu. Plutôt que le droit de choisir d’être libre de toute influence, c’est le droit inaliénable de nous soumettre à celui de ces pouvoirs que nous choisissons."
-      },
-      {
-       "t": "p",
-       "text": "Personne ne reste neutre. La terre fait pousser quelque chose."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quelqu’un a voulu enlever le jardin."
-      },
-      {
-       "t": "p",
-       "text": "Dans le monde prémortel, Satan a cherché à détruire notre libre arbitre. Jésus-Christ a dit : Père, que ta volonté soit faite. Le Seigneur nous dit qu’Il nous a faits agents par nous-mêmes."
-      },
-      {
-       "t": "verse",
-       "ref": "Moses 4:2–3",
-       "show": "Moïse 4:2–3",
-       "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 29:35",
-       "show": "Doctrine et Alliances 29:35",
-       "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
-      },
-      {
-       "t": "p",
-       "text": "Le jardin a toujours mérité d’être protégé."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Dieu ne forcera pas le sol."
-      },
-      {
-       "t": "p",
-       "text": "Dieu n’est pas un jardinier qui passe outre notre volonté. Le Sauveur frappe. Il attend que nous ouvrions. Samuel a dit que Dieu avait rendu le peuple libre."
-      },
-      {
-       "t": "verse",
-       "ref": "Revelation 3:20",
-       "show": "Apocalypse 3:20",
-       "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
-      },
-      {
-       "t": "verse",
-       "ref": "Helaman 14:30",
-       "show": "Hélaman 14:30",
-       "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
-      },
-      {
-       "t": "p",
-       "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
-      },
-      {
-       "t": "p",
-       "text": "Nous sommes les gardiens de notre propre cœur."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quand les mauvaises herbes envahissent tout."
-      },
-      {
-       "t": "p",
-       "text": "Tout jardinier a connu une mauvaise saison. Jacob nous a dit de nous réjouir dans notre cœur, car nous sommes libres de choisir. L’expiation nous permet de nettoyer le champ et de recommencer."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 10:23",
-       "show": "2 Néphi 10:23",
-       "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:27",
-       "show": "2 Néphi 2:27",
-       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
-      },
-      {
-       "t": "p",
-       "text": "Une mauvaise saison n’est pas la dernière."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Un jardinier étudie le sol."
-      },
-      {
-       "t": "p",
-       "text": "Les bons jardiniers réfléchissent avant de planter. Le Seigneur a dit de ne pas nous attendre à ce qu’Il commande tout. Il a dit à Oliver Cowdery d’y réfléchir dans son esprit, puis de demander."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 9:7–8",
-       "show": "Doctrine et Alliances 9:7–8",
-       "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:26–28",
-       "show": "Doctrine et Alliances 58:26–28",
-       "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
-      },
-      {
-       "t": "p",
-       "text": "Nous plantons avec réflexion, puis nous prions sur la semence."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le jardin a besoin d’ouvriers."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur a dit que les hommes doivent s’engager avec zèle dans une bonne cause. Léhi a dit que nous sommes libres d’agir et non de subir l’action. Un jardin pousse pour ceux qui y travaillent."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26",
-       "show": "2 Néphi 2:26",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:27–28",
-       "show": "Doctrine et Alliances 58:27–28",
-       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a écrit ceci dans son article « Seek Learning by Faith » (titre original anglais), paru dans l’Ensign de septembre 2007. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que celui qui apprend et exerce son libre arbitre en agissant conformément aux principes corrects ouvre son cœur au Saint-Esprit et invite son enseignement, son pouvoir de témoignage et son témoignage confirmateur. Apprendre par la foi exige un effort spirituel, mental et physique, et pas seulement une réception passive."
-      },
-      {
-       "t": "p",
-       "text": "Les bons fruits demandent un travail régulier."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Le jeune homme riche choisit",
-    "ref": "Matthew 19:20–22",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Un jeune homme est venu à Jésus-Christ et Lui a demandé ce qui lui manquait encore. Il avait observé les commandements depuis sa jeunesse."
-     },
-     {
-      "t": "quote",
-      "text": "Le jeune homme lui dit: J'ai observé toutes ces choses; que me manque-t-il encore? Jésus lui dit: Si tu veux être parfait, va, vends ce que tu possèdes, donne-le aux pauvres, et tu auras un trésor dans le ciel. Puis viens, et suis-moi. Après avoir entendu ces paroles, le jeune homme s'en alla tout triste; car il avait de grands biens."
-     },
-     {
-      "t": "p",
-      "text": "Le Sauveur ne l’a pas forcé. Il l’a invité. Le jeune homme a dû choisir, et il s’est éloigné. Ce récit montre combien le choix est réel. Il montre aussi que l’invitation du Sauveur était pleine d’amour."
-     }
-    ],
-    "show": "Matthieu 19:20–22"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, demandez-vous ce que vous « plantez » dans vos habitudes quotidiennes. Arrachez une mauvaise herbe. Deuxièmement, plantez cette semaine une bonne graine, comme une prière quotidienne ou un acte de bonté. Troisièmement, si le Sauveur vous a invité à faire quelque chose de difficile, ne vous éloignez pas attristé. Dites oui."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Dieu nous a donné le libre arbitre par amour. Je sais qu’Il ne nous forcera jamais et qu’Il ne cesse jamais d’inviter. Je sais que Jésus-Christ peut faire repousser n’importe quel jardin. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un jardin",
-   "invitations": [
-    "Je vous invite à vous demander ce que vous « plantez » dans vos habitudes quotidiennes et à arracher une mauvaise herbe.",
-    "Je vous invite à planter cette semaine une bonne graine, comme une prière quotidienne ou un acte de bonté.",
-    "Je vous invite à dire oui si le Sauveur vous a invité à faire quelque chose de difficile."
-   ],
-   "blessings": [
-    "Vos habitudes commenceront à porter de meilleurs fruits.",
-    "Les bonnes graines deviendront des habitudes durables.",
-    "Vous trouverez de la joie à Le suivre."
-   ],
-   "closingVerse": {
-    "ref": "Matthew 6:33",
-    "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
-    "show": "Matthieu 6:33"
-   }
-  },
-  {
-   "n": 4,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Imaginez que quelqu’un vous remette un cadeau. Il est à vous. Vous pouvez l’ouvrir, ou le laisser sur l’étagère. Personne ne l’ouvrira à votre place."
-    },
-    {
-     "t": "p",
-     "text": "Le libre arbitre est un cadeau de ce genre. Dieu l’a donné à chacun de nous. J’aimerais parler de la manière de l’ouvrir et de bien l’utiliser."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Dieu nous a donné le don du choix. Il l’a protégé au commencement. Il ne le reprend pas, même quand nous choisissons mal. L’expiation du Sauveur fait qu’un mauvais choix n’est pas la fin. Et Il nous demande d’utiliser ce don en agissant pour de bonnes causes."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le don est réel, et il est à nous."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a enseigné que nous sommes libres de choisir la liberté et la vie éternelle, ou la captivité et la mort. Josué a appelé Israël à choisir, et il a clairement exposé son propre choix."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26–27",
-       "show": "2 Néphi 2:26–27",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "verse",
-       "ref": "Joshua 24:15",
-       "show": "Josué 24:15",
-       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Safety in Counsel » (titre original anglais) à la conférence générale d’avril 1997."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, lorsque nous rejetons le conseil qui vient de Dieu, nous ne choisissons pas d’être indépendants de toute influence extérieure. Nous choisissons une autre influence. Nous rejetons la protection d’un Père céleste parfaitement aimant, tout-puissant et omniscient, dont le but tout entier, comme celui de son Fils bien-aimé, est de nous donner la vie éternelle, de nous donner tout ce qu’Il a et de nous ramener à la maison, en familles, dans les bras de son amour. En rejetant son conseil, nous choisissons l’influence d’un autre pouvoir, dont le but est de nous rendre malheureux et dont le motif est la haine. Nous avons le libre arbitre moral comme don de Dieu. Plutôt que le droit de choisir d’être libre de toute influence, c’est le droit inaliénable de nous soumettre à celui de ces pouvoirs que nous choisissons."
-      },
-      {
-       "t": "p",
-       "text": "Chaque choix nous place sous une influence."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Le don a été protégé."
-      },
-      {
-       "t": "p",
-       "text": "Avant cette vie, Satan voulait nous enlever ce don. Jésus-Christ a dit : Père, que ta volonté soit faite. Dieu nous avait donné le libre arbitre, et le Seigneur a dit que nous sommes agents par nous-mêmes."
-      },
-      {
-       "t": "verse",
-       "ref": "Moses 4:2–3",
-       "show": "Moïse 4:2–3",
-       "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 29:35",
-       "show": "Doctrine et Alliances 29:35",
-       "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
-      },
-      {
-       "t": "p",
-       "text": "Un don qui vaut autant mérite qu’on en prenne soin."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Il ne l’ouvrira pas à notre place."
-      },
-      {
-       "t": "p",
-       "text": "Le Sauveur se tient à la porte et frappe. Il ne la force pas. Samuel le Lamanite a dit que Dieu avait rendu le peuple libre."
-      },
-      {
-       "t": "verse",
-       "ref": "Revelation 3:20",
-       "show": "Apocalypse 3:20",
-       "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
-      },
-      {
-       "t": "verse",
-       "ref": "Helaman 14:30",
-       "show": "Hélaman 14:30",
-       "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
-      },
-      {
-       "t": "p",
-       "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
-      },
-      {
-       "t": "p",
-       "text": "Il nous respecte assez pour attendre."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quand nous faisons un mauvais usage du don."
-      },
-      {
-       "t": "p",
-       "text": "Cela nous arrive à tous parfois. Jacob a dit à son peuple de se réjouir, car il était libre d’agir par lui-même. L’expiation fait qu’un mauvais usage n’est pas forcément définitif."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 10:23",
-       "show": "2 Néphi 10:23",
-       "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:27",
-       "show": "2 Néphi 2:27",
-       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
-      },
-      {
-       "t": "p",
-       "text": "Le don peut être rétabli."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Utilisez le don avec réflexion."
-      },
-      {
-       "t": "p",
-       "text": "Le Seigneur a dit qu’un serviteur qu’il faut commander en toutes choses n’est pas sage. Il a dit à Oliver Cowdery d’y réfléchir dans son esprit, puis de demander."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 9:7–8",
-       "show": "Doctrine et Alliances 9:7–8",
-       "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:26–28",
-       "show": "Doctrine et Alliances 58:26–28",
-       "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
-      },
-      {
-       "t": "p",
-       "text": "Il veut que nous réfléchissions, puis que nous demandions."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Un don est fait pour être utilisé."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a dit que nous sommes libres d’agir, et non de subir l’action. Le Seigneur a dit que nous devons nous engager avec zèle dans de bonnes causes. Un don laissé sur l’étagère ne sert à rien."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26",
-       "show": "2 Néphi 2:26",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:27–28",
-       "show": "Doctrine et Alliances 58:27–28",
-       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a écrit ceci dans son article « Seek Learning by Faith » (titre original anglais), paru dans l’Ensign de septembre 2007. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que celui qui apprend et exerce son libre arbitre en agissant conformément aux principes corrects ouvre son cœur au Saint-Esprit et invite son enseignement, son pouvoir de témoignage et son témoignage confirmateur. Apprendre par la foi exige un effort spirituel, mental et physique, et pas seulement une réception passive."
-      },
-      {
-       "t": "p",
-       "text": "Le don grandit quand nous l’utilisons pour le bien."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Alma se souvient et choisit",
-    "ref": "Alma 36:17–18",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Alma le Jeune avait combattu l’Église. Il était dans une profonde détresse à cause de ses péchés. Puis il s’est souvenu de quelque chose."
-     },
-     {
-      "t": "quote",
-      "text": "Et il arriva que comme j’étais ainsi torturé par le tourment, tandis que j’étais déchiré par le souvenir de mes nombreux péchés, voici, je me souvins aussi d’avoir entendu mon père prophétiser au peuple concernant la venue d’un certain Jésus-Christ, un Fils de Dieu, pour expier les péchés du monde. Alors, quand mon esprit s’empara de cette pensée, je m’écriai au-dedans de mon cœur: Ô Jésus, Fils de Dieu, sois miséricordieux envers moi qui suis dans le fiel de l’amertume et suis enserré par les chaînes éternelles de la mort."
-     },
-     {
-      "t": "p",
-      "text": "Alma a choisi de se tourner vers le Sauveur. Son esprit s’est saisi d’une vérité, et il a agi selon elle. Ce choix a changé le reste de sa vie, et la vie de beaucoup d’autres."
-     }
-    ],
-    "show": "Alma 36:17–18"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, faites cette semaine un choix que vous savez juste, même s’il est petit. Deuxièmement, si vous attendiez que quelqu’un d’autre décide à votre place, décidez. Troisièmement, priez pour obtenir de l’aide afin d’utiliser votre libre arbitre d’une manière qui honore Dieu."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que le libre arbitre est l’un des plus grands dons de Dieu. Je sais qu’Il veut que nous l’utilisions pour choisir le bien. Je sais que Jésus-Christ ouvre le chemin du retour quand nous choisissons mal. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Un cadeau",
-   "invitations": [
-    "Je vous invite à faire cette semaine un choix que vous savez juste, même s’il est petit.",
-    "Je vous invite à décider par vous-même si vous attendiez que quelqu’un d’autre décide à votre place.",
-    "Je vous invite à prier pour obtenir de l’aide afin d’utiliser votre libre arbitre d’une manière qui honore Dieu."
-   ],
-   "blessings": [
-    "De petits choix justes vous fortifieront.",
-    "Vous agirez au lieu de subir.",
-    "Vous honorerez Dieu et sentirez son aide."
-   ],
-   "closingVerse": {
-    "ref": "D&C 82:10",
-    "text": "Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse.",
-    "show": "Doctrine et Alliances 82:10"
-   }
-  },
-  {
-   "n": 5,
-   "opening": [
-    {
-     "t": "p",
-     "text": "Un navire a un gouvernail. Il est petit par rapport au navire. Mais il décide de la direction de tout le navire. Tournez un peu le gouvernail, et le navire tourne."
-    },
-    {
-     "t": "p",
-     "text": "Nos choix sont comme ce gouvernail. Petits, mais ils dirigent toute notre vie. Aujourd’hui, je veux parler du libre arbitre, le pouvoir que Dieu nous a donné de choisir."
-    }
-   ],
-   "mainMessage": [
-    {
-     "t": "p",
-     "text": "Nous sommes libres de choisir. Dieu nous a donné cette liberté et l’a défendue. Il n’y passe pas outre. Nos choix mènent quelque part, et le Sauveur peut nous ramener quand nous dérivons. Il nous demande de diriger avec but, et pas seulement de flotter."
-    }
-   ],
-   "points": [
-    {
-     "n": 1,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Une petite chose qui dirige beaucoup."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a enseigné que nous sommes libres de choisir la liberté et la vie éternelle, ou la captivité et la mort. Josué a dit à Israël de choisir, et il a fait son propre choix pour sa famille."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26–27",
-       "show": "2 Néphi 2:26–27",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés. C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "verse",
-       "ref": "Joshua 24:15",
-       "show": "Josué 24:15",
-       "text": "Et si vous ne trouvez pas bon de servir l'Éternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Éternel."
-      },
-      {
-       "t": "p",
-       "text": "Elder Henry B. Eyring, du Collège des douze apôtres, a donné cet enseignement dans son discours « Finding Safety in Counsel » (titre original anglais) à la conférence générale d’avril 1997."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que, lorsque nous rejetons le conseil qui vient de Dieu, nous ne choisissons pas d’être indépendants de toute influence extérieure. Nous choisissons une autre influence. Nous rejetons la protection d’un Père céleste parfaitement aimant, tout-puissant et omniscient, dont le but tout entier, comme celui de son Fils bien-aimé, est de nous donner la vie éternelle, de nous donner tout ce qu’Il a et de nous ramener à la maison, en familles, dans les bras de son amour. En rejetant son conseil, nous choisissons l’influence d’un autre pouvoir, dont le but est de nous rendre malheureux et dont le motif est la haine. Nous avons le libre arbitre moral comme don de Dieu. Plutôt que le droit de choisir d’être libre de toute influence, c’est le droit inaliénable de nous soumettre à celui de ces pouvoirs que nous choisissons."
-      },
-      {
-       "t": "p",
-       "text": "Nous dirigeons toujours vers quelque chose."
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quelqu’un a voulu diriger à notre place."
-      },
-      {
-       "t": "p",
-       "text": "Dans le monde prémortel, un plan a été proposé pour nous enlever nos choix. Jésus-Christ a dit : Père, que ta volonté soit faite. Le Seigneur dit qu’Il nous a faits agents par nous-mêmes."
-      },
-      {
-       "t": "verse",
-       "ref": "Moses 4:2–3",
-       "show": "Moïse 4:2–3",
-       "text": "Mais voici, mon Fils bien-aimé, qui était mon Bien-aimé et mon Élu depuis le commencement, me dit: Père, que ta volonté soit faite, et que la gloire t’appartienne à jamais. C’est pourquoi, parce que Satan se rebellait contre moi, qu’il cherchait à détruire le libre arbitre de l’homme, que moi, le Seigneur Dieu, je lui avais donné, et aussi parce qu’il voulait que je lui donne mon pouvoir, par le pouvoir de mon Fils unique je le fis précipiter;"
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 29:35",
-       "show": "Doctrine et Alliances 29:35",
-       "text": "Voici, je lui ai accordé d’agir par lui-même, et je lui ai donné un commandement, mais je ne lui ai pas donné de commandement temporel, car mes commandements sont spirituels; ils ne sont ni naturels, ni temporels, ni charnels, ni sensuels."
-      },
-      {
-       "t": "p",
-       "text": "Le président Gordon B. Hinckley, de la Première Présidence, a donné cet enseignement dans son discours « The War We Are Winning » (titre original anglais) à la conférence générale d’octobre 1986."
-      },
-      {
-       "t": "p",
-       "text": "Il a enseigné que cette guerre est la guerre entre la vérité et l’erreur, entre le libre arbitre et la contrainte, entre les disciples du Christ et ceux qui L’ont renié. La guerre continue. Elle se mène dans notre propre vie, jour après jour, dans nos foyers, dans notre travail, dans nos relations à l’école. Elle se mène à propos de questions d’amour et de respect, de loyauté et de fidélité, d’obéissance et d’intégrité. Nous y sommes tous engagés. Nous sommes en train de gagner, et l’avenir n’a jamais paru plus brillant."
-      },
-      {
-       "t": "p",
-       "text": "On nous a donné le gouvernail exprès."
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Il ne saisit pas le gouvernail."
-      },
-      {
-       "t": "p",
-       "text": "Dieu pourrait prendre le contrôle. Il ne le fait pas. Le Sauveur frappe à la porte. Samuel a enseigné que Dieu nous a rendus libres."
-      },
-      {
-       "t": "verse",
-       "ref": "Revelation 3:20",
-       "show": "Apocalypse 3:20",
-       "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi."
-      },
-      {
-       "t": "verse",
-       "ref": "Helaman 14:30",
-       "show": "Hélaman 14:30",
-       "text": "Et maintenant, souvenez-vous, souvenez-vous, mes frères, que quiconque périt, périt à lui-même; et quiconque commet l’iniquité, la commet contre lui-même; car voici, vous êtes libres; il vous est permis d’agir par vous-mêmes; car voici, Dieu vous a donné la connaissance et il vous a rendus libres."
-      },
-      {
-       "t": "p",
-       "text": "Elder Gerald N. Lund, des soixante-dix, a donné cet enseignement dans son discours « Opening Our Hearts » (titre original anglais) à la conférence générale d’avril 2008."
-      },
-      {
-       "t": "p",
-       "text": "Il a expliqué que le libre arbitre individuel est si sacré que notre Père céleste ne forcera jamais le cœur humain, même avec toute sa puissance infinie. Dieu nous permet d’être les gardiens, ou les portiers, de notre propre cœur. Nous devons, de notre plein gré, ouvrir notre cœur à l’Esprit."
-      },
-      {
-       "t": "p",
-       "text": "Il guide. Il ne saisit pas."
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Quand nous nous écartons de la route."
-      },
-      {
-       "t": "p",
-       "text": "Tout navire dérive. Jacob a dit à son peuple de se réjouir, car il était libre d’agir par lui-même. L’expiation est la manière de faire demi-tour."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 10:23",
-       "show": "2 Néphi 10:23",
-       "text": "C’est pourquoi, que votre cœur prenne courage, et souvenez-vous que vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:27",
-       "show": "2 Néphi 2:27",
-       "text": "C’est pourquoi, les hommes sont libres selon la chair, et tout ce qui est nécessaire à l’homme leur est donné. Et ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes, ou de choisir la captivité et la mort, selon la captivité et le pouvoir du diable; car il cherche à rendre tous les hommes malheureux comme lui."
-      },
-      {
-       "t": "p",
-       "text": "Elder D. Todd Christofferson, du Collège des douze apôtres, a écrit ceci dans son article « Moral Agency » (titre original anglais), paru dans l’Ensign de juin 2009. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que, de même que la mort nous condamnerait et rendrait notre libre arbitre sans signification sans la rédemption du Christ, de même, sans sa grâce, nos péchés et nos mauvais choix nous laisseraient perdus à jamais. Il n’y aurait aucun moyen de nous relever complètement de nos erreurs et, étant impurs, nous ne pourrions jamais plus vivre en la présence de Dieu. Nous avons besoin d’un Sauveur, d’un Médiateur qui puisse vaincre les effets de nos péchés et de nos erreurs afin qu’ils ne soient pas nécessairement fatals. C’est grâce à l’expiation du Christ que nous pouvons nous relever de nos mauvais choix et être justifiés selon la loi comme si nous n’avions pas péché."
-      },
-      {
-       "t": "p",
-       "text": "Un petit virage aujourd’hui change l’endroit où nous arriverons."
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Dirigez avec une carte."
-      },
-      {
-       "t": "p",
-       "text": "Les bons marins utilisent des cartes marines. Le Seigneur a dit à Oliver Cowdery d’y réfléchir dans son esprit, puis de demander. Il a dit qu’un serviteur contraint en toutes choses n’est pas sage."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 9:7–8",
-       "show": "Doctrine et Alliances 9:7–8",
-       "text": "Voici, tu n’as pas compris; tu as pensé que je te le donnerais, alors que ton seul souci était de me le demander. Mais voici, je te dis que tu dois l’étudier dans ton esprit; alors tu dois me demander si c’est juste, et si c’est juste, je ferai en sorte que ton sein brûle au-dedans de toi; c’est ainsi que tu sentiras que c’est juste."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:26–28",
-       "show": "Doctrine et Alliances 58:26–28",
-       "text": "Car voici, il n’est pas convenable que je commande en tout, car celui qu’il faut contraindre en tout est un serviteur paresseux et sans sagesse; c’est pourquoi il ne reçoit pas de récompense. En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder Bruce R. McConkie, du Collège des douze apôtres, a écrit ceci dans son article « Why the Lord Ordained Prayer » (titre original anglais), paru dans l’Ensign de janvier 1976. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit qu’il nous faut user à la fois de notre libre arbitre et de la prière. Ce n’est pas, et ça n’a jamais été, et ça ne sera jamais le dessein ni le but du Seigneur, même si nous Le cherchons dans la prière, de répondre à tous nos problèmes et à toutes nos préoccupations sans lutte ni effort de notre part. Cette condition mortelle est un état probatoire. Nous y avons notre libre arbitre. Nous sommes mis à l’épreuve pour voir comment nous réagirons dans diverses situations, comment nous trancherons les questions et quelle voie nous suivrons ici, en marchant non par la vue, mais par la foi. Nous devons donc résoudre nos propres problèmes, puis prendre conseil du Seigneur dans la prière et recevoir une confirmation spirituelle que nos décisions sont justes."
-      },
-      {
-       "t": "p",
-       "text": "Nous faisons le travail, et le Seigneur confirme."
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "blocks": [
-      {
-       "t": "p",
-       "text": "Dirigez avec un but."
-      },
-      {
-       "t": "p",
-       "text": "Léhi a dit que nous devons agir et non subir l’action. Le Seigneur a dit que les hommes doivent s’engager avec zèle dans une bonne cause. Un navire que l’on dirige arrive quelque part."
-      },
-      {
-       "t": "verse",
-       "ref": "2 Nephi 2:26",
-       "show": "2 Néphi 2:26",
-       "text": "Et le Messie vient dans la plénitude du temps, afin de racheter de la chute les enfants des hommes. Et parce qu’ils sont rachetés de la chute, ils sont devenus libres à jamais, discernant le bien du mal, pour agir par eux mêmes et non pour être contraints, si ce n’est par le châtiment de la loi au grand et dernier jour, selon les commandements que Dieu a donnés."
-      },
-      {
-       "t": "verse",
-       "ref": "D&C 58:27–28",
-       "show": "Doctrine et Alliances 58:27–28",
-       "text": "En vérité, je le dis, les hommes doivent œuvrer avec zèle à une bonne cause, faire beaucoup de choses de leur plein gré et produire beaucoup de justice. Car ils ont en eux le pouvoir d’agir par eux-mêmes. Et si les hommes font le bien, ils ne perdront en aucune façon leur récompense."
-      },
-      {
-       "t": "p",
-       "text": "Elder David A. Bednar, du Collège des douze apôtres, a écrit ceci dans son article « Seek Learning by Faith » (titre original anglais), paru dans l’Ensign de septembre 2007. C’est un article de magazine, et non un discours de conférence."
-      },
-      {
-       "t": "p",
-       "text": "Il a écrit que celui qui apprend et exerce son libre arbitre en agissant conformément aux principes corrects ouvre son cœur au Saint-Esprit et invite son enseignement, son pouvoir de témoignage et son témoignage confirmateur. Apprendre par la foi exige un effort spirituel, mental et physique, et pas seulement une réception passive."
-      },
-      {
-       "t": "p",
-       "text": "L’action est la manière de montrer ce que nous avons choisi."
-      }
-     ]
-    }
-   ],
-   "story": {
-    "prompt": "Le membre raconte un moment vrai où il a fait un choix qui a compté. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Les pêcheurs laissent leurs filets",
-    "ref": "Matthew 4:18–20",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Pierre et André pêchaient quand Jésus-Christ est passé. Il leur a fait une brève invitation."
-     },
-     {
-      "t": "quote",
-      "text": "Comme il marchait le long de la mer de Galilée, il vit deux frères, Simon, appelé Pierre, et André, son frère, qui jetaient un filet dans la mer; car ils étaient pêcheurs. Il leur dit: Suivez-moi, et je vous ferai pêcheurs d'hommes. Aussitôt, ils laissèrent les filets, et le suivirent."
-     },
-     {
-      "t": "p",
-      "text": "Ils n’avaient pas de plan complet. Ils avaient une invitation, et ils ont choisi. Cela leur a coûté leurs filets. Cela leur a donné une vie nouvelle. Le libre arbitre nous permet de Lui dire oui."
-     }
-    ],
-    "show": "Matthieu 4:18–20"
-   },
-   "application": [
-    {
-     "t": "p",
-     "text": "Premièrement, demandez-vous dans quelle direction vos récents choix vous mènent. Ajustez une chose. Deuxièmement, faites un plan pour une décision cette semaine et priez à ce sujet. Troisièmement, acceptez une invitation du Sauveur que vous repoussez."
-    }
-   ],
-   "testimony": {
-    "prompt": "Le membre ajoute ses propres mots. Phrases proposées par l’application :",
-    "blocks": [
-     {
-      "t": "p",
-      "text": "Je sais que Dieu nous confie le pouvoir de choisir. Je sais qu’Il ne nous force pas, et qu’Il est toujours prêt à guider. Je sais que Jésus-Christ nous donne le pouvoir de faire demi-tour. Je dis ces choses au nom de Jésus-Christ. Amen."
-     }
-    ]
-   },
-   "analogy": "Le gouvernail d’un navire",
-   "invitations": [
-    "Je vous invite à vous demander dans quelle direction vos récents choix vous mènent, et à ajuster une chose.",
-    "Je vous invite à faire un plan pour une décision cette semaine et à prier à ce sujet.",
-    "Je vous invite à accepter une invitation du Sauveur que vous repoussez."
-   ],
-   "blessings": [
-    "Vous dirigerez vers Lui.",
-    "Vous déciderez avec son aide.",
-    "Vous trouverez la paix en acceptant son invitation."
-   ],
-   "closingVerse": {
-    "ref": "John 14:15",
-    "text": "Si vous m'aimez, gardez mes commandements.",
-    "show": "Jean 14:15"
-   }
-  }
- ],
- "sources": {
-  "leaderQuotes": [
-   {
-    "Point": "1",
-    "Speaker": "Elder Henry B. Eyring",
-    "Talk": "« Finding Safety in Counsel » (titre original anglais)",
-    "Source": "Conférence générale d’avril 1997 (Ensign, mai 1997, 25)"
-   },
-   {
-    "Point": "2",
-    "Speaker": "Président Gordon B. Hinckley",
-    "Talk": "« The War We Are Winning » (titre original anglais)",
-    "Source": "Conférence générale d’octobre 1986 (Ensign, nov. 1986, 42–45)"
-   },
-   {
-    "Point": "3",
-    "Speaker": "Elder Gerald N. Lund",
-    "Talk": "« Opening Our Hearts » (titre original anglais)",
-    "Source": "Conférence générale d’avril 2008 (Ensign ou Liahona, mai 2008, 33)"
-   },
-   {
-    "Point": "4",
-    "Speaker": "Elder D. Todd Christofferson",
-    "Talk": "« Moral Agency » (titre original anglais)",
-    "Source": "Ensign, juin 2009, 50 (article de magazine, et non un discours de conférence)"
-   },
-   {
-    "Point": "5",
-    "Speaker": "Elder Bruce R. McConkie",
-    "Talk": "« Why the Lord Ordained Prayer » (titre original anglais)",
-    "Source": "Ensign, janv. 1976, 11 (article de magazine, et non un discours de conférence)"
-   },
-   {
-    "Point": "6",
-    "Speaker": "Elder David A. Bednar",
-    "Talk": "« Seek Learning by Faith » (titre original anglais)",
-    "Source": "Ensign, sept. 2007, 64 (article de magazine, et non un discours de conférence)"
-   }
   ],
-  "stories": [
-   {
-    "Version": "1",
-    "Analogy": "Un carrefour",
-    "Story": "Le fils qui rentra en lui-même",
-    "Reference": "Luc 15:17–20"
-   },
-   {
-    "Version": "2",
-    "Analogy": "Un volant",
-    "Story": "Daniel prend une résolution dans son cœur",
-    "Reference": "Daniel 1:8"
-   },
-   {
-    "Version": "3",
-    "Analogy": "Un jardin",
-    "Story": "Le jeune homme riche choisit",
-    "Reference": "Matthieu 19:20–22"
-   },
-   {
-    "Version": "4",
-    "Analogy": "Un cadeau",
-    "Story": "Alma se souvient et choisit",
-    "Reference": "Alma 36:17–18"
-   },
-   {
-    "Version": "5",
-    "Analogy": "Le gouvernail d’un navire",
-    "Story": "Les pêcheurs laissent leurs filets",
-    "Reference": "Matthieu 4:18–20"
-   }
-  ],
-  "verses": "2 Néphi 2:26–27; Josué 24:15; Moïse 4:2–3; Doctrine et Alliances 29:35; Apocalypse 3:20; Hélaman 14:30; 2 Néphi 10:23; Doctrine et Alliances 9:7–8; Doctrine et Alliances 58:26–28."
- },
- "structure": [
-  "Ouverture et salutation",
-  "Message central",
-  "Fondement scripturaire",
-  "Enseignements des prophètes",
-  "Expérience à l’appui",
-  "Application pratique",
-  "Invitation à agir",
-  "Témoignage personnel",
-  "Bénédictions promises",
-  "Conclusion"
- ]
+  "sources": {
+    "leaderQuotes": [
+      {
+        "Point": "1",
+        "Speaker": "Elder Henry B. Eyring",
+        "Talk": "« Finding Safety in Counsel » (titre original anglais)",
+        "Source": "Conférence générale d’avril 1997 (Ensign, mai 1997, 25)"
+      },
+      {
+        "Point": "2",
+        "Speaker": "Président Gordon B. Hinckley",
+        "Talk": "« The War We Are Winning » (titre original anglais)",
+        "Source": "Conférence générale d’octobre 1986 (Ensign, nov. 1986, 42–45)"
+      },
+      {
+        "Point": "3",
+        "Speaker": "Elder Gerald N. Lund",
+        "Talk": "« Opening Our Hearts » (titre original anglais)",
+        "Source": "Conférence générale d’avril 2008 (Ensign ou Liahona, mai 2008, 33)"
+      },
+      {
+        "Point": "4",
+        "Speaker": "Elder D. Todd Christofferson",
+        "Talk": "« Moral Agency » (titre original anglais)",
+        "Source": "Ensign, juin 2009, 50 (article de magazine, et non un discours de conférence)"
+      },
+      {
+        "Point": "5",
+        "Speaker": "Elder Bruce R. McConkie",
+        "Talk": "« Why the Lord Ordained Prayer » (titre original anglais)",
+        "Source": "Ensign, janv. 1976, 11 (article de magazine, et non un discours de conférence)"
+      },
+      {
+        "Point": "6",
+        "Speaker": "Elder David A. Bednar",
+        "Talk": "« Seek Learning by Faith » (titre original anglais)",
+        "Source": "Ensign, sept. 2007, 64 (article de magazine, et non un discours de conférence)"
+      }
+    ],
+    "stories": [
+      {
+        "Version": "1",
+        "Analogy": "Un carrefour",
+        "Story": "Le fils qui rentra en lui-même",
+        "Reference": "Luc 15:17–20"
+      },
+      {
+        "Version": "2",
+        "Analogy": "Un volant",
+        "Story": "Daniel prend une résolution dans son cœur",
+        "Reference": "Daniel 1:8"
+      },
+      {
+        "Version": "3",
+        "Analogy": "Un jardin",
+        "Story": "Le jeune homme riche choisit",
+        "Reference": "Matthieu 19:20–22"
+      },
+      {
+        "Version": "4",
+        "Analogy": "Un cadeau",
+        "Story": "Alma se souvient et choisit",
+        "Reference": "Alma 36:17–18"
+      },
+      {
+        "Version": "5",
+        "Analogy": "Le gouvernail d’un navire",
+        "Story": "Les pêcheurs laissent leurs filets",
+        "Reference": "Matthieu 4:18–20"
+      }
+    ],
+    "verses": "2 Néphi 2:26–27; Josué 24:15; Moïse 4:2–3; Doctrine et Alliances 29:35; Apocalypse 3:20; Hélaman 14:30; 2 Néphi 10:23; Doctrine et Alliances 9:7–8; Doctrine et Alliances 58:26–28."
+  },
+  "structure": [
+    "Ouverture et salutation",
+    "Message central",
+    "Fondement scripturaire",
+    "Enseignements des prophètes",
+    "Expérience à l’appui",
+    "Application pratique",
+    "Invitation à agir",
+    "Témoignage personnel",
+    "Bénédictions promises",
+    "Conclusion"
+  ]
 }
