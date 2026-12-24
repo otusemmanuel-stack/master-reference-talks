@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 42,
+ "indexVersion": 43,
  "count": 90,
  "talks": [
   {
@@ -10,7 +10,7 @@
    "phase": 3,
    "order": 1,
    "file": "fr/becoming-like-jesus-christ.json",
-   "bytes": 85607
+   "bytes": 85614
   },
   {
    "id": "the-love-of-jesus-christ",
