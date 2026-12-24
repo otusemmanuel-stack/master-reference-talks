@@ -38,7 +38,7 @@
       },
       {
        "t": "p",
-       "text": "La nuit avant sa mort, Jésus a mangé avec ses apôtres. Il a rompu le pain. Il leur a passé la coupe. Il leur a demandé de le refaire encore et encore, pour qu’ils n’oublient pas. Après sa Résurrection, Il a fait la même invitation aux Néphites."
+       "text": "La nuit avant sa mort, Jésus-Christ a mangé avec ses apôtres. Il a rompu le pain. Il leur a passé la coupe. Il leur a demandé de le refaire encore et encore, pour qu’ils n’oublient pas. Après sa Résurrection, Il a fait la même invitation aux Néphites."
       },
       {
        "t": "verse",
@@ -217,7 +217,7 @@
       },
       {
        "t": "p",
-       "text": "Nous avons faim encore et encore. Le corps a besoin de nourriture chaque jour. L’esprit a besoin de nourriture, lui aussi. Jésus s’est appelé le pain de vie. La sainte-cène est un repas hebdomadaire pour l’âme."
+       "text": "Nous avons faim encore et encore. Le corps a besoin de nourriture chaque jour. L’esprit a besoin de nourriture, lui aussi. Jésus-Christ s’est appelé le pain de vie. La sainte-cène est un repas hebdomadaire pour l’âme."
       },
       {
        "t": "verse",
@@ -242,12 +242,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai lié à la sainte-cène. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus donne la sainte-cène aux Néphites",
+    "title": "Jésus-Christ donne la sainte-cène aux Néphites",
     "ref": "3 Nephi 18:1–5",
     "blocks": [
      {
       "t": "p",
-      "text": "Après sa Résurrection, Jésus a rendu visite aux Néphites au temple d’Abondance. Il les a instruits. Puis Il a demandé du pain et du vin. Il voulait qu’ils connaissent cette ordonnance par eux-mêmes."
+      "text": "Après sa Résurrection, Jésus-Christ a rendu visite aux Néphites au temple d’Abondance. Il les a instruits. Puis Il a demandé du pain et du vin. Il voulait qu’ils connaissent cette ordonnance par eux-mêmes."
      },
      {
       "t": "quote",
@@ -819,7 +819,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Une foule de milliers de personnes avait suivi Jésus. Elles avaient faim, et il y avait peu de nourriture. Jésus a pris cinq pains et deux poissons, a rendu grâces, et a nourri tout le monde. Ensuite, le lendemain, Il a dit au peuple qu’Il est le Pain de vie."
+      "text": "Une foule de milliers de personnes avait suivi Jésus-Christ. Elles avaient faim, et il y avait peu de nourriture. Le Sauveur a pris cinq pains et deux poissons, a rendu grâces, et a nourri tout le monde. Ensuite, le lendemain, Il a dit au peuple qu’Il est le Pain de vie."
      },
      {
       "t": "quote",
@@ -883,7 +883,7 @@
    "mainMessage": [
     {
      "t": "p",
-     "text": "La sainte-cène est l’ordonnance que Jésus a donnée pour nous aider à nous souvenir de Lui. Chaque semaine, nous mangeons du pain et buvons de l’eau en souvenir de son corps et de son sang. Nous renouvelons nos alliances. Il nous purifie et promet son Esprit. Elle nous demande de nous examiner avec honnêteté et espérance. Et elle peut nous ramener, un peu plus près de Lui, chaque semaine."
+     "text": "La sainte-cène est l’ordonnance que Jésus-Christ a donnée pour nous aider à nous souvenir de Lui. Chaque semaine, nous mangeons du pain et buvons de l’eau en souvenir de son corps et de son sang. Nous renouvelons nos alliances. Il nous purifie et promet son Esprit. Elle nous demande de nous examiner avec honnêteté et espérance. Et elle peut nous ramener, un peu plus près de Lui, chaque semaine."
     }
    ],
    "points": [
@@ -1182,7 +1182,7 @@
       },
       {
        "t": "p",
-       "text": "La nuit avant sa mort, Jésus a rompu le pain et passé une coupe. Il a dit à ses apôtres de le faire en souvenir de Lui. Le Sauveur a répété les mêmes paroles aux Néphites après sa résurrection."
+       "text": "La nuit avant sa mort, Jésus-Christ a rompu le pain et passé une coupe. Il a dit à ses apôtres de le faire en souvenir de Lui. Le Sauveur a répété les mêmes paroles aux Néphites après sa résurrection."
       },
       {
        "t": "verse",
@@ -1391,7 +1391,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Avant que les Israélites quittent l’Égypte, le Seigneur leur a donné un signe. Un agneau a été tué. Son sang a été placé sur la porte. Quand le destructeur passerait dans le pays, il verrait le sang et passerait par-dessus cette maison. Le repas de la Pâque est ce que Jésus mangeait avec les apôtres quand Il leur a donné la sainte-cène."
+      "text": "Avant que les Israélites quittent l’Égypte, le Seigneur leur a donné un signe. Un agneau a été tué. Son sang a été placé sur la porte. Quand le destructeur passerait dans le pays, il verrait le sang et passerait par-dessus cette maison. Le repas de la Pâque est ce que Jésus-Christ mangeait avec les apôtres quand Il leur a donné la sainte-cène."
      },
      {
       "t": "quote",
@@ -1480,7 +1480,7 @@
    {
     "Version": "1",
     "Analogy": "Une table de famille",
-    "Story": "Jésus donne la sainte-cène aux Néphites",
+    "Story": "Jésus-Christ donne la sainte-cène aux Néphites",
     "Reference": "3 Néphi 18:1–5"
    },
    {

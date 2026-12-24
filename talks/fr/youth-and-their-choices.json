@@ -674,12 +674,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où un petit choix a mené bien plus loin. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus grandit en sagesse",
+    "title": "Jésus-Christ grandit en sagesse",
     "ref": "Luke 2:52",
     "blocks": [
      {
       "t": "p",
-      "text": "Jésus a grandi comme un jeune parmi d’autres. Les Écritures nous disent comment Il a grandi."
+      "text": "Jésus-Christ a grandi comme un jeune parmi d’autres. Les Écritures nous disent comment Il a grandi."
      },
      {
       "t": "quote",
@@ -1272,7 +1272,7 @@
    {
     "Version": "3",
     "Analogy": "Le gouvernail d’un navire",
-    "Story": "Jésus grandit en sagesse",
+    "Story": "Jésus-Christ grandit en sagesse",
     "Reference": "Luc 2:52"
    },
    {

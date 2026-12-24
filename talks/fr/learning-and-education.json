@@ -432,12 +432,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où apprendre quelque chose de nouveau lui a ouvert une porte. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Le jeune Jésus au temple",
+    "title": "Jésus-Christ au temple à douze ans",
     "ref": "Luke 2:46–47",
     "blocks": [
      {
       "t": "p",
-      "text": "Quand Jésus avait douze ans, ses parents L’ont trouvé dans le temple. Il était assis au milieu des docteurs, les écoutant et leur posant des questions."
+      "text": "Quand Jésus-Christ avait douze ans, ses parents L’ont trouvé dans le temple. Il était assis au milieu des docteurs, les écoutant et leur posant des questions."
      },
      {
       "t": "quote",
@@ -1163,7 +1163,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Marie de Béthanie a pris le temps de s’asseoir et d’écouter Jésus. Sa sœur était occupée à beaucoup de choses. Le Sauveur a dit que Marie avait bien choisi."
+      "text": "Marie de Béthanie a pris le temps de s’asseoir et d’écouter Jésus-Christ. Sa sœur était occupée à beaucoup de choses. Le Sauveur a dit que Marie avait bien choisi."
      },
      {
       "t": "quote",
@@ -1266,7 +1266,7 @@
    {
     "Version": "2",
     "Analogy": "La carte d’un cartographe",
-    "Story": "Le jeune Jésus au temple",
+    "Story": "Le jeune Jésus-Christ au temple",
     "Reference": "Luc 2:46–47"
    },
    {

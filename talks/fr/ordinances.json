@@ -161,7 +161,7 @@
      "blocks": [
       {
        "t": "p",
-       "text": "**On ne peut pas sauter les pierres** Nous ne pouvons pas sauter par-dessus la rivière. Jésus a enseigné qu’il faut naître d’eau et d’Esprit. Le chemin passe par les pierres."
+       "text": "**On ne peut pas sauter les pierres** Nous ne pouvons pas sauter par-dessus la rivière. Jésus-Christ a enseigné qu’il faut naître d’eau et d’Esprit. Le chemin passe par les pierres."
       },
       {
        "t": "verse",
@@ -186,12 +186,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où il a reçu une ordonnance et ressenti quelque chose de réel. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus est baptisé",
+    "title": "Jésus-Christ est baptisé",
     "ref": "Matthew 3:13–15",
     "blocks": [
      {
       "t": "p",
-      "text": "Jésus n’avait aucun péché. Mais Il est quand même venu pour être baptisé."
+      "text": "Jésus-Christ n’avait aucun péché. Mais Il est quand même venu pour être baptisé."
      },
      {
       "t": "quote",
@@ -421,7 +421,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "La nuit avant sa mort, Jésus a réuni ses apôtres. Il leur a donné quelque chose de simple pour se souvenir de Lui."
+      "text": "La nuit avant sa mort, Jésus-Christ a réuni ses apôtres. Il leur a donné quelque chose de simple pour se souvenir de Lui."
      },
      {
       "t": "quote",
@@ -881,7 +881,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Pierre venait d’enseigner à une foule au sujet de Jésus. Ils ont été touchés au cœur. Ils ont posé une question directe."
+      "text": "Pierre venait d’enseigner à une foule au sujet de Jésus-Christ. Ils ont été touchés au cœur. Ils ont posé une question directe."
      },
      {
       "t": "quote",
@@ -1081,7 +1081,7 @@
      "blocks": [
       {
        "t": "p",
-       "text": "**Aucun barreau ne peut être sauté** Nous ne pouvons pas bondir jusqu’au sommet. Jésus a enseigné qu’il faut naître d’eau et d’Esprit. Nous montons dans l’ordre."
+       "text": "**Aucun barreau ne peut être sauté** Nous ne pouvons pas bondir jusqu’au sommet. Jésus-Christ a enseigné qu’il faut naître d’eau et d’Esprit. Nous montons dans l’ordre."
       },
       {
        "t": "verse",
@@ -1200,7 +1200,7 @@
    {
     "Version": "1",
     "Analogy": "Des pierres plates pour traverser une rivière",
-    "Story": "Jésus est baptisé",
+    "Story": "Jésus-Christ est baptisé",
     "Reference": "Matthieu 3:13–15"
    },
    {

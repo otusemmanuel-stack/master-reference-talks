@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "language": "fr",
- "indexVersion": 40,
+ "indexVersion": 41,
  "count": 90,
  "talks": [
   {
@@ -10,7 +10,7 @@
    "phase": 3,
    "order": 1,
    "file": "fr/becoming-like-jesus-christ.json",
-   "bytes": 85523
+   "bytes": 85607
   },
   {
    "id": "the-love-of-jesus-christ",
@@ -18,7 +18,7 @@
    "phase": 3,
    "order": 2,
    "file": "fr/the-love-of-jesus-christ.json",
-   "bytes": 80345
+   "bytes": 80631
   },
   {
    "id": "the-plan-of-happiness",
@@ -26,7 +26,7 @@
    "phase": 3,
    "order": 3,
    "file": "fr/the-plan-of-happiness.json",
-   "bytes": 84535
+   "bytes": 84585
   },
   {
    "id": "prayer",
@@ -34,7 +34,7 @@
    "phase": 3,
    "order": 4,
    "file": "fr/prayer.json",
-   "bytes": 83497
+   "bytes": 67605
   },
   {
    "id": "gratitude",
@@ -42,7 +42,7 @@
    "phase": 3,
    "order": 5,
    "file": "fr/gratitude.json",
-   "bytes": 82097
+   "bytes": 70858
   },
   {
    "id": "trust-in-god",
@@ -50,7 +50,7 @@
    "phase": 3,
    "order": 6,
    "file": "fr/trust-in-god.json",
-   "bytes": 83729
+   "bytes": 70327
   },
   {
    "id": "agency",
@@ -58,7 +58,7 @@
    "phase": 3,
    "order": 7,
    "file": "fr/agency.json",
-   "bytes": 92431
+   "bytes": 76812
   },
   {
    "id": "revelation",
@@ -74,7 +74,7 @@
    "phase": 3,
    "order": 9,
    "file": "fr/we-are-children-of-god.json",
-   "bytes": 84137
+   "bytes": 84180
   },
   {
    "id": "purpose-in-life",
@@ -82,7 +82,7 @@
    "phase": 4,
    "order": 1,
    "file": "fr/purpose-in-life.json",
-   "bytes": 66059
+   "bytes": 66082
   },
   {
    "id": "the-love-of-god",
@@ -90,7 +90,7 @@
    "phase": 4,
    "order": 2,
    "file": "fr/the-love-of-god.json",
-   "bytes": 64081
+   "bytes": 54122
   },
   {
    "id": "life-after-death",
@@ -98,7 +98,7 @@
    "phase": 4,
    "order": 3,
    "file": "fr/life-after-death.json",
-   "bytes": 70262
+   "bytes": 60159
   },
   {
    "id": "studying-the-scriptures",
@@ -106,7 +106,7 @@
    "phase": 4,
    "order": 4,
    "file": "fr/studying-the-scriptures.json",
-   "bytes": 72540
+   "bytes": 60022
   },
   {
    "id": "the-book-of-mormon",
@@ -114,7 +114,7 @@
    "phase": 4,
    "order": 5,
    "file": "fr/the-book-of-mormon.json",
-   "bytes": 77261
+   "bytes": 66047
   },
   {
    "id": "the-bible",
@@ -122,7 +122,7 @@
    "phase": 4,
    "order": 6,
    "file": "fr/the-bible.json",
-   "bytes": 58926
+   "bytes": 47831
   },
   {
    "id": "the-doctrine-and-covenants",
@@ -146,7 +146,7 @@
    "phase": 4,
    "order": 9,
    "file": "fr/sustaining-church-leaders.json",
-   "bytes": 61945
+   "bytes": 51246
   },
   {
    "id": "pondering",
@@ -154,7 +154,7 @@
    "phase": 5,
    "order": 1,
    "file": "fr/pondering.json",
-   "bytes": 61165
+   "bytes": 61172
   },
   {
    "id": "the-restoration",
@@ -162,7 +162,7 @@
    "phase": 5,
    "order": 2,
    "file": "fr/the-restoration.json",
-   "bytes": 67281
+   "bytes": 67302
   },
   {
    "id": "the-first-vision",
@@ -170,7 +170,7 @@
    "phase": 5,
    "order": 3,
    "file": "fr/the-first-vision.json",
-   "bytes": 69647
+   "bytes": 69661
   },
   {
    "id": "joseph-smith",
@@ -178,7 +178,7 @@
    "phase": 5,
    "order": 4,
    "file": "fr/joseph-smith.json",
-   "bytes": 68504
+   "bytes": 68511
   },
   {
    "id": "the-priesthood",
@@ -186,7 +186,7 @@
    "phase": 5,
    "order": 5,
    "file": "fr/the-priesthood.json",
-   "bytes": 61455
+   "bytes": 61462
   },
   {
    "id": "priesthood-blessings",
@@ -194,7 +194,7 @@
    "phase": 5,
    "order": 6,
    "file": "fr/priesthood-blessings.json",
-   "bytes": 54698
+   "bytes": 54765
   },
   {
    "id": "the-church-of-jesus-christ",
@@ -202,7 +202,7 @@
    "phase": 5,
    "order": 7,
    "file": "fr/the-church-of-jesus-christ.json",
-   "bytes": 55877
+   "bytes": 55951
   },
   {
    "id": "the-pioneers",
@@ -218,7 +218,7 @@
    "phase": 5,
    "order": 9,
    "file": "fr/missionary-work.json",
-   "bytes": 53952
+   "bytes": 53973
   },
   {
    "id": "conversion",
@@ -242,7 +242,7 @@
    "phase": 6,
    "order": 3,
    "file": "fr/the-temple.json",
-   "bytes": 53622
+   "bytes": 53643
   },
   {
    "id": "family-history",
@@ -282,7 +282,7 @@
    "phase": 6,
    "order": 8,
    "file": "fr/the-gathering-of-israel.json",
-   "bytes": 49199
+   "bytes": 49206
   },
   {
    "id": "ordinances",
@@ -290,7 +290,7 @@
    "phase": 6,
    "order": 9,
    "file": "fr/ordinances.json",
-   "bytes": 52941
+   "bytes": 52990
   },
   {
    "id": "tithing",
@@ -298,7 +298,7 @@
    "phase": 7,
    "order": 1,
    "file": "fr/tithing.json",
-   "bytes": 51558
+   "bytes": 51579
   },
   {
    "id": "fasting-and-fast-offerings",
@@ -306,7 +306,7 @@
    "phase": 7,
    "order": 2,
    "file": "fr/fasting-and-fast-offerings.json",
-   "bytes": 56057
+   "bytes": 46573
   },
   {
    "id": "the-sabbath-day",
@@ -354,7 +354,7 @@
    "phase": 7,
    "order": 8,
    "file": "fr/using-media-and-technology-wisely.json",
-   "bytes": 48422
+   "bytes": 40947
   },
   {
    "id": "standing-for-truth",
@@ -362,7 +362,7 @@
    "phase": 7,
    "order": 9,
    "file": "fr/standing-for-truth.json",
-   "bytes": 50067
+   "bytes": 41044
   },
   {
    "id": "service",
@@ -394,7 +394,7 @@
    "phase": 8,
    "order": 4,
    "file": "fr/caring-for-the-poor-and-needy.json",
-   "bytes": 52838
+   "bytes": 43829
   },
   {
    "id": "kindness",
@@ -402,7 +402,7 @@
    "phase": 8,
    "order": 5,
    "file": "fr/kindness.json",
-   "bytes": 46818
+   "bytes": 38404
   },
   {
    "id": "unity",
@@ -410,7 +410,7 @@
    "phase": 8,
    "order": 6,
    "file": "fr/unity.json",
-   "bytes": 48734
+   "bytes": 40200
   },
   {
    "id": "peace",
@@ -418,7 +418,7 @@
    "phase": 8,
    "order": 7,
    "file": "fr/peace.json",
-   "bytes": 46509
+   "bytes": 46530
   },
   {
    "id": "joy",
@@ -450,7 +450,7 @@
    "phase": 9,
    "order": 2,
    "file": "fr/overcoming-doubt.json",
-   "bytes": 52999
+   "bytes": 44913
   },
   {
    "id": "facing-fear",
@@ -458,7 +458,7 @@
    "phase": 9,
    "order": 3,
    "file": "fr/facing-fear.json",
-   "bytes": 50925
+   "bytes": 50932
   },
   {
    "id": "comfort-in-times-of-loss",
@@ -466,7 +466,7 @@
    "phase": 9,
    "order": 4,
    "file": "fr/comfort-in-times-of-loss.json",
-   "bytes": 47591
+   "bytes": 47619
   },
   {
    "id": "starting-again-after-mistakes",
@@ -474,7 +474,7 @@
    "phase": 9,
    "order": 5,
    "file": "fr/starting-again-after-mistakes.json",
-   "bytes": 50728
+   "bytes": 50735
   },
   {
    "id": "loneliness-and-belonging",
@@ -482,7 +482,7 @@
    "phase": 9,
    "order": 6,
    "file": "fr/loneliness-and-belonging.json",
-   "bytes": 48851
+   "bytes": 48865
   },
   {
    "id": "strength-in-weakness",
@@ -514,7 +514,7 @@
    "phase": 10,
    "order": 1,
    "file": "fr/family.json",
-   "bytes": 60573
+   "bytes": 60594
   },
   {
    "id": "the-home-as-a-place-of-faith",
@@ -522,7 +522,7 @@
    "phase": 10,
    "order": 2,
    "file": "fr/the-home-as-a-place-of-faith.json",
-   "bytes": 58568
+   "bytes": 58575
   },
   {
    "id": "teaching-children",
@@ -530,7 +530,7 @@
    "phase": 10,
    "order": 3,
    "file": "fr/teaching-children.json",
-   "bytes": 60851
+   "bytes": 60893
   },
   {
    "id": "marriage",
@@ -546,7 +546,7 @@
    "phase": 10,
    "order": 5,
    "file": "fr/mothers.json",
-   "bytes": 54803
+   "bytes": 45284
   },
   {
    "id": "fathers",
@@ -562,7 +562,7 @@
    "phase": 10,
    "order": 7,
    "file": "fr/youth-and-their-choices.json",
-   "bytes": 54015
+   "bytes": 54036
   },
   {
    "id": "learning-and-education",
@@ -570,7 +570,7 @@
    "phase": 10,
    "order": 8,
    "file": "fr/learning-and-education.json",
-   "bytes": 56557
+   "bytes": 56589
   },
   {
    "id": "using-time-well",
@@ -578,7 +578,7 @@
    "phase": 10,
    "order": 9,
    "file": "fr/using-time-well.json",
-   "bytes": 52916
+   "bytes": 52972
   },
   {
    "id": "baptism",
@@ -586,7 +586,7 @@
    "phase": null,
    "order": null,
    "file": "fr/baptism.json",
-   "bytes": 115168
+   "bytes": 115287
   },
   {
    "id": "charity",
@@ -594,7 +594,7 @@
    "phase": null,
    "order": null,
    "file": "fr/charity.json",
-   "bytes": 113329
+   "bytes": 113462
   },
   {
    "id": "enduring-to-the-end",
@@ -602,7 +602,7 @@
    "phase": null,
    "order": null,
    "file": "fr/enduring-to-the-end.json",
-   "bytes": 120599
+   "bytes": 105139
   },
   {
    "id": "faith-in-jesus-christ",
@@ -610,7 +610,7 @@
    "phase": null,
    "order": null,
    "file": "fr/faith-in-jesus-christ.json",
-   "bytes": 125098
+   "bytes": 125112
   },
   {
    "id": "following-jesus-christ",
@@ -618,7 +618,7 @@
    "phase": null,
    "order": null,
    "file": "fr/following-jesus-christ.json",
-   "bytes": 79683
+   "bytes": 79795
   },
   {
    "id": "forgiveness",
@@ -626,7 +626,7 @@
    "phase": null,
    "order": null,
    "file": "fr/forgiveness.json",
-   "bytes": 120157
+   "bytes": 120252
   },
   {
    "id": "grace",
@@ -634,7 +634,7 @@
    "phase": null,
    "order": null,
    "file": "fr/grace.json",
-   "bytes": 90730
+   "bytes": 77927
   },
   {
    "id": "hope",
@@ -642,7 +642,7 @@
    "phase": null,
    "order": null,
    "file": "fr/hope.json",
-   "bytes": 113126
+   "bytes": 97432
   },
   {
    "id": "humility",
@@ -650,7 +650,7 @@
    "phase": null,
    "order": null,
    "file": "fr/humility.json",
-   "bytes": 112946
+   "bytes": 113028
   },
   {
    "id": "obedience",
@@ -658,7 +658,7 @@
    "phase": null,
    "order": null,
    "file": "fr/obedience.json",
-   "bytes": 98506
+   "bytes": 98541
   },
   {
    "id": "repentance",
@@ -666,7 +666,7 @@
    "phase": null,
    "order": null,
    "file": "fr/repentance.json",
-   "bytes": 109660
+   "bytes": 93716
   },
   {
    "id": "the-atonement-of-jesus-christ",
@@ -674,7 +674,7 @@
    "phase": null,
    "order": null,
    "file": "fr/the-atonement-of-jesus-christ.json",
-   "bytes": 96496
+   "bytes": 81791
   },
   {
    "id": "the-birth-of-the-savior",
@@ -682,7 +682,7 @@
    "phase": null,
    "order": null,
    "file": "fr/the-birth-of-the-savior.json",
-   "bytes": 91160
+   "bytes": 91258
   },
   {
    "id": "the-resurrection",
@@ -690,7 +690,7 @@
    "phase": null,
    "order": null,
    "file": "fr/the-resurrection.json",
-   "bytes": 98370
+   "bytes": 98529
   },
   {
    "id": "the-sacrament",
@@ -698,7 +698,7 @@
    "phase": null,
    "order": null,
    "file": "fr/the-sacrament.json",
-   "bytes": 90275
+   "bytes": 90342
   },
   {
    "id": "the-savior-as-healer",
@@ -706,7 +706,7 @@
    "phase": null,
    "order": null,
    "file": "fr/the-savior-as-healer.json",
-   "bytes": 87257
+   "bytes": 87394
   },
   {
    "id": "the-second-coming",
@@ -714,7 +714,7 @@
    "phase": null,
    "order": null,
    "file": "fr/the-second-coming.json",
-   "bytes": 85808
+   "bytes": 85822
   },
   {
    "id": "the-gift-of-the-holy-ghost",
@@ -722,7 +722,7 @@
    "phase": null,
    "order": null,
    "file": "fr/the-gift-of-the-holy-ghost.json",
-   "bytes": 112301
+   "bytes": 112413
   }
  ]
 }

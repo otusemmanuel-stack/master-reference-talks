@@ -190,12 +190,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où il a enseigné un enfant, ou où quelqu’un l’a enseigné. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus bénit les petits enfants",
+    "title": "Jésus-Christ bénit les petits enfants",
     "ref": "3 Nephi 17:21, 23",
     "blocks": [
      {
       "t": "p",
-      "text": "Jésus a pris les enfants néphites un par un et les a bénis. Puis Il a invité leurs parents à les voir. Il a montré combien Il se souciait de chaque enfant."
+      "text": "Jésus-Christ a pris les enfants néphites un par un et les a bénis. Puis Il a invité leurs parents à les voir. Il a montré combien Il se souciait de chaque enfant."
      },
      {
       "t": "quote",
@@ -674,12 +674,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où un moment tranquille avec un enfant a enseigné quelque chose d’important. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus accueille les enfants",
+    "title": "Jésus-Christ accueille les enfants",
     "ref": "Mark 10:14, 16",
     "blocks": [
      {
       "t": "p",
-      "text": "Des parents ont amené leurs enfants à Jésus. Ses disciples ont essayé de les renvoyer. Le Sauveur les a plutôt accueillis."
+      "text": "Des parents ont amené leurs enfants à Jésus-Christ. Ses disciples ont essayé de les renvoyer. Le Sauveur les a plutôt accueillis."
      },
      {
       "t": "quote",
@@ -1260,7 +1260,7 @@
    {
     "Version": "1",
     "Analogy": "Apprendre à nouer ses lacets",
-    "Story": "Jésus bénit les petits enfants",
+    "Story": "Jésus-Christ bénit les petits enfants",
     "Reference": "3 Néphi 17:21, 23"
    },
    {
@@ -1272,7 +1272,7 @@
    {
     "Version": "3",
     "Analogy": "Une lampe de chevet et une histoire",
-    "Story": "Jésus accueille les enfants",
+    "Story": "Jésus-Christ accueille les enfants",
     "Reference": "Marc 10:14, 16"
    },
    {

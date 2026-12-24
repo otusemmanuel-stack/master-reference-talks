@@ -28,7 +28,7 @@
    "title": "Le plan du salut en un seul dessin",
    "paras": [
     "Laissez les participants étudier le schéma du plan du salut et dessiner leur propre version. Ils étudient une section à la fois et notent ce qu’une personne qui s’informe doit savoir dans chaque partie.",
-    "Demandez : Quel effet nos choix ici auront-ils après notre mort ? Comment le jugement influence-t-il nos choix aujourd’hui ? Comment l’expiation touche-t-elle notre vie avant la terre, ici et après la mort ? Demandez pourquoi il faut expliquer ces vérités de façon simple et claire."
+    "Demandez : Quel effet nos choix ici auront-ils après notre mort ? Comment le jugement influence-t-il nos choix aujourd’hui ? Comment l’expiation touche-t-elle notre vie prémortelle, ici et après la mort ? Demandez pourquoi il faut expliquer ces vérités de façon simple et claire."
    ]
   },
   {
@@ -56,7 +56,7 @@
     },
     {
      "title": "Dessiner le plan sur une page",
-     "text": "Dessinez la vie avant la terre, la vie mortelle, le jugement et les royaumes de gloire. Montrez où se place l’expiation.",
+     "text": "Dessinez la vie prémortelle, la vie mortelle, le jugement et les royaumes de gloire. Montrez où se place l’expiation.",
      "pick": true
     }
    ]
@@ -382,7 +382,7 @@
     },
     {
      "t": "ask",
-     "text": "Comment l’expiation touche-t-elle notre vie avant la terre, ici et après la mort ?"
+     "text": "Comment l’expiation touche-t-elle notre vie prémortelle, ici et après la mort ?"
     },
     {
      "t": "ask",

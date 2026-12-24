@@ -58,7 +58,7 @@
       },
       {
        "t": "p",
-       "text": "L’histoire de notre famille remonte à avant cette vie."
+       "text": "L’histoire de notre famille remonte à la vie prémortelle."
       }
      ]
     },
@@ -250,7 +250,7 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où il a ressenti sa valeur d’enfant de Dieu. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus bénit les enfants",
+    "title": "Jésus-Christ bénit les enfants",
     "ref": "Mark 10:13–16",
     "blocks": [
      {
@@ -439,7 +439,7 @@
       },
       {
        "t": "p",
-       "text": "Une pièce peut être sale ou tordue, sa valeur reste la même. Le Seigneur a dit que la valeur des âmes est grande. Jésus a enseigné que Dieu prend soin des oiseaux, et que nous valons beaucoup plus."
+       "text": "Une pièce peut être sale ou tordue, sa valeur reste la même. Le Seigneur a dit que la valeur des âmes est grande. Jésus-Christ a enseigné que Dieu prend soin des oiseaux, et que nous valons beaucoup plus."
       },
       {
        "t": "verse",
@@ -609,7 +609,7 @@
    "mainMessage": [
     {
      "t": "p",
-     "text": "Nous sommes les enfants de Dieu. Nous vivions auprès de Lui avant cette vie. Nous portons son image, et nous sommes héritiers de ce qu’Il a. Notre valeur est grande, et elle le reste. Cette connaissance nous affermit, nous donne un but et façonne la façon dont nous traitons tous ceux qui nous entourent."
+     "text": "Nous sommes les enfants de Dieu. Nous vivions auprès de Lui dans la vie prémortelle. Nous portons son image, et nous sommes héritiers de ce qu’Il a. Notre valeur est grande, et elle le reste. Cette connaissance nous affermit, nous donne un but et façonne la façon dont nous traitons tous ceux qui nous entourent."
     }
    ],
    "points": [
@@ -1197,7 +1197,7 @@
    "mainMessage": [
     {
      "t": "p",
-     "text": "Nous appartenons à la famille de Dieu. Nous vivions auprès de Lui avant cette vie. Nous portons son image, et nous sommes héritiers de ce qu’Il a. Notre valeur est grande et ne change pas. Cela nous aide dans les épreuves, nous donne un but et nous appelle à traiter chaque personne comme un membre de la famille."
+     "text": "Nous appartenons à la famille de Dieu. Nous vivions auprès de Lui dans la vie prémortelle. Nous portons son image, et nous sommes héritiers de ce qu’Il a. Notre valeur est grande et ne change pas. Cela nous aide dans les épreuves, nous donne un but et nous appelle à traiter chaque personne comme un membre de la famille."
     }
    ],
    "points": [
@@ -1520,7 +1520,7 @@
    {
     "Version": "1",
     "Analogy": "Une photo de famille",
-    "Story": "Jésus bénit les enfants",
+    "Story": "Jésus-Christ bénit les enfants",
     "Reference": "Marc 10:13–16"
    },
    {

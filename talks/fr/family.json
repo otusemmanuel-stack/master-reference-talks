@@ -1158,12 +1158,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où quelqu’un de sa famille a pris soin de lui, ou où il a pris soin de quelqu’un. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus pourvoit aux besoins de sa mère",
+    "title": "Jésus-Christ pourvoit aux besoins de sa mère",
     "ref": "John 19:26–27",
     "blocks": [
      {
       "t": "p",
-      "text": "Dans ses dernières heures, Jésus pensait à sa famille. Il a vu sa mère près de la croix. Il a veillé à ce qu’elle soit prise en charge."
+      "text": "Dans ses dernières heures, Jésus-Christ pensait à sa famille. Il a vu sa mère près de la croix. Il a veillé à ce qu’elle soit prise en charge."
      },
      {
       "t": "quote",
@@ -1284,7 +1284,7 @@
    {
     "Version": "5",
     "Analogy": "Une course de relais",
-    "Story": "Jésus pourvoit aux besoins de sa mère",
+    "Story": "Jésus-Christ pourvoit aux besoins de sa mère",
     "Reference": "Jean 19:26–27"
    }
   ],

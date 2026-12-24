@@ -186,12 +186,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où il a été réconforté après une perte. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus au tombeau de Lazare",
+    "title": "Jésus-Christ au tombeau de Lazare",
     "ref": "John 11:35, 43–44",
     "blocks": [
      {
       "t": "p",
-      "text": "Lazare était mort. Ses sœurs avaient le cœur brisé. Jésus est venu vers elles."
+      "text": "Lazare était mort. Ses sœurs avaient le cœur brisé. Jésus-Christ est venu vers elles."
      },
      {
       "t": "quote",
@@ -199,7 +199,7 @@
      },
      {
       "t": "p",
-      "text": "Jésus a d’abord pleuré avec elles. Ensuite, Il a montré sa puissance sur la mort. Les deux sont vrais de Lui."
+      "text": "Jésus-Christ a d’abord pleuré avec elles. Ensuite, Il a montré sa puissance sur la mort. Les deux sont vrais de Lui."
      }
     ],
     "show": "Jean 11:35, 43–44"
@@ -1200,7 +1200,7 @@
    {
     "Version": "1",
     "Analogy": "Une couverture par une nuit froide",
-    "Story": "Jésus au tombeau de Lazare",
+    "Story": "Jésus-Christ au tombeau de Lazare",
     "Reference": "Jean 11:35, 43–44"
    },
    {

@@ -86,7 +86,7 @@
      "blocks": [
       {
        "t": "p",
-       "text": "**La foi compte** Jésus a pris la main d’une jeune fille et lui a dit de se lever. La foi fait partie de toute guérison."
+       "text": "**La foi compte** Jésus-Christ a pris la main d’une jeune fille et lui a dit de se lever. La foi fait partie de toute guérison."
       },
       {
        "t": "verse",
@@ -322,7 +322,7 @@
      "blocks": [
       {
        "t": "p",
-       "text": "**Un toucher et une parole** Jésus guérissait par un toucher et une parole. Les bénédictions de la prêtrise suivent son modèle."
+       "text": "**Un toucher et une parole** Jésus-Christ guérissait par un toucher et une parole. Les bénédictions de la prêtrise suivent son modèle."
       },
       {
        "t": "verse",
@@ -558,7 +558,7 @@
      "blocks": [
       {
        "t": "p",
-       "text": "**La foi ouvre la porte** Jésus a dit à une fille de se lever, et elle s’est levée. La foi fait de la place à la guérison."
+       "text": "**La foi ouvre la porte** Jésus-Christ a dit à une fille de se lever, et elle s’est levée. La foi fait de la place à la guérison."
       },
       {
        "t": "verse",
@@ -669,7 +669,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Un aveugle a crié vers Jésus. Jésus s’est arrêté et lui a demandé ce qu’il voulait."
+      "text": "Un aveugle a crié vers Jésus-Christ. Le Sauveur s’est arrêté et lui a demandé ce qu’il voulait."
      },
      {
       "t": "quote",
@@ -900,12 +900,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où il a été guéri dans son corps ou dans son esprit, ou a trouvé la paix après une bénédiction. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus guérit au coucher du soleil",
+    "title": "Jésus-Christ guérit au coucher du soleil",
     "ref": "Luke 4:40",
     "blocks": [
      {
       "t": "p",
-      "text": "À la fin d’une longue journée, des gens ont amené leurs malades à Jésus."
+      "text": "À la fin d’une longue journée, des gens ont amené leurs malades à Jésus-Christ."
      },
      {
       "t": "quote",
@@ -1030,7 +1030,7 @@
      "blocks": [
       {
        "t": "p",
-       "text": "**La foi garde la flamme** La fille de Marc 5 s’est levée quand Jésus l’a appelée. La foi garde une lampe allumée."
+       "text": "**La foi garde la flamme** La fille de Marc 5 s’est levée quand Jésus-Christ l’a appelée. La foi garde une lampe allumée."
       },
       {
        "t": "verse",
@@ -1141,7 +1141,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Jésus a lancé une invitation simple à tous ceux qui étaient fatigués."
+      "text": "Jésus-Christ a lancé une invitation simple à tous ceux qui étaient fatigués."
      },
      {
       "t": "quote",
@@ -1248,7 +1248,7 @@
    {
     "Version": "4",
     "Analogy": "Une boussole",
-    "Story": "Jésus guérit au coucher du soleil",
+    "Story": "Jésus-Christ guérit au coucher du soleil",
     "Reference": "Luc 4:40"
    },
    {

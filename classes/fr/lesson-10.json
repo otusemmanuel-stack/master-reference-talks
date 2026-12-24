@@ -7,13 +7,13 @@
  "kind": "missionary-preparation",
  "order": 10,
  "focus": "Sujet d’exercice : le but de la vie sur terre",
- "intro": "Dieu a un plan pour ses enfants. Dans cette leçon, les participants étudient notre vie avant la terre, le but de la condition mortelle et la chute d’Adam et Ève, puis s’exercent à enseigner ces vérités simplement.",
+ "intro": "Dieu a un plan pour ses enfants. Dans cette leçon, les participants étudient notre vie prémortelle, le but de la condition mortelle et la chute d’Adam et Ève, puis s’exercent à enseigner ces vérités simplement.",
  "preparation": "Étudiez 2 Néphi 2:22–25, Alma 12:32–34 et Moïse 1:39. Préparez une vidéo sur notre Père céleste et une sur le plan du salut. Ayez le cantique « Je suis un enfant de Dieu » (Hymnes, n° 301) à disposition. Priez pour chaque participant par son nom.",
  "sections": [
   {
    "title": "Avant cette vie",
    "paras": [
-    "Lisez ensemble les paroles du cantique « Je suis un enfant de Dieu » (Hymnes, n° 301), puis chantez-le. Demandez ce que les paroles enseignent sur la vie avant la terre et sur le but de la vie ici.",
+    "Lisez ensemble les paroles du cantique « Je suis un enfant de Dieu » (Hymnes, n° 301), puis chantez-le. Demandez ce que les paroles enseignent sur la vie prémortelle et sur le but de la vie ici.",
     "Lisez les réflexions du président Boyd K. Packer sur qui nous sommes et ce que nous avons vécu avant. Demandez en quoi savoir que nous avons vécu comme enfants spirituels de Dieu change notre regard sur nous-mêmes et sur les autres. Enseignez la vérité : quand nous savons que nous sommes enfants de Dieu, notre vie prend du sens et un but. Demandez aux participants de dire en quoi cette connaissance les a aidés."
    ]
   },
@@ -252,7 +252,7 @@
     },
     {
      "t": "say",
-     "text": "Dieu a un plan pour ses enfants. Dans cette leçon, les participants étudient notre vie avant la terre, le but de la condition mortelle et la chute d’Adam et Ève, puis s’exercent à enseigner ces vérités simplement."
+     "text": "Dieu a un plan pour ses enfants. Dans cette leçon, les participants étudient notre vie prémortelle, le but de la condition mortelle et la chute d’Adam et Ève, puis s’exercent à enseigner ces vérités simplement."
     },
     {
      "t": "example",
@@ -275,7 +275,7 @@
     },
     {
      "t": "ask",
-     "text": "Demandez ce que les paroles enseignent sur la vie avant la terre et sur le but de la vie ici."
+     "text": "Demandez ce que les paroles enseignent sur la vie prémortelle et sur le but de la vie ici."
     },
     {
      "t": "read",

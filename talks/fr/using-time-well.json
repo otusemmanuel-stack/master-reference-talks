@@ -432,12 +432,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où il a choisi de laisser quelque chose de côté pour faire de la place à quelque chose de mieux. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus s’occupe des affaires de son Père",
+    "title": "Jésus-Christ s’occupe des affaires de son Père",
     "ref": "Luke 2:49",
     "blocks": [
      {
       "t": "p",
-      "text": "À douze ans, Jésus est resté au temple. Quand ses parents L’ont trouvé, Il leur a expliqué ce qu’Il faisait."
+      "text": "À douze ans, Jésus-Christ est resté au temple. Quand ses parents L’ont trouvé, Il leur a expliqué ce qu’Il faisait."
      },
      {
       "t": "quote",
@@ -445,7 +445,7 @@
      },
      {
       "t": "p",
-      "text": "Même enfant, Jésus connaissait sa priorité. Il l’a placée en premier."
+      "text": "Même enfant, Jésus-Christ connaissait sa priorité. Il l’a placée en premier."
      }
     ],
     "show": "Luc 2:49"
@@ -674,12 +674,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où commencer la journée avec le Seigneur a changé son déroulement. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus prie tôt",
+    "title": "Jésus-Christ prie tôt",
     "ref": "Mark 1:35",
     "blocks": [
      {
       "t": "p",
-      "text": "Jésus avait un emploi du temps chargé. Les gens voulaient son temps toute la journée. Mais Il a fait de la place pour être seul avec son Père."
+      "text": "Jésus-Christ avait un emploi du temps chargé. Les gens voulaient son temps toute la journée. Mais Il a fait de la place pour être seul avec son Père."
      },
      {
       "t": "quote",
@@ -1163,7 +1163,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Une pauvre veuve a mis deux petites pièces dans le trésor. Ce n’était pas beaucoup. Mais Jésus l’a vu autrement."
+      "text": "Une pauvre veuve a mis deux petites pièces dans le trésor. Ce n’était pas beaucoup. Mais Jésus-Christ l’a vu autrement."
      },
      {
       "t": "quote",
@@ -1266,13 +1266,13 @@
    {
     "Version": "2",
     "Analogy": "Un sac à dos rempli",
-    "Story": "Jésus s’occupe des affaires de son Père",
+    "Story": "Jésus-Christ s’occupe des affaires de son Père",
     "Reference": "Luc 2:49"
    },
    {
     "Version": "3",
     "Analogy": "Une rivière qui coule",
-    "Story": "Jésus prie tôt",
+    "Story": "Jésus-Christ prie tôt",
     "Reference": "Marc 1:35"
    },
    {

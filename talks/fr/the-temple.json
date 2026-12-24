@@ -416,12 +416,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où une visite au temple l’a aidé pendant une saison difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus au temple à douze ans",
+    "title": "Jésus-Christ au temple à douze ans",
     "ref": "Luke 2:46–47",
     "blocks": [
      {
       "t": "p",
-      "text": "Quand Jésus était enfant, sa famille est allée à Jérusalem. Au bout de trois jours, ils L’ont trouvé dans le temple."
+      "text": "Quand Jésus-Christ était enfant, sa famille est allée à Jérusalem. Au bout de trois jours, ils L’ont trouvé dans le temple."
      },
      {
       "t": "quote",
@@ -1206,7 +1206,7 @@
    {
     "Version": "2",
     "Analogy": "Un port après la tempête",
-    "Story": "Jésus au temple à douze ans",
+    "Story": "Jésus-Christ au temple à douze ans",
     "Reference": "Luc 2:46–47"
    },
    {

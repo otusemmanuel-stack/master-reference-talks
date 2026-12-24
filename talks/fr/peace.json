@@ -186,12 +186,12 @@
    ],
    "story": {
     "prompt": "Le membre raconte un moment vrai où la paix est venue dans un moment difficile. S’il n’en a pas, l’application propose un récit tiré des Écritures.",
-    "title": "Jésus apaise la mer",
+    "title": "Jésus-Christ apaise la mer",
     "ref": "Mark 4:38–39",
     "blocks": [
      {
       "t": "p",
-      "text": "Les disciples étaient dans une barque quand une tempête a éclaté. Jésus dormait à l’arrière."
+      "text": "Les disciples étaient dans une barque quand une tempête a éclaté. Jésus-Christ dormait à l’arrière."
      },
      {
       "t": "quote",
@@ -1200,7 +1200,7 @@
    {
     "Version": "1",
     "Analogy": "Une boule à neige qui se calme",
-    "Story": "Jésus apaise la mer",
+    "Story": "Jésus-Christ apaise la mer",
     "Reference": "Marc 4:38–39"
    },
    {
